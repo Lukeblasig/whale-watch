@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795888612,
-    "minsBefore": 1143,
+    "at": 1795889217,
+    "minsBefore": 1133,
     "source": "polymarket book"
    }
   },
@@ -41975,8 +41975,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795888612,
-    "minsBefore": 453,
+    "at": 1795889217,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -42323,8 +42323,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1795888612,
-    "minsBefore": 93,
+    "at": 1795889217,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -42374,11 +42374,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -45.3,
    "close": {
-    "bid": 0.36,
-    "ask": 0.39,
-    "mid": 0.375,
-    "at": 1795888612,
-    "minsBefore": 1083,
+    "bid": 0.35,
+    "ask": 0.36,
+    "mid": 0.355,
+    "at": 1795889217,
+    "minsBefore": 1073,
     "source": "polymarket book"
    }
   },
@@ -42428,11 +42428,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.62,
-    "ask": 0.84,
-    "mid": 0.73,
-    "at": 1795888612,
-    "minsBefore": 1083,
+    "bid": 0.64,
+    "ask": 0.87,
+    "mid": 0.755,
+    "at": 1795889218,
+    "minsBefore": 1073,
     "source": "polymarket book"
    }
   },
@@ -42827,8 +42827,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1795888612,
-    "minsBefore": 108,
+    "at": 1795889217,
+    "minsBefore": 98,
     "source": "polymarket book"
    }
   },
@@ -42935,7 +42935,7 @@
     "at": 1795872996,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.46,
    "filledAt": 1795872993,
    "taker": true,
@@ -42949,7 +42949,12 @@
     "at": 1795874188,
     "minsBefore": 4,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0162,
+   "whaleUnits": -1,
+   "settledAt": 1795889215
   },
   {
    "id": "1795872993-728",
@@ -43578,6 +43583,60 @@
     "mid": 0.455,
     "at": 1795886827,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795889215-739",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090agree40",
+   "alsoMatched": [],
+   "sigKey": "0xdc5bd11896bfb0fb335dad88d99a7e9a6bc3f102|0x3e661ccec91b9808df529f8f9750c62b710013950536a77fc4a033e25266880a|0",
+   "pickKey": "Polymarket|0x3e661ccec91b9808df529f8f9750c62b710013950536a77fc4a033e25266880a|0",
+   "marketKey": "Polymarket|0x3e661ccec91b9808df529f8f9750c62b710013950536a77fc4a033e25266880a",
+   "venue": "Polymarket",
+   "conditionId": "0x3e661ccec91b9808df529f8f9750c62b710013950536a77fc4a033e25266880a",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Real Madrid CF win on 2026-11-28?",
+   "slug": "lal-rea-ala-2026-11-28",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1795896000,
+   "whale": {
+    "q": 0.86,
+    "usd": 34015,
+    "score": 58,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795888851,
+    "wallet": "0xdc5bd11896bfb0fb335dad88d99a7e9a6bc3f102"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1795889215,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": 55984.2,
+    "at": 1795889217,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.86,
+   "filledAt": 1795889215,
+   "taker": true,
+   "feeUnits": 0.0042,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1795889217,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   }
