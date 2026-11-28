@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795899418,
-    "minsBefore": 963,
+    "at": 1795900033,
+    "minsBefore": 953,
     "source": "polymarket book"
    }
   },
@@ -41980,8 +41980,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795899418,
-    "minsBefore": 273,
+    "at": 1795900032,
+    "minsBefore": 263,
     "source": "polymarket book"
    }
   },
@@ -42387,8 +42387,8 @@
     "bid": 0.35,
     "ask": 0.37,
     "mid": 0.36,
-    "at": 1795899418,
-    "minsBefore": 903,
+    "at": 1795900033,
+    "minsBefore": 893,
     "source": "polymarket book"
    }
   },
@@ -42439,10 +42439,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.64,
-    "ask": 0.88,
-    "mid": 0.76,
-    "at": 1795899418,
-    "minsBefore": 903,
+    "ask": 0.87,
+    "mid": 0.755,
+    "at": 1795900033,
+    "minsBefore": 893,
     "source": "polymarket book"
    }
   },
@@ -43427,7 +43427,7 @@
     "at": 1795882606,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.55,
    "filledAt": 1795882604,
    "taker": true,
@@ -43441,7 +43441,12 @@
     "at": 1795884993,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0135,
+   "whaleUnits": -1,
+   "settledAt": 1795900030
   },
   {
    "id": "1795884398-736",
@@ -43726,8 +43731,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795899418,
-    "minsBefore": 243,
+    "at": 1795900033,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -43998,8 +44003,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795899418,
-    "minsBefore": 1098,
+    "at": 1795900033,
+    "minsBefore": 1088,
     "source": "kalshi market"
    }
   },
@@ -44112,8 +44117,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795899418,
-    "minsBefore": 243,
+    "at": 1795900033,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -44217,11 +44222,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.63,
-    "ask": 0.64,
-    "mid": 0.635,
-    "at": 1795899418,
-    "minsBefore": 63,
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1795900033,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   }
