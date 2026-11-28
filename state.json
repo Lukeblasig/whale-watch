@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795895825,
-    "minsBefore": 1023,
+    "at": 1795896399,
+    "minsBefore": 1013,
     "source": "polymarket book"
    }
   },
@@ -41980,8 +41980,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795895825,
-    "minsBefore": 333,
+    "at": 1795896399,
+    "minsBefore": 323,
     "source": "polymarket book"
    }
   },
@@ -42384,11 +42384,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -45.3,
    "close": {
-    "bid": 0.35,
-    "ask": 0.36,
-    "mid": 0.355,
-    "at": 1795895825,
-    "minsBefore": 963,
+    "bid": 0.36,
+    "ask": 0.37,
+    "mid": 0.365,
+    "at": 1795896399,
+    "minsBefore": 953,
     "source": "polymarket book"
    }
   },
@@ -42439,10 +42439,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.64,
-    "ask": 0.88,
-    "mid": 0.76,
-    "at": 1795895825,
-    "minsBefore": 963,
+    "ask": 0.86,
+    "mid": 0.75,
+    "at": 1795896399,
+    "minsBefore": 953,
     "source": "polymarket book"
    }
   },
@@ -43726,8 +43726,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1795895825,
-    "minsBefore": 303,
+    "at": 1795896399,
+    "minsBefore": 293,
     "source": "polymarket book"
    }
   },
@@ -43998,8 +43998,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795895825,
-    "minsBefore": 1158,
+    "at": 1795896400,
+    "minsBefore": 1148,
     "source": "kalshi market"
    }
   },
@@ -44112,20 +44112,67 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795895825,
-    "minsBefore": 303,
+    "at": 1795896399,
+    "minsBefore": 293,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795896399-748",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|1",
+   "pickKey": "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|1",
+   "marketKey": "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0",
+   "venue": "Polymarket",
+   "conditionId": "0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Vitória SC win on 2026-11-28?",
+   "slug": "por-gui-ama-2026-11-28",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1795897800,
+   "whale": {
+    "q": 0.5162,
+    "usd": 14289,
+    "score": 45,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1795894002,
+    "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1795896399,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 12252.4,
+    "at": 1795896400,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.52,
+   "filledAt": 1795896399,
+   "taker": true,
+   "feeUnits": 0.0144,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.4,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1795896400,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Polymarket|0x652bab1321dbdc94ddc4c7076aa3673daaa568150cad7a7712e1a025b651676d|0|already tried this pick": 1795723200,
-  "Polymarket|0x0a2283acd17455093f0668b82eb41392070ae7112343fbf1188b8eb439e13bb0|1|already tried this pick": 1795723200,
-  "Polymarket|0x7a210b5f1662ceb494cec884b3d1bbea2a328e3fb59dcd1533ded29373bd145c|0|already tried this pick": 1795723200,
-  "Polymarket|0x81f3efc1de60c40713c8fe2cf73f46376f6086a0c6b95d072c57dd7a61b18cbe|0|already tried this pick": 1795723200,
-  "Polymarket|0x184142508b09f4dd020e1ddfe1a61b76d8e0025bb39ff2854ca5a1a2871f25aa|0|already tried this pick": 1795723200,
-  "Polymarket|0xf7f7c650d71360a49712b3b88482e4d2c437e5d00946fcde13322c55070472cd|0|starts in under 10 min": 1795723200,
-  "Polymarket|0x12c2cb8e0cef5a6cc99f6bf84acdac1522bd62e62c25e3276ff2476add7e929a|0|starts in under 10 min": 1795723200,
   "Polymarket|0xf5ae116b144247a6598e91cec20e1d261d6dcde964a7820f7440c9253e76fc27|1|starts in under 10 min": 1795749000,
   "Polymarket|0x593c5873d5ad59611c5ab284bd1aedb29fe54676718f0d3b9e96674bec96a771|0|already bet the other side of this market": 1795808700,
   "Polymarket|0xd0f368a2a4fcdce7e8e18e90ee6aef9c9f1a079de0762a6b8fe1a0bc2f251b16|1|already bet the other side of this market": 1795807800,
@@ -44153,7 +44200,8 @@
   "Polymarket|0x884b552f911e26a64914d3898c4d416cd14837416a9938fe52c17c5764a27fc2|1|already tried this pick": 1795887000,
   "Polymarket|0x8898c73ae835422e9eec854d4837989625b7dce73835a47ea6cfec3125ddb0a8|0|already tried this pick": 1795887000,
   "Polymarket|0xf3c9cad5cf3e45d3c99f15e542d49f9808245a5880627197a38329c93101dd4c|1|whale's price 92¢ is over 90¢": 1795895100,
-  "Polymarket|0x8a4bb481eda0b228b10a77a03a7448ad065a311e96b386c7dc00670c9e6c7433|1|already tried this pick": 1795895100
+  "Polymarket|0x8a4bb481eda0b228b10a77a03a7448ad065a311e96b386c7dc00670c9e6c7433|1|already tried this pick": 1795895100,
+  "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|0|already bet the other side of this market": 1795897800
  },
  "firstAlert": {}
 }
