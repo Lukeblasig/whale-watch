@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795900033,
-    "minsBefore": 953,
+    "at": 1795900597,
+    "minsBefore": 943,
     "source": "polymarket book"
    }
   },
@@ -41980,8 +41980,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795900032,
-    "minsBefore": 263,
+    "at": 1795900597,
+    "minsBefore": 253,
     "source": "polymarket book"
    }
   },
@@ -42387,8 +42387,8 @@
     "bid": 0.35,
     "ask": 0.37,
     "mid": 0.36,
-    "at": 1795900033,
-    "minsBefore": 893,
+    "at": 1795900597,
+    "minsBefore": 883,
     "source": "polymarket book"
    }
   },
@@ -42439,10 +42439,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.64,
-    "ask": 0.87,
-    "mid": 0.755,
-    "at": 1795900033,
-    "minsBefore": 893,
+    "ask": 0.86,
+    "mid": 0.75,
+    "at": 1795900597,
+    "minsBefore": 883,
     "source": "polymarket book"
    }
   },
@@ -43731,8 +43731,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795900033,
-    "minsBefore": 233,
+    "at": 1795900597,
+    "minsBefore": 223,
     "source": "polymarket book"
    }
   },
@@ -44003,8 +44003,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795900033,
-    "minsBefore": 1088,
+    "at": 1795900597,
+    "minsBefore": 1078,
     "source": "kalshi market"
    }
   },
@@ -44117,8 +44117,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795900033,
-    "minsBefore": 233,
+    "at": 1795900597,
+    "minsBefore": 223,
     "source": "polymarket book"
    }
   },
@@ -44225,8 +44225,62 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1795900033,
-    "minsBefore": 53,
+    "at": 1795900597,
+    "minsBefore": 43,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795900596-750",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0xdc41c39b95453c943174f369926018f6963bdd7e|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052|0",
+   "pickKey": "Polymarket|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052|0",
+   "marketKey": "Polymarket|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052",
+   "venue": "Polymarket",
+   "conditionId": "0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052",
+   "idx": 0,
+   "name": "Flames",
+   "title": "Flames vs. Rangers",
+   "slug": "nhl-cal-nyr-2026-11-28",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1795910400,
+   "whale": {
+    "q": 0.39,
+    "usd": 4885,
+    "score": 70,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1795899779,
+    "wallet": "0xdc41c39b95453c943174f369926018f6963bdd7e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.4,
+   "createdAt": 1795900596,
+   "quoteAtOrder": {
+    "ask": 0.41,
+    "bid": 0.4,
+    "mid": 0.405,
+    "depth": 1223.43,
+    "at": 1795900597,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1795900597,
+    "minsBefore": 163,
     "source": "polymarket book"
    }
   }
