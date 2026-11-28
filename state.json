@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795901217,
-    "minsBefore": 933,
+    "at": 1795901789,
+    "minsBefore": 924,
     "source": "polymarket book"
    }
   },
@@ -41915,7 +41915,7 @@
     "at": 1795844817,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.41,
    "filledAt": 1795844815,
    "taker": true,
@@ -41929,7 +41929,12 @@
     "at": 1795886826,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0177,
+   "whaleUnits": -1,
+   "settledAt": 1795901787
   },
   {
    "id": "1795844815-710",
@@ -41980,8 +41985,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795901217,
-    "minsBefore": 243,
+    "at": 1795901789,
+    "minsBefore": 234,
     "source": "polymarket book"
    }
   },
@@ -42387,8 +42392,8 @@
     "bid": 0.35,
     "ask": 0.37,
     "mid": 0.36,
-    "at": 1795901217,
-    "minsBefore": 873,
+    "at": 1795901789,
+    "minsBefore": 864,
     "source": "polymarket book"
    }
   },
@@ -42439,10 +42444,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.64,
-    "ask": 0.87,
-    "mid": 0.755,
-    "at": 1795901217,
-    "minsBefore": 873,
+    "ask": 0.85,
+    "mid": 0.745,
+    "at": 1795901789,
+    "minsBefore": 864,
     "source": "polymarket book"
    }
   },
@@ -43731,8 +43736,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795901217,
-    "minsBefore": 213,
+    "at": 1795901789,
+    "minsBefore": 204,
     "source": "polymarket book"
    }
   },
@@ -44003,8 +44008,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795901217,
-    "minsBefore": 1068,
+    "at": 1795901789,
+    "minsBefore": 1059,
     "source": "kalshi market"
    }
   },
@@ -44117,8 +44122,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795901217,
-    "minsBefore": 213,
+    "at": 1795901789,
+    "minsBefore": 204,
     "source": "polymarket book"
    }
   },
@@ -44225,8 +44230,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1795901217,
-    "minsBefore": 33,
+    "at": 1795901789,
+    "minsBefore": 24,
     "source": "polymarket book"
    }
   },
@@ -44279,9 +44284,63 @@
     "bid": 0.4,
     "ask": 0.41,
     "mid": 0.405,
-    "at": 1795901217,
-    "minsBefore": 153,
+    "at": 1795901789,
+    "minsBefore": 144,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795901787-751",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ab450-d711-8408-3fdf-292dce0ff8a7|KXITFMATCH-26NOV28DELROC-ROC|1",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV28DELROC-ROC|1",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV28DELROC-ROC",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV28DELROC-ROC",
+   "idx": 1,
+   "name": "Not Lautaro Rocha",
+   "title": "Lautaro Rocha wins",
+   "slug": "KXITFMATCH-26NOV28DELROC",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795906800,
+   "whale": {
+    "q": 0.78,
+    "usd": 1165,
+    "score": 62,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795901371,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1795901787,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": null,
+    "at": 1795901789,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.69,
+   "filledAt": 1795901787,
+   "taker": true,
+   "feeUnits": 0.0217,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1795901789,
+    "minsBefore": 84,
+    "source": "kalshi market"
    }
   }
  ],
