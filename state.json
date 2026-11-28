@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795904796,
-    "minsBefore": 873,
+    "at": 1795905405,
+    "minsBefore": 863,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1795904796,
-    "minsBefore": 183,
+    "at": 1795905405,
+    "minsBefore": 173,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.37,
     "mid": 0.36,
-    "at": 1795904796,
-    "minsBefore": 813,
+    "at": 1795905405,
+    "minsBefore": 803,
     "source": "polymarket book"
    }
   },
@@ -42449,10 +42449,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.69,
-    "ask": 0.87,
-    "mid": 0.78,
-    "at": 1795904796,
-    "minsBefore": 813,
+    "ask": 0.84,
+    "mid": 0.765,
+    "at": 1795905405,
+    "minsBefore": 803,
     "source": "polymarket book"
    }
   },
@@ -43751,8 +43751,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795904796,
-    "minsBefore": 153,
+    "at": 1795905405,
+    "minsBefore": 143,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795904797,
-    "minsBefore": 1008,
+    "at": 1795905405,
+    "minsBefore": 998,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795904796,
-    "minsBefore": 153,
+    "at": 1795905405,
+    "minsBefore": 143,
     "source": "polymarket book"
    }
   },
@@ -44319,8 +44319,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795904797,
-    "minsBefore": 93,
+    "at": 1795905405,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -44376,6 +44376,62 @@
     "at": 1795903134,
     "minsBefore": 61,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1795905404-752",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98|0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba|0",
+   "pickKey": "Polymarket|0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba|0",
+   "marketKey": "Polymarket|0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba",
+   "venue": "Polymarket",
+   "conditionId": "0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba",
+   "idx": 0,
+   "name": "Capitals",
+   "title": "Capitals vs. Blues",
+   "slug": "nhl-wsh-stl-2026-11-28",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1795910400,
+   "whale": {
+    "q": 0.54,
+    "usd": 11296,
+    "score": 79,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1795904069,
+    "wallet": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.55,
+   "createdAt": 1795905404,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 3027.92,
+    "at": 1795905405,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1795905404,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1795905405,
+    "minsBefore": 83,
+    "source": "polymarket book"
    }
   }
  ],
