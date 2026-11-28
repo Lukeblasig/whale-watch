@@ -82,7 +82,7 @@ const evLeagueBySlug = new Map(), startByCid = new Map();
 const parseStart = v => { const t = Date.parse(String(v || "").replace(" ", "T").replace(/\+00$/, "Z")); return isNaN(t) ? null : Math.floor(t / 1000); };
 const K_LEAGUES = [[/^KXNFL/, "NFL"], [/^KXNCAAF/, "CFB"], [/^KXWNBA/, "WNBA"], [/^KXNBA/, "NBA"], [/^KXNCAA(MB|B)/, "CBB"], [/^KXMLB/, "MLB"],
   [/^KXNHL/, "NHL"], [/^KXEPL/, "EPL"], [/^KXUCL/, "UCL"], [/^KXUEL/, "UEL"], [/^KXMLS/, "MLS"], [/^KXLALIGA/, "La Liga"], [/^KXSERIEA/, "Serie A"],
-  [/^KXBUNDESLIGA/, "Bundesliga"], [/^KXLIGUE1/, "Ligue 1"], [/^KXUFC/, "UFC"], [/^KX(ATP|WTA)/, "Tennis"], [/^KXPGA/, "Golf"], [/^KXF1/, "F1"]];
+  [/^KXBUNDESLIGA/, "Bundesliga"], [/^KXLIGUE1/, "Ligue 1"], [/^KXUFC/, "UFC"], [/^KX(ATP|WTA)/, "Tennis"], [/^KXITF/, "ITF tennis"], [/^KXPGA/, "Golf"], [/^KXF1/, "F1"]];
 const kLeague = t => { for (const [re, n] of K_LEAGUES) if (re.test(t || "")) return n; return "Other"; };
 const K_SERIES = ["KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL", "KXNCAAFGAME", "KXNCAAFSPREAD", "KXNCAAFTOTAL",
   "KXMLBGAME", "KXMLBSPREAD", "KXMLBTOTAL", "KXNHLGAME", "KXNBAGAME", "KXWNBAGAME", "KXNCAAMBGAME",
@@ -153,6 +153,13 @@ Object.entries(prevFeed.names || {}).forEach(([k, v]) => { if (!names[k]) names[
 // same NBA, NFL, CFB, college hoops, UCL and tennis games). Start times are taken back 3 hours, and once, every Kalshi
 // start saved before this fix is moved back too, so in-game Kalshi bets stop being counted as pre-game.
 const K_START_LAG = 3 * 3600;
+// Kalshi's ITF tennis series (KXITFMATCH, KXITFWMATCH) used to fall into "Other"; label saved ones once
+if (!meta.itfLabeled) {
+  let n = 0;
+  Object.values(ledger).forEach(e => { if (e.venue === "Kalshi" && /^KXITF/.test(e.conditionId || "") && e.league !== "ITF tennis") { e.league = "ITF tennis"; n++; } });
+  meta.itfLabeled = now();
+  console.log(`Labeled ${n} saved Kalshi ITF bets as ITF tennis.`);
+}
 if (!meta.kStartFixed) {
   let n = 0;
   Object.values(ledger).forEach(e => { if (e.venue === "Kalshi" && e.start) { e.start -= K_START_LAG; n++; } });

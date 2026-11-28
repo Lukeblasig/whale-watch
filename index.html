@@ -911,6 +911,13 @@ function resultsHTML(s){
       <span>@ ${Math.round(e.q * 100)}¢ (${american(e.q)}) · score ${normL(e).score}</span><span class="${cls(e.units || 0)}">${sg(e.units || 0)}u</span>
       <span class="t" title="${esc(e.title || "")}">${esc(e.title || "")}</span><span class="t">${new Date(e.ts * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</span></div>`).join("")}` : ""}`;
 }
+// A filter whose last 10 days lost money (20+ bets, after fees) says so next to its overall signal
+function recentTag(list){
+  const since = Date.now() / 1000 - 10 * 86400, r = list.filter(e => e.ts >= since);
+  if (r.length < 20) return "";
+  const net = r.reduce((a, e) => a + netUnits(e), 0) / r.length * 100;
+  return net < 0 ? ` <span class="sig down" title="${r.length} bets in the last 10 days, after fees">Down ${Math.round(-net)}% last 10 days</span>` : "";
+}
 function renderBest(out){
   const st = presetStats().filter(s => !state.bestZone || presetZone(s) === state.bestZone);
   setStatus(`Best pre-game filters, ranked by ROI on settled bets placed before the game. Tap one to drop down bets on games that haven't started yet, or hit Results for its full breakdown.${window.__kErr || ""}`);
@@ -919,7 +926,7 @@ function renderBest(out){
   out.innerHTML = `<div class="row" style="margin-bottom:4px">${ZONES.map(([v, l]) => `<button class="chip" data-zone="${v}" aria-pressed="${(state.bestZone || "") === v}">${l}</button>`).join("")}</div>` + st.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
       <span class="prank">${i + 1}</span>
       <span class="pmain"><span class="pname">${esc(s.name)}${(s.venues || []).includes("Kalshi") ? ` <span class="badge rec">${s.venues.includes("Polymarket") ? "Poly + Kalshi" : "Kalshi only"}</span>` : ""}${s.id === RECOMMENDED.preset ? ` <span class="badge rec">Recommended</span>` : ""}</span>
-        <span class="psub">${s.w}-${s.l} on ${s.n} bets ${s.n >= 10 && s.n < 60 && s.roi >= 15 && s.signal.key !== "up" ? `<span class="badge hot">Hot · small sample</span>` : signal(s.list)}</span></span>
+        <span class="psub">${s.w}-${s.l} on ${s.n} bets ${s.n >= 10 && s.n < 60 && s.roi >= 15 && s.signal.key !== "up" ? `<span class="badge hot">Hot · small sample</span>` : signal(s.list)}${recentTag(s.list)}</span></span>
       <span class="proi ${s.roi > 0 ? "pos" : s.roi < 0 ? "neg" : ""}">${s.roi > 0 ? "+" : ""}${s.roi.toFixed(1)}%<small>ROI</small></span>
       <span class="plive ${s.live ? "has" : ""}">${s.live}<small>live now ${s.id === openPreset ? "▴" : "▾"}</small></span>
     </button><button class="pres ${s.id === panelPreset ? "on" : ""}" data-res="${s.id}" aria-label="Show results for ${esc(s.name)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results</button></div>${s.id === openPreset ? (() => { const l = sortS(presetTrades(s));

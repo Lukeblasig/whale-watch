@@ -60,7 +60,15 @@
     { id: "soc4050ml40", name: "Soccer moneylines · 40–50¢ · score 40+", t: b => SOCCER.has(b.league) && b.mt === "moneyline" && b.q >= .4 && b.q < .5 && b.score >= 40 },
     { id: "socSharp4060ml40", name: "Soccer · sharps · moneylines · 40–60¢ · score 40+", t: b => SOCCER.has(b.league) && b.sharp && b.mt === "moneyline" && b.q >= .4 && b.q < .6 && b.score >= 40 },
     { id: "soc7090s60", name: "Soccer · 70–90¢ · score 60+", t: b => SOCCER.has(b.league) && b.q >= .7 && b.q < .9 && b.score >= 60 },
-    { id: "ten7090sharp3h", name: "Tennis · sharps · 70–90¢ · bet within 3h of start", t: b => b.league === "Tennis" && b.sharp && b.q >= .7 && b.q < .9 && b.lead != null && b.lead <= 3 * 3600 }
+    { id: "ten7090sharp3h", name: "Tennis · sharps · 70–90¢ · bet within 3h of start", t: b => b.league === "Tennis" && b.sharp && b.q >= .7 && b.q < .9 && b.lead != null && b.lead <= 3 * 3600 },
+    // Nov 28: same method, and each was positive both before Nov 19 and in the 9 days after (out of sample for the Nov 19 set)
+    { id: "itf50", name: "ITF tennis · score 50+", venues: ["Kalshi"], t: b => b.league === "ITF tennis" && b.score >= 50 && b.q >= .1 && b.q < .9 },
+    { id: "itf4060s50", name: "ITF tennis · 40–60¢ · score 50+", venues: ["Kalshi"], t: b => b.league === "ITF tennis" && b.score >= 50 && b.q >= .4 && b.q < .6 },
+    { id: "liga7090s50", name: "La Liga · 70–90¢ · score 50+", venues: ["Polymarket", "Kalshi"], t: b => b.league === "La Liga" && b.q >= .7 && b.q < .9 && b.score >= 50 },
+    { id: "ten7090s50", name: "Tennis · 70–90¢ · score 50+", venues: ["Polymarket", "Kalshi"], t: b => b.league === "Tennis" && b.q >= .7 && b.q < .9 && b.score >= 50 },
+    { id: "osoc6090ml40", name: "Other soccer moneylines · 60–90¢ · score 40+ · big money not against", t: b => b.league === "Other soccer" && b.mt === "moneyline" && b.q >= .6 && b.q < .9 && b.score >= 40 && (b.flow === "agree" || b.flow === "none") },
+    { id: "sharpMl7090s70_3h", name: "Sharps · moneylines · 70–90¢ · score 70+ · within 3h of start", t: b => b.sharp && b.mt === "moneyline" && b.q >= .7 && b.q < .9 && b.score >= 70 && b.lead != null && b.lead <= 3 * 3600 },
+    { id: "uel8090ok3h", name: "UEL · 80–90¢ · big money not against · within 3h of start", venues: ["Polymarket", "Kalshi"], t: b => b.league === "UEL" && b.q >= .8 && b.q < .9 && (b.flow === "agree" || b.flow === "none") && b.lead != null && b.lead <= 3 * 3600 }
   ];
 
   const flowOf = (flow, n) => n === 0 ? "none" : flow >= 10 ? "agree" : flow <= -5 ? "disagree" : "mixed";
