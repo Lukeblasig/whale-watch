@@ -1,5 +1,5 @@
 {
- "updated": 1795894004,
+ "updated": 1795894604,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,10 +20,10 @@
   ],
   "whaleUnits": -6.58,
   "whaleRoi": -2.07,
-  "clvN": 326,
+  "clvN": 327,
   "clvAvgCents": -0.33,
   "clvAvgPct": -0.49,
-  "clvBeatPct": 36.2,
+  "clvBeatPct": 36.09,
   "clvCI": [
    -0.58,
    -0.08
@@ -33,8 +33,8 @@
   "takerPct": 91.12,
   "liveQuotePct": 100,
   "open": 20,
-  "resting": 2,
-  "cancelled": 70
+  "resting": 1,
+  "cancelled": 71
  },
  "byRule": {
   "ucl7090s60": {
@@ -260,10 +260,10 @@
    "netRoiCI": null,
    "whaleUnits": -1,
    "whaleRoi": -100,
-   "clvN": 1,
-   "clvAvgCents": 2.5,
-   "clvAvgPct": 5.81,
-   "clvBeatPct": 100,
+   "clvN": 2,
+   "clvAvgCents": 1,
+   "clvAvgPct": 2.56,
+   "clvBeatPct": 50,
    "clvCI": null,
    "medianSlipCents": 1,
    "avgSlipCents": 1,
@@ -332,8 +332,8 @@
    "takerPct": 95.65,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 2,
-   "cancelled": 3
+   "resting": 1,
+   "cancelled": 4
   },
   "esp6090s70": {
    "orders": 5,
@@ -1011,8 +1011,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 22,
- "unitsToday": 30,
+ "openUnits": 21,
+ "unitsToday": 29,
  "drawdown": {
   "units": -8.68,
   "max": 27.23,
@@ -1024,8 +1024,8 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.652,
-   "detail": "326 of 500 bets have a closing price; average so far -0.33¢"
+   "progress": 0.654,
+   "detail": "327 of 500 bets have a closing price; average so far -0.33¢"
   },
   {
    "id": "roi",
@@ -1045,7 +1045,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.32309441137566136,
+   "progress": 0.32334242724867723,
    "detail": "1.3 weeks, 318 settled bets"
   }
  ],
@@ -1293,18 +1293,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1795894004,
+  "at": 1795894604,
   "status": "ok",
-  "candidates": 27,
+  "candidates": 26,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
-  "skipped": 0,
+  "skipped": 1,
   "shadowOrdered": 0,
-  "settled": 1,
-  "cancelled": 0,
-  "closes": 14
+  "settled": 0,
+  "cancelled": 1,
+  "closes": 13
  },
- "dataUpdated": 1795893909,
+ "dataUpdated": 1795894513,
  "killSwitch": false
 }
