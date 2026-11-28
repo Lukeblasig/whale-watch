@@ -18,5 +18,5 @@ for (const pr of F.PRESETS) {
     net: +r.net.toFixed(2), avgPrice: avgQ && +avgQ.toFixed(3), signal: r.signal.label, signalKey: r.signal.key, z: r.signal.z == null ? null : +r.signal.z.toFixed(2), games: r.signal.games };
 }
 // version 2: alert-time records (first alert per pick) with net = ROI after fees and a 1c worse fill
-fs.writeFileSync(out, JSON.stringify({ version: 3, updated: Math.floor(Date.now() / 1000), dataUpdated: idx.updated, picks: picks.length, filters }, null, 1));
+fs.writeFileSync(out, JSON.stringify({ version: 4, updated: Math.floor(Date.now() / 1000), dataUpdated: idx.updated, picks: picks.length, filters }, null, 1));
 console.log(`Baseline: ${picks.length} settled picks, ${F.PRESETS.length} filters -> ${out}`);
