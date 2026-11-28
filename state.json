@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795894605,
-    "minsBefore": 1043,
+    "at": 1795895216,
+    "minsBefore": 1033,
     "source": "polymarket book"
    }
   },
@@ -41977,11 +41977,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.4,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1795894605,
-    "minsBefore": 353,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1795895216,
+    "minsBefore": 343,
     "source": "polymarket book"
    }
   },
@@ -42387,8 +42387,8 @@
     "bid": 0.35,
     "ask": 0.36,
     "mid": 0.355,
-    "at": 1795894605,
-    "minsBefore": 983,
+    "at": 1795895216,
+    "minsBefore": 973,
     "source": "polymarket book"
    }
   },
@@ -42439,10 +42439,10 @@
    "slippageCents": null,
    "close": {
     "bid": 0.64,
-    "ask": 0.89,
-    "mid": 0.765,
-    "at": 1795894605,
-    "minsBefore": 983,
+    "ask": 0.84,
+    "mid": 0.74,
+    "at": 1795895216,
+    "minsBefore": 973,
     "source": "polymarket book"
    }
   },
@@ -43304,7 +43304,7 @@
     "at": 1795878400,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.75,
    "filledAt": 1795878399,
    "taker": true,
@@ -43318,7 +43318,12 @@
     "at": 1795886827,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0075,
+   "whaleUnits": -1,
+   "settledAt": 1795895214
   },
   {
    "id": "1795879024-734",
@@ -43585,7 +43590,7 @@
     "at": 1795886211,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.47,
    "filledAt": 1795886207,
    "taker": true,
@@ -43599,7 +43604,12 @@
     "at": 1795886827,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0159,
+   "whaleUnits": -1,
+   "settledAt": 1795895214
   },
   {
    "id": "1795889215-739",
@@ -43650,8 +43660,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1795894605,
-    "minsBefore": 23,
+    "at": 1795895216,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -43706,8 +43716,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1795894605,
-    "minsBefore": 323,
+    "at": 1795895217,
+    "minsBefore": 313,
     "source": "polymarket book"
    }
   },
@@ -43870,8 +43880,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1795894605,
-    "minsBefore": 23,
+    "at": 1795895217,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -43924,8 +43934,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1795894605,
-    "minsBefore": 23,
+    "at": 1795895217,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -43978,8 +43988,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795894605,
-    "minsBefore": 1178,
+    "at": 1795895217,
+    "minsBefore": 1168,
     "source": "kalshi market"
    }
   },
@@ -44040,6 +44050,60 @@
     "mid": 0.795,
     "at": 1795894605,
     "minsBefore": 8,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795895214-747",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp8090agree",
+   "alsoMatched": [],
+   "sigKey": "0xdc41c39b95453c943174f369926018f6963bdd7e|0xea996f1845d658d00eb1fcd0840d31dd0f12c6b1d268aef852dc3fa085bdb40f|0",
+   "pickKey": "Polymarket|0xea996f1845d658d00eb1fcd0840d31dd0f12c6b1d268aef852dc3fa085bdb40f|0",
+   "marketKey": "Polymarket|0xea996f1845d658d00eb1fcd0840d31dd0f12c6b1d268aef852dc3fa085bdb40f",
+   "venue": "Polymarket",
+   "conditionId": "0xea996f1845d658d00eb1fcd0840d31dd0f12c6b1d268aef852dc3fa085bdb40f",
+   "idx": 0,
+   "name": "Thunder",
+   "title": "Thunder vs. Bucks",
+   "slug": "nba-okc-mil-2026-11-28",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1795914000,
+   "whale": {
+    "q": 0.8693,
+    "usd": 14581,
+    "score": 62,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1795894289,
+    "wallet": "0xdc41c39b95453c943174f369926018f6963bdd7e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1795895214,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": 72126.09,
+    "at": 1795895217,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.85,
+   "filledAt": 1795895214,
+   "taker": true,
+   "feeUnits": 0.0045,
+   "priceSource": "polymarket book",
+   "slippageCents": -1.9,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1795895217,
+    "minsBefore": 313,
     "source": "polymarket book"
    }
   }
