@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795906630,
-    "minsBefore": 843,
+    "at": 1795907236,
+    "minsBefore": 833,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1795906630,
-    "minsBefore": 153,
+    "at": 1795907236,
+    "minsBefore": 143,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795906630,
-    "minsBefore": 783,
+    "at": 1795907236,
+    "minsBefore": 773,
     "source": "polymarket book"
    }
   },
@@ -42448,11 +42448,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
+    "bid": 0.7,
     "ask": 0.83,
-    "mid": 0.77,
-    "at": 1795906630,
-    "minsBefore": 783,
+    "mid": 0.765,
+    "at": 1795907236,
+    "minsBefore": 773,
     "source": "polymarket book"
    }
   },
@@ -43751,8 +43751,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795906631,
-    "minsBefore": 123,
+    "at": 1795907236,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795906631,
-    "minsBefore": 978,
+    "at": 1795907236,
+    "minsBefore": 968,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795906631,
-    "minsBefore": 123,
+    "at": 1795907236,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   },
@@ -44319,8 +44319,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795906631,
-    "minsBefore": 63,
+    "at": 1795907236,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -44429,8 +44429,62 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1795906631,
-    "minsBefore": 63,
+    "at": 1795907236,
+    "minsBefore": 53,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795907235-753",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0xbaefe345c475b837843d95fb970dae59fe0068f69b235fa97b761e77909fbc68|1",
+   "pickKey": "Polymarket|0xbaefe345c475b837843d95fb970dae59fe0068f69b235fa97b761e77909fbc68|1",
+   "marketKey": "Polymarket|0xbaefe345c475b837843d95fb970dae59fe0068f69b235fa97b761e77909fbc68",
+   "venue": "Polymarket",
+   "conditionId": "0xbaefe345c475b837843d95fb970dae59fe0068f69b235fa97b761e77909fbc68",
+   "idx": 1,
+   "name": "Browns",
+   "title": "Raiders vs. Browns",
+   "slug": "nfl-lv-cle-2026-11-29",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1796001600,
+   "whale": {
+    "q": 0.68,
+    "usd": 29521,
+    "score": 77,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1795906407,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.69,
+   "createdAt": 1795907235,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": 100805.94,
+    "at": 1795907236,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.69,
+   "filledAt": 1795907235,
+   "taker": true,
+   "feeUnits": 0.0093,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1795907236,
+    "minsBefore": 1573,
     "source": "polymarket book"
    }
   }
