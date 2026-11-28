@@ -1,5 +1,5 @@
 {
- "updated": 1795893225,
+ "updated": 1795893305,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -655,6 +655,34 @@
    "resting": 0,
    "cancelled": 1
   },
+  "itf4060s50": {
+   "orders": 0,
+   "fills": 0,
+   "settled": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "netUnits": 0,
+   "grossUnits": 0,
+   "fees": 0,
+   "netRoi": null,
+   "grossRoi": null,
+   "netRoiCI": null,
+   "whaleUnits": 0,
+   "whaleRoi": null,
+   "clvN": 0,
+   "clvAvgCents": null,
+   "clvAvgPct": null,
+   "clvBeatPct": null,
+   "clvCI": null,
+   "medianSlipCents": null,
+   "avgSlipCents": null,
+   "takerPct": null,
+   "liveQuotePct": null,
+   "open": 0,
+   "resting": 0,
+   "cancelled": 0
+  },
   "tenK70": {
    "orders": 0,
    "fills": 0,
@@ -772,6 +800,34 @@
    "open": 3,
    "resting": 0,
    "cancelled": 1
+  },
+  "itf50": {
+   "orders": 0,
+   "fills": 0,
+   "settled": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "netUnits": 0,
+   "grossUnits": 0,
+   "fees": 0,
+   "netRoi": null,
+   "grossRoi": null,
+   "netRoiCI": null,
+   "whaleUnits": 0,
+   "whaleRoi": null,
+   "clvN": 0,
+   "clvAvgCents": null,
+   "clvAvgPct": null,
+   "clvBeatPct": null,
+   "clvCI": null,
+   "medianSlipCents": null,
+   "avgSlipCents": null,
+   "takerPct": null,
+   "liveQuotePct": null,
+   "open": 0,
+   "resting": 0,
+   "cancelled": 0
   },
   "seraSharp50": {
    "orders": 9,
@@ -989,7 +1045,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.3227724041005291,
+   "progress": 0.3228054728835979,
    "detail": "1.3 weeks, 316 settled bets"
   }
  ],
@@ -1016,10 +1072,12 @@
    "ten70",
    "osoc6090ml40",
    "osoc70",
+   "itf4060s50",
    "tenK70",
    "osoc60agree",
    "sera6090agree",
    "soc7090agree40",
+   "itf50",
    "seraSharp50",
    "tenP50",
    "socSharp4050s50",
@@ -1138,6 +1196,11 @@
     "n": 68
    },
    {
+    "id": "itf4060s50",
+    "net": 9.17,
+    "n": 493
+   },
+   {
     "id": "tenK70",
     "net": 8.78,
     "n": 50
@@ -1156,6 +1219,11 @@
     "id": "soc7090agree40",
     "net": 7.47,
     "n": 231
+   },
+   {
+    "id": "itf50",
+    "net": 7.35,
+    "n": 1287
    },
    {
     "id": "seraSharp50",
@@ -1225,7 +1293,7 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1795893225,
+  "at": 1795893305,
   "status": "ok",
   "candidates": 20,
   "ordered": 0,
