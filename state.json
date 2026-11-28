@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795907236,
-    "minsBefore": 833,
+    "at": 1795907789,
+    "minsBefore": 824,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1795907236,
-    "minsBefore": 143,
+    "at": 1795907789,
+    "minsBefore": 134,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795907236,
-    "minsBefore": 773,
+    "at": 1795907789,
+    "minsBefore": 764,
     "source": "polymarket book"
    }
   },
@@ -42448,11 +42448,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.7,
+    "bid": 0.71,
     "ask": 0.83,
-    "mid": 0.765,
-    "at": 1795907236,
-    "minsBefore": 773,
+    "mid": 0.77,
+    "at": 1795907789,
+    "minsBefore": 764,
     "source": "polymarket book"
    }
   },
@@ -43748,11 +43748,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1795907236,
-    "minsBefore": 113,
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1795907789,
+    "minsBefore": 104,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795907236,
-    "minsBefore": 968,
+    "at": 1795907789,
+    "minsBefore": 959,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795907236,
-    "minsBefore": 113,
+    "at": 1795907789,
+    "minsBefore": 104,
     "source": "polymarket book"
    }
   },
@@ -44319,8 +44319,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795907236,
-    "minsBefore": 53,
+    "at": 1795907790,
+    "minsBefore": 44,
     "source": "polymarket book"
    }
   },
@@ -44426,11 +44426,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1795907236,
-    "minsBefore": 53,
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1795907790,
+    "minsBefore": 44,
     "source": "polymarket book"
    }
   },
@@ -44483,8 +44483,62 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1795907236,
-    "minsBefore": 1573,
+    "at": 1795907790,
+    "minsBefore": 1564,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795907788-754",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x9bc68460de46d0464dffb6c8ab0542b14ecfc5996f99bffd9402c4cc9677058d|1",
+   "pickKey": "Polymarket|0x9bc68460de46d0464dffb6c8ab0542b14ecfc5996f99bffd9402c4cc9677058d|1",
+   "marketKey": "Polymarket|0x9bc68460de46d0464dffb6c8ab0542b14ecfc5996f99bffd9402c4cc9677058d",
+   "venue": "Polymarket",
+   "conditionId": "0x9bc68460de46d0464dffb6c8ab0542b14ecfc5996f99bffd9402c4cc9677058d",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Nashville SC win on 2026-11-28?",
+   "slug": "mls-fcc-nas-2026-11-28",
+   "league": "MLS",
+   "marketType": "moneyline",
+   "start": 1795908600,
+   "whale": {
+    "q": 0.5,
+    "usd": 8367,
+    "score": 42,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1795906800,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1795907788,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.49,
+    "mid": 0.495,
+    "depth": 11917.04,
+    "at": 1795907790,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1795907788,
+   "taker": true,
+   "feeUnits": 0.015,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.49,
+    "ask": 0.5,
+    "mid": 0.495,
+    "at": 1795907790,
+    "minsBefore": 14,
     "source": "polymarket book"
    }
   }
