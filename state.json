@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795889824,
-    "minsBefore": 1123,
+    "at": 1795890405,
+    "minsBefore": 1113,
     "source": "polymarket book"
    }
   },
@@ -41980,8 +41980,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1795889824,
-    "minsBefore": 433,
+    "at": 1795890405,
+    "minsBefore": 423,
     "source": "polymarket book"
    }
   },
@@ -42328,8 +42328,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1795889824,
-    "minsBefore": 73,
+    "at": 1795890405,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -42382,8 +42382,8 @@
     "bid": 0.35,
     "ask": 0.36,
     "mid": 0.355,
-    "at": 1795889824,
-    "minsBefore": 1063,
+    "at": 1795890405,
+    "minsBefore": 1053,
     "source": "polymarket book"
    }
   },
@@ -42436,8 +42436,8 @@
     "bid": 0.64,
     "ask": 0.88,
     "mid": 0.76,
-    "at": 1795889824,
-    "minsBefore": 1063,
+    "at": 1795890405,
+    "minsBefore": 1053,
     "source": "polymarket book"
    }
   },
@@ -42832,8 +42832,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1795889824,
-    "minsBefore": 88,
+    "at": 1795890405,
+    "minsBefore": 78,
     "source": "polymarket book"
    }
   },
@@ -43640,8 +43640,64 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1795889824,
-    "minsBefore": 103,
+    "at": 1795890405,
+    "minsBefore": 93,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795890404-740",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0xdc41c39b95453c943174f369926018f6963bdd7e|0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56|0",
+   "pickKey": "Polymarket|0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56|0",
+   "marketKey": "Polymarket|0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56",
+   "venue": "Polymarket",
+   "conditionId": "0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56",
+   "idx": 0,
+   "name": "Pacers",
+   "title": "Pacers vs. Bulls",
+   "slug": "nba-ind-chi-2026-11-28",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1795914000,
+   "whale": {
+    "q": 0.49,
+    "usd": 6266,
+    "score": 74,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1795889835,
+    "wallet": "0xdc41c39b95453c943174f369926018f6963bdd7e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1795890404,
+   "quoteAtOrder": {
+    "ask": 0.49,
+    "bid": 0.48,
+    "mid": 0.485,
+    "depth": 704.63,
+    "at": 1795890405,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.49,
+   "filledAt": 1795890404,
+   "taker": true,
+   "feeUnits": 0.0153,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.48,
+    "ask": 0.49,
+    "mid": 0.485,
+    "at": 1795890405,
+    "minsBefore": 393,
     "source": "polymarket book"
    }
   }
