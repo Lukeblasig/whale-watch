@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795912043,
-    "minsBefore": 753,
+    "at": 1795912615,
+    "minsBefore": 743,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795912043,
-    "minsBefore": 63,
+    "at": 1795912614,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795912043,
-    "minsBefore": 693,
+    "at": 1795912614,
+    "minsBefore": 683,
     "source": "polymarket book"
    }
   },
@@ -42448,11 +42448,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
+    "bid": 0.74,
     "ask": 0.83,
-    "mid": 0.77,
-    "at": 1795912043,
-    "minsBefore": 693,
+    "mid": 0.785,
+    "at": 1795912615,
+    "minsBefore": 683,
     "source": "polymarket book"
    }
   },
@@ -43748,11 +43748,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.55,
-    "ask": 0.56,
-    "mid": 0.555,
-    "at": 1795912043,
-    "minsBefore": 33,
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1795912615,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795912043,
-    "minsBefore": 888,
+    "at": 1795912615,
+    "minsBefore": 878,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1795912043,
-    "minsBefore": 33,
+    "at": 1795912615,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -44490,8 +44490,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795912043,
-    "minsBefore": 1493,
+    "at": 1795912615,
+    "minsBefore": 1483,
     "source": "polymarket book"
    }
   },
@@ -44548,6 +44548,60 @@
     "minsBefore": 3,
     "source": "polymarket book"
    }
+  },
+  {
+   "id": "1795912614-755",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4050",
+   "alsoMatched": [],
+   "sigKey": "0xdc41c39b95453c943174f369926018f6963bdd7e|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|0",
+   "pickKey": "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|0",
+   "marketKey": "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657",
+   "venue": "Polymarket",
+   "conditionId": "0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Deportivo Toluca FC win on 2026-11-28?",
+   "slug": "mex-atl-tol-2026-11-28",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1795914000,
+   "whale": {
+    "q": 0.43,
+    "usd": 1298,
+    "score": 29,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1795911482,
+    "wallet": "0xdc41c39b95453c943174f369926018f6963bdd7e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1795912614,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.44,
+    "mid": 0.445,
+    "depth": 8430.16,
+    "at": 1795912615,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1795912615,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
@@ -44581,7 +44635,8 @@
   "Polymarket|0x8a4bb481eda0b228b10a77a03a7448ad065a311e96b386c7dc00670c9e6c7433|1|already tried this pick": 1795895100,
   "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|0|already bet the other side of this market": 1795897800,
   "Polymarket|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052|0|already tried this pick": 1795910400,
-  "Polymarket|0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6|0|starts in under 10 min": 1795910400
+  "Polymarket|0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6|0|starts in under 10 min": 1795910400,
+  "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|1|already bet the other side of this market": 1795914000
  },
  "firstAlert": {}
 }
