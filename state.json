@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795923991,
-    "minsBefore": 553,
+    "at": 1795924618,
+    "minsBefore": 543,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795923991,
-    "minsBefore": 493,
+    "at": 1795924618,
+    "minsBefore": 483,
     "source": "polymarket book"
    }
   },
@@ -42451,8 +42451,8 @@
     "bid": 0.82,
     "ask": 0.85,
     "mid": 0.835,
-    "at": 1795923991,
-    "minsBefore": 493,
+    "at": 1795924618,
+    "minsBefore": 483,
     "source": "polymarket book"
    }
   },
@@ -44043,8 +44043,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795923991,
-    "minsBefore": 688,
+    "at": 1795924618,
+    "minsBefore": 678,
     "source": "kalshi market"
    }
   },
@@ -44515,8 +44515,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795923991,
-    "minsBefore": 1293,
+    "at": 1795924618,
+    "minsBefore": 1283,
     "source": "polymarket book"
    }
   },
@@ -44684,8 +44684,64 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795923991,
-    "minsBefore": 688,
+    "at": 1795924618,
+    "minsBefore": 678,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795924618-757",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4050s50",
+   "alsoMatched": [
+    "socSharp4050"
+   ],
+   "sigKey": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98|0xe4fc493b45e81e419732da3785cd482d32a805a6a2547540c77d14ec5b2b64a1|1",
+   "pickKey": "Polymarket|0xe4fc493b45e81e419732da3785cd482d32a805a6a2547540c77d14ec5b2b64a1|1",
+   "marketKey": "Polymarket|0xe4fc493b45e81e419732da3785cd482d32a805a6a2547540c77d14ec5b2b64a1",
+   "venue": "Polymarket",
+   "conditionId": "0xe4fc493b45e81e419732da3785cd482d32a805a6a2547540c77d14ec5b2b64a1",
+   "idx": 1,
+   "name": "Under",
+   "title": "RC Deportivo A Coruña vs. FC Barcelona: O/U 3.5",
+   "slug": "lal-dep-bar-2026-11-29-more-markets",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1795965300,
+   "whale": {
+    "q": 0.41,
+    "usd": 1162,
+    "score": 58,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1795923803,
+    "wallet": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.42,
+   "createdAt": 1795924618,
+   "quoteAtOrder": {
+    "ask": 0.42,
+    "bid": 0.41,
+    "mid": 0.415,
+    "depth": 3361.66,
+    "at": 1795924618,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.42,
+   "filledAt": 1795924618,
+   "taker": true,
+   "feeUnits": 0.0174,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1795924618,
+    "minsBefore": 678,
     "source": "polymarket book"
    }
   }
