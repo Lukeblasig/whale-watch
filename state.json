@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795924618,
-    "minsBefore": 543,
+    "at": 1795925210,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -41974,7 +41974,7 @@
     "at": 1795844817,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.81,
    "filledAt": 1795846590,
    "taker": false,
@@ -41988,7 +41988,12 @@
     "at": 1795915616,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.2346,
+   "units": 0.2346,
+   "whaleUnits": 0.24054087582185826,
+   "settledAt": 1795925207
   },
   {
    "id": "1795847805-711",
@@ -42394,11 +42399,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -45.3,
    "close": {
-    "bid": 0.35,
+    "bid": 0.36,
     "ask": 0.38,
-    "mid": 0.365,
-    "at": 1795924618,
-    "minsBefore": 483,
+    "mid": 0.37,
+    "at": 1795925210,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -42451,8 +42456,8 @@
     "bid": 0.82,
     "ask": 0.85,
     "mid": 0.835,
-    "at": 1795924618,
-    "minsBefore": 483,
+    "at": 1795925210,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -44043,8 +44048,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795924618,
-    "minsBefore": 678,
+    "at": 1795925210,
+    "minsBefore": 668,
     "source": "kalshi market"
    }
   },
@@ -44515,8 +44520,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795924618,
-    "minsBefore": 1283,
+    "at": 1795925210,
+    "minsBefore": 1273,
     "source": "polymarket book"
    }
   },
@@ -44684,8 +44689,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795924618,
-    "minsBefore": 678,
+    "at": 1795925210,
+    "minsBefore": 668,
     "source": "polymarket book"
    }
   },
@@ -44740,8 +44745,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795924618,
-    "minsBefore": 678,
+    "at": 1795925210,
+    "minsBefore": 668,
     "source": "polymarket book"
    }
   }
