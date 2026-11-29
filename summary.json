@@ -1,40 +1,40 @@
 {
- "updated": 1795964218,
+ "updated": 1795964826,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 477,
+  "orders": 478,
   "fills": 391,
-  "settled": 363,
-  "w": 215,
+  "settled": 364,
+  "w": 216,
   "l": 148,
   "p": 0,
-  "netUnits": -2.72,
-  "grossUnits": 1.67,
-  "fees": 4.39,
-  "netRoi": -0.75,
-  "grossRoi": 0.46,
+  "netUnits": -2.26,
+  "grossUnits": 2.16,
+  "fees": 4.41,
+  "netRoi": -0.62,
+  "grossRoi": 0.59,
   "netRoiCI": [
-   -9,
-   7.5
+   -8.85,
+   7.61
   ],
-  "whaleUnits": -5.39,
-  "whaleRoi": -1.49,
-  "clvN": 378,
-  "clvAvgCents": 0.72,
-  "clvAvgPct": 3.92,
-  "clvBeatPct": 39.15,
+  "whaleUnits": -5.06,
+  "whaleRoi": -1.39,
+  "clvN": 379,
+  "clvAvgCents": 0.7,
+  "clvAvgPct": 3.89,
+  "clvBeatPct": 39.05,
   "clvCI": [
-   0,
-   1.43
+   -0.01,
+   1.42
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.78,
   "takerPct": 90.03,
   "liveQuotePct": 100,
-  "open": 28,
+  "open": 27,
   "resting": 2,
-  "cancelled": 84
+  "cancelled": 85
  },
  "byRule": {
   "ucl7090s60": {
@@ -66,7 +66,7 @@
    "cancelled": 0
   },
   "sharp4060ml70": {
-   "orders": 17,
+   "orders": 18,
    "fills": 13,
    "settled": 13,
    "w": 7,
@@ -96,7 +96,7 @@
    "takerPct": 92.31,
    "liveQuotePct": 100,
    "open": 0,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 4
   },
   "soc4050ml40": {
@@ -117,13 +117,13 @@
    ],
    "whaleUnits": 5.82,
    "whaleRoi": 25.28,
-   "clvN": 24,
-   "clvAvgCents": 0.83,
-   "clvAvgPct": 1.89,
-   "clvBeatPct": 62.5,
+   "clvN": 25,
+   "clvAvgCents": 0.66,
+   "clvAvgPct": 1.5,
+   "clvBeatPct": 60,
    "clvCI": [
-    -0.26,
-    1.93
+    -0.43,
+    1.75
    ],
    "medianSlipCents": 0,
    "avgSlipCents": 0.12,
@@ -624,8 +624,8 @@
    "takerPct": 100,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 1,
-   "cancelled": 0
+   "resting": 0,
+   "cancelled": 1
   },
   "osoc70": {
    "orders": 4,
@@ -810,18 +810,21 @@
   "itf50": {
    "orders": 13,
    "fills": 10,
-   "settled": 9,
-   "w": 7,
+   "settled": 10,
+   "w": 8,
    "l": 2,
    "p": 0,
-   "netUnits": 0.78,
-   "grossUnits": 0.93,
-   "fees": 0.15,
-   "netRoi": 8.63,
-   "grossRoi": 10.32,
-   "netRoiCI": null,
-   "whaleUnits": 0.24,
-   "whaleRoi": 2.66,
+   "netUnits": 1.25,
+   "grossUnits": 1.42,
+   "fees": 0.18,
+   "netRoi": 12.46,
+   "grossRoi": 14.21,
+   "netRoiCI": [
+    -19.96,
+    44.88
+   ],
+   "whaleUnits": 0.57,
+   "whaleRoi": 5.73,
    "clvN": 10,
    "clvAvgCents": 19.8,
    "clvAvgPct": 115.1,
@@ -834,7 +837,7 @@
    "avgSlipCents": -13.2,
    "takerPct": 70,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 0,
    "resting": 0,
    "cancelled": 3
   },
@@ -1020,12 +1023,12 @@
   }
  },
  "byShadow": {},
- "openUnits": 30,
+ "openUnits": 29,
  "unitsToday": 40,
  "drawdown": {
-  "units": -2.72,
+  "units": -2.26,
   "max": 27.23,
-  "current": 5.77
+  "current": 5.3
  },
  "lossStop": false,
  "gates": [
@@ -1033,15 +1036,15 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.756,
-   "detail": "378 of 500 bets have a closing price; average so far +0.72¢"
+   "progress": 0.758,
+   "detail": "379 of 500 bets have a closing price; average so far +0.70¢"
   },
   {
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.363,
-   "detail": "363 of 1000 settled; -0.75% so far"
+   "progress": 0.364,
+   "detail": "364 of 1000 settled; -0.62% so far"
   },
   {
    "id": "slip",
@@ -1054,8 +1057,8 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.35211805555555553,
-   "detail": "1.4 weeks, 363 settled bets"
+   "progress": 0.3523693783068783,
+   "detail": "1.4 weeks, 364 settled bets"
   }
  ],
  "config": {
@@ -1302,18 +1305,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1795964218,
+  "at": 1795964826,
   "status": "ok",
-  "candidates": 25,
-  "ordered": 0,
+  "candidates": 23,
+  "ordered": 1,
   "filled": 0,
-  "rested": 0,
+  "rested": 1,
   "skipped": 1,
   "shadowOrdered": 0,
-  "settled": 0,
+  "settled": 1,
   "cancelled": 1,
-  "closes": 16
+  "closes": 14
  },
- "dataUpdated": 1795964119,
+ "dataUpdated": 1795964717,
  "killSwitch": false
 }
