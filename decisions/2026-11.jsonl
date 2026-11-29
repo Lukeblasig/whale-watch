@@ -3632,3 +3632,6 @@
 {"t":1795960605,"type":"cancel","id":"1795959429-808","rule":"itf50","shadow":false,"reason":"unfilled at the start-time cutoff"}
 {"t":1795960605,"type":"skip","reason":"starts in under 10 min","rule":"soc7090s60","pick":{"venue":"Polymarket","league":"EPL","title":"Spread: Tottenham Hotspur FC (-1.5)","side":"Sunderland AFC","start":1795961100,"whaleKey":"0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x31ff359d4afe66a74cfed5410588640c6303f4e07b9888bdc6219d89032c9f42|1","q":0.76,"score":60,"sharp":true,"marketType":"spread"},"quote":{"ask":0.77,"source":"polymarket book"}}
 {"t":1795960605,"type":"run","status":"ok","candidates":39,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":1,"cancelled":1,"closes":24,"openUnits":35,"unitsToday":38}
+{"t":1795961195,"type":"settle","id":"1795950405-791","rule":"itf4060s50","shadow":false,"result":"L","units":-1,"fee":0,"whaleUnits":-1,"fill":0.22,"whaleQ":0.41,"closeMid":0.36}
+{"t":1795961195,"type":"settle","id":"1795951013-794","rule":"itf4060s50","shadow":false,"result":"W","units":1.6586,"fee":0.0441,"whaleUnits":1.2222222222222223,"fill":0.37,"whaleQ":0.45,"closeMid":0.91}
+{"t":1795961197,"type":"run","status":"ok","candidates":19,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":2,"cancelled":0,"closes":13,"openUnits":33,"unitsToday":38}
