@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795926435,
-    "minsBefore": 513,
+    "at": 1795927013,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -42402,8 +42402,8 @@
     "bid": 0.36,
     "ask": 0.38,
     "mid": 0.37,
-    "at": 1795926435,
-    "minsBefore": 453,
+    "at": 1795927013,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -42453,11 +42453,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.69,
+    "bid": 0.7,
     "ask": 0.82,
-    "mid": 0.755,
-    "at": 1795926435,
-    "minsBefore": 453,
+    "mid": 0.76,
+    "at": 1795927013,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -44048,8 +44048,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795926435,
-    "minsBefore": 648,
+    "at": 1795927013,
+    "minsBefore": 638,
     "source": "kalshi market"
    }
   },
@@ -44520,8 +44520,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795926435,
-    "minsBefore": 1253,
+    "at": 1795927013,
+    "minsBefore": 1243,
     "source": "polymarket book"
    }
   },
@@ -44689,8 +44689,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795926435,
-    "minsBefore": 648,
+    "at": 1795927013,
+    "minsBefore": 638,
     "source": "polymarket book"
    }
   },
@@ -44745,8 +44745,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795926435,
-    "minsBefore": 648,
+    "at": 1795927014,
+    "minsBefore": 638,
     "source": "polymarket book"
    }
   },
@@ -44799,8 +44799,118 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1795926435,
-    "minsBefore": 33,
+    "at": 1795927014,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795927012-759",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ab3d9-ffe9-8b62-cc1e-a20e11fb5221|KXITFWMATCH-26NOV28SWAJON-JON|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV28SWAJON-JON|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV28SWAJON-JON",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV28SWAJON-JON",
+   "idx": 0,
+   "name": "Emerson Jones",
+   "title": "Emerson Jones wins",
+   "slug": "KXITFWMATCH-26NOV28SWAJON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795930200,
+   "whale": {
+    "q": 0.5,
+    "usd": 4305,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795926712,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1795927012,
+   "quoteAtOrder": {
+    "ask": 0.27,
+    "bid": 0.26,
+    "mid": 0.265,
+    "depth": null,
+    "at": 1795927013,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.27,
+   "filledAt": 1795927012,
+   "taker": true,
+   "feeUnits": 0.0511,
+   "priceSource": "kalshi market",
+   "slippageCents": -23,
+   "close": {
+    "bid": 0.26,
+    "ask": 0.27,
+    "mid": 0.265,
+    "at": 1795927013,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1795927012-760",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8|1",
+   "pickKey": "Polymarket|0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8|1",
+   "marketKey": "Polymarket|0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8",
+   "venue": "Polymarket",
+   "conditionId": "0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8",
+   "idx": 1,
+   "name": "Under",
+   "title": "Udinese Calcio vs. ACF Fiorentina: O/U 4.5",
+   "slug": "sea-udi-fio-2026-11-29-more-markets",
+   "league": "Serie A",
+   "marketType": "total",
+   "start": 1795951800,
+   "whale": {
+    "q": 0.84,
+    "usd": 6296,
+    "score": 53,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1795926465,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.85,
+   "createdAt": 1795927012,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": 9508.25,
+    "at": 1795927014,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1795927014,
+    "minsBefore": 413,
     "source": "polymarket book"
    }
   }
