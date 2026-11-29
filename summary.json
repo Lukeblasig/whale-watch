@@ -1,10 +1,10 @@
 {
- "updated": 1795947996,
+ "updated": 1795948607,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 452,
-  "fills": 370,
+  "orders": 453,
+  "fills": 371,
   "settled": 344,
   "w": 202,
   "l": 142,
@@ -20,19 +20,19 @@
   ],
   "whaleUnits": -10.43,
   "whaleRoi": -3.03,
-  "clvN": 350,
-  "clvAvgCents": 0.29,
-  "clvAvgPct": 2.63,
-  "clvBeatPct": 38,
+  "clvN": 354,
+  "clvAvgCents": 0.4,
+  "clvAvgPct": 2.8,
+  "clvBeatPct": 38.42,
   "clvCI": [
-   -0.27,
-   0.84
+   -0.21,
+   1.01
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.28,
-  "takerPct": 90.27,
+  "takerPct": 90.3,
   "liveQuotePct": 100,
-  "open": 26,
+  "open": 27,
   "resting": 6,
   "cancelled": 76
  },
@@ -350,10 +350,10 @@
    "netRoiCI": null,
    "whaleUnits": 1.07,
    "whaleRoi": 21.3,
-   "clvN": 5,
-   "clvAvgCents": 0.2,
-   "clvAvgPct": 0.26,
-   "clvBeatPct": 40,
+   "clvN": 6,
+   "clvAvgCents": -4.33,
+   "clvAvgPct": -6.03,
+   "clvBeatPct": 33.33,
    "clvCI": null,
    "medianSlipCents": 1,
    "avgSlipCents": 0.53,
@@ -670,10 +670,10 @@
    "netRoiCI": null,
    "whaleUnits": -0.25,
    "whaleRoi": -12.28,
-   "clvN": 4,
-   "clvAvgCents": 17.38,
-   "clvAvgPct": 28.13,
-   "clvBeatPct": 50,
+   "clvN": 5,
+   "clvAvgCents": 20.7,
+   "clvAvgPct": 34.23,
+   "clvBeatPct": 60,
    "clvCI": null,
    "medianSlipCents": -11,
    "avgSlipCents": -9.29,
@@ -816,9 +816,9 @@
    "netRoiCI": null,
    "whaleUnits": -0.51,
    "whaleRoi": -17.1,
-   "clvN": 5,
-   "clvAvgCents": 24.9,
-   "clvAvgPct": 188.67,
+   "clvN": 7,
+   "clvAvgCents": 22.64,
+   "clvAvgPct": 142.05,
    "clvBeatPct": 100,
    "clvCI": null,
    "medianSlipCents": -2,
@@ -886,8 +886,8 @@
    "cancelled": 0
   },
   "socSharp4050s50": {
-   "orders": 45,
-   "fills": 34,
+   "orders": 46,
+   "fills": 35,
    "settled": 33,
    "w": 13,
    "l": 20,
@@ -912,10 +912,10 @@
     0.42
    ],
    "medianSlipCents": 1,
-   "avgSlipCents": 0.09,
-   "takerPct": 85.29,
+   "avgSlipCents": 0.12,
+   "takerPct": 85.71,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 2,
    "resting": 0,
    "cancelled": 11
   },
@@ -1011,8 +1011,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 32,
- "unitsToday": 21,
+ "openUnits": 33,
+ "unitsToday": 22,
  "drawdown": {
   "units": -12.86,
   "max": 27.23,
@@ -1024,8 +1024,8 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.7,
-   "detail": "350 of 500 bets have a closing price; average so far +0.29¢"
+   "progress": 0.708,
+   "detail": "354 of 500 bets have a closing price; average so far +0.40¢"
   },
   {
    "id": "roi",
@@ -1039,13 +1039,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 370 fills"
+   "detail": "Median 0.00¢ over 371 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.34541253306878306,
+   "progress": 0.3456650958994709,
    "detail": "1.4 weeks, 344 settled bets"
   }
  ],
@@ -1293,18 +1293,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1795947996,
+  "at": 1795948607,
   "status": "ok",
-  "candidates": 34,
-  "ordered": 0,
-  "filled": 0,
+  "candidates": 29,
+  "ordered": 1,
+  "filled": 1,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 2,
-  "closes": 28
+  "cancelled": 0,
+  "closes": 22
  },
- "dataUpdated": 1795947903,
+ "dataUpdated": 1795948508,
  "killSwitch": false
 }
