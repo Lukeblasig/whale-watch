@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795925210,
-    "minsBefore": 533,
+    "at": 1795925802,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -42399,11 +42399,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -45.3,
    "close": {
-    "bid": 0.36,
+    "bid": 0.35,
     "ask": 0.38,
-    "mid": 0.37,
-    "at": 1795925210,
-    "minsBefore": 473,
+    "mid": 0.365,
+    "at": 1795925802,
+    "minsBefore": 463,
     "source": "polymarket book"
    }
   },
@@ -42453,11 +42453,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.82,
+    "bid": 0.69,
     "ask": 0.85,
-    "mid": 0.835,
-    "at": 1795925210,
-    "minsBefore": 473,
+    "mid": 0.77,
+    "at": 1795925802,
+    "minsBefore": 463,
     "source": "polymarket book"
    }
   },
@@ -44048,8 +44048,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795925210,
-    "minsBefore": 668,
+    "at": 1795925802,
+    "minsBefore": 658,
     "source": "kalshi market"
    }
   },
@@ -44520,8 +44520,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795925210,
-    "minsBefore": 1273,
+    "at": 1795925802,
+    "minsBefore": 1263,
     "source": "polymarket book"
    }
   },
@@ -44689,8 +44689,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1795925210,
-    "minsBefore": 668,
+    "at": 1795925802,
+    "minsBefore": 658,
     "source": "polymarket book"
    }
   },
@@ -44745,8 +44745,62 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1795925210,
-    "minsBefore": 668,
+    "at": 1795925802,
+    "minsBefore": 658,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795925801-758",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0xf5cca13842ecacd25fca51995bc4c0c718111dabc85ca594a1a9eae46664df69|1",
+   "pickKey": "Polymarket|0xf5cca13842ecacd25fca51995bc4c0c718111dabc85ca594a1a9eae46664df69|1",
+   "marketKey": "Polymarket|0xf5cca13842ecacd25fca51995bc4c0c718111dabc85ca594a1a9eae46664df69",
+   "venue": "Polymarket",
+   "conditionId": "0xf5cca13842ecacd25fca51995bc4c0c718111dabc85ca594a1a9eae46664df69",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Tegevajaro Miyazaki vs. Sagan Tosu end in a draw?",
+   "slug": "ja2-teg-sag-2026-11-29",
+   "league": "Other soccer",
+   "marketType": "draw",
+   "start": 1795928400,
+   "whale": {
+    "q": 0.7,
+    "usd": 7541,
+    "score": 65,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1795924991,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1795925801,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": 391.94,
+    "at": 1795925802,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1795925801,
+   "taker": true,
+   "feeUnits": 0.0087,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1795925802,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   }
