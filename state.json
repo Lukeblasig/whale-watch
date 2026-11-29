@@ -44532,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795978614,
-    "minsBefore": 383,
+    "at": 1795979197,
+    "minsBefore": 373,
     "source": "polymarket book"
    }
   },
@@ -46057,7 +46057,7 @@
     "at": 1795943806,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.45,
    "filledAt": 1795961825,
    "taker": false,
@@ -46071,7 +46071,12 @@
     "at": 1795964219,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1795979195
   },
   {
    "id": "1795944374-780",
@@ -47017,8 +47022,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1795978614,
-    "minsBefore": 63,
+    "at": 1795979197,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -47126,11 +47131,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.7,
-    "ask": 0.71,
-    "mid": 0.705,
-    "at": 1795978614,
-    "minsBefore": 48,
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1795979197,
+    "minsBefore": 38,
     "source": "polymarket book"
    }
   },
@@ -48706,13 +48711,65 @@
     "minsBefore": 3,
     "source": "polymarket book"
    }
+  },
+  {
+   "id": "1795979195-825",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x2f26e7fcd6a72cad79da8ecf9acd07e334fc9a49ed11b586f6020e4dd7ff0251|1",
+   "pickKey": "Polymarket|0x2f26e7fcd6a72cad79da8ecf9acd07e334fc9a49ed11b586f6020e4dd7ff0251|1",
+   "marketKey": "Polymarket|0x2f26e7fcd6a72cad79da8ecf9acd07e334fc9a49ed11b586f6020e4dd7ff0251",
+   "venue": "Polymarket",
+   "conditionId": "0x2f26e7fcd6a72cad79da8ecf9acd07e334fc9a49ed11b586f6020e4dd7ff0251",
+   "idx": 1,
+   "name": "Under",
+   "title": "Como 1907 vs. Juventus FC: O/U 3.5",
+   "slug": "sea-com-juv-2026-11-29-more-markets",
+   "league": "Serie A",
+   "marketType": "total",
+   "start": 1795981500,
+   "whale": {
+    "q": 0.7,
+    "usd": 1356,
+    "score": 52,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1795978547,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1795979195,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": 8100.61,
+    "at": 1795979197,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1795979195,
+   "taker": true,
+   "feeUnits": 0.0087,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1795979197,
+    "minsBefore": 38,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
   "Polymarket|0x593c5873d5ad59611c5ab284bd1aedb29fe54676718f0d3b9e96674bec96a771|0|already bet the other side of this market": 1795808700,
   "Polymarket|0xd0f368a2a4fcdce7e8e18e90ee6aef9c9f1a079de0762a6b8fe1a0bc2f251b16|1|already bet the other side of this market": 1795807800,
-  "Polymarket|0x8555cbae517c355934a8ca22f055451d921514234cd72ee35fc1187faed1d0f9|0|already tried this pick": 1795806000,
-  "Polymarket|0x10fb2b8dcf42636b5868aeb916b0e199587ad6fe23ade02a4e9090326b745d04|0|already tried this pick": 1795806000,
   "Polymarket|0x17a7966a4dcfd69067b054803af78c1add0a8941e4c9d3acb177c01e5041a760|1|already tried this pick": 1795808700,
   "Polymarket|0x81c25d84cb437b8b31014763941c628ad3e3701998a125f7d5bb5e724cadb0df|1|starts in under 10 min": 1795808700,
   "Polymarket|0x8c2eb75988b3041e7c098529574d90cab044f42fae4778d6be7af916fe3b461a|1|already tried this pick": 1795809600,
