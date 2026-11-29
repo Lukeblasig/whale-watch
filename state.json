@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795910231,
-    "minsBefore": 783,
+    "at": 1795910849,
+    "minsBefore": 773,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795910231,
-    "minsBefore": 93,
+    "at": 1795910849,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795910231,
-    "minsBefore": 723,
+    "at": 1795910849,
+    "minsBefore": 713,
     "source": "polymarket book"
    }
   },
@@ -42448,11 +42448,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
+    "bid": 0.7,
     "ask": 0.83,
-    "mid": 0.77,
-    "at": 1795910231,
-    "minsBefore": 723,
+    "mid": 0.765,
+    "at": 1795910849,
+    "minsBefore": 713,
     "source": "polymarket book"
    }
   },
@@ -43748,11 +43748,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.55,
-    "ask": 0.56,
-    "mid": 0.555,
-    "at": 1795910231,
-    "minsBefore": 63,
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1795910849,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795910231,
-    "minsBefore": 918,
+    "at": 1795910849,
+    "minsBefore": 908,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1795910231,
-    "minsBefore": 63,
+    "at": 1795910849,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -44364,7 +44364,7 @@
     "at": 1795901789,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.69,
    "filledAt": 1795901787,
    "taker": true,
@@ -44378,7 +44378,12 @@
     "at": 1795903134,
     "minsBefore": 61,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.4493,
+   "units": 0.4276,
+   "whaleUnits": 0.282051282051282,
+   "settledAt": 1795910847
   },
   {
    "id": "1795905404-752",
@@ -44485,8 +44490,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795910232,
-    "minsBefore": 1523,
+    "at": 1795910849,
+    "minsBefore": 1513,
     "source": "polymarket book"
    }
   },
