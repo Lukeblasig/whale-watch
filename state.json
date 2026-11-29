@@ -44532,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795989470,
-    "minsBefore": 202,
+    "at": 1795990033,
+    "minsBefore": 193,
     "source": "polymarket book"
    }
   },
@@ -49077,12 +49077,68 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1795989470,
-    "minsBefore": 62,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1795990033,
+    "minsBefore": 53,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795990033-831",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a8c03-1a61-88d9-8051-847d91abcf63|KXITFMATCH-26NOV29DELMON-MON|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV29DELMON-MON|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV29DELMON-MON",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV29DELMON-MON",
+   "idx": 0,
+   "name": "Ignacio Monzon",
+   "title": "Ignacio Monzon wins",
+   "slug": "KXITFMATCH-26NOV29DELMON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795996800,
+   "whale": {
+    "q": 0.57,
+    "usd": 4013,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795989806,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.58,
+   "createdAt": 1795990033,
+   "quoteAtOrder": {
+    "ask": 0.64,
+    "bid": 0.63,
+    "mid": 0.635,
+    "depth": null,
+    "at": 1795990033,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.63,
+    "ask": 0.64,
+    "mid": 0.635,
+    "at": 1795990033,
+    "minsBefore": 113,
+    "source": "kalshi market"
    }
   }
  ],
