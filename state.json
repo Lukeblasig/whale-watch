@@ -44532,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795976818,
-    "minsBefore": 413,
+    "at": 1795977408,
+    "minsBefore": 403,
     "source": "polymarket book"
    }
   },
@@ -47012,8 +47012,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1795976818,
-    "minsBefore": 93,
+    "at": 1795977408,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -47124,8 +47124,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795976818,
-    "minsBefore": 78,
+    "at": 1795977408,
+    "minsBefore": 68,
     "source": "polymarket book"
    }
   },
@@ -48584,6 +48584,116 @@
     "mid": 0.875,
     "at": 1795975046,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795977408-823",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a|0x9f0c20950db863134b3e608321ce2c2f7af1057398c55d3450edb5435022fe66|1",
+   "pickKey": "Polymarket|0x9f0c20950db863134b3e608321ce2c2f7af1057398c55d3450edb5435022fe66|1",
+   "marketKey": "Polymarket|0x9f0c20950db863134b3e608321ce2c2f7af1057398c55d3450edb5435022fe66",
+   "venue": "Polymarket",
+   "conditionId": "0x9f0c20950db863134b3e608321ce2c2f7af1057398c55d3450edb5435022fe66",
+   "idx": 1,
+   "name": "No",
+   "title": "Will CR Flamengo win on 2026-11-29?",
+   "slug": "bra-cor-fla-2026-11-29",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1795978800,
+   "whale": {
+    "q": 0.4743,
+    "usd": 29459,
+    "score": 44,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1795975579,
+    "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1795977408,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 5403.88,
+    "at": 1795977408,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1795977408,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.4,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1795977408,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795977408-824",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86|0xbb49093b227dcf5e59c5dcdd3a9d6b7bf07837dce49c1e0dc2890435cf29de64|1",
+   "pickKey": "Polymarket|0xbb49093b227dcf5e59c5dcdd3a9d6b7bf07837dce49c1e0dc2890435cf29de64|1",
+   "marketKey": "Polymarket|0xbb49093b227dcf5e59c5dcdd3a9d6b7bf07837dce49c1e0dc2890435cf29de64",
+   "venue": "Polymarket",
+   "conditionId": "0xbb49093b227dcf5e59c5dcdd3a9d6b7bf07837dce49c1e0dc2890435cf29de64",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Santos FC win on 2026-11-29?",
+   "slug": "bra-vit-san-2026-11-29",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1795978800,
+   "whale": {
+    "q": 0.56,
+    "usd": 5882,
+    "score": 54,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1795975625,
+    "wallet": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1795977408,
+   "quoteAtOrder": {
+    "ask": 0.56,
+    "bid": 0.55,
+    "mid": 0.555,
+    "depth": 774.3,
+    "at": 1795977408,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.56,
+   "filledAt": 1795977408,
+   "taker": true,
+   "feeUnits": 0.0132,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1795977408,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
