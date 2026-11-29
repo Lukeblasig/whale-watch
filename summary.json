@@ -1,25 +1,25 @@
 {
- "updated": 1795993627,
+ "updated": 1795994231,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 498,
-  "fills": 408,
-  "settled": 395,
-  "w": 235,
-  "l": 160,
+  "orders": 499,
+  "fills": 409,
+  "settled": 398,
+  "w": 237,
+  "l": 161,
   "p": 0,
-  "netUnits": -5.97,
-  "grossUnits": -1.11,
-  "fees": 4.87,
-  "netRoi": -1.51,
-  "grossRoi": -0.28,
+  "netUnits": -4.67,
+  "grossUnits": 0.24,
+  "fees": 4.91,
+  "netRoi": -1.17,
+  "grossRoi": 0.06,
   "netRoiCI": [
-   -9.32,
-   6.3
+   -8.97,
+   6.62
   ],
-  "whaleUnits": -8.92,
-  "whaleRoi": -2.26,
+  "whaleUnits": -7.64,
+  "whaleRoi": -1.92,
   "clvN": 404,
   "clvAvgCents": 0.7,
   "clvAvgPct": 3.91,
@@ -30,9 +30,9 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.91,
-  "takerPct": 89.95,
+  "takerPct": 89.98,
   "liveQuotePct": 100,
-  "open": 13,
+  "open": 11,
   "resting": 0,
   "cancelled": 90
  },
@@ -66,8 +66,8 @@
    "cancelled": 0
   },
   "sharp4060ml70": {
-   "orders": 19,
-   "fills": 14,
+   "orders": 20,
+   "fills": 15,
    "settled": 14,
    "w": 8,
    "l": 6,
@@ -92,10 +92,10 @@
     2.72
    ],
    "medianSlipCents": 1,
-   "avgSlipCents": 0.71,
-   "takerPct": 92.86,
+   "avgSlipCents": 0.59,
+   "takerPct": 93.33,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
    "cancelled": 5
   },
@@ -130,21 +130,21 @@
   "soc4050ml40": {
    "orders": 37,
    "fills": 27,
-   "settled": 26,
-   "w": 13,
+   "settled": 27,
+   "w": 14,
    "l": 13,
    "p": 0,
-   "netUnits": 2.34,
-   "grossUnits": 2.71,
-   "fees": 0.38,
-   "netRoi": 8.99,
-   "grossRoi": 10.43,
+   "netUnits": 3.45,
+   "grossUnits": 3.84,
+   "fees": 0.39,
+   "netRoi": 12.77,
+   "grossRoi": 14.22,
    "netRoiCI": [
-    -27.47,
-    45.45
+    -22.86,
+    48.41
    ],
-   "whaleUnits": 2.82,
-   "whaleRoi": 10.83,
+   "whaleUnits": 3.92,
+   "whaleRoi": 14.53,
    "clvN": 27,
    "clvAvgCents": 0.57,
    "clvAvgPct": 1.31,
@@ -157,7 +157,7 @@
    "avgSlipCents": 0.09,
    "takerPct": 88.89,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 0,
    "resting": 0,
    "cancelled": 10
   },
@@ -304,21 +304,21 @@
   "socSharp4060ml40": {
    "orders": 34,
    "fills": 29,
-   "settled": 28,
+   "settled": 29,
    "w": 21,
-   "l": 7,
+   "l": 8,
    "p": 0,
-   "netUnits": 10.41,
-   "grossUnits": 10.77,
-   "fees": 0.37,
-   "netRoi": 37.16,
-   "grossRoi": 38.47,
+   "netUnits": 9.39,
+   "grossUnits": 9.77,
+   "fees": 0.38,
+   "netRoi": 32.39,
+   "grossRoi": 33.7,
    "netRoiCI": [
-    11.77,
-    62.55
+    6.66,
+    58.11
    ],
-   "whaleUnits": 10.84,
-   "whaleRoi": 38.72,
+   "whaleUnits": 9.84,
+   "whaleRoi": 33.94,
    "clvN": 29,
    "clvAvgCents": -0.29,
    "clvAvgPct": -0.58,
@@ -331,7 +331,7 @@
    "avgSlipCents": 0.25,
    "takerPct": 96.55,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 0,
    "resting": 0,
    "cancelled": 5
   },
@@ -998,12 +998,12 @@
   }
  },
  "byShadow": {},
- "openUnits": 13,
- "unitsToday": 55,
+ "openUnits": 11,
+ "unitsToday": 56,
  "drawdown": {
-  "units": -5.97,
+  "units": -4.67,
   "max": 27.23,
-  "current": 9.02
+  "current": 7.71
  },
  "lossStop": false,
  "gates": [
@@ -1018,22 +1018,22 @@
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.395,
-   "detail": "395 of 1000 settled; -1.51% so far"
+   "progress": 0.398,
+   "detail": "398 of 1000 settled; -1.17% so far"
   },
   {
    "id": "slip",
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 408 fills"
+   "detail": "Median 0.00¢ over 409 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.36427455357142857,
-   "detail": "1.5 weeks, 395 settled bets"
+   "progress": 0.36452422288359787,
+   "detail": "1.5 weeks, 398 settled bets"
   }
  ],
  "config": {
@@ -1274,18 +1274,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1795993627,
+  "at": 1795994231,
   "status": "ok",
-  "candidates": 7,
+  "candidates": 9,
   "ordered": 1,
   "filled": 1,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
-  "settled": 0,
+  "settled": 3,
   "cancelled": 0,
-  "closes": 3
+  "closes": 4
  },
- "dataUpdated": 1795993522,
+ "dataUpdated": 1795994121,
  "killSwitch": false
 }
