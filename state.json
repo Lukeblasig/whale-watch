@@ -44532,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795979824,
-    "minsBefore": 363,
+    "at": 1795980427,
+    "minsBefore": 353,
     "source": "polymarket book"
    }
   },
@@ -47019,11 +47019,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1,
    "close": {
-    "bid": 0.43,
-    "ask": 0.44,
-    "mid": 0.435,
-    "at": 1795979824,
-    "minsBefore": 43,
+    "bid": 0.45,
+    "ask": 0.46,
+    "mid": 0.455,
+    "at": 1795980427,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -47134,8 +47134,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1795979824,
-    "minsBefore": 28,
+    "at": 1795980427,
+    "minsBefore": 18,
     "source": "polymarket book"
    }
   },
@@ -48766,8 +48766,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1795979824,
-    "minsBefore": 28,
+    "at": 1795980427,
+    "minsBefore": 18,
     "source": "polymarket book"
    }
   },
@@ -48822,8 +48822,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1795979825,
-    "minsBefore": 28,
+    "at": 1795980427,
+    "minsBefore": 18,
     "source": "polymarket book"
    }
   },
@@ -48873,11 +48873,65 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.86,
-    "ask": 0.87,
-    "mid": 0.865,
-    "at": 1795979825,
-    "minsBefore": 28,
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1795980427,
+    "minsBefore": 18,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795980426-828",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86|0x8307238b262744c6b906bc39cccc212fa772dc192f05a00c49a4b7cbb7861527|0",
+   "pickKey": "Polymarket|0x8307238b262744c6b906bc39cccc212fa772dc192f05a00c49a4b7cbb7861527|0",
+   "marketKey": "Polymarket|0x8307238b262744c6b906bc39cccc212fa772dc192f05a00c49a4b7cbb7861527",
+   "venue": "Polymarket",
+   "conditionId": "0x8307238b262744c6b906bc39cccc212fa772dc192f05a00c49a4b7cbb7861527",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Como 1907 vs. Juventus FC end in a draw?",
+   "slug": "sea-com-juv-2026-11-29",
+   "league": "Serie A",
+   "marketType": "draw",
+   "start": 1795981500,
+   "whale": {
+    "q": 0.28,
+    "usd": 1242,
+    "score": 53,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1795979795,
+    "wallet": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.29,
+   "createdAt": 1795980426,
+   "quoteAtOrder": {
+    "ask": 0.28,
+    "bid": 0.27,
+    "mid": 0.275,
+    "depth": 20537.01,
+    "at": 1795980428,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.28,
+   "filledAt": 1795980426,
+   "taker": true,
+   "feeUnits": 0.0216,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.27,
+    "ask": 0.28,
+    "mid": 0.275,
+    "at": 1795980428,
+    "minsBefore": 18,
     "source": "polymarket book"
    }
   }
