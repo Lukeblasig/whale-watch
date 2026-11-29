@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795913227,
-    "minsBefore": 733,
+    "at": 1795913791,
+    "minsBefore": 723,
     "source": "polymarket book"
    }
   },
@@ -41985,8 +41985,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1795913227,
-    "minsBefore": 43,
+    "at": 1795913791,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -42397,8 +42397,8 @@
     "bid": 0.35,
     "ask": 0.38,
     "mid": 0.365,
-    "at": 1795913227,
-    "minsBefore": 673,
+    "at": 1795913791,
+    "minsBefore": 663,
     "source": "polymarket book"
    }
   },
@@ -42448,11 +42448,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.77,
+    "bid": 0.79,
     "ask": 0.83,
-    "mid": 0.8,
-    "at": 1795913227,
-    "minsBefore": 673,
+    "mid": 0.81,
+    "at": 1795913791,
+    "minsBefore": 663,
     "source": "polymarket book"
    }
   },
@@ -43748,11 +43748,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.55,
-    "ask": 0.56,
-    "mid": 0.555,
-    "at": 1795913227,
-    "minsBefore": 13,
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1795913791,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   },
@@ -44038,8 +44038,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1795913227,
-    "minsBefore": 868,
+    "at": 1795913791,
+    "minsBefore": 858,
     "source": "kalshi market"
    }
   },
@@ -44157,8 +44157,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1795913227,
-    "minsBefore": 13,
+    "at": 1795913791,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   },
@@ -44500,8 +44500,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795913227,
-    "minsBefore": 1473,
+    "at": 1795913791,
+    "minsBefore": 1463,
     "source": "polymarket book"
    }
   },
@@ -44597,7 +44597,7 @@
     "at": 1795912615,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -44608,10 +44608,12 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1795913227,
-    "minsBefore": 13,
+    "at": 1795913791,
+    "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1795913790,
+   "cancelReason": "unfilled at the start-time cutoff"
   }
  ],
  "logged": {
@@ -44646,7 +44648,9 @@
   "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|0|already bet the other side of this market": 1795897800,
   "Polymarket|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052|0|already tried this pick": 1795910400,
   "Polymarket|0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6|0|starts in under 10 min": 1795910400,
-  "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|1|already bet the other side of this market": 1795914000
+  "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|1|already bet the other side of this market": 1795914000,
+  "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|0|already tried this pick": 1795914000,
+  "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|1|starts in under 10 min": 1795914000
  },
  "firstAlert": {}
 }
