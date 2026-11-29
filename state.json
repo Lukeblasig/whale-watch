@@ -37347,8 +37347,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1795949796,
-    "minsBefore": 123,
+    "at": 1795950407,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   },
@@ -42400,10 +42400,10 @@
    "slippageCents": -45.3,
    "close": {
     "bid": 0.3,
-    "ask": 0.35,
-    "mid": 0.325,
-    "at": 1795949796,
-    "minsBefore": 63,
+    "ask": 0.34,
+    "mid": 0.32,
+    "at": 1795950407,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -42453,11 +42453,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
+    "bid": 0.73,
     "ask": 0.83,
-    "mid": 0.77,
-    "at": 1795949796,
-    "minsBefore": 63,
+    "mid": 0.78,
+    "at": 1795950407,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -44048,8 +44048,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1795949796,
-    "minsBefore": 258,
+    "at": 1795950407,
+    "minsBefore": 248,
     "source": "kalshi market"
    }
   },
@@ -44520,8 +44520,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795949796,
-    "minsBefore": 863,
+    "at": 1795950407,
+    "minsBefore": 853,
     "source": "polymarket book"
    }
   },
@@ -44689,8 +44689,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1795949796,
-    "minsBefore": 258,
+    "at": 1795950407,
+    "minsBefore": 248,
     "source": "polymarket book"
    }
   },
@@ -44745,8 +44745,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1795949796,
-    "minsBefore": 258,
+    "at": 1795950407,
+    "minsBefore": 248,
     "source": "polymarket book"
    }
   },
@@ -44916,11 +44916,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.86,
-    "ask": 0.87,
-    "mid": 0.865,
-    "at": 1795949797,
-    "minsBefore": 33,
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1795950407,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -44973,8 +44973,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1795949797,
-    "minsBefore": 33,
+    "at": 1795950407,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -45206,8 +45206,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1795949797,
-    "minsBefore": 188,
+    "at": 1795950408,
+    "minsBefore": 178,
     "source": "polymarket book"
    }
   },
@@ -45316,8 +45316,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1795949797,
-    "minsBefore": 333,
+    "at": 1795950408,
+    "minsBefore": 323,
     "source": "polymarket book"
    }
   },
@@ -45422,7 +45422,7 @@
     "at": 1795937814,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.41,
    "filledAt": 1795937813,
    "taker": true,
@@ -45436,7 +45436,12 @@
     "at": 1795944008,
     "minsBefore": 40,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.439,
+   "units": 1.3977,
+   "whaleUnits": 0.923076923076923,
+   "settledAt": 1795950405
   },
   {
    "id": "1795937813-770",
@@ -45476,7 +45481,7 @@
     "at": 1795937814,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.86,
    "filledAt": 1795938391,
    "taker": false,
@@ -45490,7 +45495,12 @@
     "at": 1795939988,
     "minsBefore": 107,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.1628,
+   "units": 0.1628,
+   "whaleUnits": 0.16279069767441862,
+   "settledAt": 1795950405
   },
   {
    "id": "1795937813-771",
@@ -45532,7 +45542,7 @@
     "at": 1795937814,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.42,
    "filledAt": 1795938391,
    "taker": false,
@@ -45546,7 +45556,12 @@
     "at": 1795943305,
     "minsBefore": 52,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1795950405
   },
   {
    "id": "1795939612-772",
@@ -45597,8 +45612,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1795949797,
-    "minsBefore": 253,
+    "at": 1795950408,
+    "minsBefore": 243,
     "source": "kalshi market"
    }
   },
@@ -45651,8 +45666,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1795949797,
-    "minsBefore": 303,
+    "at": 1795950408,
+    "minsBefore": 293,
     "source": "polymarket book"
    }
   },
@@ -45815,8 +45830,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1795949797,
-    "minsBefore": 243,
+    "at": 1795950408,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -45858,7 +45873,7 @@
     "at": 1795942616,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.6,
    "filledAt": 1795942615,
    "taker": true,
@@ -45872,7 +45887,12 @@
     "at": 1795945392,
     "minsBefore": 17,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.6667,
+   "units": 0.6387,
+   "whaleUnits": 0.639344262295082,
+   "settledAt": 1795950405
   },
   {
    "id": "1795943216-778",
@@ -45982,8 +46002,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1795949797,
-    "minsBefore": 243,
+    "at": 1795950408,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -46316,8 +46336,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1795949797,
-    "minsBefore": 63,
+    "at": 1795950408,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -46374,8 +46394,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1795949797,
-    "minsBefore": 183,
+    "at": 1795950408,
+    "minsBefore": 173,
     "source": "polymarket book"
    }
   },
@@ -46488,8 +46508,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1795949797,
-    "minsBefore": 183,
+    "at": 1795950408,
+    "minsBefore": 173,
     "source": "polymarket book"
    }
   },
@@ -46544,9 +46564,119 @@
     "bid": 0.39,
     "ask": 0.41,
     "mid": 0.4,
-    "at": 1795949797,
-    "minsBefore": 63,
+    "at": 1795950408,
+    "minsBefore": 53,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795950405-790",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072abd54-0631-9cc4-a8b0-11b19ee3be5e|KXITFMATCH-26NOV29NEICOC-NEI|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV29NEICOC-NEI|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV29NEICOC-NEI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV29NEICOC-NEI",
+   "idx": 0,
+   "name": "Rihards Neimanis",
+   "title": "Rihards Neimanis wins",
+   "slug": "KXITFMATCH-26NOV29NEICOC",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795953600,
+   "whale": {
+    "q": 0.84,
+    "usd": 1735,
+    "score": 56,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795949504,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.85,
+   "createdAt": 1795950405,
+   "quoteAtOrder": {
+    "ask": 0.32,
+    "bid": 0.31,
+    "mid": 0.315,
+    "depth": null,
+    "at": 1795950408,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.32,
+   "filledAt": 1795950405,
+   "taker": true,
+   "feeUnits": 0.0476,
+   "priceSource": "kalshi market",
+   "slippageCents": -52,
+   "close": {
+    "bid": 0.31,
+    "ask": 0.32,
+    "mid": 0.315,
+    "at": 1795950408,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1795950405-791",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072abd51-fcc1-a71c-78e2-85af6c91030f|KXITFWMATCH-26NOV29YANLAM-YAN|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV29YANLAM-YAN|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV29YANLAM-YAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV29YANLAM-YAN",
+   "idx": 0,
+   "name": "Elizara Yaneva",
+   "title": "Elizara Yaneva wins",
+   "slug": "KXITFWMATCH-26NOV29YANLAM",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795957200,
+   "whale": {
+    "q": 0.41,
+    "usd": 1738,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795949582,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.42,
+   "createdAt": 1795950405,
+   "quoteAtOrder": {
+    "ask": 0.53,
+    "bid": 0.51,
+    "mid": 0.52,
+    "depth": null,
+    "at": 1795950408,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.53,
+    "mid": 0.52,
+    "at": 1795950408,
+    "minsBefore": 113,
+    "source": "kalshi market"
    }
   }
  ],
