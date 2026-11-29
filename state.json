@@ -44527,8 +44527,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795971417,
-    "minsBefore": 503,
+    "at": 1795972001,
+    "minsBefore": 493,
     "source": "polymarket book"
    }
   },
@@ -45625,7 +45625,7 @@
     "at": 1795939614,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.43,
    "filledAt": 1795939612,
    "taker": true,
@@ -45639,7 +45639,12 @@
     "at": 1795964828,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0399,
+   "whaleUnits": -1,
+   "settledAt": 1795971999
   },
   {
    "id": "1795939612-773",
@@ -46982,8 +46987,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1795971417,
-    "minsBefore": 183,
+    "at": 1795972001,
+    "minsBefore": 173,
     "source": "polymarket book"
    }
   },
@@ -47091,11 +47096,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.7,
-    "ask": 0.71,
-    "mid": 0.705,
-    "at": 1795971417,
-    "minsBefore": 168,
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1795972001,
+    "minsBefore": 158,
     "source": "polymarket book"
    }
   },
@@ -48132,7 +48137,7 @@
     "at": 1795965464,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.47,
    "filledAt": 1795965462,
    "taker": true,
@@ -48146,7 +48151,12 @@
     "at": 1795966030,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.1277,
+   "units": 1.1118,
+   "whaleUnits": 1.1070375052675936,
+   "settledAt": 1795971999
   },
   {
    "id": "1795966026-816",
@@ -48421,6 +48431,60 @@
     "mid": 0.795,
     "at": 1795971417,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795971999-821",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa8a1b285090a97de8901ac8079d20d202e492974|0x2bdf08781c415b2cdb7b486588e42ed1ae26d63f1fb9982503bc142db5221d25|0",
+   "pickKey": "Polymarket|0x2bdf08781c415b2cdb7b486588e42ed1ae26d63f1fb9982503bc142db5221d25|0",
+   "marketKey": "Polymarket|0x2bdf08781c415b2cdb7b486588e42ed1ae26d63f1fb9982503bc142db5221d25",
+   "venue": "Polymarket",
+   "conditionId": "0x2bdf08781c415b2cdb7b486588e42ed1ae26d63f1fb9982503bc142db5221d25",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will BV Borussia 09 Dortmund win on 2026-11-29?",
+   "slug": "bun-dor-b04-2026-11-29",
+   "league": "Bundesliga",
+   "marketType": "moneyline",
+   "start": 1795977000,
+   "whale": {
+    "q": 0.47,
+    "usd": 3000,
+    "score": 40,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1795970917,
+    "wallet": "0xa8a1b285090a97de8901ac8079d20d202e492974"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1795971999,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 17552.39,
+    "at": 1795972001,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1795971999,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1795972001,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   }
