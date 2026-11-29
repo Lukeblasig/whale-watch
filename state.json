@@ -44044,7 +44044,7 @@
     "at": 1795892847,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.81,
    "filledAt": 1795892845,
    "taker": true,
@@ -44058,7 +44058,12 @@
     "at": 1795964828,
     "minsBefore": 8,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.2346,
+   "units": 0.2213,
+   "whaleUnits": 0.23456790123456783,
+   "settledAt": 1795972611
   },
   {
    "id": "1795893567-746",
@@ -44527,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795972001,
-    "minsBefore": 493,
+    "at": 1795972620,
+    "minsBefore": 483,
     "source": "polymarket book"
    }
   },
@@ -46987,8 +46992,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1795972001,
-    "minsBefore": 173,
+    "at": 1795972620,
+    "minsBefore": 163,
     "source": "polymarket book"
    }
   },
@@ -47099,8 +47104,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795972001,
-    "minsBefore": 158,
+    "at": 1795972620,
+    "minsBefore": 148,
     "source": "polymarket book"
    }
   },
@@ -48196,7 +48201,7 @@
     "at": 1795966030,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.57,
    "filledAt": 1795966026,
    "taker": true,
@@ -48210,7 +48215,12 @@
     "at": 1795968430,
     "minsBefore": 8,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7544,
+   "units": 0.7243,
+   "whaleUnits": 0.3157894736842105,
+   "settledAt": 1795972611
   },
   {
    "id": "1795966026-817",
@@ -48483,8 +48493,62 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1795972001,
-    "minsBefore": 83,
+    "at": 1795972619,
+    "minsBefore": 73,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795972611-822",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp8090agree",
+   "alsoMatched": [],
+   "sigKey": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826|0x0e0c2832e752ee71a5ae4a7541190b18cac7449d470356c14b3a7be2588add7a|1",
+   "pickKey": "Polymarket|0x0e0c2832e752ee71a5ae4a7541190b18cac7449d470356c14b3a7be2588add7a|1",
+   "marketKey": "Polymarket|0x0e0c2832e752ee71a5ae4a7541190b18cac7449d470356c14b3a7be2588add7a",
+   "venue": "Polymarket",
+   "conditionId": "0x0e0c2832e752ee71a5ae4a7541190b18cac7449d470356c14b3a7be2588add7a",
+   "idx": 1,
+   "name": "Jaguars",
+   "title": "Titans vs. Jaguars",
+   "slug": "nfl-ten-jax-2026-11-29",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1795975200,
+   "whale": {
+    "q": 0.88,
+    "usd": 5370,
+    "score": 53,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1795971727,
+    "wallet": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.89,
+   "createdAt": 1795972611,
+   "quoteAtOrder": {
+    "ask": 0.88,
+    "bid": 0.87,
+    "mid": 0.875,
+    "depth": 145858.91,
+    "at": 1795972620,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.88,
+   "filledAt": 1795972611,
+   "taker": true,
+   "feeUnits": 0.0036,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1795972620,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   }
