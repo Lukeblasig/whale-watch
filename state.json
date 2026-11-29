@@ -44527,8 +44527,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795970205,
-    "minsBefore": 523,
+    "at": 1795970802,
+    "minsBefore": 513,
     "source": "polymarket book"
    }
   },
@@ -46982,8 +46982,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1795970205,
-    "minsBefore": 203,
+    "at": 1795970802,
+    "minsBefore": 193,
     "source": "polymarket book"
    }
   },
@@ -47094,8 +47094,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1795970205,
-    "minsBefore": 188,
+    "at": 1795970802,
+    "minsBefore": 178,
     "source": "polymarket book"
    }
   },
@@ -48366,6 +48366,62 @@
     "at": 1795968430,
     "minsBefore": 8,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1795970801-820",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sera6090agree",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0x9c4fe54fac3952bbced1da8b3c5301fe6fc20b9e|0xa68e979ab718bd32dc56788391d930a4c1d5354491260197fb3444c2a15d34e3|0",
+   "pickKey": "Polymarket|0xa68e979ab718bd32dc56788391d930a4c1d5354491260197fb3444c2a15d34e3|0",
+   "marketKey": "Polymarket|0xa68e979ab718bd32dc56788391d930a4c1d5354491260197fb3444c2a15d34e3",
+   "venue": "Polymarket",
+   "conditionId": "0xa68e979ab718bd32dc56788391d930a4c1d5354491260197fb3444c2a15d34e3",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will AS Roma win on 2026-11-29?",
+   "slug": "sea-rom-mon-2026-11-29",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1795971600,
+   "whale": {
+    "q": 0.79,
+    "usd": 9912,
+    "score": 51,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795970341,
+    "wallet": "0x9c4fe54fac3952bbced1da8b3c5301fe6fc20b9e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1795970801,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 39571.16,
+    "at": 1795970802,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1795970801,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1795970802,
+    "minsBefore": 13,
+    "source": "polymarket book"
    }
   }
  ],
