@@ -44532,8 +44532,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1795992417,
-    "minsBefore": 153,
+    "at": 1795993056,
+    "minsBefore": 142,
     "source": "polymarket book"
    }
   },
@@ -49077,11 +49077,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1795992417,
-    "minsBefore": 13,
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1795993056,
+    "minsBefore": 2,
     "source": "polymarket book"
    }
   },
@@ -49133,11 +49133,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -14,
    "close": {
-    "bid": 0.42,
-    "ask": 0.43,
-    "mid": 0.425,
-    "at": 1795992417,
-    "minsBefore": 73,
+    "bid": 0.68,
+    "ask": 0.71,
+    "mid": 0.695,
+    "at": 1795993056,
+    "minsBefore": 62,
     "source": "kalshi market"
    }
   },
@@ -49190,9 +49190,65 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1795992417,
-    "minsBefore": 13,
+    "at": 1795993056,
+    "minsBefore": 2,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1795993055-833",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a8c88-dab1-96c6-8c7f-58a074b68490|KXITFMATCH-26NOV29DELMON-DEL|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV29DELMON-DEL|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV29DELMON-DEL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV29DELMON-DEL",
+   "idx": 0,
+   "name": "Murkel Dellien",
+   "title": "Murkel Dellien wins",
+   "slug": "KXITFMATCH-26NOV29DELMON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1795996800,
+   "whale": {
+    "q": 0.57,
+    "usd": 3701,
+    "score": 54,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1795992413,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.58,
+   "createdAt": 1795993055,
+   "quoteAtOrder": {
+    "ask": 0.29,
+    "bid": 0.28,
+    "mid": 0.285,
+    "depth": null,
+    "at": 1795993056,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.29,
+   "filledAt": 1795993055,
+   "taker": true,
+   "feeUnits": 0.0497,
+   "priceSource": "kalshi market",
+   "slippageCents": -28,
+   "close": {
+    "bid": 0.28,
+    "ask": 0.29,
+    "mid": 0.285,
+    "at": 1795993056,
+    "minsBefore": 62,
+    "source": "kalshi market"
    }
   }
  ],
