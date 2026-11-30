@@ -50586,8 +50586,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796065640,
-    "minsBefore": 53,
+    "at": 1796066239,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   },
@@ -51695,8 +51695,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796065640,
-    "minsBefore": 38,
+    "at": 1796066239,
+    "minsBefore": 28,
     "source": "polymarket book"
    }
   },
@@ -51751,8 +51751,118 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796065640,
-    "minsBefore": 293,
+    "at": 1796066239,
+    "minsBefore": 283,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796066239-876",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9aaf-d601-bd94-7c5d-bb0856914460|KXITFWMATCH-26NOV30FIGPIT-PIT|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30FIGPIT-PIT|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30FIGPIT-PIT",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30FIGPIT-PIT",
+   "idx": 0,
+   "name": "Autumn Pitts-Clark",
+   "title": "Autumn Pitts-Clark wins",
+   "slug": "KXITFWMATCH-26NOV30FIGPIT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796067000,
+   "whale": {
+    "q": 0.66,
+    "usd": 1201,
+    "score": 62,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796065788,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.67,
+   "createdAt": 1796066239,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": null,
+    "at": 1796066239,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1796066239,
+   "taker": true,
+   "feeUnits": 0.0231,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796066239,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796066239-877",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0x6a891076a79a188f55a2f724690d27d3d98724b1|0xc3dad223645dbc99f1de4b941cc9188a07708ab8b06465e0b8bf044a41613f1e|0",
+   "pickKey": "Polymarket|0xc3dad223645dbc99f1de4b941cc9188a07708ab8b06465e0b8bf044a41613f1e|0",
+   "marketKey": "Polymarket|0xc3dad223645dbc99f1de4b941cc9188a07708ab8b06465e0b8bf044a41613f1e",
+   "venue": "Polymarket",
+   "conditionId": "0xc3dad223645dbc99f1de4b941cc9188a07708ab8b06465e0b8bf044a41613f1e",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Sport Lisboa e Benfica win on 2026-11-30?",
+   "slug": "por-ben-fam-2026-11-30",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796069700,
+   "whale": {
+    "q": 0.8567,
+    "usd": 12145,
+    "score": 47,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796065862,
+    "wallet": "0x6a891076a79a188f55a2f724690d27d3d98724b1"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.86,
+   "createdAt": 1796066239,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": 1971.59,
+    "at": 1796066239,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.85,
+   "filledAt": 1796066239,
+   "taker": true,
+   "feeUnits": 0.0045,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.7,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796066239,
+    "minsBefore": 58,
     "source": "polymarket book"
    }
   }
