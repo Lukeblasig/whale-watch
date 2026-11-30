@@ -49529,8 +49529,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796056040,
-    "minsBefore": 63,
+    "at": 1796056636,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -50342,8 +50342,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796056040,
-    "minsBefore": 93,
+    "at": 1796056636,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -50581,8 +50581,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796056040,
-    "minsBefore": 213,
+    "at": 1796056636,
+    "minsBefore": 203,
     "source": "polymarket book"
    }
   },
@@ -51280,8 +51280,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796056040,
-    "minsBefore": 93,
+    "at": 1796056636,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -51386,7 +51386,7 @@
     "at": 1796042229,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.59,
    "filledAt": 1796044635,
    "taker": false,
@@ -51400,7 +51400,12 @@
     "at": 1796045507,
     "minsBefore": 119,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1796056633
   },
   {
    "id": "1796042817-870",
@@ -51506,11 +51511,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.58,
-    "ask": 0.59,
-    "mid": 0.585,
-    "at": 1796056040,
-    "minsBefore": 93,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796056636,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -51565,8 +51570,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796056040,
-    "minsBefore": 93,
+    "at": 1796056636,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   },
@@ -51622,6 +51627,62 @@
     "at": 1796052169,
     "minsBefore": 97,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796056633-874",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [
+    "seraSharp50"
+   ],
+   "sigKey": "0x9cb990f1862568a63d8601efeebe0304225c32f2|0x1d208b05a0913787d15267c5105ccb996a5484c40b6241652723a1b7b5fae17d|0",
+   "pickKey": "Polymarket|0x1d208b05a0913787d15267c5105ccb996a5484c40b6241652723a1b7b5fae17d|0",
+   "marketKey": "Polymarket|0x1d208b05a0913787d15267c5105ccb996a5484c40b6241652723a1b7b5fae17d",
+   "venue": "Polymarket",
+   "conditionId": "0x1d208b05a0913787d15267c5105ccb996a5484c40b6241652723a1b7b5fae17d",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will AC Milan win on 2026-11-30?",
+   "slug": "sea-cag-mil-2026-11-30",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1796067900,
+   "whale": {
+    "q": 0.55,
+    "usd": 1502,
+    "score": 56,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796056084,
+    "wallet": "0x9cb990f1862568a63d8601efeebe0304225c32f2"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796056633,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 79811.43,
+    "at": 1796056636,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796056633,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796056636,
+    "minsBefore": 188,
+    "source": "polymarket book"
    }
   }
  ],
