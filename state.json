@@ -51761,8 +51761,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796074624,
-    "minsBefore": 143,
+    "at": 1796075293,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -52095,11 +52095,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.44,
-    "ask": 0.45,
-    "mid": 0.445,
-    "at": 1796074623,
-    "minsBefore": 59,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796075293,
+    "minsBefore": 48,
     "source": "kalshi market"
    }
   },
@@ -52158,6 +52158,62 @@
    },
    "cancelledAt": 1796072829,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796075292-883",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a9734-1431-ab1c-610b-574d1a859af8|KXITFMATCH-26NOV30ZEIMED-MED|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV30ZEIMED-MED|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV30ZEIMED-MED",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV30ZEIMED-MED",
+   "idx": 0,
+   "name": "Andres Medus",
+   "title": "Andres Medus wins",
+   "slug": "KXITFMATCH-26NOV30ZEIMED",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796079785,
+   "whale": {
+    "q": 0.55,
+    "usd": 2143,
+    "score": 69,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796074092,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796075292,
+   "quoteAtOrder": {
+    "ask": 0.44,
+    "bid": 0.38,
+    "mid": 0.41,
+    "depth": null,
+    "at": 1796075293,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.44,
+   "filledAt": 1796075292,
+   "taker": true,
+   "feeUnits": 0.0392,
+   "priceSource": "kalshi market",
+   "slippageCents": -11,
+   "close": {
+    "bid": 0.38,
+    "ask": 0.44,
+    "mid": 0.41,
+    "at": 1796075293,
+    "minsBefore": 75,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
