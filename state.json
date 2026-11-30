@@ -42396,7 +42396,7 @@
     "at": 1795861004,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.4,
    "filledAt": 1795861003,
    "taker": true,
@@ -42410,7 +42410,12 @@
     "at": 1795953381,
     "minsBefore": 4,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.018,
+   "whaleUnits": -1,
+   "settledAt": 1796057823
   },
   {
    "id": "1795862217-718",
@@ -49529,8 +49534,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796057214,
-    "minsBefore": 43,
+    "at": 1796057827,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -50342,8 +50347,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796057214,
-    "minsBefore": 73,
+    "at": 1796057827,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -50581,8 +50586,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796057214,
-    "minsBefore": 193,
+    "at": 1796057827,
+    "minsBefore": 183,
     "source": "polymarket book"
    }
   },
@@ -51277,11 +51282,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796057214,
-    "minsBefore": 73,
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796057827,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -51514,8 +51519,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796057215,
-    "minsBefore": 73,
+    "at": 1796057828,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -51570,8 +51575,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796057215,
-    "minsBefore": 73,
+    "at": 1796057828,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -51680,8 +51685,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796057215,
-    "minsBefore": 178,
+    "at": 1796057828,
+    "minsBefore": 168,
     "source": "polymarket book"
    }
   }
@@ -51760,7 +51765,8 @@
   "Kalshi|KXITFWMATCH-26NOV30NOZHUT-NOZ|0|starts in under 10 min": 1796047200,
   "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1|price 99¢ is over 90¢": 1796058000,
   "Kalshi|KXITFMATCH-26NOV30HERLUN-LUN|0|price 96¢ is over 90¢": 1796058000,
-  "Polymarket|0x1b75e289bb0ab930b7aac406bee2770e431697012390a7c0bca31699e17320e5|0|starts in under 10 min": 1796054400
+  "Polymarket|0x1b75e289bb0ab930b7aac406bee2770e431697012390a7c0bca31699e17320e5|0|starts in under 10 min": 1796054400,
+  "Kalshi|KXITFWMATCH-26NOV30GIMLUK-GIM|0|starts in under 10 min": 1796058000
  },
  "firstAlert": {}
 }
