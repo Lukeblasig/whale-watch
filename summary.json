@@ -1,5 +1,5 @@
 {
- "updated": 1796053611,
+ "updated": 1796054241,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -998,7 +998,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.38906952711640214,
+   "progress": 0.3893299437830688,
    "detail": "1.6 weeks, 428 settled bets"
   }
  ],
@@ -1234,18 +1234,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796053611,
+  "at": 1796054241,
   "status": "ok",
   "candidates": 16,
-  "ordered": 1,
-  "filled": 1,
+  "ordered": 0,
+  "filled": 0,
   "rested": 0,
   "skipped": 1,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 7
+  "closes": 8
  },
- "dataUpdated": 1796053519,
+ "dataUpdated": 1796054127,
  "killSwitch": false
 }
