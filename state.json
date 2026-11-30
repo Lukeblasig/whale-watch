@@ -51783,11 +51783,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.62,
-    "ask": 0.63,
-    "mid": 0.625,
-    "at": 1796080631,
-    "minsBefore": 43,
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796081231,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -52297,6 +52297,60 @@
     "at": 1796078156,
     "minsBefore": 147,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796081230-885",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a94c2-9f61-a39e-2801-4f396cb4b930|KXITFMATCH-26NOV30KOKCAR-CAR|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV30KOKCAR-CAR|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV30KOKCAR-CAR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV30KOKCAR-CAR",
+   "idx": 0,
+   "name": "Mateo Carballo",
+   "title": "Mateo Carballo wins",
+   "slug": "KXITFMATCH-26NOV30KOKCAR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796083385,
+   "whale": {
+    "q": 0.73,
+    "usd": 1655,
+    "score": 54,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796077884,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796081230,
+   "quoteAtOrder": {
+    "ask": 0.75,
+    "bid": 0.74,
+    "mid": 0.745,
+    "depth": null,
+    "at": 1796081230,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796081230,
+    "minsBefore": 36,
+    "source": "kalshi market"
    }
   }
  ],
