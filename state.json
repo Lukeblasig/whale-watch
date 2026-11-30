@@ -49524,8 +49524,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796036239,
-    "minsBefore": 393,
+    "at": 1796036805,
+    "minsBefore": 383,
     "source": "polymarket book"
    }
   },
@@ -50337,8 +50337,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796036239,
-    "minsBefore": 423,
+    "at": 1796036805,
+    "minsBefore": 413,
     "source": "polymarket book"
    }
   },
@@ -50382,7 +50382,7 @@
     "at": 1796025412,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.36,
    "filledAt": 1796025411,
    "taker": true,
@@ -50396,7 +50396,12 @@
     "at": 1796032610,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0448,
+   "whaleUnits": -1,
+   "settledAt": 1796036802
   },
   {
    "id": "1796026149-853",
@@ -50436,7 +50441,7 @@
     "at": 1796026150,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.57,
    "filledAt": 1796026149,
    "taker": true,
@@ -50450,7 +50455,12 @@
     "at": 1796032610,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7544,
+   "units": 0.7243,
+   "whaleUnits": 0.3333333333333333,
+   "settledAt": 1796036802
   },
   {
    "id": "1796026149-854",
@@ -50492,7 +50502,7 @@
     "at": 1796026150,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.35,
    "filledAt": 1796026149,
    "taker": true,
@@ -50506,7 +50516,12 @@
     "at": 1796029609,
     "minsBefore": 53,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0455,
+   "whaleUnits": -1,
+   "settledAt": 1796036802
   },
   {
    "id": "1796027230-855",
@@ -50561,8 +50576,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796036239,
-    "minsBefore": 543,
+    "at": 1796036805,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -50604,7 +50619,7 @@
     "at": 1796028418,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.59,
    "filledAt": 1796028418,
    "taker": true,
@@ -50618,7 +50633,12 @@
     "at": 1796030411,
     "minsBefore": 40,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.6949,
+   "units": 0.6662,
+   "whaleUnits": 0.5384615384615384,
+   "settledAt": 1796036802
   },
   {
    "id": "1796029605-857",
@@ -51004,8 +51024,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796036239,
-    "minsBefore": 313,
+    "at": 1796036805,
+    "minsBefore": 303,
     "source": "kalshi market"
    }
   },
@@ -51109,11 +51129,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -7,
    "close": {
-    "bid": 0.7,
-    "ask": 0.71,
-    "mid": 0.705,
-    "at": 1796036239,
-    "minsBefore": 63,
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796036805,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796036802-866",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9c30-bc71-95c8-c5dc-b70977d33748|KXITFWMATCH-26NOV30DEBALE-ALE|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30DEBALE-ALE|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30DEBALE-ALE",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30DEBALE-ALE",
+   "idx": 0,
+   "name": "Sofia Alekseeva",
+   "title": "Sofia Alekseeva wins",
+   "slug": "KXITFWMATCH-26NOV30DEBALE",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796043600,
+   "whale": {
+    "q": 0.72,
+    "usd": 1632,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796035567,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.73,
+   "createdAt": 1796036802,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.81,
+    "mid": 0.815,
+    "depth": null,
+    "at": 1796036805,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796036805,
+    "minsBefore": 113,
     "source": "kalshi market"
    }
   }
