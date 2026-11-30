@@ -1,5 +1,5 @@
 {
- "updated": 1796032610,
+ "updated": 1796033194,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,13 +20,13 @@
   ],
   "whaleUnits": -9.31,
   "whaleRoi": -2.25,
-  "clvN": 419,
-  "clvAvgCents": 1.24,
-  "clvAvgPct": 4.89,
-  "clvBeatPct": 40.81,
+  "clvN": 423,
+  "clvAvgCents": 1.3,
+  "clvAvgPct": 4.92,
+  "clvBeatPct": 40.9,
   "clvCI": [
-   0.47,
-   2.02
+   0.53,
+   2.08
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -1.18,
@@ -673,13 +673,13 @@
    ],
    "whaleUnits": -3.35,
    "whaleRoi": -22.33,
-   "clvN": 15,
-   "clvAvgCents": 21.2,
-   "clvAvgPct": 59.71,
-   "clvBeatPct": 86.67,
+   "clvN": 17,
+   "clvAvgCents": 17.56,
+   "clvAvgPct": 49.47,
+   "clvBeatPct": 76.47,
    "clvCI": [
-    13.05,
-    29.35
+    9.03,
+    26.09
    ],
    "medianSlipCents": -16.5,
    "avgSlipCents": -15.78,
@@ -763,13 +763,13 @@
    ],
    "whaleUnits": 1.95,
    "whaleRoi": 13.02,
-   "clvN": 17,
-   "clvAvgCents": 20.18,
-   "clvAvgPct": 80.38,
-   "clvBeatPct": 94.12,
+   "clvN": 19,
+   "clvAvgCents": 20.66,
+   "clvAvgPct": 76.39,
+   "clvBeatPct": 94.74,
    "clvCI": [
-    11.23,
-    29.12
+    12.64,
+    28.67
    ],
    "medianSlipCents": -5.5,
    "avgSlipCents": -9.59,
@@ -1011,8 +1011,8 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.838,
-   "detail": "419 of 500 bets have a closing price; average so far +1.24¢"
+   "progress": 0.846,
+   "detail": "423 of 500 bets have a closing price; average so far +1.30¢"
   },
   {
    "id": "roi",
@@ -1032,7 +1032,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.3803885582010582,
+   "progress": 0.3806299603174603,
    "detail": "1.5 weeks, 413 settled bets"
   }
  ],
@@ -1274,18 +1274,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796032610,
+  "at": 1796033194,
   "status": "ok",
-  "candidates": 24,
+  "candidates": 20,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
-  "skipped": 1,
+  "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 14
+  "closes": 10
  },
- "dataUpdated": 1796032506,
+ "dataUpdated": 1796033101,
  "killSwitch": false
 }
