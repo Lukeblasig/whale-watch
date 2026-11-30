@@ -51756,8 +51756,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796070467,
-    "minsBefore": 212,
+    "at": 1796071021,
+    "minsBefore": 203,
     "source": "polymarket book"
    }
   },
@@ -51799,7 +51799,7 @@
     "at": 1796066239,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.67,
    "filledAt": 1796066239,
    "taker": true,
@@ -51813,7 +51813,12 @@
     "at": 1796066841,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0231,
+   "whaleUnits": -1,
+   "settledAt": 1796071020
   },
   {
    "id": "1796066239-877",
@@ -51917,11 +51922,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.88,
-    "ask": 0.89,
-    "mid": 0.885,
-    "at": 1796070466,
-    "minsBefore": 32,
+    "bid": 0.92,
+    "ask": 0.93,
+    "mid": 0.925,
+    "at": 1796071021,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -51971,17 +51976,126 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.72,
-    "ask": 0.73,
-    "mid": 0.725,
-    "at": 1796070466,
-    "minsBefore": 32,
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796071021,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796071020-880",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a95d6-3ea1-9f57-28fa-1556a63ff957|KXLALIGATOTAL-26NOV30ESPGET-1|0",
+   "pickKey": "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-1|0",
+   "marketKey": "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-1",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGATOTAL-26NOV30ESPGET-1",
+   "idx": 0,
+   "name": "Over 0.5 goals scored",
+   "title": "Will over 0.5 goals be scored?",
+   "slug": "KXLALIGATOTAL-26NOV30ESPGET",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1796072400,
+   "whale": {
+    "q": 0.89,
+    "usd": 1956,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796068744,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.9,
+   "createdAt": 1796071020,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796071021,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796071020,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "kalshi market",
+   "slippageCents": -10,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796071021,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796071020-881",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a969e-6c11-9070-1123-b7be8eb0c07e|KXITFWMATCH-26NOV30GAROUV-OUV|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30GAROUV-OUV|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30GAROUV-OUV",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30GAROUV-OUV",
+   "idx": 0,
+   "name": "Clarice Ouvarova",
+   "title": "Clarice Ouvarova wins",
+   "slug": "KXITFWMATCH-26NOV30GAROUV",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796078169,
+   "whale": {
+    "q": 0.59,
+    "usd": 1817,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796070197,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1796071020,
+   "quoteAtOrder": {
+    "ask": 0.6,
+    "bid": 0.59,
+    "mid": 0.595,
+    "depth": null,
+    "at": 1796071021,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.6,
+   "filledAt": 1796071020,
+   "taker": true,
+   "feeUnits": 0.028,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796071021,
+    "minsBefore": 119,
     "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Polymarket|0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0|0|already bet the other side of this market": 1795897800,
   "Polymarket|0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052|0|already tried this pick": 1795910400,
   "Polymarket|0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6|0|starts in under 10 min": 1795910400,
   "Polymarket|0x0ff6b9b84787bb718bbecf5c587e1337c6dca19dba49c05ee3b97e53a4224657|1|already bet the other side of this market": 1795914000,
