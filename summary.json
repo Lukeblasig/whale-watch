@@ -1,38 +1,38 @@
 {
- "updated": 1796025411,
+ "updated": 1796025767,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
   "orders": 516,
   "fills": 421,
-  "settled": 406,
-  "w": 241,
+  "settled": 408,
+  "w": 243,
   "l": 165,
   "p": 0,
-  "netUnits": -5.36,
-  "grossUnits": -0.33,
-  "fees": 5.03,
-  "netRoi": -1.32,
-  "grossRoi": -0.08,
+  "netUnits": -4.69,
+  "grossUnits": 0.37,
+  "fees": 5.06,
+  "netRoi": -1.15,
+  "grossRoi": 0.09,
   "netRoiCI": [
-   -9.01,
-   6.37
+   -8.81,
+   6.51
   ],
-  "whaleUnits": -8.69,
-  "whaleRoi": -2.14,
-  "clvN": 414,
-  "clvAvgCents": 1,
-  "clvAvgPct": 4.52,
-  "clvBeatPct": 40.34,
+  "whaleUnits": -8.1,
+  "whaleRoi": -1.98,
+  "clvN": 416,
+  "clvAvgCents": 1.1,
+  "clvAvgPct": 4.68,
+  "clvBeatPct": 40.63,
   "clvCI": [
-   0.27,
-   1.74
+   0.36,
+   1.83
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -1.05,
   "takerPct": 89.55,
   "liveQuotePct": 100,
-  "open": 15,
+  "open": 13,
   "resting": 1,
   "cancelled": 94
  },
@@ -673,13 +673,13 @@
    ],
    "whaleUnits": -2.35,
    "whaleRoi": -16.78,
-   "clvN": 14,
-   "clvAvgCents": 21.36,
-   "clvAvgPct": 60.58,
-   "clvBeatPct": 85.71,
+   "clvN": 15,
+   "clvAvgCents": 21.2,
+   "clvAvgPct": 59.71,
+   "clvBeatPct": 86.67,
    "clvCI": [
-    12.6,
-    30.11
+    13.05,
+    29.35
    ],
    "medianSlipCents": -19,
    "avgSlipCents": -16.81,
@@ -748,34 +748,34 @@
   "itf50": {
    "orders": 24,
    "fills": 17,
-   "settled": 10,
-   "w": 8,
+   "settled": 12,
+   "w": 10,
    "l": 2,
    "p": 0,
-   "netUnits": 1.25,
-   "grossUnits": 1.42,
-   "fees": 0.18,
-   "netRoi": 12.46,
-   "grossRoi": 14.21,
+   "netUnits": 1.91,
+   "grossUnits": 2.12,
+   "fees": 0.21,
+   "netRoi": 15.93,
+   "grossRoi": 17.66,
    "netRoiCI": [
-    -19.96,
-    44.88
+    -11.51,
+    43.37
    ],
-   "whaleUnits": 0.57,
-   "whaleRoi": 5.73,
-   "clvN": 14,
-   "clvAvgCents": 18.21,
-   "clvAvgPct": 88.09,
-   "clvBeatPct": 92.86,
+   "whaleUnits": 1.17,
+   "whaleRoi": 9.72,
+   "clvN": 15,
+   "clvAvgCents": 18.4,
+   "clvAvgPct": 84.06,
+   "clvBeatPct": 93.33,
    "clvCI": [
-    7.89,
-    28.54
+    8.78,
+    28.02
    ],
    "medianSlipCents": -3,
    "avgSlipCents": -9.41,
    "takerPct": 70.59,
    "liveQuotePct": 100,
-   "open": 7,
+   "open": 5,
    "resting": 0,
    "cancelled": 7
   },
@@ -998,12 +998,12 @@
   }
  },
  "byShadow": {},
- "openUnits": 16,
+ "openUnits": 14,
  "unitsToday": 7,
  "drawdown": {
-  "units": -5.36,
+  "units": -4.69,
   "max": 27.23,
-  "current": 8.4
+  "current": 7.74
  },
  "lossStop": false,
  "gates": [
@@ -1011,15 +1011,15 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.828,
-   "detail": "414 of 500 bets have a closing price; average so far +1.00¢"
+   "progress": 0.832,
+   "detail": "416 of 500 bets have a closing price; average so far +1.10¢"
   },
   {
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.406,
-   "detail": "406 of 1000 settled; -1.32% so far"
+   "progress": 0.408,
+   "detail": "408 of 1000 settled; -1.15% so far"
   },
   {
    "id": "slip",
@@ -1032,8 +1032,8 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.3774127810846561,
-   "detail": "1.5 weeks, 406 settled bets"
+   "progress": 0.3775599371693122,
+   "detail": "1.5 weeks, 408 settled bets"
   }
  ],
  "config": {
@@ -1274,18 +1274,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796025411,
+  "at": 1796025767,
   "status": "ok",
   "candidates": 12,
-  "ordered": 1,
-  "filled": 1,
+  "ordered": 0,
+  "filled": 0,
   "rested": 0,
-  "skipped": 1,
+  "skipped": 0,
   "shadowOrdered": 0,
-  "settled": 0,
-  "cancelled": 2,
-  "closes": 9
+  "settled": 2,
+  "cancelled": 0,
+  "closes": 6
  },
- "dataUpdated": 1796025312,
+ "dataUpdated": 1796025674,
  "killSwitch": false
 }
