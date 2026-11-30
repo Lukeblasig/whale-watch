@@ -1,10 +1,10 @@
 {
- "updated": 1796024798,
+ "updated": 1796025411,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 515,
-  "fills": 420,
+  "orders": 516,
+  "fills": 421,
   "settled": 406,
   "w": 241,
   "l": 165,
@@ -29,12 +29,12 @@
    1.74
   ],
   "medianSlipCents": 0,
-  "avgSlipCents": -1,
-  "takerPct": 89.52,
+  "avgSlipCents": -1.05,
+  "takerPct": 89.55,
   "liveQuotePct": 100,
-  "open": 14,
-  "resting": 3,
-  "cancelled": 92
+  "open": 15,
+  "resting": 1,
+  "cancelled": 94
  },
  "byRule": {
   "ucl7090s60": {
@@ -656,8 +656,8 @@
    "cancelled": 1
   },
   "itf4060s50": {
-   "orders": 16,
-   "fills": 15,
+   "orders": 17,
+   "fills": 16,
    "settled": 14,
    "w": 6,
    "l": 8,
@@ -682,10 +682,10 @@
     30.11
    ],
    "medianSlipCents": -19,
-   "avgSlipCents": -16.6,
-   "takerPct": 60,
+   "avgSlipCents": -16.81,
+   "takerPct": 62.5,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 2,
    "resting": 0,
    "cancelled": 1
   },
@@ -776,8 +776,8 @@
    "takerPct": 70.59,
    "liveQuotePct": 100,
    "open": 7,
-   "resting": 2,
-   "cancelled": 5
+   "resting": 0,
+   "cancelled": 7
   },
   "sera6090agree": {
    "orders": 3,
@@ -998,7 +998,7 @@
   }
  },
  "byShadow": {},
- "openUnits": 17,
+ "openUnits": 16,
  "unitsToday": 7,
  "drawdown": {
   "units": -5.36,
@@ -1026,13 +1026,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 420 fills"
+   "detail": "Median 0.00¢ over 421 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.37715939153439154,
+   "progress": 0.3774127810846561,
    "detail": "1.5 weeks, 406 settled bets"
   }
  ],
@@ -1274,18 +1274,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796024798,
+  "at": 1796025411,
   "status": "ok",
-  "candidates": 9,
-  "ordered": 0,
-  "filled": 2,
+  "candidates": 12,
+  "ordered": 1,
+  "filled": 1,
   "rested": 0,
-  "skipped": 0,
+  "skipped": 1,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 0,
+  "cancelled": 2,
   "closes": 9
  },
- "dataUpdated": 1796024710,
+ "dataUpdated": 1796025312,
  "killSwitch": false
 }
