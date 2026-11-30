@@ -49463,8 +49463,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796020602,
-    "minsBefore": 173,
+    "at": 1796021231,
+    "minsBefore": 163,
     "source": "kalshi market"
    }
   },
@@ -49519,8 +49519,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796020602,
-    "minsBefore": 653,
+    "at": 1796021231,
+    "minsBefore": 643,
     "source": "polymarket book"
    }
   },
@@ -49788,11 +49788,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.96,
-    "ask": 0.97,
-    "mid": 0.965,
-    "at": 1796020602,
-    "minsBefore": 53,
+    "bid": 0.88,
+    "ask": 0.89,
+    "mid": 0.885,
+    "at": 1796021231,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -49898,11 +49898,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -19,
    "close": {
-    "bid": 0.14,
-    "ask": 0.15,
-    "mid": 0.145,
-    "at": 1796020602,
-    "minsBefore": 83,
+    "bid": 0.11,
+    "ask": 0.12,
+    "mid": 0.115,
+    "at": 1796021231,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -49952,11 +49952,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 0,
    "close": {
-    "bid": 0.96,
-    "ask": 0.97,
-    "mid": 0.965,
-    "at": 1796020602,
-    "minsBefore": 83,
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796021232,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -50006,11 +50006,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.87,
-    "ask": 0.88,
-    "mid": 0.875,
-    "at": 1796020602,
-    "minsBefore": 53,
+    "bid": 0.96,
+    "ask": 0.97,
+    "mid": 0.965,
+    "at": 1796021232,
+    "minsBefore": 43,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796021231-847",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a879f-aa51-a7d6-c9c8-b5ac6bb5c510|KXITFWMATCH-26NOV30BISGAU-GAU|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30BISGAU-GAU|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30BISGAU-GAU",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30BISGAU-GAU",
+   "idx": 1,
+   "name": "Not Suhani Gaur",
+   "title": "Suhani Gaur wins",
+   "slug": "KXITFWMATCH-26NOV30BISGAU",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796025600,
+   "whale": {
+    "q": 0.87,
+    "usd": 1740,
+    "score": 51,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796020731,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.88,
+   "createdAt": 1796021231,
+   "quoteAtOrder": {
+    "ask": 0.9,
+    "bid": 0.89,
+    "mid": 0.895,
+    "depth": null,
+    "at": 1796021232,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796021232,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   }
