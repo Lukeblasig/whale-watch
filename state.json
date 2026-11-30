@@ -49529,8 +49529,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796044054,
-    "minsBefore": 262,
+    "at": 1796044636,
+    "minsBefore": 253,
     "source": "polymarket book"
    }
   },
@@ -50339,11 +50339,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.76,
-    "ask": 0.77,
-    "mid": 0.765,
-    "at": 1796044054,
-    "minsBefore": 292,
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796044636,
+    "minsBefore": 283,
     "source": "polymarket book"
    }
   },
@@ -50581,8 +50581,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796044054,
-    "minsBefore": 412,
+    "at": 1796044636,
+    "minsBefore": 403,
     "source": "polymarket book"
    }
   },
@@ -51049,8 +51049,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796044054,
-    "minsBefore": 182,
+    "at": 1796044636,
+    "minsBefore": 173,
     "source": "kalshi market"
    }
   },
@@ -51275,8 +51275,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796044054,
-    "minsBefore": 292,
+    "at": 1796044636,
+    "minsBefore": 283,
     "source": "polymarket book"
    }
   },
@@ -51376,19 +51376,19 @@
     "at": 1796042229,
     "source": "kalshi market"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1796044635,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
    "close": {
-    "bid": 0.63,
-    "ask": 0.64,
-    "mid": 0.635,
-    "at": 1796044054,
-    "minsBefore": 144,
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796044636,
+    "minsBefore": 134,
     "source": "kalshi market"
    }
   },
@@ -51499,8 +51499,64 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796044054,
-    "minsBefore": 292,
+    "at": 1796044636,
+    "minsBefore": 283,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796044635-872",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0xff559d07a335e14ed2d2487f34df8ba027c51e2574fbbdc581cbb08f7eceadfb|0",
+   "pickKey": "Polymarket|0xff559d07a335e14ed2d2487f34df8ba027c51e2574fbbdc581cbb08f7eceadfb|0",
+   "marketKey": "Polymarket|0xff559d07a335e14ed2d2487f34df8ba027c51e2574fbbdc581cbb08f7eceadfb",
+   "venue": "Polymarket",
+   "conditionId": "0xff559d07a335e14ed2d2487f34df8ba027c51e2574fbbdc581cbb08f7eceadfb",
+   "idx": 0,
+   "name": "Senators",
+   "title": "Senators vs. Predators",
+   "slug": "nhl-ott-nsh-2026-11-30",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796061600,
+   "whale": {
+    "q": 0.58,
+    "usd": 40490,
+    "score": 73,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796044137,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796044635,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": 4783.52,
+    "at": 1796044636,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.58,
+   "filledAt": 1796044635,
+   "taker": true,
+   "feeUnits": 0.0126,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1796044636,
+    "minsBefore": 283,
     "source": "polymarket book"
    }
   }
