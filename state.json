@@ -49463,8 +49463,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796021805,
-    "minsBefore": 153,
+    "at": 1796022421,
+    "minsBefore": 143,
     "source": "kalshi market"
    }
   },
@@ -49519,8 +49519,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796021805,
-    "minsBefore": 633,
+    "at": 1796022421,
+    "minsBefore": 623,
     "source": "polymarket book"
    }
   },
@@ -49728,7 +49728,7 @@
     "at": 1796015213,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1796015212,
    "taker": true,
@@ -49742,7 +49742,12 @@
     "at": 1796018242,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.8868,
+   "units": 0.8727,
+   "whaleUnits": 0.923076923076923,
+   "settledAt": 1796022419
   },
   {
    "id": "1796018240-842",
@@ -49790,11 +49795,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.93,
-    "ask": 0.94,
-    "mid": 0.935,
-    "at": 1796021805,
-    "minsBefore": 33,
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796022421,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -49900,12 +49905,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -19,
    "close": {
-    "bid": 0.08,
-    "ask": 0.09,
-    "mid": 0.085,
-    "at": 1796021805,
-    "minsBefore": 63,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.59,
+    "mid": 0.59,
+    "at": 1796018794,
+    "minsBefore": 113,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -49954,11 +49959,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 0,
    "close": {
-    "bid": 0.92,
-    "ask": 0.93,
-    "mid": 0.925,
-    "at": 1796021805,
-    "minsBefore": 63,
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796022421,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -50008,11 +50013,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.98,
-    "ask": 0.99,
-    "mid": 0.985,
-    "at": 1796021805,
-    "minsBefore": 33,
+    "bid": 0.93,
+    "ask": 0.95,
+    "mid": 0.94,
+    "at": 1796022421,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -50062,11 +50067,119 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.91,
-    "ask": 0.92,
-    "mid": 0.915,
-    "at": 1796021805,
-    "minsBefore": 63,
+    "bid": null,
+    "ask": 0.95,
+    "mid": 0.95,
+    "at": 1796021861,
+    "minsBefore": 62,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796022419-848",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a8654-6021-b207-6faf-d9e7f368ab90|KXITFMATCH-26NOV29SAHTEW-TEW|1",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV29SAHTEW-TEW|1",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV29SAHTEW-TEW",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV29SAHTEW-TEW",
+   "idx": 1,
+   "name": "Not Mayand Tewary",
+   "title": "Mayand Tewary wins",
+   "slug": "KXITFMATCH-26NOV29SAHTEW",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796023800,
+   "whale": {
+    "q": 0.79,
+    "usd": 1362,
+    "score": 55,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796022213,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796022419,
+   "quoteAtOrder": {
+    "ask": 0.73,
+    "bid": 0.72,
+    "mid": 0.725,
+    "depth": null,
+    "at": 1796022421,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.73,
+   "filledAt": 1796022419,
+   "taker": true,
+   "feeUnits": 0.0189,
+   "priceSource": "kalshi market",
+   "slippageCents": -6,
+   "close": {
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796022421,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796022419-849",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a87c0-91e1-80a6-8f83-bde164faff99|KXITFWMATCH-26NOV30SADNIC-NIC|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30SADNIC-NIC|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30SADNIC-NIC",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30SADNIC-NIC",
+   "idx": 1,
+   "name": "Not Joell Nichole",
+   "title": "Joell Nichole wins",
+   "slug": "KXITFWMATCH-26NOV30SADNIC",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796031000,
+   "whale": {
+    "q": 0.63,
+    "usd": 2340,
+    "score": 63,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796021919,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796022419,
+   "quoteAtOrder": {
+    "ask": 0.77,
+    "bid": 0.76,
+    "mid": 0.765,
+    "depth": null,
+    "at": 1796022421,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.76,
+    "ask": 0.77,
+    "mid": 0.765,
+    "at": 1796022421,
+    "minsBefore": 143,
     "source": "kalshi market"
    }
   }
