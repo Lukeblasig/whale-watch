@@ -49529,8 +49529,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796053014,
-    "minsBefore": 113,
+    "at": 1796053612,
+    "minsBefore": 103,
     "source": "polymarket book"
    }
   },
@@ -50342,8 +50342,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1796053014,
-    "minsBefore": 143,
+    "at": 1796053612,
+    "minsBefore": 133,
     "source": "polymarket book"
    }
   },
@@ -50581,8 +50581,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796053014,
-    "minsBefore": 263,
+    "at": 1796053612,
+    "minsBefore": 253,
     "source": "polymarket book"
    }
   },
@@ -51049,8 +51049,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1796053014,
-    "minsBefore": 33,
+    "at": 1796053612,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -51277,11 +51277,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.77,
-    "ask": 0.78,
-    "mid": 0.775,
-    "at": 1796053014,
-    "minsBefore": 143,
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796053612,
+    "minsBefore": 133,
     "source": "polymarket book"
    }
   },
@@ -51509,8 +51509,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796053014,
-    "minsBefore": 143,
+    "at": 1796053612,
+    "minsBefore": 133,
     "source": "polymarket book"
    }
   },
@@ -51565,9 +51565,63 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796053014,
-    "minsBefore": 143,
+    "at": 1796053612,
+    "minsBefore": 133,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796053611-873",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9938-7b41-94b1-1431-84bf40163f9e|KXITFMATCH-26NOV30LEAROV-LEA|1",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV30LEAROV-LEA",
+   "idx": 1,
+   "name": "Not Vitor Leal",
+   "title": "Vitor Leal wins",
+   "slug": "KXITFMATCH-26NOV30LEAROV",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796058000,
+   "whale": {
+    "q": 0.65,
+    "usd": 2340,
+    "score": 65,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796052169,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1796053611,
+   "quoteAtOrder": {
+    "ask": 0.66,
+    "bid": null,
+    "mid": 0.66,
+    "depth": null,
+    "at": 1796052169,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "status": "filled",
+   "fillPrice": 0.66,
+   "filledAt": 1796053611,
+   "taker": true,
+   "feeUnits": 0.0238,
+   "priceSource": "last fill in feed (not a live quote)",
+   "slippageCents": 1,
+   "close": {
+    "bid": null,
+    "ask": 0.66,
+    "mid": 0.66,
+    "at": 1796052169,
+    "minsBefore": 97,
+    "source": "last fill in feed (not a live quote)"
    }
   }
  ],
@@ -51643,7 +51697,8 @@
   "Kalshi|KXITFWMATCH-26NOV30VELPES-PES|1|price 96¢ is over 90¢": 1796036400,
   "Kalshi|KXITFMATCH-26NOV30JIAREP-JIA|0|already tried this pick": 1796043600,
   "Kalshi|KXITFWMATCH-26NOV30NOZHUT-NOZ|0|starts in under 10 min": 1796047200,
-  "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1|price 99¢ is over 90¢": 1796058000
+  "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1|price 99¢ is over 90¢": 1796058000,
+  "Kalshi|KXITFMATCH-26NOV30HERLUN-LUN|0|price 96¢ is over 90¢": 1796058000
  },
  "firstAlert": {}
 }
