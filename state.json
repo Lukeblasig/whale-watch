@@ -49529,8 +49529,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796043417,
-    "minsBefore": 273,
+    "at": 1796044054,
+    "minsBefore": 262,
     "source": "polymarket book"
    }
   },
@@ -50342,8 +50342,8 @@
     "bid": 0.76,
     "ask": 0.77,
     "mid": 0.765,
-    "at": 1796043417,
-    "minsBefore": 303,
+    "at": 1796044054,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -50581,8 +50581,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796043417,
-    "minsBefore": 423,
+    "at": 1796044054,
+    "minsBefore": 412,
     "source": "polymarket book"
    }
   },
@@ -51046,11 +51046,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.43,
-    "ask": 0.44,
-    "mid": 0.435,
-    "at": 1796043417,
-    "minsBefore": 193,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796044054,
+    "minsBefore": 182,
     "source": "kalshi market"
    }
   },
@@ -51151,7 +51151,7 @@
     "at": 1796036239,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.71,
    "filledAt": 1796036239,
    "taker": true,
@@ -51165,7 +51165,12 @@
     "at": 1796035721,
     "minsBefore": 71,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.4085,
+   "units": 0.3882,
+   "whaleUnits": 0.282051282051282,
+   "settledAt": 1796044052
   },
   {
    "id": "1796036802-866",
@@ -51270,8 +51275,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796043418,
-    "minsBefore": 303,
+    "at": 1796044054,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -51379,11 +51384,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.74,
-    "ask": 0.75,
-    "mid": 0.745,
-    "at": 1796043417,
-    "minsBefore": 154,
+    "bid": 0.63,
+    "ask": 0.64,
+    "mid": 0.635,
+    "at": 1796044054,
+    "minsBefore": 144,
     "source": "kalshi market"
    }
   },
@@ -51444,11 +51449,63 @@
    },
    "cancelledAt": 1796043416,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796044052-871",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x8fdef8763e84aa65e3d2598254b3f03811ef50c59cbeb996fa96fd0ba95691da|1",
+   "pickKey": "Polymarket|0x8fdef8763e84aa65e3d2598254b3f03811ef50c59cbeb996fa96fd0ba95691da|1",
+   "marketKey": "Polymarket|0x8fdef8763e84aa65e3d2598254b3f03811ef50c59cbeb996fa96fd0ba95691da",
+   "venue": "Polymarket",
+   "conditionId": "0x8fdef8763e84aa65e3d2598254b3f03811ef50c59cbeb996fa96fd0ba95691da",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Beşiktaş JK win on 2026-11-30?",
+   "slug": "tur-bes-gal-2026-11-30",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796061600,
+   "whale": {
+    "q": 0.55,
+    "usd": 2671,
+    "score": 49,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796042218,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796044052,
+   "quoteAtOrder": {
+    "ask": 0.56,
+    "bid": 0.55,
+    "mid": 0.555,
+    "depth": 5724.68,
+    "at": 1796044054,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.56,
+   "filledAt": 1796044052,
+   "taker": true,
+   "feeUnits": 0.0132,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1796044054,
+    "minsBefore": 292,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
-  "Polymarket|0x71bb05285b671ea2ae3f54266eb2189947c1074088c48cd9bdf0f875a06f2d7a|0|starts in under 10 min": 1795870800,
-  "Polymarket|0xadc5a08a8b9e0a0cbfb724becea561ea31c0a38d67116badf597553448290525|1|starts in under 10 min": 1795870800,
   "Polymarket|0x3ddd094e12d9a89cbc148887d86a615d88d3476dcf7bc2a257528e1278554460|0|price 95¢ is over 90¢": 1795878000,
   "Polymarket|0x3ddd094e12d9a89cbc148887d86a615d88d3476dcf7bc2a257528e1278554460|0|price 94¢ is over 90¢": 1795878000,
   "Polymarket|0x8ad7d7bd5f27881c8770b68c32ebf5a93782c14f49d9ea5d407f966364f57e14|1|already tried this pick": 1795874400,
