@@ -50586,8 +50586,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796062642,
-    "minsBefore": 103,
+    "at": 1796063217,
+    "minsBefore": 93,
     "source": "polymarket book"
    }
   },
@@ -51690,8 +51690,64 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796062642,
-    "minsBefore": 88,
+    "at": 1796063217,
+    "minsBefore": 78,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796063215-875",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0xf0318c32136c2db7fec88b84869aee6a1106c80c|0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda|1",
+   "pickKey": "Polymarket|0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda|1",
+   "marketKey": "Polymarket|0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
+   "venue": "Polymarket",
+   "conditionId": "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
+   "idx": 1,
+   "name": "Pistons",
+   "title": "Nuggets vs. Pistons",
+   "slug": "nba-den-det-2026-11-30",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796083200,
+   "whale": {
+    "q": 0.55,
+    "usd": 72792,
+    "score": 74,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796062728,
+    "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796063215,
+   "quoteAtOrder": {
+    "ask": 0.56,
+    "bid": 0.55,
+    "mid": 0.555,
+    "depth": 84282.63,
+    "at": 1796063216,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.56,
+   "filledAt": 1796063215,
+   "taker": true,
+   "feeUnits": 0.0132,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1796063216,
+    "minsBefore": 333,
     "source": "polymarket book"
    }
   }
