@@ -44521,7 +44521,7 @@
     "at": 1795907236,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.69,
    "filledAt": 1795907235,
    "taker": true,
@@ -44535,7 +44535,12 @@
     "at": 1796001413,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0093,
+   "whaleUnits": -1,
+   "settledAt": 1796014003
   },
   {
    "id": "1795907788-754",
@@ -49401,8 +49406,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796013413,
-    "minsBefore": 83,
+    "at": 1796014007,
+    "minsBefore": 73,
     "source": "polymarket book"
    }
   },
@@ -49455,11 +49460,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.59,
+    "bid": 0.58,
     "ask": 0.6,
-    "mid": 0.595,
-    "at": 1796013413,
-    "minsBefore": 293,
+    "mid": 0.59,
+    "at": 1796014007,
+    "minsBefore": 283,
     "source": "kalshi market"
    }
   },
@@ -49514,8 +49519,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796013413,
-    "minsBefore": 773,
+    "at": 1796014007,
+    "minsBefore": 763,
     "source": "polymarket book"
    }
   },
@@ -49565,11 +49570,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.62,
-    "ask": 0.63,
-    "mid": 0.625,
-    "at": 1796013413,
-    "minsBefore": 143,
+    "bid": 0.7,
+    "ask": 0.73,
+    "mid": 0.715,
+    "at": 1796014007,
+    "minsBefore": 133,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796014003-839",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a8032-1d91-8412-024f-b986c9d6784a|KXITFWMATCH-26NOV29SHRRON-RON|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV29SHRRON-RON|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV29SHRRON-RON",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV29SHRRON-RON",
+   "idx": 0,
+   "name": "Saumya Ronde",
+   "title": "Saumya Ronde wins",
+   "slug": "KXITFWMATCH-26NOV29SHRRON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796022000,
+   "whale": {
+    "q": 0.89,
+    "usd": 1744,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796011845,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.9,
+   "createdAt": 1796014003,
+   "quoteAtOrder": {
+    "ask": 0.9,
+    "bid": 0.89,
+    "mid": 0.895,
+    "depth": null,
+    "at": 1796014007,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.9,
+   "filledAt": 1796014003,
+   "taker": true,
+   "feeUnits": 0.007,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796014007,
+    "minsBefore": 133,
     "source": "kalshi market"
    }
   }
