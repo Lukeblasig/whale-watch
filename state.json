@@ -51756,8 +51756,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796071021,
-    "minsBefore": 203,
+    "at": 1796071641,
+    "minsBefore": 193,
     "source": "polymarket book"
    }
   },
@@ -51922,11 +51922,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.92,
-    "ask": 0.93,
-    "mid": 0.925,
-    "at": 1796071021,
-    "minsBefore": 23,
+    "bid": 0.95,
+    "ask": 0.96,
+    "mid": 0.955,
+    "at": 1796071641,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -51976,11 +51976,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796071021,
-    "minsBefore": 23,
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796071641,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -52030,11 +52030,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -10,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796071021,
-    "minsBefore": 23,
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796071641,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -52086,11 +52086,65 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.59,
+    "bid": 0.58,
     "ask": 0.6,
-    "mid": 0.595,
-    "at": 1796071021,
-    "minsBefore": 119,
+    "mid": 0.59,
+    "at": 1796071641,
+    "minsBefore": 109,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796071640-882",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a96ed-c8d9-a1f8-67f2-f5789fae0600|KXITFWMATCH-26NOV30PERTOC-PER|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30PERTOC-PER|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30PERTOC-PER",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30PERTOC-PER",
+   "idx": 0,
+   "name": "Ariadna Perez Lerchundi",
+   "title": "Ariadna Perez Lerchundi wins",
+   "slug": "KXITFWMATCH-26NOV30PERTOC",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796072885,
+   "whale": {
+    "q": 0.79,
+    "usd": 4328,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796071289,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796071640,
+   "quoteAtOrder": {
+    "ask": 0.88,
+    "bid": 0.87,
+    "mid": 0.875,
+    "depth": null,
+    "at": 1796071641,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1796071641,
+    "minsBefore": 21,
     "source": "kalshi market"
    }
   }
