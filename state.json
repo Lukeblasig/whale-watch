@@ -51574,7 +51574,7 @@
     "at": 1796044636,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.58,
    "filledAt": 1796044635,
    "taker": true,
@@ -51588,7 +51588,12 @@
     "at": 1796061403,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7241,
+   "units": 0.7115,
+   "whaleUnits": 0.7241379310344829,
+   "settledAt": 1796072829
   },
   {
    "id": "1796053611-873",
@@ -51753,11 +51758,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.52,
-    "ask": 0.53,
-    "mid": 0.525,
-    "at": 1796072206,
-    "minsBefore": 183,
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796072832,
+    "minsBefore": 173,
     "source": "polymarket book"
    }
   },
@@ -52090,11 +52095,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.9,
-    "ask": 0.92,
-    "mid": 0.91,
-    "at": 1796072206,
-    "minsBefore": 99,
+    "bid": 0.89,
+    "ask": 0.91,
+    "mid": 0.9,
+    "at": 1796072832,
+    "minsBefore": 89,
     "source": "kalshi market"
    }
   },
@@ -52136,7 +52141,7 @@
     "at": 1796071641,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -52144,13 +52149,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.9,
-    "ask": 0.91,
-    "mid": 0.905,
-    "at": 1796072206,
-    "minsBefore": 11,
+    "bid": 0.97,
+    "ask": 0.98,
+    "mid": 0.975,
+    "at": 1796072832,
+    "minsBefore": 1,
     "source": "kalshi market"
-   }
+   },
+   "cancelledAt": 1796072829,
+   "cancelReason": "unfilled at the start-time cutoff"
   }
  ],
  "logged": {
@@ -52227,7 +52234,8 @@
   "Polymarket|0x3d5745abec7418505383f551a6e6f19786d3c842cc08c4eb2d2f6677e5114b9f|1|starts in under 10 min": 1796068800,
   "Polymarket|0x389ed50b73baf609e57f479a97a3da551b4b740db1f72d0a80e255b24a262875|0|already bet the other side of this market": 1796068800,
   "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-4|1|already tried this pick": 1796072400,
-  "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3|1|already tried this pick": 1796072400
+  "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3|1|already tried this pick": 1796072400,
+  "Kalshi|KXITFWMATCH-26NOV30PERTOC-PER|0|already tried this pick": 1796072885
  },
  "firstAlert": {}
 }
