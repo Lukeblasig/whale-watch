@@ -49468,8 +49468,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796027793,
-    "minsBefore": 53,
+    "at": 1796028418,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -49524,8 +49524,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796027793,
-    "minsBefore": 533,
+    "at": 1796028418,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -50317,8 +50317,8 @@
     "bid": 0.76,
     "ask": 0.78,
     "mid": 0.77,
-    "at": 1796027793,
-    "minsBefore": 563,
+    "at": 1796028419,
+    "minsBefore": 553,
     "source": "polymarket book"
    }
   },
@@ -50370,11 +50370,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.35,
-    "ask": 0.36,
-    "mid": 0.355,
-    "at": 1796027793,
-    "minsBefore": 83,
+    "bid": 0.31,
+    "ask": 0.32,
+    "mid": 0.315,
+    "at": 1796028418,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -50424,11 +50424,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -18,
    "close": {
-    "bid": 0.64,
-    "ask": 0.65,
-    "mid": 0.645,
-    "at": 1796027793,
-    "minsBefore": 83,
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796028418,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -50480,11 +50480,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.45,
-    "ask": 0.46,
-    "mid": 0.455,
-    "at": 1796027793,
-    "minsBefore": 83,
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1796028418,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -50541,14 +50541,67 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796027793,
-    "minsBefore": 683,
+    "at": 1796028419,
+    "minsBefore": 673,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796028418-856",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a85ca-4951-99e6-bb49-bb8f9c8a2e8a|KXITFWMATCH-26NOV30OGEKRZ-KRZ|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30OGEKRZ-KRZ|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30OGEKRZ-KRZ",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30OGEKRZ-KRZ",
+   "idx": 0,
+   "name": "Noa Krznaric Uygungul",
+   "title": "Noa Krznaric Uygungul wins",
+   "slug": "KXITFWMATCH-26NOV30OGEKRZ",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796032800,
+   "whale": {
+    "q": 0.65,
+    "usd": 1300,
+    "score": 62,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796027660,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1796028418,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": null,
+    "at": 1796028418,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1796028418,
+   "taker": true,
+   "feeUnits": 0.0287,
+   "priceSource": "kalshi market",
+   "slippageCents": -6,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796028418,
+    "minsBefore": 73,
+    "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Polymarket|0x4f6ce160cd3f55859efe7d528a00fec621b9882fb02cf4284bf247bb99121a00|1|starts in under 10 min": 1795855200,
   "Polymarket|0xa7cf90e88e23ffe99bd46076ef9f729d5d99b9febfd274a861e19276dcce1ac8|0|already tried this pick": 1795867200,
   "Polymarket|0x417c58cb9c219e9f964ca5b5f4b5f6ba48ea1fbd146d25835bed960763ed1eba|1|starts in under 10 min": 1795869000,
   "Polymarket|0x71bb05285b671ea2ae3f54266eb2189947c1074088c48cd9bdf0f875a06f2d7a|0|starts in under 10 min": 1795870800,
@@ -50622,7 +50675,8 @@
   "Kalshi|KXITFWMATCH-26NOV30ERVANU-ANU|0|price 95¢ is over 90¢": 1796031000,
   "Kalshi|KXITFWMATCH-26NOV30ERVANU-ANU|0|price is over 30 min old": 1796031000,
   "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price 96¢ is over 90¢": 1796031000,
-  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price 95¢ is over 90¢": 1796031000
+  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price 95¢ is over 90¢": 1796031000,
+  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price is over 30 min old": 1796031000
  },
  "firstAlert": {}
 }
