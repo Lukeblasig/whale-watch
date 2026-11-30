@@ -49463,8 +49463,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796019996,
-    "minsBefore": 183,
+    "at": 1796020602,
+    "minsBefore": 173,
     "source": "kalshi market"
    }
   },
@@ -49519,8 +49519,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796019996,
-    "minsBefore": 663,
+    "at": 1796020602,
+    "minsBefore": 653,
     "source": "polymarket book"
    }
   },
@@ -49788,11 +49788,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.93,
-    "ask": 0.94,
-    "mid": 0.935,
-    "at": 1796019996,
-    "minsBefore": 63,
+    "bid": 0.96,
+    "ask": 0.97,
+    "mid": 0.965,
+    "at": 1796020602,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -49898,11 +49898,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -19,
    "close": {
-    "bid": 0.39,
-    "ask": 0.4,
-    "mid": 0.395,
-    "at": 1796019996,
-    "minsBefore": 93,
+    "bid": 0.14,
+    "ask": 0.15,
+    "mid": 0.145,
+    "at": 1796020602,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -49952,11 +49952,65 @@
    "priceSource": "kalshi market",
    "slippageCents": 0,
    "close": {
-    "bid": 0.85,
-    "ask": 0.86,
-    "mid": 0.855,
-    "at": 1796019996,
-    "minsBefore": 93,
+    "bid": 0.96,
+    "ask": 0.97,
+    "mid": 0.965,
+    "at": 1796020602,
+    "minsBefore": 83,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796020601-846",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a8789-b4f1-85da-5185-ecf461beca39|KXITFMATCH-26NOV29CHAMOR-MOR|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV29CHAMOR-MOR|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV29CHAMOR-MOR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV29CHAMOR-MOR",
+   "idx": 0,
+   "name": "Aditya Mor",
+   "title": "Aditya Mor wins",
+   "slug": "KXITFMATCH-26NOV29CHAMOR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796023800,
+   "whale": {
+    "q": 0.84,
+    "usd": 2512,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796020404,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.85,
+   "createdAt": 1796020601,
+   "quoteAtOrder": {
+    "ask": 0.88,
+    "bid": 0.87,
+    "mid": 0.875,
+    "depth": null,
+    "at": 1796020602,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1796020602,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   }
