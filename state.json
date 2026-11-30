@@ -49406,8 +49406,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796015213,
-    "minsBefore": 53,
+    "at": 1796015819,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   },
@@ -49463,8 +49463,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796015213,
-    "minsBefore": 263,
+    "at": 1796015819,
+    "minsBefore": 253,
     "source": "kalshi market"
    }
   },
@@ -49519,8 +49519,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796015213,
-    "minsBefore": 743,
+    "at": 1796015819,
+    "minsBefore": 733,
     "source": "polymarket book"
    }
   },
@@ -49570,12 +49570,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.9,
-    "ask": 0.91,
-    "mid": 0.905,
-    "at": 1796015213,
-    "minsBefore": 113,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.94,
+    "mid": 0.94,
+    "at": 1796014790,
+    "minsBefore": 120,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -49624,11 +49624,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.92,
-    "ask": 0.93,
-    "mid": 0.925,
-    "at": 1796015213,
-    "minsBefore": 113,
+    "bid": 0.97,
+    "ask": 0.98,
+    "mid": 0.975,
+    "at": 1796015819,
+    "minsBefore": 103,
     "source": "kalshi market"
    }
   },
@@ -49678,11 +49678,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.83,
-    "ask": 0.84,
-    "mid": 0.835,
-    "at": 1796015213,
-    "minsBefore": 113,
+    "bid": 0.76,
+    "ask": 0.79,
+    "mid": 0.775,
+    "at": 1796015819,
+    "minsBefore": 103,
     "source": "kalshi market"
    }
   },
@@ -49737,8 +49737,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796015213,
-    "minsBefore": 53,
+    "at": 1796015819,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   }
@@ -49810,7 +49810,8 @@
   "Polymarket|0x2f21ae9539cb7ef81392d7f69a86d7c06483fb6a39cb4ea7ec58a3f21e7b1636|1|already tried this pick": 1795981500,
   "Kalshi|KXITFMATCH-26NOV29DELMON-DEL|1|already bet the other side of this market": 1795996800,
   "Kalshi|KXITFWMATCH-26NOV29SHRRON-RON|0|price 95¢ is over 90¢": 1796022000,
-  "Kalshi|KXITFWMATCH-26NOV29SHRRON-SHR|1|price 93¢ is over 90¢": 1796022000
+  "Kalshi|KXITFWMATCH-26NOV29SHRRON-SHR|1|price 93¢ is over 90¢": 1796022000,
+  "Kalshi|KXITFWMATCH-26NOV29SHRRON-SHR|1|price 98¢ is over 90¢": 1796022000
  },
  "firstAlert": {}
 }
