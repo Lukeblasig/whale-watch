@@ -50585,7 +50585,7 @@
     "at": 1796027231,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1796027230,
    "taker": true,
@@ -50599,7 +50599,12 @@
     "at": 1796068640,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.8868,
+   "units": 0.8727,
+   "whaleUnits": 0.31268049356786554,
+   "settledAt": 1796077040
   },
   {
    "id": "1796028418-856",
@@ -51781,8 +51786,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796076439,
-    "minsBefore": 113,
+    "at": 1796077043,
+    "minsBefore": 103,
     "source": "polymarket book"
    }
   },
@@ -52232,11 +52237,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -11,
    "close": {
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
+    "at": 1796077043,
+    "minsBefore": 46,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796077040-884",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9493-6d49-9fe1-284d-bc68d3fe08e7|KXITFMATCH-26NOV30ALVSAB-SAB|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV30ALVSAB-SAB|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV30ALVSAB-SAB",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV30ALVSAB-SAB",
+   "idx": 0,
+   "name": "Joaquin Sabina",
+   "title": "Joaquin Sabina wins",
+   "slug": "KXITFMATCH-26NOV30ALVSAB",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796086985,
+   "whale": {
+    "q": 0.7,
+    "usd": 1596,
+    "score": 52,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796076832,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796077040,
+   "quoteAtOrder": {
+    "ask": 0.67,
     "bid": 0.65,
-    "ask": 0.66,
-    "mid": 0.655,
-    "at": 1796076439,
-    "minsBefore": 56,
+    "mid": 0.66,
+    "depth": null,
+    "at": 1796077043,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1796077040,
+   "taker": true,
+   "feeUnits": 0.0231,
+   "priceSource": "kalshi market",
+   "slippageCents": -3,
+   "close": {
+    "bid": 0.65,
+    "ask": 0.67,
+    "mid": 0.66,
+    "at": 1796077043,
+    "minsBefore": 166,
     "source": "kalshi market"
    }
   }
