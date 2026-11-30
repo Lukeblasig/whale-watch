@@ -50586,8 +50586,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796061403,
-    "minsBefore": 123,
+    "at": 1796062027,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   },
@@ -51618,7 +51618,7 @@
     "at": 1796052169,
     "source": "last fill in feed (not a live quote)"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.66,
    "filledAt": 1796053611,
    "taker": true,
@@ -51632,7 +51632,12 @@
     "at": 1796052169,
     "minsBefore": 97,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.5152,
+   "units": 0.4914,
+   "whaleUnits": 0.5384615384615384,
+   "settledAt": 1796062023
   },
   {
    "id": "1796056633-874",
@@ -51682,11 +51687,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.55,
-    "ask": 0.56,
-    "mid": 0.555,
-    "at": 1796061403,
-    "minsBefore": 108,
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1796062027,
+    "minsBefore": 98,
     "source": "polymarket book"
    }
   }
