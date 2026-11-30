@@ -49524,8 +49524,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796030828,
-    "minsBefore": 483,
+    "at": 1796031412,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -50327,8 +50327,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796030828,
-    "minsBefore": 513,
+    "at": 1796031412,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -50380,11 +50380,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.66,
-    "ask": 0.67,
-    "mid": 0.665,
-    "at": 1796030827,
-    "minsBefore": 33,
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796031412,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -50434,11 +50434,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -18,
    "close": {
-    "bid": 0.33,
-    "ask": 0.34,
-    "mid": 0.335,
-    "at": 1796030827,
-    "minsBefore": 33,
+    "bid": 0.27,
+    "ask": 0.28,
+    "mid": 0.275,
+    "at": 1796031412,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -50551,8 +50551,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796030828,
-    "minsBefore": 633,
+    "at": 1796031412,
+    "minsBefore": 623,
     "source": "polymarket book"
    }
   },
@@ -50661,8 +50661,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796030828,
-    "minsBefore": 63,
+    "at": 1796031412,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -50712,11 +50712,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.87,
-    "ask": 0.88,
-    "mid": 0.875,
-    "at": 1796030828,
-    "minsBefore": 93,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1796031412,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -50766,11 +50766,175 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.88,
-    "ask": 0.89,
-    "mid": 0.885,
-    "at": 1796030828,
-    "minsBefore": 93,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1796031412,
+    "minsBefore": 83,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796031411-860",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a84d3-78a9-9266-682e-32e6e3db3db5|KXITFWMATCH-26NOV30NAIRAT-NAI|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30NAIRAT-NAI|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30NAIRAT-NAI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30NAIRAT-NAI",
+   "idx": 0,
+   "name": "Amodini Naik",
+   "title": "Amodini Naik wins",
+   "slug": "KXITFWMATCH-26NOV30NAIRAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796034600,
+   "whale": {
+    "q": 0.7,
+    "usd": 2446,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796030697,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796031411,
+   "quoteAtOrder": {
+    "ask": 0.78,
+    "bid": 0.77,
+    "mid": 0.775,
+    "depth": null,
+    "at": 1796031412,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796031412,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796031411-861",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a84da-dd59-8396-353d-8d23d4e40530|KXITFWMATCH-26NOV30RICKIM-RIC|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30RICKIM-RIC|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30RICKIM-RIC",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30RICKIM-RIC",
+   "idx": 0,
+   "name": "Beatrice Ricci",
+   "title": "Beatrice Ricci wins",
+   "slug": "KXITFWMATCH-26NOV30RICKIM",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796036400,
+   "whale": {
+    "q": 0.71,
+    "usd": 1661,
+    "score": 55,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796030799,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796031411,
+   "quoteAtOrder": {
+    "ask": 0.75,
+    "bid": 0.74,
+    "mid": 0.745,
+    "depth": null,
+    "at": 1796031412,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796031412,
+    "minsBefore": 83,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796031411-862",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a84d9-35a9-a2e8-20f9-5193db8b5173|KXITFWMATCH-26NOV30VELPES-VEL|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30VELPES-VEL|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30VELPES-VEL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30VELPES-VEL",
+   "idx": 0,
+   "name": "Viktoria Veleva",
+   "title": "Viktoria Veleva wins",
+   "slug": "KXITFWMATCH-26NOV30VELPES",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796036400,
+   "whale": {
+    "q": 0.55,
+    "usd": 2846,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796030832,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796031411,
+   "quoteAtOrder": {
+    "ask": 0.46,
+    "bid": 0.43,
+    "mid": 0.445,
+    "depth": null,
+    "at": 1796031412,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.46,
+   "filledAt": 1796031411,
+   "taker": true,
+   "feeUnits": 0.0378,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.43,
+    "ask": 0.46,
+    "mid": 0.445,
+    "at": 1796031412,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   }
