@@ -51756,8 +51756,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796069824,
-    "minsBefore": 223,
+    "at": 1796070467,
+    "minsBefore": 212,
     "source": "polymarket book"
    }
   },
@@ -51917,11 +51917,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.87,
-    "ask": 0.88,
-    "mid": 0.875,
-    "at": 1796069824,
-    "minsBefore": 43,
+    "bid": 0.88,
+    "ask": 0.89,
+    "mid": 0.885,
+    "at": 1796070466,
+    "minsBefore": 32,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796070466-879",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9676-fa59-9cfa-d97d-881a7cd5351b|KXLALIGATOTAL-26NOV30ESPGET-3|1",
+   "pickKey": "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3|1",
+   "marketKey": "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGATOTAL-26NOV30ESPGET-3",
+   "idx": 1,
+   "name": "Not Over 2.5 goals scored",
+   "title": "Will over 2.5 goals be scored?",
+   "slug": "KXLALIGATOTAL-26NOV30ESPGET",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1796072400,
+   "whale": {
+    "q": 0.71,
+    "usd": 1349,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796069884,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796070466,
+   "quoteAtOrder": {
+    "ask": 0.73,
+    "bid": 0.72,
+    "mid": 0.725,
+    "depth": null,
+    "at": 1796070466,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796070466,
+    "minsBefore": 32,
     "source": "kalshi market"
    }
   }
