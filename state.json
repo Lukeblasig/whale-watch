@@ -49468,8 +49468,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796029035,
-    "minsBefore": 33,
+    "at": 1796029607,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -49524,8 +49524,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796029035,
-    "minsBefore": 513,
+    "at": 1796029607,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -49919,7 +49919,7 @@
     "at": 1796019398,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.4,
    "filledAt": 1796019996,
    "taker": false,
@@ -49933,7 +49933,12 @@
     "at": 1796018794,
     "minsBefore": 113,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1796029605
   },
   {
    "id": "1796019397-845",
@@ -49973,7 +49978,7 @@
     "at": 1796019398,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.76,
    "filledAt": 1796019397,
    "taker": true,
@@ -49987,7 +49992,12 @@
     "at": 1796023107,
     "minsBefore": 42,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.3158,
+   "units": 0.299,
+   "whaleUnits": 0.3157894736842105,
+   "settledAt": 1796029605
   },
   {
    "id": "1796020601-846",
@@ -50317,8 +50327,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796029035,
-    "minsBefore": 543,
+    "at": 1796029608,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -50370,11 +50380,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.3,
-    "ask": 0.31,
-    "mid": 0.305,
-    "at": 1796029035,
-    "minsBefore": 63,
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1796029607,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -50424,11 +50434,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -18,
    "close": {
-    "bid": 0.69,
-    "ask": 0.7,
-    "mid": 0.695,
-    "at": 1796029035,
-    "minsBefore": 63,
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796029608,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -50483,8 +50493,8 @@
     "bid": 0.28,
     "ask": 0.29,
     "mid": 0.285,
-    "at": 1796029035,
-    "minsBefore": 63,
+    "at": 1796029608,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -50541,8 +50551,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796029035,
-    "minsBefore": 663,
+    "at": 1796029608,
+    "minsBefore": 653,
     "source": "polymarket book"
    }
   },
@@ -50593,11 +50603,67 @@
    "slippageCents": -6,
    "close": {
     "bid": 0.71,
-    "ask": 0.73,
-    "mid": 0.72,
-    "at": 1796029035,
-    "minsBefore": 63,
+    "ask": 0.72,
+    "mid": 0.715,
+    "at": 1796029608,
+    "minsBefore": 53,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796029605-857",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "tenP50",
+   "alsoMatched": [
+    "ten50"
+   ],
+   "sigKey": "0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3|0x7fdcc2504f8a8d5471e37fb760f39c35cb65ceda33c4739f4ff6ecd4c705c40a|1",
+   "pickKey": "Polymarket|0x7fdcc2504f8a8d5471e37fb760f39c35cb65ceda33c4739f4ff6ecd4c705c40a|1",
+   "marketKey": "Polymarket|0x7fdcc2504f8a8d5471e37fb760f39c35cb65ceda33c4739f4ff6ecd4c705c40a",
+   "venue": "Polymarket",
+   "conditionId": "0x7fdcc2504f8a8d5471e37fb760f39c35cb65ceda33c4739f4ff6ecd4c705c40a",
+   "idx": 1,
+   "name": "Jenny Lim",
+   "title": "Angers: Sarah Iliev vs Jenny Lim",
+   "slug": "wta-iliev-lim-2026-11-30",
+   "league": "Tennis",
+   "marketType": "moneyline",
+   "start": 1796034600,
+   "whale": {
+    "q": 0.52,
+    "usd": 3432,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796026507,
+    "wallet": "0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.53,
+   "createdAt": 1796029605,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 932.68,
+    "at": 1796029608,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796029608,
+    "minsBefore": 83,
+    "source": "polymarket book"
    }
   }
  ],
