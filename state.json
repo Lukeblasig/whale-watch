@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796140626,
-    "minsBefore": 1563,
+    "at": 1796141213,
+    "minsBefore": 1553,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796140626,
-    "minsBefore": 243,
+    "at": 1796141214,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796140626,
-    "minsBefore": 228,
+    "at": 1796141214,
+    "minsBefore": 218,
     "source": "polymarket book"
    }
   },
@@ -54938,8 +54938,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796140626,
-    "minsBefore": 5703,
+    "at": 1796141214,
+    "minsBefore": 5693,
     "source": "polymarket book"
    }
   },
@@ -54990,10 +54990,10 @@
    "slippageCents": -14,
    "close": {
     "bid": null,
-    "ask": 0.689865,
-    "mid": 0.689865,
-    "at": 1796140102,
-    "minsBefore": 22,
+    "ask": 0.9602862706,
+    "mid": 0.9602862706,
+    "at": 1796140280,
+    "minsBefore": 19,
     "source": "last fill in feed (not a live quote)"
    }
   },
@@ -55052,6 +55052,62 @@
    },
    "cancelledAt": 1796140625,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796141213-932",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072afb09-8489-8864-bb59-0df2d19d5147|KXITFWMATCH-26DEC01LIUGRU-GRU|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01LIUGRU-GRU|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01LIUGRU-GRU",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01LIUGRU-GRU",
+   "idx": 0,
+   "name": "Ana Grubor",
+   "title": "Ana Grubor wins",
+   "slug": "KXITFWMATCH-26DEC01LIUGRU",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796144400,
+   "whale": {
+    "q": 0.59,
+    "usd": 3469,
+    "score": 74,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796140913,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1796141213,
+   "quoteAtOrder": {
+    "ask": 0.6,
+    "bid": 0.59,
+    "mid": 0.595,
+    "depth": null,
+    "at": 1796141214,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.6,
+   "filledAt": 1796141213,
+   "taker": true,
+   "feeUnits": 0.028,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796141214,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
