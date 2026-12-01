@@ -52698,8 +52698,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796106421,
-    "minsBefore": 2133,
+    "at": 1796107002,
+    "minsBefore": 2123,
     "source": "kalshi market"
    }
   },
@@ -52755,6 +52755,60 @@
     "at": 1796105406,
     "minsBefore": 110,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796107001-893",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af17f-1c61-9406-2bac-6b16018f8855|KXITFMATCH-26DEC01TAMWYG-TAM|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01TAMWYG-TAM|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01TAMWYG-TAM",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01TAMWYG-TAM",
+   "idx": 0,
+   "name": "Kristjan Tamm",
+   "title": "Kristjan Tamm wins",
+   "slug": "KXITFMATCH-26DEC01TAMWYG",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796112000,
+   "whale": {
+    "q": 0.63,
+    "usd": 2348,
+    "score": 58,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796106681,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796107001,
+   "quoteAtOrder": {
+    "ask": 0.68,
+    "bid": 0.67,
+    "mid": 0.675,
+    "depth": null,
+    "at": 1796107002,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.67,
+    "ask": 0.68,
+    "mid": 0.675,
+    "at": 1796107002,
+    "minsBefore": 83,
+    "source": "kalshi market"
    }
   }
  ],
