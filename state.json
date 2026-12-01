@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796125041,
-    "minsBefore": 1823,
+    "at": 1796125625,
+    "minsBefore": 1813,
     "source": "kalshi market"
    }
   },
@@ -53911,8 +53911,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796125041,
-    "minsBefore": 503,
+    "at": 1796125625,
+    "minsBefore": 493,
     "source": "polymarket book"
    }
   },
@@ -54072,12 +54072,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -21,
    "close": {
-    "bid": 0.46,
-    "ask": 0.47,
-    "mid": 0.465,
-    "at": 1796125041,
-    "minsBefore": 23,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.88,
+    "mid": 0.88,
+    "at": 1796125473,
+    "minsBefore": 15,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -54182,11 +54182,67 @@
    "priceSource": "kalshi market",
    "slippageCents": -28,
    "close": {
-    "bid": 0.53,
-    "ask": 0.55,
-    "mid": 0.54,
-    "at": 1796125041,
-    "minsBefore": 83,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796125625,
+    "minsBefore": 73,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796125625-918",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af4c7-f4d9-9512-de71-c34ffcab4e35|KXITFWMATCH-26DEC01CEMBAC-BAC|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01CEMBAC-BAC|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01CEMBAC-BAC",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01CEMBAC-BAC",
+   "idx": 0,
+   "name": "Dayeon Back",
+   "title": "Dayeon Back wins",
+   "slug": "KXITFWMATCH-26DEC01CEMBAC",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796126400,
+   "whale": {
+    "q": 0.56,
+    "usd": 1120,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796125440,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796125625,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.45,
+    "mid": 0.46,
+    "depth": null,
+    "at": 1796125625,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1796125625,
+   "taker": true,
+   "feeUnits": 0.0371,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.45,
+    "ask": 0.47,
+    "mid": 0.46,
+    "at": 1796125625,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   }
