@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796126829,
-    "minsBefore": 1793,
+    "at": 1796127439,
+    "minsBefore": 1783,
     "source": "kalshi market"
    }
   },
@@ -53936,8 +53936,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796126829,
-    "minsBefore": 473,
+    "at": 1796127439,
+    "minsBefore": 463,
     "source": "polymarket book"
    }
   },
@@ -54212,11 +54212,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -28,
    "close": {
-    "bid": 0.76,
-    "ask": 0.77,
-    "mid": 0.765,
-    "at": 1796126829,
-    "minsBefore": 53,
+    "bid": 0.91,
+    "ask": 0.92,
+    "mid": 0.915,
+    "at": 1796127439,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -54324,11 +54324,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -10,
    "close": {
-    "bid": 0.47,
-    "ask": 0.5,
-    "mid": 0.485,
-    "at": 1796126829,
-    "minsBefore": 23,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796127439,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -54372,6 +54372,60 @@
     "at": 1796126195,
     "source": "kalshi market"
    },
+   "status": "filled",
+   "fillPrice": 0.41,
+   "filledAt": 1796127438,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1796127439,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796127438-921",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d|1",
+   "pickKey": "Polymarket|0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d|1",
+   "marketKey": "Polymarket|0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d",
+   "venue": "Polymarket",
+   "conditionId": "0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Oxford United FC vs. Sheffield Wednesday FC end in a draw?",
+   "slug": "el1-oxf-swe-2026-12-01",
+   "league": "Other soccer",
+   "marketType": "draw",
+   "start": 1796154300,
+   "whale": {
+    "q": 0.72,
+    "usd": 6893,
+    "score": 64,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796126372,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.73,
+   "createdAt": 1796127438,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": 2229.25,
+    "at": 1796127439,
+    "source": "polymarket book"
+   },
    "status": "resting",
    "fillPrice": null,
    "filledAt": null,
@@ -54380,12 +54434,12 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.51,
-    "ask": 0.52,
-    "mid": 0.515,
-    "at": 1796126829,
-    "minsBefore": 23,
-    "source": "kalshi market"
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796127439,
+    "minsBefore": 448,
+    "source": "polymarket book"
    }
   }
  ],
