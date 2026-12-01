@@ -52525,7 +52525,7 @@
     "at": 1796102809,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.56,
    "filledAt": 1796104033,
    "taker": false,
@@ -52539,7 +52539,12 @@
     "at": 1796106140,
     "minsBefore": 8,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7857,
+   "units": 0.7857,
+   "whaleUnits": 0.3333333333333333,
+   "settledAt": 1796110628
   },
   {
    "id": "1796104033-889",
@@ -52633,7 +52638,7 @@
     "at": 1796104608,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.55,
    "filledAt": 1796105219,
    "taker": false,
@@ -52647,7 +52652,12 @@
     "at": 1796106162,
     "minsBefore": 7,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.8182,
+   "units": 0.8182,
+   "whaleUnits": 0.4084507042253522,
+   "settledAt": 1796110628
   },
   {
    "id": "1796104608-891",
@@ -52698,8 +52708,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796110032,
-    "minsBefore": 2073,
+    "at": 1796110628,
+    "minsBefore": 2063,
     "source": "kalshi market"
    }
   },
@@ -52803,12 +52813,12 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.95,
+    "bid": null,
     "ask": 0.96,
-    "mid": 0.955,
-    "at": 1796110032,
+    "mid": 0.96,
+    "at": 1796110041,
     "minsBefore": 33,
-    "source": "kalshi market"
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -52913,11 +52923,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -10,
    "close": {
-    "bid": 0.72,
-    "ask": 0.73,
-    "mid": 0.725,
-    "at": 1796110032,
-    "minsBefore": 33,
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796110628,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -52967,11 +52977,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -15,
    "close": {
-    "bid": 0.71,
-    "ask": 0.73,
-    "mid": 0.72,
-    "at": 1796110033,
-    "minsBefore": 33,
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796110628,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -53023,18 +53033,16 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.5,
-    "ask": 0.51,
-    "mid": 0.505,
-    "at": 1796110032,
-    "minsBefore": 33,
+    "bid": 0.59,
+    "ask": 0.61,
+    "mid": 0.6,
+    "at": 1796110628,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFWMATCH-26NOV28NUGDIP-NUG|0|price 98¢ is over 90¢": 1795937400,
-  "Kalshi|KXITFWMATCH-26NOV28NUGDIP-NUG|0|price 97¢ is over 90¢": 1795937400,
   "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 96¢ is over 90¢": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 97¢ is over 90¢": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price 96¢ is over 90¢": 1795946400,
