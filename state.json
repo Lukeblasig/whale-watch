@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796125625,
-    "minsBefore": 1813,
+    "at": 1796126194,
+    "minsBefore": 1803,
     "source": "kalshi market"
    }
   },
@@ -53911,8 +53911,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796125625,
-    "minsBefore": 493,
+    "at": 1796126195,
+    "minsBefore": 483,
     "source": "polymarket book"
    }
   },
@@ -54182,11 +54182,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -28,
    "close": {
-    "bid": 0.5,
-    "ask": 0.51,
-    "mid": 0.505,
-    "at": 1796125625,
-    "minsBefore": 73,
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796126195,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   },
@@ -54238,11 +54238,123 @@
    "priceSource": "kalshi market",
    "slippageCents": -9,
    "close": {
-    "bid": 0.45,
-    "ask": 0.47,
-    "mid": 0.46,
-    "at": 1796125625,
-    "minsBefore": 13,
+    "bid": null,
+    "ask": 0.56,
+    "mid": 0.56,
+    "at": 1796125440,
+    "minsBefore": 16,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796126194-919",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af4c5-0979-913d-868f-b0fe0994147b|KXITFMATCH-26DEC01JIARAD-RAD|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01JIARAD-RAD|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01JIARAD-RAD",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01JIARAD-RAD",
+   "idx": 0,
+   "name": "Andrei Radu",
+   "title": "Andrei Radu wins",
+   "slug": "KXITFMATCH-26DEC01JIARAD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796128200,
+   "whale": {
+    "q": 0.54,
+    "usd": 1831,
+    "score": 56,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796125491,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.55,
+   "createdAt": 1796126194,
+   "quoteAtOrder": {
+    "ask": 0.44,
+    "bid": 0.43,
+    "mid": 0.435,
+    "depth": null,
+    "at": 1796126195,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.44,
+   "filledAt": 1796126194,
+   "taker": true,
+   "feeUnits": 0.0392,
+   "priceSource": "kalshi market",
+   "slippageCents": -10,
+   "close": {
+    "bid": 0.43,
+    "ask": 0.44,
+    "mid": 0.435,
+    "at": 1796126195,
+    "minsBefore": 33,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796126194-920",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af4df-fa49-a70f-1c98-3a8bc5f856f7|KXITFMATCH-26DEC01JIARAD-JIA|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01JIARAD-JIA|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01JIARAD-JIA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01JIARAD-JIA",
+   "idx": 0,
+   "name": "Fumin Jiang",
+   "title": "Fumin Jiang wins",
+   "slug": "KXITFMATCH-26DEC01JIARAD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796128200,
+   "whale": {
+    "q": 0.5,
+    "usd": 2180,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796125545,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796126194,
+   "quoteAtOrder": {
+    "ask": 0.57,
+    "bid": 0.55,
+    "mid": 0.56,
+    "depth": null,
+    "at": 1796126195,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.55,
+    "ask": 0.57,
+    "mid": 0.56,
+    "at": 1796126195,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   }
@@ -54306,7 +54418,8 @@
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA2|1|price 92¢ is over 90¢": 1796112000,
   "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH|1|already tried this pick": 1796110200,
   "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|price 96¢ is over 90¢": 1796115600,
-  "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|starts in under 10 min": 1796115600
+  "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|starts in under 10 min": 1796115600,
+  "Kalshi|KXITFMATCH-26DEC01MADMUJ-MAD|0|starts in under 10 min": 1796126400
  },
  "firstAlert": {}
 }
