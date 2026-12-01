@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796122012,
-    "minsBefore": 1873,
+    "at": 1796122625,
+    "minsBefore": 1863,
     "source": "kalshi market"
    }
   },
@@ -53666,7 +53666,7 @@
     "at": 1796116638,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -53680,7 +53680,9 @@
     "at": 1796119000,
     "minsBefore": 63,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796122624,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796118429-909",
@@ -53722,7 +53724,7 @@
     "at": 1796118431,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -53736,7 +53738,9 @@
     "at": 1796119436,
     "minsBefore": 56,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796122624,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796119002-910",
@@ -53897,8 +53901,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796122013,
-    "minsBefore": 553,
+    "at": 1796122625,
+    "minsBefore": 543,
     "source": "polymarket book"
    }
   },
@@ -54004,12 +54008,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -9,
    "close": {
-    "bid": 0.89,
-    "ask": 0.9,
-    "mid": 0.895,
-    "at": 1796122013,
-    "minsBefore": 73,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.46,
+    "mid": 0.46,
+    "at": 1796119507,
+    "minsBefore": 115,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -54058,11 +54062,121 @@
    "priceSource": "kalshi market",
    "slippageCents": -21,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1796122013,
-    "minsBefore": 73,
+    "bid": 0.46,
+    "ask": 0.48,
+    "mid": 0.47,
+    "at": 1796122625,
+    "minsBefore": 63,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796122624-916",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af5df-e431-a77b-71a1-32da0e4d6619|KXITFWMATCH-26DEC01EFRSHA-EFR|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01EFRSHA-EFR|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01EFRSHA-EFR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01EFRSHA-EFR",
+   "idx": 1,
+   "name": "Not Anastasia Efremova",
+   "title": "Anastasia Efremova wins",
+   "slug": "KXITFWMATCH-26DEC01EFRSHA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796126400,
+   "whale": {
+    "q": 0.79,
+    "usd": 1130,
+    "score": 52,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796122197,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796122624,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796122625,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796122624,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796122625,
+    "minsBefore": 63,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796122624-917",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af5d5-4739-857a-ce2b-64964a21bec4|KXITFWMATCH-26DEC01GIRDAT-GIR|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01GIRDAT-GIR|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01GIRDAT-GIR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01GIRDAT-GIR",
+   "idx": 0,
+   "name": "Ana Giraldi Requena",
+   "title": "Ana Giraldi Requena wins",
+   "slug": "KXITFWMATCH-26DEC01GIRDAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796130000,
+   "whale": {
+    "q": 0.57,
+    "usd": 2004,
+    "score": 71,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796122328,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.58,
+   "createdAt": 1796122624,
+   "quoteAtOrder": {
+    "ask": 0.65,
+    "bid": 0.64,
+    "mid": 0.645,
+    "depth": null,
+    "at": 1796122625,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796122625,
+    "minsBefore": 123,
     "source": "kalshi market"
    }
   }
