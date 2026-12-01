@@ -52477,11 +52477,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -13,
    "close": {
-    "bid": 0.51,
-    "ask": 0.53,
-    "mid": 0.52,
-    "at": 1796104608,
-    "minsBefore": 48,
+    "bid": 0.09,
+    "ask": 0.1,
+    "mid": 0.095,
+    "at": 1796105220,
+    "minsBefore": 38,
     "source": "kalshi market"
    }
   },
@@ -52531,11 +52531,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -19,
    "close": {
-    "bid": 0.84,
-    "ask": 0.85,
-    "mid": 0.845,
-    "at": 1796104608,
-    "minsBefore": 33,
+    "bid": 0.54,
+    "ask": 0.57,
+    "mid": 0.555,
+    "at": 1796105220,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -52588,8 +52588,8 @@
     "bid": 0.08,
     "ask": 0.09,
     "mid": 0.085,
-    "at": 1796104608,
-    "minsBefore": 93,
+    "at": 1796105220,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -52631,19 +52631,19 @@
     "at": 1796104608,
     "source": "kalshi market"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796105219,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": -16,
    "close": {
-    "bid": 0.84,
-    "ask": 0.85,
-    "mid": 0.845,
-    "at": 1796104608,
-    "minsBefore": 33,
+    "bid": 0.53,
+    "ask": 0.55,
+    "mid": 0.54,
+    "at": 1796105220,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -52696,8 +52696,62 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796104608,
-    "minsBefore": 2163,
+    "at": 1796105220,
+    "minsBefore": 2153,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796105219-892",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af09b-67e9-b27b-6977-e574a8cc8395|KXITFMATCH-26DEC01QABSEL-SEL|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01QABSEL-SEL|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01QABSEL-SEL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01QABSEL-SEL",
+   "idx": 0,
+   "name": "Bogdan Seleznev",
+   "title": "Bogdan Seleznev wins",
+   "slug": "KXITFMATCH-26DEC01QABSEL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796112000,
+   "whale": {
+    "q": 0.77,
+    "usd": 1109,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796104532,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796105219,
+   "quoteAtOrder": {
+    "ask": 0.62,
+    "bid": 0.61,
+    "mid": 0.615,
+    "depth": null,
+    "at": 1796105220,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.62,
+   "filledAt": 1796105219,
+   "taker": true,
+   "feeUnits": 0.0266,
+   "priceSource": "kalshi market",
+   "slippageCents": -15,
+   "close": {
+    "bid": 0.61,
+    "ask": 0.62,
+    "mid": 0.615,
+    "at": 1796105220,
+    "minsBefore": 113,
     "source": "kalshi market"
    }
   }
@@ -52771,7 +52825,8 @@
   "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-4|1|already tried this pick": 1796072400,
   "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3|1|already tried this pick": 1796072400,
   "Kalshi|KXITFWMATCH-26NOV30PERTOC-PER|0|already tried this pick": 1796072885,
-  "Kalshi|KXITFMATCH-26NOV30KOKCAR-CAR|0|already tried this pick": 1796083385
+  "Kalshi|KXITFMATCH-26NOV30KOKCAR-CAR|0|already tried this pick": 1796083385,
+  "Kalshi|KXITFMATCH-26NOV30SHAVER-VER|0|price 91¢ is over 90¢": 1796107500
  },
  "firstAlert": {}
 }
