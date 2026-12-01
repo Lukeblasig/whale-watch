@@ -52718,8 +52718,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796119833,
-    "minsBefore": 1909,
+    "at": 1796120225,
+    "minsBefore": 1903,
     "source": "kalshi market"
    }
   },
@@ -53674,11 +53674,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.96,
-    "ask": 0.97,
-    "mid": 0.965,
-    "at": 1796119833,
-    "minsBefore": 49,
+    "bid": 0.97,
+    "ask": 0.98,
+    "mid": 0.975,
+    "at": 1796120225,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -53784,11 +53784,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.9,
-    "ask": 0.92,
-    "mid": 0.91,
-    "at": 1796119833,
-    "minsBefore": 49,
+    "bid": 0.92,
+    "ask": 0.94,
+    "mid": 0.93,
+    "at": 1796120225,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -53897,9 +53897,63 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796119833,
-    "minsBefore": 589,
+    "at": 1796120225,
+    "minsBefore": 583,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796120224-913",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af54d-fdf9-af52-15ca-80faabc38dd3|KXITFWMATCH-26DEC01SEDGOR-GOR|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01SEDGOR-GOR|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01SEDGOR-GOR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01SEDGOR-GOR",
+   "idx": 1,
+   "name": "Not Daria Gorska",
+   "title": "Daria Gorska wins",
+   "slug": "KXITFWMATCH-26DEC01SEDGOR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796122800,
+   "whale": {
+    "q": 0.8,
+    "usd": 2864,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796119857,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.81,
+   "createdAt": 1796120224,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": null,
+    "mid": 0.8,
+    "depth": null,
+    "at": 1796119857,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "status": "filled",
+   "fillPrice": 0.8,
+   "filledAt": 1796120224,
+   "taker": true,
+   "feeUnits": 0.014,
+   "priceSource": "last fill in feed (not a live quote)",
+   "slippageCents": 0,
+   "close": {
+    "bid": null,
+    "ask": 0.8,
+    "mid": 0.8,
+    "at": 1796119857,
+    "minsBefore": 49,
+    "source": "last fill in feed (not a live quote)"
    }
   }
  ],
