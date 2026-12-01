@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796143642,
-    "minsBefore": 1513,
+    "at": 1796144233,
+    "minsBefore": 1503,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796143642,
-    "minsBefore": 193,
+    "at": 1796144233,
+    "minsBefore": 183,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796143642,
-    "minsBefore": 178,
+    "at": 1796144233,
+    "minsBefore": 168,
     "source": "polymarket book"
    }
   },
@@ -54938,8 +54938,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796143642,
-    "minsBefore": 5653,
+    "at": 1796144234,
+    "minsBefore": 5643,
     "source": "polymarket book"
    }
   },
@@ -55104,8 +55104,8 @@
     "bid": 0.98,
     "ask": 0.99,
     "mid": 0.985,
-    "at": 1796143642,
-    "minsBefore": 13,
+    "at": 1796144234,
+    "minsBefore": 3,
     "source": "kalshi market"
    }
   },
@@ -55162,6 +55162,62 @@
     "minsBefore": 102,
     "source": "last fill in feed (not a live quote)"
    }
+  },
+  {
+   "id": "1796144232-934",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0xc1be0f0a63489ba29c008ae52f2d55f3f47bd6a2|0x09cd2f3421e10972d552c0ec63e00b9ede4431d39df5e2808669829328388974|1",
+   "pickKey": "Polymarket|0x09cd2f3421e10972d552c0ec63e00b9ede4431d39df5e2808669829328388974|1",
+   "marketKey": "Polymarket|0x09cd2f3421e10972d552c0ec63e00b9ede4431d39df5e2808669829328388974",
+   "venue": "Polymarket",
+   "conditionId": "0x09cd2f3421e10972d552c0ec63e00b9ede4431d39df5e2808669829328388974",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Hertha BSC win on 2026-12-01?",
+   "slug": "dfb-bay-ber-2026-12-01",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796154300,
+   "whale": {
+    "q": 0.89,
+    "usd": 4980,
+    "score": 41,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796143210,
+    "wallet": "0xc1be0f0a63489ba29c008ae52f2d55f3f47bd6a2"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.9,
+   "createdAt": 1796144232,
+   "quoteAtOrder": {
+    "ask": 0.89,
+    "bid": 0.88,
+    "mid": 0.885,
+    "depth": 4119.62,
+    "at": 1796144234,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.89,
+   "filledAt": 1796144232,
+   "taker": true,
+   "feeUnits": 0.0033,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.88,
+    "ask": 0.89,
+    "mid": 0.885,
+    "at": 1796144234,
+    "minsBefore": 168,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
@@ -55209,7 +55265,8 @@
   "Kalshi|KXITFMATCH-26DEC01OLIWEN-WEN|1|price 95¢ is over 90¢": 1796144400,
   "Kalshi|KXITFMATCH-26DEC01OLIWEN-OLI|0|price 96¢ is over 90¢": 1796144400,
   "Kalshi|KXITFMATCH-26DEC01OLIWEN-OLI|0|price 92¢ is over 90¢": 1796144400,
-  "Kalshi|KXITFMATCH-26DEC01OLIWEN-WEN|1|price 92¢ is over 90¢": 1796144400
+  "Kalshi|KXITFMATCH-26DEC01OLIWEN-WEN|1|price 92¢ is over 90¢": 1796144400,
+  "Kalshi|KXITFMATCH-26DEC01OLIWEN-OLI|0|starts in under 10 min": 1796144400
  },
  "firstAlert": {}
 }
