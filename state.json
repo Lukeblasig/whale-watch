@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796132235,
-    "minsBefore": 1703,
+    "at": 1796132817,
+    "minsBefore": 1693,
     "source": "kalshi market"
    }
   },
@@ -53941,8 +53941,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796132235,
-    "minsBefore": 383,
+    "at": 1796132817,
+    "minsBefore": 373,
     "source": "polymarket book"
    }
   },
@@ -54472,8 +54472,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796132235,
-    "minsBefore": 368,
+    "at": 1796132817,
+    "minsBefore": 358,
     "source": "polymarket book"
    }
   },
@@ -54577,11 +54577,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -7,
    "close": {
-    "bid": 0.68,
-    "ask": 0.69,
-    "mid": 0.685,
-    "at": 1796132235,
-    "minsBefore": 23,
+    "bid": 0.75,
+    "ask": 0.78,
+    "mid": 0.765,
+    "at": 1796132817,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -54625,6 +54625,116 @@
     "at": 1796130431,
     "source": "kalshi market"
    },
+   "status": "filled",
+   "fillPrice": 0.2,
+   "filledAt": 1796132816,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": -30,
+   "close": {
+    "bid": 0.19,
+    "ask": 0.2,
+    "mid": 0.195,
+    "at": 1796132817,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796132816-925",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af6bd-82c9-a313-697c-18645a8b3233|KXITFWMATCH-26DEC01SHAMAN-MAN|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01SHAMAN-MAN|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01SHAMAN-MAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01SHAMAN-MAN",
+   "idx": 0,
+   "name": "Katerina Mandelikova",
+   "title": "Katerina Mandelikova wins",
+   "slug": "KXITFWMATCH-26DEC01SHAMAN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796133600,
+   "whale": {
+    "q": 0.58,
+    "usd": 1460,
+    "score": 69,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796132661,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796132816,
+   "quoteAtOrder": {
+    "ask": 0.35,
+    "bid": 0.34,
+    "mid": 0.345,
+    "depth": null,
+    "at": 1796132817,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.35,
+   "filledAt": 1796132816,
+   "taker": true,
+   "feeUnits": 0.0455,
+   "priceSource": "kalshi market",
+   "slippageCents": -23,
+   "close": {
+    "bid": 0.34,
+    "ask": 0.35,
+    "mid": 0.345,
+    "at": 1796132817,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796132816-926",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af6e9-3da1-91dd-2e52-34b314de3311|KXITFMATCH-26DEC01SILDID-DID|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01SILDID-DID|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01SILDID-DID",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01SILDID-DID",
+   "idx": 0,
+   "name": "Joao Pedro Didoni Bonini",
+   "title": "Joao Pedro Didoni Bonini wins",
+   "slug": "KXITFMATCH-26DEC01SILDID",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796140800,
+   "whale": {
+    "q": 0.77,
+    "usd": 2993,
+    "score": 60,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796131538,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796132816,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796132817,
+    "source": "kalshi market"
+   },
    "status": "resting",
    "fillPrice": null,
    "filledAt": null,
@@ -54633,11 +54743,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.63,
-    "ask": 0.65,
-    "mid": 0.64,
-    "at": 1796132235,
-    "minsBefore": 23,
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796132817,
+    "minsBefore": 133,
     "source": "kalshi market"
    }
   }
