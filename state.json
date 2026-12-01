@@ -52718,8 +52718,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796132817,
-    "minsBefore": 1693,
+    "at": 1796133441,
+    "minsBefore": 1683,
     "source": "kalshi market"
    }
   },
@@ -53402,7 +53402,7 @@
     "at": 1796114827,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1796114826,
    "taker": true,
@@ -53416,7 +53416,12 @@
     "at": 1796119003,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.8868,
+   "units": 0.8727,
+   "whaleUnits": 0.8867924528301886,
+   "settledAt": 1796133439
   },
   {
    "id": "1796115428-904",
@@ -53941,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796132817,
-    "minsBefore": 373,
+    "at": 1796133441,
+    "minsBefore": 363,
     "source": "polymarket book"
    }
   },
@@ -54472,8 +54477,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796132817,
-    "minsBefore": 358,
+    "at": 1796133441,
+    "minsBefore": 348,
     "source": "polymarket book"
    }
   },
@@ -54577,11 +54582,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -7,
    "close": {
-    "bid": 0.75,
-    "ask": 0.78,
-    "mid": 0.765,
-    "at": 1796132817,
-    "minsBefore": 13,
+    "bid": 0.35,
+    "ask": 0.36,
+    "mid": 0.355,
+    "at": 1796133441,
+    "minsBefore": 3,
     "source": "kalshi market"
    }
   },
@@ -54633,11 +54638,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -30,
    "close": {
-    "bid": 0.19,
-    "ask": 0.2,
-    "mid": 0.195,
-    "at": 1796132817,
-    "minsBefore": 13,
+    "bid": 0.21,
+    "ask": 0.23,
+    "mid": 0.22,
+    "at": 1796133441,
+    "minsBefore": 3,
     "source": "kalshi market"
    }
   },
@@ -54689,11 +54694,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -23,
    "close": {
-    "bid": 0.34,
-    "ask": 0.35,
-    "mid": 0.345,
-    "at": 1796132817,
-    "minsBefore": 13,
+    "bid": 0.47,
+    "ask": 0.48,
+    "mid": 0.475,
+    "at": 1796133441,
+    "minsBefore": 3,
     "source": "kalshi market"
    }
   },
@@ -54743,11 +54748,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.8,
-    "ask": 0.81,
-    "mid": 0.805,
-    "at": 1796132817,
-    "minsBefore": 133,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1796133441,
+    "minsBefore": 123,
     "source": "kalshi market"
    }
   }
