@@ -52715,11 +52715,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.67,
-    "ask": 0.68,
-    "mid": 0.675,
-    "at": 1796121411,
-    "minsBefore": 1883,
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796122012,
+    "minsBefore": 1873,
     "source": "kalshi market"
    }
   },
@@ -53897,8 +53897,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796121411,
-    "minsBefore": 563,
+    "at": 1796122013,
+    "minsBefore": 553,
     "source": "polymarket book"
    }
   },
@@ -54004,11 +54004,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -9,
    "close": {
-    "bid": 0.27,
-    "ask": 0.28,
-    "mid": 0.275,
-    "at": 1796121411,
-    "minsBefore": 83,
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796122013,
+    "minsBefore": 73,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796122012-915",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af526-e7c1-8299-885a-e58ac68f3c3f|KXITFWMATCH-26DEC01SARCIR-SAR|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01SARCIR-SAR|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01SARCIR-SAR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01SARCIR-SAR",
+   "idx": 0,
+   "name": "Nuria Sarganella Verdu",
+   "title": "Nuria Sarganella Verdu wins",
+   "slug": "KXITFWMATCH-26DEC01SARCIR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796126400,
+   "whale": {
+    "q": 0.76,
+    "usd": 1670,
+    "score": 56,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796119184,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796122012,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": null,
+    "at": 1796122013,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796122012,
+   "taker": true,
+   "feeUnits": 0.0315,
+   "priceSource": "kalshi market",
+   "slippageCents": -21,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796122013,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   }
