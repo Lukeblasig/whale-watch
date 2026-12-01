@@ -245,3 +245,5 @@
 {"t":1796152040,"type":"settle","id":"1796141871-933","rule":"itf50","shadow":false,"result":"L","units":-1.0371,"fee":0.0371,"whaleUnits":-1,"fill":0.47,"whaleQ":0.63,"closeMid":0.44}
 {"t":1796152040,"type":"run","status":"ok","candidates":11,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":2,"cancelled":0,"closes":7,"openUnits":11,"unitsToday":40}
 {"t":1796152625,"type":"run","status":"ok","candidates":11,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":7,"openUnits":11,"unitsToday":40}
+{"t":1796153230,"type":"skip","reason":"price 97¢ is over 90¢","rule":"itf50","pick":{"venue":"Kalshi","league":"ITF tennis","title":"Colter Amey wins","side":"Not Colter Amey","start":1796155200,"whaleKey":"anon:072aff18-03b9-b0b0-b9a6-92574a5969a1|KXITFMATCH-26DEC01ALMAME-AME|1","q":0.89,"score":67,"sharp":false,"marketType":"moneyline"},"quote":{"ask":0.97,"source":"kalshi market"}}
+{"t":1796153230,"type":"run","status":"ok","candidates":12,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":7,"openUnits":11,"unitsToday":40}
