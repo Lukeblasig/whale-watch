@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796139443,
-    "minsBefore": 1583,
+    "at": 1796140043,
+    "minsBefore": 1573,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796139443,
-    "minsBefore": 263,
+    "at": 1796140044,
+    "minsBefore": 253,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796139443,
-    "minsBefore": 248,
+    "at": 1796140044,
+    "minsBefore": 238,
     "source": "polymarket book"
    }
   },
@@ -54773,12 +54773,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.91,
-    "ask": 0.92,
-    "mid": 0.915,
-    "at": 1796139443,
+    "bid": null,
+    "ask": 0.91,
+    "mid": 0.91,
+    "at": 1796139414,
     "minsBefore": 23,
-    "source": "kalshi market"
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -54827,12 +54827,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.08,
-    "ask": 0.09,
-    "mid": 0.085,
-    "at": 1796139443,
-    "minsBefore": 23,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.38,
+    "mid": 0.38,
+    "at": 1796138858,
+    "minsBefore": 32,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -54938,8 +54938,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796139444,
-    "minsBefore": 5723,
+    "at": 1796140044,
+    "minsBefore": 5713,
     "source": "polymarket book"
    }
   },
@@ -54990,11 +54990,65 @@
    "slippageCents": -14,
    "close": {
     "bid": 0.66,
-    "ask": 0.67,
-    "mid": 0.665,
-    "at": 1796139444,
-    "minsBefore": 33,
+    "ask": 0.68,
+    "mid": 0.67,
+    "at": 1796140044,
+    "minsBefore": 23,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796140042-931",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072afb56-24a9-8f8d-c240-ac59b31b3340|KXITFWMATCH-26DEC01FIRAGR-FIR|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01FIRAGR-FIR|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01FIRAGR-FIR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01FIRAGR-FIR",
+   "idx": 0,
+   "name": "Anastasiia Firman",
+   "title": "Anastasiia Firman wins",
+   "slug": "KXITFWMATCH-26DEC01FIRAGR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796140800,
+   "whale": {
+    "q": 0.63,
+    "usd": 1403,
+    "score": 57,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796139690,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796140042,
+   "quoteAtOrder": {
+    "ask": 0.83,
+    "bid": 0.82,
+    "mid": 0.825,
+    "depth": null,
+    "at": 1796140044,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796140044,
+    "minsBefore": 13,
+    "source": "kalshi market"
    }
   }
  ],
