@@ -52718,8 +52718,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796119003,
-    "minsBefore": 1923,
+    "at": 1796119459,
+    "minsBefore": 1916,
     "source": "kalshi market"
    }
   },
@@ -53674,11 +53674,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.93,
-    "ask": 0.95,
-    "mid": 0.94,
-    "at": 1796119003,
-    "minsBefore": 63,
+    "bid": 0.92,
+    "ask": 0.93,
+    "mid": 0.925,
+    "at": 1796119459,
+    "minsBefore": 56,
     "source": "kalshi market"
    }
   },
@@ -53730,11 +53730,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.72,
-    "ask": 0.8,
-    "mid": 0.76,
-    "at": 1796119003,
-    "minsBefore": 63,
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796119459,
+    "minsBefore": 56,
     "source": "kalshi market"
    }
   },
@@ -53784,11 +53784,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.77,
-    "ask": 0.79,
-    "mid": 0.78,
-    "at": 1796119003,
-    "minsBefore": 63,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796119459,
+    "minsBefore": 56,
     "source": "kalshi market"
    }
   },
@@ -53840,24 +53840,70 @@
    "priceSource": "kalshi market",
    "slippageCents": -55,
    "close": {
-    "bid": 0.01,
-    "ask": 0.02,
-    "mid": 0.015,
-    "at": 1796119003,
-    "minsBefore": 93,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.57,
+    "mid": 0.57,
+    "at": 1796115309,
+    "minsBefore": 155,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796119458-912",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0xc4cd63f0241cc7e7da0ad03f1f8a6b9f01c1fff6d7fdcdc9ac771ffc7b1bf140|1",
+   "pickKey": "Polymarket|0xc4cd63f0241cc7e7da0ad03f1f8a6b9f01c1fff6d7fdcdc9ac771ffc7b1bf140|1",
+   "marketKey": "Polymarket|0xc4cd63f0241cc7e7da0ad03f1f8a6b9f01c1fff6d7fdcdc9ac771ffc7b1bf140",
+   "venue": "Polymarket",
+   "conditionId": "0xc4cd63f0241cc7e7da0ad03f1f8a6b9f01c1fff6d7fdcdc9ac771ffc7b1bf140",
+   "idx": 1,
+   "name": "Under",
+   "title": "Coventry City FC vs. Ipswich Town FC: O/U 4.5",
+   "slug": "epl-cov-ips-2026-12-01-more-markets",
+   "league": "EPL",
+   "marketType": "total",
+   "start": 1796155200,
+   "whale": {
+    "q": 0.82,
+    "usd": 6748,
+    "score": 61,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796118738,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.83,
+   "createdAt": 1796119458,
+   "quoteAtOrder": {
+    "ask": 0.83,
+    "bid": 0.82,
+    "mid": 0.825,
+    "depth": 8013.86,
+    "at": 1796119459,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.83,
+   "filledAt": 1796119458,
+   "taker": true,
+   "feeUnits": 0.0051,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796119459,
+    "minsBefore": 596,
+    "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 96¢ is over 90¢": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 97¢ is over 90¢": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price 96¢ is over 90¢": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29VANCRU-CRU|1|price 92¢ is over 90¢": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 99¢ is over 90¢": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price is over 30 min old": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29VANCRU-CRU|1|price is over 30 min old": 1795946400,
-  "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price is over 30 min old": 1795946400,
   "Kalshi|KXITFMATCH-26NOV29NEICOC-NEI|0|price 96¢ is over 90¢": 1795953600,
   "Polymarket|0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8|1|already tried this pick": 1795951800,
   "Polymarket|0x63cc43b909669fad1c6e804b9dba573af5d153c863d35b7e10a3595a1cfeca6e|0|already tried this pick": 1795951800,
