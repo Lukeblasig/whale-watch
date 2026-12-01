@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796138228,
-    "minsBefore": 1603,
+    "at": 1796138839,
+    "minsBefore": 1593,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796138229,
-    "minsBefore": 283,
+    "at": 1796138839,
+    "minsBefore": 273,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796138228,
-    "minsBefore": 268,
+    "at": 1796138839,
+    "minsBefore": 258,
     "source": "polymarket book"
    }
   },
@@ -54773,11 +54773,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.22,
-    "ask": 0.23,
-    "mid": 0.225,
-    "at": 1796138228,
-    "minsBefore": 43,
+    "bid": 0.56,
+    "ask": 0.58,
+    "mid": 0.57,
+    "at": 1796138839,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -54827,11 +54827,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.77,
-    "ask": 0.78,
-    "mid": 0.775,
-    "at": 1796138228,
-    "minsBefore": 43,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796138839,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -54938,8 +54938,62 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796138229,
-    "minsBefore": 5743,
+    "at": 1796138840,
+    "minsBefore": 5733,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796138838-930",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ten7090sharp3h",
+   "alsoMatched": [],
+   "sigKey": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9|0x8e10ded3f26461eb98095b3f4a91df957bd2a17098d31d39f8e5132e5b071990|0",
+   "pickKey": "Polymarket|0x8e10ded3f26461eb98095b3f4a91df957bd2a17098d31d39f8e5132e5b071990|0",
+   "marketKey": "Polymarket|0x8e10ded3f26461eb98095b3f4a91df957bd2a17098d31d39f8e5132e5b071990",
+   "venue": "Polymarket",
+   "conditionId": "0x8e10ded3f26461eb98095b3f4a91df957bd2a17098d31d39f8e5132e5b071990",
+   "idx": 0,
+   "name": "Lui Maxted",
+   "title": "Trnava: Lui Maxted vs Cannon Kingsley",
+   "slug": "atp-maxted-kingsle-2026-11-30",
+   "league": "Tennis",
+   "marketType": "moneyline",
+   "start": 1796141400,
+   "whale": {
+    "q": 0.86,
+    "usd": 3223,
+    "score": 33,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796138047,
+    "wallet": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1796138838,
+   "quoteAtOrder": {
+    "ask": 0.72,
+    "bid": 0.7,
+    "mid": 0.71,
+    "depth": 197,
+    "at": 1796138840,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.72,
+   "filledAt": 1796138838,
+   "taker": true,
+   "feeUnits": 0.0084,
+   "priceSource": "polymarket book",
+   "slippageCents": -14,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.72,
+    "mid": 0.71,
+    "at": 1796138840,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   }
