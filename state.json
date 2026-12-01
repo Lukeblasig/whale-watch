@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796147854,
-    "minsBefore": 1442,
+    "at": 1796148470,
+    "minsBefore": 1432,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796147854,
-    "minsBefore": 122,
+    "at": 1796148470,
+    "minsBefore": 112,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796147854,
-    "minsBefore": 107,
+    "at": 1796148470,
+    "minsBefore": 97,
     "source": "polymarket book"
    }
   },
@@ -54883,7 +54883,7 @@
     "at": 1796135715,
     "source": "last fill in feed (not a live quote)"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.85,
    "filledAt": 1796137027,
    "taker": true,
@@ -54897,7 +54897,12 @@
     "at": 1796135715,
     "minsBefore": 145,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.1765,
+   "units": 0.166,
+   "whaleUnits": 0.17647058823529416,
+   "settledAt": 1796148468
   },
   {
    "id": "1796137622-929",
@@ -54948,8 +54953,8 @@
     "bid": 0.58,
     "ask": 0.6,
     "mid": 0.59,
-    "at": 1796147854,
-    "minsBefore": 5582,
+    "at": 1796148470,
+    "minsBefore": 5572,
     "source": "polymarket book"
    }
   },
@@ -55108,7 +55113,7 @@
     "at": 1796141214,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.6,
    "filledAt": 1796141213,
    "taker": true,
@@ -55122,7 +55127,12 @@
     "at": 1796144234,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.6667,
+   "units": 0.6387,
+   "whaleUnits": 0.6949152542372882,
+   "settledAt": 1796148468
   },
   {
    "id": "1796141871-933",
@@ -55229,8 +55239,64 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796147855,
-    "minsBefore": 107,
+    "at": 1796148470,
+    "minsBefore": 97,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796148468-935",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc|0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8|0",
+   "pickKey": "Polymarket|0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8|0",
+   "marketKey": "Polymarket|0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8",
+   "venue": "Polymarket",
+   "conditionId": "0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8",
+   "idx": 0,
+   "name": "Flames",
+   "title": "Flames vs. Red Wings",
+   "slug": "nhl-cal-det-2026-12-01",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796169600,
+   "whale": {
+    "q": 0.41,
+    "usd": 19982,
+    "score": 75,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796146663,
+    "wallet": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.42,
+   "createdAt": 1796148468,
+   "quoteAtOrder": {
+    "ask": 0.43,
+    "bid": 0.42,
+    "mid": 0.425,
+    "depth": 13939.84,
+    "at": 1796148470,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796148470,
+    "minsBefore": 352,
     "source": "polymarket book"
    }
   }
