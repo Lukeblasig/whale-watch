@@ -1,5 +1,5 @@
 {
- "updated": 1796086628,
+ "updated": 1796087233,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,13 +20,13 @@
   ],
   "whaleUnits": -9.94,
   "whaleRoi": -2.24,
-  "clvN": 447,
-  "clvAvgCents": 1.5,
-  "clvAvgPct": 5.23,
-  "clvBeatPct": 41.61,
+  "clvN": 448,
+  "clvAvgCents": 1.56,
+  "clvAvgPct": 5.32,
+  "clvBeatPct": 41.74,
   "clvCI": [
-   0.71,
-   2.28
+   0.77,
+   2.35
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -1.26,
@@ -763,13 +763,13 @@
    ],
    "whaleUnits": 3.74,
    "whaleRoi": 13.87,
-   "clvN": 27,
-   "clvAvgCents": 14.93,
-   "clvAvgPct": 54.2,
-   "clvBeatPct": 81.48,
+   "clvN": 28,
+   "clvAvgCents": 15.46,
+   "clvAvgPct": 53.86,
+   "clvBeatPct": 82.14,
    "clvCI": [
-    8.15,
-    21.7
+    8.87,
+    22.05
    ],
    "medianSlipCents": -5,
    "avgSlipCents": -8.11,
@@ -977,8 +977,8 @@
    "id": "clv",
    "label": "Beat the close after 500 bets",
    "status": "pending",
-   "progress": 0.894,
-   "detail": "447 of 500 bets have a closing price; average so far +1.50¢"
+   "progress": 0.896,
+   "detail": "448 of 500 bets have a closing price; average so far +1.56¢"
   },
   {
    "id": "roi",
@@ -998,7 +998,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.40271742724867726,
+   "progress": 0.4029675099206349,
    "detail": "1.6 weeks, 443 settled bets"
   }
  ],
@@ -1234,7 +1234,7 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796086628,
+  "at": 1796087233,
   "status": "ok",
   "candidates": 0,
   "ordered": 0,
@@ -1244,8 +1244,8 @@
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 1
+  "closes": 0
  },
- "dataUpdated": 1796086531,
+ "dataUpdated": 1796087135,
  "killSwitch": false
 }
