@@ -52698,8 +52698,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796108208,
-    "minsBefore": 2103,
+    "at": 1796108823,
+    "minsBefore": 2093,
     "source": "kalshi market"
    }
   },
@@ -52803,11 +52803,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.69,
-    "ask": 0.7,
-    "mid": 0.695,
-    "at": 1796108208,
-    "minsBefore": 63,
+    "bid": 0.74,
+    "ask": 0.76,
+    "mid": 0.75,
+    "at": 1796108823,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796108822-894",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af1f0-3e31-82a9-2b9c-ef72edb96a94|KXITFWMATCH-26NOV30MIKAAH-AAH|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30MIKAAH-AAH",
+   "idx": 1,
+   "name": "Not Aahan Aahan",
+   "title": "Aahan Aahan wins",
+   "slug": "KXITFWMATCH-26NOV30MIKAAH",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796110200,
+   "whale": {
+    "q": 0.79,
+    "usd": 1602,
+    "score": 53,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796108275,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796108822,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": 0.86,
+    "mid": 0.865,
+    "depth": null,
+    "at": 1796108823,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796108823,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   }
@@ -52882,7 +52936,8 @@
   "Kalshi|KXLALIGATOTAL-26NOV30ESPGET-3|1|already tried this pick": 1796072400,
   "Kalshi|KXITFWMATCH-26NOV30PERTOC-PER|0|already tried this pick": 1796072885,
   "Kalshi|KXITFMATCH-26NOV30KOKCAR-CAR|0|already tried this pick": 1796083385,
-  "Kalshi|KXITFMATCH-26NOV30SHAVER-VER|0|price 91¢ is over 90¢": 1796107500
+  "Kalshi|KXITFMATCH-26NOV30SHAVER-VER|0|price 91¢ is over 90¢": 1796107500,
+  "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA|0|price 98¢ is over 90¢": 1796112000
  },
  "firstAlert": {}
 }
