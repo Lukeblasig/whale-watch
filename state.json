@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796148470,
-    "minsBefore": 1432,
+    "at": 1796149004,
+    "minsBefore": 1423,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796148470,
-    "minsBefore": 112,
+    "at": 1796149004,
+    "minsBefore": 103,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796148470,
-    "minsBefore": 97,
+    "at": 1796149004,
+    "minsBefore": 88,
     "source": "polymarket book"
    }
   },
@@ -54953,8 +54953,8 @@
     "bid": 0.58,
     "ask": 0.6,
     "mid": 0.59,
-    "at": 1796148470,
-    "minsBefore": 5572,
+    "at": 1796149004,
+    "minsBefore": 5563,
     "source": "polymarket book"
    }
   },
@@ -55239,8 +55239,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796148470,
-    "minsBefore": 97,
+    "at": 1796149005,
+    "minsBefore": 88,
     "source": "polymarket book"
    }
   },
@@ -55295,9 +55295,119 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796148470,
-    "minsBefore": 352,
+    "at": 1796149005,
+    "minsBefore": 343,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796149003-936",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x7c00a215fecf6ad6ef49162db7178339cdca582c4dc8037d6e357bf709083511|0",
+   "pickKey": "Polymarket|0x7c00a215fecf6ad6ef49162db7178339cdca582c4dc8037d6e357bf709083511|0",
+   "marketKey": "Polymarket|0x7c00a215fecf6ad6ef49162db7178339cdca582c4dc8037d6e357bf709083511",
+   "venue": "Polymarket",
+   "conditionId": "0x7c00a215fecf6ad6ef49162db7178339cdca582c4dc8037d6e357bf709083511",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Leyton Orient FC win on 2026-12-01?",
+   "slug": "el1-ley-pet-2026-12-01",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796151600,
+   "whale": {
+    "q": 0.4272,
+    "usd": 3856,
+    "score": 45,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796148253,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796149003,
+   "quoteAtOrder": {
+    "ask": 0.42,
+    "bid": 0.41,
+    "mid": 0.415,
+    "depth": 5924.22,
+    "at": 1796149005,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.42,
+   "filledAt": 1796149003,
+   "taker": true,
+   "feeUnits": 0.0174,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.7,
+   "close": {
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1796149005,
+    "minsBefore": 43,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796149003-937",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af9f0-ca81-850f-5727-3c79b7549d27|KXITFMATCH-26DEC01SACMAR-MAR|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01SACMAR-MAR|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01SACMAR-MAR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01SACMAR-MAR",
+   "idx": 0,
+   "name": "Mateo Martinez",
+   "title": "Mateo Martinez wins",
+   "slug": "KXITFMATCH-26DEC01SACMAR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796151600,
+   "whale": {
+    "q": 0.76,
+    "usd": 1520,
+    "score": 54,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796148813,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796149003,
+   "quoteAtOrder": {
+    "ask": 0.84,
+    "bid": 0.83,
+    "mid": 0.835,
+    "depth": null,
+    "at": 1796149005,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1796149005,
+    "minsBefore": 43,
+    "source": "kalshi market"
    }
   }
  ],
