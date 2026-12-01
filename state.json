@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796141213,
-    "minsBefore": 1553,
+    "at": 1796141872,
+    "minsBefore": 1542,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796141214,
-    "minsBefore": 233,
+    "at": 1796141872,
+    "minsBefore": 222,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796141214,
-    "minsBefore": 218,
+    "at": 1796141872,
+    "minsBefore": 207,
     "source": "polymarket book"
    }
   },
@@ -54938,8 +54938,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796141214,
-    "minsBefore": 5693,
+    "at": 1796141872,
+    "minsBefore": 5682,
     "source": "polymarket book"
    }
   },
@@ -55101,23 +55101,71 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.59,
-    "ask": 0.6,
-    "mid": 0.595,
-    "at": 1796141214,
-    "minsBefore": 53,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796141872,
+    "minsBefore": 42,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796141871-933",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072afb37-add1-97d2-e80b-bc8cb1883418|KXITFMATCH-26DEC01RIHKRI-KRI|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01RIHKRI-KRI|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01RIHKRI-KRI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01RIHKRI-KRI",
+   "idx": 0,
+   "name": "Rishvanth Krishna",
+   "title": "Rishvanth Krishna wins",
+   "slug": "KXITFMATCH-26DEC01RIHKRI",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796148000,
+   "whale": {
+    "q": 0.63,
+    "usd": 1567,
+    "score": 55,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796141176,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796141871,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.45,
+    "mid": 0.46,
+    "depth": null,
+    "at": 1796141872,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1796141871,
+   "taker": true,
+   "feeUnits": 0.0371,
+   "priceSource": "kalshi market",
+   "slippageCents": -16,
+   "close": {
+    "bid": 0.45,
+    "ask": 0.47,
+    "mid": 0.46,
+    "at": 1796141872,
+    "minsBefore": 102,
     "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXLALIGATOTAL-26NOV29DEPBAR-4|0|price 94¢ is over 90¢": 1795968900,
-  "Kalshi|KXLALIGATOTAL-26NOV29DEPBAR-4|0|price 96¢ is over 90¢": 1795968900,
-  "Kalshi|KXLALIGATOTAL-26NOV29DEPBAR-4|0|price 93¢ is over 90¢": 1795968900,
   "Polymarket|0x9e91cd2da77d8d403925fff188f0f3236d575f516d5e11994d1e09ac55e9e57d|0|already bet the other side of this market": 1795969800,
-  "Kalshi|KXLALIGATOTAL-26NOV29DEPBAR-3|0|already tried this pick": 1795968900,
-  "Kalshi|KXLALIGATOTAL-26NOV29DEPBAR-4|0|starts in under 10 min": 1795968900,
-  "Polymarket|0x39a85c77b621f42555e8507b286b7491bc2ba748f28aa1c6738ee7d367fbf38d|1|starts in under 10 min": 1795968900,
   "Polymarket|0x2080f0333dd8a393638610a61f58bd701885332d20668f502d7515c0a8157794|1|already tried this pick": 1795969800,
   "Polymarket|0xb1f9856ab7fd77821a0f6732ac7859fa9612b8a1fb994cffb6944fe9a07494d1|0|starts in under 10 min": 1795977000,
   "Polymarket|0x2f21ae9539cb7ef81392d7f69a86d7c06483fb6a39cb4ea7ec58a3f21e7b1636|1|already tried this pick": 1795981500,
