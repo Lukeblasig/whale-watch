@@ -52713,8 +52713,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796113015,
-    "minsBefore": 2023,
+    "at": 1796113606,
+    "minsBefore": 2013,
     "source": "kalshi market"
    }
   },
@@ -53142,19 +53142,19 @@
     "at": 1796111208,
     "source": "kalshi market"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.78,
+   "filledAt": 1796113606,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
    "close": {
-    "bid": 0.87,
-    "ask": 0.88,
-    "mid": 0.875,
-    "at": 1796113015,
-    "minsBefore": 103,
+    "bid": 0.76,
+    "ask": 0.78,
+    "mid": 0.77,
+    "at": 1796113606,
+    "minsBefore": 93,
     "source": "kalshi market"
    }
   },
@@ -53204,11 +53204,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.59,
-    "ask": 0.6,
-    "mid": 0.595,
-    "at": 1796113015,
-    "minsBefore": 103,
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796113607,
+    "minsBefore": 93,
     "source": "kalshi market"
    }
   },
@@ -53258,12 +53258,66 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.81,
-    "ask": 0.82,
-    "mid": 0.815,
-    "at": 1796113015,
-    "minsBefore": 103,
+    "bid": 0.93,
+    "ask": 0.94,
+    "mid": 0.935,
+    "at": 1796113607,
+    "minsBefore": 93,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796113606-902",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af26f-5db9-9441-7b86-82abafcfab24|KXITFMATCH-26DEC01MIRIAN-IAN|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01MIRIAN-IAN|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01MIRIAN-IAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01MIRIAN-IAN",
+   "idx": 0,
+   "name": "Nikita Ianin",
+   "title": "Nikita Ianin wins",
+   "slug": "KXITFMATCH-26DEC01MIRIAN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796115600,
+   "whale": {
+    "q": 0.78,
+    "usd": 1560,
+    "score": 63,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796113173,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796113606,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": null,
+    "mid": 0.87,
+    "depth": null,
+    "at": 1796113377,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": null,
+    "ask": 0.87,
+    "mid": 0.87,
+    "at": 1796113377,
+    "minsBefore": 37,
+    "source": "last fill in feed (not a live quote)"
    }
   }
  ],
@@ -53273,7 +53327,6 @@
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price 96¢ is over 90¢": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-CRU|1|price 92¢ is over 90¢": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 99¢ is over 90¢": 1795946400,
-  "Polymarket|0xc5a8180730aecb35217d2ad9b601d029352cf6dc480c4ff0ada366917242fc64|0|starts in under 10 min": 1795940400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price is over 30 min old": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-CRU|1|price is over 30 min old": 1795946400,
   "Polymarket|0x2dc4cfc68da27236b4328ccd7cabe7e87b5407b61406e352dfbc7ad47ba7d72a|0|already tried this pick": 1795941000,
@@ -53337,7 +53390,8 @@
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA|0|price 98¢ is over 90¢": 1796112000,
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA|0|price 92¢ is over 90¢": 1796112000,
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA2|1|price 92¢ is over 90¢": 1796112000,
-  "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH|1|already tried this pick": 1796110200
+  "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH|1|already tried this pick": 1796110200,
+  "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|price 96¢ is over 90¢": 1796115600
  },
  "firstAlert": {}
 }
