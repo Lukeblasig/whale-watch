@@ -52471,7 +52471,7 @@
     "at": 1796099820,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.29,
    "filledAt": 1796099819,
    "taker": true,
@@ -52485,7 +52485,12 @@
     "at": 1796104344,
     "minsBefore": 53,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0497,
+   "whaleUnits": -1,
+   "settledAt": 1796111207
   },
   {
    "id": "1796102808-888",
@@ -52708,8 +52713,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796110628,
-    "minsBefore": 2063,
+    "at": 1796111208,
+    "minsBefore": 2053,
     "source": "kalshi market"
    }
   },
@@ -52923,11 +52928,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -10,
    "close": {
-    "bid": 0.73,
-    "ask": 0.74,
-    "mid": 0.735,
-    "at": 1796110628,
-    "minsBefore": 23,
+    "bid": 0.93,
+    "ask": 0.94,
+    "mid": 0.935,
+    "at": 1796111208,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -52977,11 +52982,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -15,
    "close": {
-    "bid": 0.73,
-    "ask": 0.74,
-    "mid": 0.735,
-    "at": 1796110628,
-    "minsBefore": 23,
+    "bid": 0.92,
+    "ask": 0.93,
+    "mid": 0.925,
+    "at": 1796111208,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -53033,11 +53038,175 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.59,
-    "ask": 0.61,
-    "mid": 0.6,
-    "at": 1796110628,
-    "minsBefore": 23,
+    "bid": 0.58,
+    "ask": 0.63,
+    "mid": 0.605,
+    "at": 1796111208,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796111207-898",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af2b5-a291-af3d-bdab-f075f46c6e86|KXITFMATCH-26DEC01SODREN-SOD|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01SODREN-SOD|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01SODREN-SOD",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01SODREN-SOD",
+   "idx": 0,
+   "name": "Saheb Sodhi",
+   "title": "Saheb Sodhi wins",
+   "slug": "KXITFMATCH-26DEC01SODREN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796112000,
+   "whale": {
+    "q": 0.49,
+    "usd": 2223,
+    "score": 54,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796110994,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796111207,
+   "quoteAtOrder": {
+    "ask": 0.42,
+    "bid": 0.34,
+    "mid": 0.38,
+    "depth": null,
+    "at": 1796111208,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.42,
+   "filledAt": 1796111207,
+   "taker": true,
+   "feeUnits": 0.0406,
+   "priceSource": "kalshi market",
+   "slippageCents": -7,
+   "close": {
+    "bid": 0.34,
+    "ask": 0.42,
+    "mid": 0.38,
+    "at": 1796111208,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796111207-899",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af2b6-8a79-a553-d138-0889b4f73cea|KXITFMATCH-26DEC01LAPKAS-LAP|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01LAPKAS-LAP|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01LAPKAS-LAP",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01LAPKAS-LAP",
+   "idx": 1,
+   "name": "Not Diego Leon Laporta Osante",
+   "title": "Diego Leon Laporta Osante wins",
+   "slug": "KXITFMATCH-26DEC01LAPKAS",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796119200,
+   "whale": {
+    "q": 0.77,
+    "usd": 1217,
+    "score": 60,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796110951,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796111207,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796111208,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796111208,
+    "minsBefore": 133,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796111207-900",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072af2b1-a5b1-a880-5525-67d559f122bd|KXITFMATCH-26DEC01VAIGAL-GAL|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC01VAIGAL-GAL|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC01VAIGAL-GAL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC01VAIGAL-GAL",
+   "idx": 1,
+   "name": "Not Evan Galea",
+   "title": "Evan Galea wins",
+   "slug": "KXITFMATCH-26DEC01VAIGAL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796119200,
+   "whale": {
+    "q": 0.81,
+    "usd": 1978,
+    "score": 60,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796111053,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.82,
+   "createdAt": 1796111207,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": 0.77,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796111208,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.8,
+   "filledAt": 1796111207,
+   "taker": true,
+   "feeUnits": 0.014,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.77,
+    "ask": 0.8,
+    "mid": 0.785,
+    "at": 1796111208,
+    "minsBefore": 133,
     "source": "kalshi market"
    }
   }

@@ -1,25 +1,25 @@
 {
- "updated": 1796110628,
+ "updated": 1796111207,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 561,
-  "fills": 457,
-  "settled": 447,
+  "orders": 564,
+  "fills": 459,
+  "settled": 448,
   "w": 270,
-  "l": 177,
+  "l": 178,
   "p": 0,
-  "netUnits": -1.7,
-  "grossUnits": 4,
-  "fees": 5.7,
-  "netRoi": -0.38,
-  "grossRoi": 0.9,
+  "netUnits": -2.75,
+  "grossUnits": 3,
+  "fees": 5.75,
+  "netRoi": -0.61,
+  "grossRoi": 0.67,
   "netRoiCI": [
-   -7.57,
-   6.81
+   -7.8,
+   6.57
   ],
-  "whaleUnits": -8.16,
-  "whaleRoi": -1.83,
+  "whaleUnits": -9.16,
+  "whaleRoi": -2.05,
   "clvN": 452,
   "clvAvgCents": 1.78,
   "clvAvgPct": 5.83,
@@ -29,11 +29,11 @@
    2.61
   ],
   "medianSlipCents": 0,
-  "avgSlipCents": -1.45,
-  "takerPct": 88.62,
+  "avgSlipCents": -1.46,
+  "takerPct": 88.67,
   "liveQuotePct": 99.78,
-  "open": 10,
-  "resting": 1,
+  "open": 11,
+  "resting": 2,
   "cancelled": 103
  },
  "byRule": {
@@ -628,23 +628,23 @@
    "cancelled": 1
   },
   "itf4060s50": {
-   "orders": 26,
-   "fills": 24,
-   "settled": 21,
+   "orders": 27,
+   "fills": 25,
+   "settled": 22,
    "w": 8,
-   "l": 13,
+   "l": 14,
    "p": 0,
-   "netUnits": 0.28,
-   "grossUnits": 0.93,
-   "fees": 0.65,
-   "netRoi": 1.34,
-   "grossRoi": 4.43,
+   "netUnits": -0.77,
+   "grossUnits": -0.07,
+   "fees": 0.7,
+   "netRoi": -3.49,
+   "grossRoi": -0.32,
    "netRoiCI": [
-    -57.67,
-    60.34
+    -60.25,
+    53.26
    ],
-   "whaleUnits": -5.84,
-   "whaleRoi": -27.79,
+   "whaleUnits": -6.84,
+   "whaleRoi": -31.07,
    "clvN": 23,
    "clvAvgCents": 19.07,
    "clvAvgPct": 51.57,
@@ -653,9 +653,9 @@
     12.05,
     26.08
    ],
-   "medianSlipCents": -12,
-   "avgSlipCents": -14.12,
-   "takerPct": 70.83,
+   "medianSlipCents": -11,
+   "avgSlipCents": -13.84,
+   "takerPct": 72,
    "liveQuotePct": 100,
    "open": 3,
    "resting": 0,
@@ -746,8 +746,8 @@
    "cancelled": 3
   },
   "itf50": {
-   "orders": 47,
-   "fills": 34,
+   "orders": 49,
+   "fills": 35,
    "settled": 30,
    "w": 26,
    "l": 4,
@@ -771,12 +771,12 @@
     10.17,
     22.92
    ],
-   "medianSlipCents": -5.5,
-   "avgSlipCents": -9,
-   "takerPct": 67.65,
-   "liveQuotePct": 97.06,
-   "open": 4,
-   "resting": 1,
+   "medianSlipCents": -5,
+   "avgSlipCents": -8.77,
+   "takerPct": 68.57,
+   "liveQuotePct": 97.14,
+   "open": 5,
+   "resting": 2,
    "cancelled": 12
   },
   "soc7090agree40": {
@@ -964,12 +964,12 @@
   }
  },
  "byShadow": {},
- "openUnits": 11,
- "unitsToday": 5,
+ "openUnits": 13,
+ "unitsToday": 8,
  "drawdown": {
-  "units": -1.7,
+  "units": -2.75,
   "max": 27.23,
-  "current": 4.74
+  "current": 5.79
  },
  "lossStop": false,
  "gates": [
@@ -984,22 +984,22 @@
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.447,
-   "detail": "447 of 1000 settled; -0.38% so far"
+   "progress": 0.448,
+   "detail": "448 of 1000 settled; -0.61% so far"
   },
   {
    "id": "slip",
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 457 fills"
+   "detail": "Median 0.00¢ over 459 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.41263806216931215,
-   "detail": "1.7 weeks, 447 settled bets"
+   "progress": 0.4128773974867725,
+   "detail": "1.7 weeks, 448 settled bets"
   }
  ],
  "config": {
@@ -1234,18 +1234,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796110628,
+  "at": 1796111207,
   "status": "ok",
-  "candidates": 5,
-  "ordered": 0,
-  "filled": 0,
-  "rested": 0,
+  "candidates": 9,
+  "ordered": 3,
+  "filled": 2,
+  "rested": 1,
   "skipped": 0,
   "shadowOrdered": 0,
-  "settled": 2,
+  "settled": 1,
   "cancelled": 0,
   "closes": 6
  },
- "dataUpdated": 1796110502,
+ "dataUpdated": 1796111108,
  "killSwitch": false
 }
