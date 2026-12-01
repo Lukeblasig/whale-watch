@@ -52374,6 +52374,60 @@
    },
    "cancelledAt": 1796083028,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796098626-886",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072a9167-acd9-bf71-b7f7-c55b32b058a0|KXITFWMATCH-26NOV30DEKRON-DEK|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26NOV30DEKRON-DEK|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26NOV30DEKRON-DEK",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26NOV30DEKRON-DEK",
+   "idx": 0,
+   "name": "Florentine Dekkers",
+   "title": "Florentine Dekkers wins",
+   "slug": "KXITFWMATCH-26NOV30DEKRON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796106600,
+   "whale": {
+    "q": 0.88,
+    "usd": 1986,
+    "score": 57,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796096711,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.89,
+   "createdAt": 1796098626,
+   "quoteAtOrder": {
+    "ask": 0.9,
+    "bid": 0.89,
+    "mid": 0.895,
+    "depth": null,
+    "at": 1796098627,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796098627,
+    "minsBefore": 133,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
