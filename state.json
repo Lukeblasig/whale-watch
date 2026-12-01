@@ -52589,7 +52589,7 @@
     "at": 1796104034,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.21,
    "filledAt": 1796104033,
    "taker": true,
@@ -52603,7 +52603,12 @@
     "at": 1796102790,
     "minsBefore": 124,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0553,
+   "whaleUnits": -1,
+   "settledAt": 1796114238
   },
   {
    "id": "1796104608-890",
@@ -52713,8 +52718,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796113606,
-    "minsBefore": 2013,
+    "at": 1796114239,
+    "minsBefore": 2003,
     "source": "kalshi market"
    }
   },
@@ -53150,11 +53155,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.76,
-    "ask": 0.78,
-    "mid": 0.77,
-    "at": 1796113606,
-    "minsBefore": 93,
+    "bid": 0.93,
+    "ask": 0.94,
+    "mid": 0.935,
+    "at": 1796114239,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -53204,11 +53209,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.75,
-    "ask": 0.76,
-    "mid": 0.755,
-    "at": 1796113607,
-    "minsBefore": 93,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796114239,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -53258,11 +53263,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.93,
-    "ask": 0.94,
-    "mid": 0.935,
-    "at": 1796113607,
-    "minsBefore": 93,
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796114239,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -53329,7 +53334,6 @@
   "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price 99¢ is over 90¢": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-VAN|0|price is over 30 min old": 1795946400,
   "Kalshi|KXITFWMATCH-26NOV29VANCRU-CRU|1|price is over 30 min old": 1795946400,
-  "Polymarket|0x2dc4cfc68da27236b4328ccd7cabe7e87b5407b61406e352dfbc7ad47ba7d72a|0|already tried this pick": 1795941000,
   "Kalshi|KXITFWMATCH-26NOV29KRZMUZ-KRZ|0|price is over 30 min old": 1795946400,
   "Kalshi|KXITFMATCH-26NOV29NEICOC-NEI|0|price 96¢ is over 90¢": 1795953600,
   "Polymarket|0x9f269477e208768e86e30fede610170af71ffaa2c2dacb53ce0d05eb3ae7abc8|1|already tried this pick": 1795951800,
