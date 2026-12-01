@@ -52293,7 +52293,7 @@
     "at": 1796077043,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.67,
    "filledAt": 1796077040,
    "taker": true,
@@ -52307,7 +52307,12 @@
     "at": 1796078156,
     "minsBefore": 147,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.4925,
+   "units": 0.4694,
+   "whaleUnits": 0.42857142857142866,
+   "settledAt": 1796090821
   },
   {
    "id": "1796081230-885",
@@ -52367,7 +52372,6 @@
   }
  ],
  "logged": {
-  "Polymarket|0xcb5d7b08b0a2aa17e96624253a935a31c21a6bcfcfd01732ce93c59cec146cc4|0|starts in under 10 min": 1795917600,
   "Polymarket|0x6a99e63aefd8a2c858359a2c6cb07a2b66ac546a643b68b10dfb13835088d7d2|0|starts in under 10 min": 1795921800,
   "Kalshi|KXITFWMATCH-26NOV28NUGDIP-NUG|0|price 98¢ is over 90¢": 1795937400,
   "Kalshi|KXITFWMATCH-26NOV28NUGDIP-NUG|0|price 97¢ is over 90¢": 1795937400,
