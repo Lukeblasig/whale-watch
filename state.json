@@ -52718,8 +52718,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796137028,
-    "minsBefore": 1623,
+    "at": 1796137623,
+    "minsBefore": 1613,
     "source": "kalshi market"
    }
   },
@@ -53946,8 +53946,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796137028,
-    "minsBefore": 303,
+    "at": 1796137623,
+    "minsBefore": 293,
     "source": "polymarket book"
    }
   },
@@ -54482,8 +54482,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796137028,
-    "minsBefore": 288,
+    "at": 1796137623,
+    "minsBefore": 278,
     "source": "polymarket book"
    }
   },
@@ -54584,7 +54584,7 @@
     "at": 1796128041,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.72,
    "filledAt": 1796128040,
    "taker": true,
@@ -54598,7 +54598,12 @@
     "at": 1796133441,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0196,
+   "whaleUnits": -1,
+   "settledAt": 1796137622
   },
   {
    "id": "1796130429-924",
@@ -54640,7 +54645,7 @@
     "at": 1796130431,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.2,
    "filledAt": 1796132816,
    "taker": false,
@@ -54654,7 +54659,12 @@
     "at": 1796133441,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1796137622
   },
   {
    "id": "1796132816-925",
@@ -54696,7 +54706,7 @@
     "at": 1796132817,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.35,
    "filledAt": 1796132816,
    "taker": true,
@@ -54710,7 +54720,12 @@
     "at": 1796133441,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0455,
+   "whaleUnits": -1,
+   "settledAt": 1796137622
   },
   {
    "id": "1796132816-926",
@@ -54758,11 +54773,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.21,
-    "ask": 0.22,
-    "mid": 0.215,
-    "at": 1796137028,
-    "minsBefore": 63,
+    "bid": 0.12,
+    "ask": 0.13,
+    "mid": 0.125,
+    "at": 1796137623,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -54812,11 +54827,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.77,
-    "ask": 0.8,
-    "mid": 0.785,
-    "at": 1796137028,
-    "minsBefore": 63,
+    "bid": 0.87,
+    "ask": 0.89,
+    "mid": 0.88,
+    "at": 1796137623,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -54873,10 +54888,63 @@
     "minsBefore": 145,
     "source": "last fill in feed (not a live quote)"
    }
+  },
+  {
+   "id": "1796137622-929",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ufc5070",
+   "alsoMatched": [],
+   "sigKey": "0x6bfd62982f6f8f30e17736c70dbc9f66857b44b4|0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1|1",
+   "pickKey": "Polymarket|0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1|1",
+   "marketKey": "Polymarket|0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+   "venue": "Polymarket",
+   "conditionId": "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+   "idx": 1,
+   "name": "Ian Machado Garry",
+   "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "slug": "ufc-yar-ian1-2026-12-05",
+   "league": "UFC",
+   "marketType": "moneyline",
+   "start": 1796482800,
+   "whale": {
+    "q": 0.59,
+    "usd": 1152,
+    "score": 19,
+    "sharp": false,
+    "flow": "disagree",
+    "ts": 1796125721,
+    "wallet": "0x6bfd62982f6f8f30e17736c70dbc9f66857b44b4"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1796137622,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": 3744.72,
+    "at": 1796137623,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1796137622,
+   "taker": true,
+   "feeUnits": 0.0123,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796137623,
+    "minsBefore": 5753,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
-  "Polymarket|0xce1b8e6c603c949a46943fc3bd445b609c55996466f0e63fb7d2f05f41d16d7b|1|already tried this pick": 1795964400,
   "Polymarket|0x2acb73b7df13d4aadf16fc1e92143597990dce8c864a3fb56bc4c3cb364b1859|1|already tried this pick": 1795965300,
   "Polymarket|0x19ad7ad7c41e8694f37444807f455e4ef304e2fa7d827f9074e7d20707ea7c3c|1|already tried this pick": 1795966200,
   "Polymarket|0x07eba881a99ef75ff38e6ad4841637f2b4103885d2a9ddb59ff1c5747cdd300f|0|already tried this pick": 1795966200,
