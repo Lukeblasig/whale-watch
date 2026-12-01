@@ -52421,11 +52421,67 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.96,
-    "ask": 0.97,
-    "mid": 0.965,
-    "at": 1796099209,
-    "minsBefore": 123,
+    "bid": null,
+    "ask": 0.96,
+    "mid": 0.96,
+    "at": 1796099112,
+    "minsBefore": 125,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796099819-887",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072a90a0-b9c9-b744-2270-f8f92244b63c|KXITFMATCH-26NOV30SHAVER-SHA|0",
+   "pickKey": "Kalshi|KXITFMATCH-26NOV30SHAVER-SHA|0",
+   "marketKey": "Kalshi|KXITFMATCH-26NOV30SHAVER-SHA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26NOV30SHAVER-SHA",
+   "idx": 0,
+   "name": "Praneel Sharma",
+   "title": "Praneel Sharma wins",
+   "slug": "KXITFMATCH-26NOV30SHAVER",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796107500,
+   "whale": {
+    "q": 0.42,
+    "usd": 1612,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796099536,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796099819,
+   "quoteAtOrder": {
+    "ask": 0.29,
+    "bid": 0.28,
+    "mid": 0.285,
+    "depth": null,
+    "at": 1796099820,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.29,
+   "filledAt": 1796099819,
+   "taker": true,
+   "feeUnits": 0.0497,
+   "priceSource": "kalshi market",
+   "slippageCents": -13,
+   "close": {
+    "bid": 0.28,
+    "ask": 0.29,
+    "mid": 0.285,
+    "at": 1796099820,
+    "minsBefore": 128,
     "source": "kalshi market"
    }
   }
