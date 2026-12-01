@@ -52718,8 +52718,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796120225,
-    "minsBefore": 1903,
+    "at": 1796120836,
+    "minsBefore": 1893,
     "source": "kalshi market"
    }
   },
@@ -53674,11 +53674,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.97,
+    "bid": 0.95,
     "ask": 0.98,
-    "mid": 0.975,
-    "at": 1796120225,
-    "minsBefore": 43,
+    "mid": 0.965,
+    "at": 1796120836,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -53784,12 +53784,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.92,
-    "ask": 0.94,
-    "mid": 0.93,
-    "at": 1796120225,
-    "minsBefore": 43,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.84,
+    "mid": 0.84,
+    "at": 1796118483,
+    "minsBefore": 72,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -53897,8 +53897,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796120225,
-    "minsBefore": 583,
+    "at": 1796120837,
+    "minsBefore": 573,
     "source": "polymarket book"
    }
   },
@@ -53954,6 +53954,62 @@
     "at": 1796119857,
     "minsBefore": 49,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796120836-914",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072af552-5401-949c-c322-26c1a06fd181|KXITFWMATCH-26DEC01TEICOR-TEI|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC01TEICOR-TEI|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC01TEICOR-TEI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC01TEICOR-TEI",
+   "idx": 0,
+   "name": "Ares Teixido Garcia",
+   "title": "Ares Teixido Garcia wins",
+   "slug": "KXITFWMATCH-26DEC01TEICOR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796126400,
+   "whale": {
+    "q": 0.46,
+    "usd": 1109,
+    "score": 57,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796119507,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.47,
+   "createdAt": 1796120836,
+   "quoteAtOrder": {
+    "ask": 0.37,
+    "bid": 0.32,
+    "mid": 0.345,
+    "depth": null,
+    "at": 1796120836,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.37,
+   "filledAt": 1796120836,
+   "taker": true,
+   "feeUnits": 0.0441,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.32,
+    "ask": 0.37,
+    "mid": 0.345,
+    "at": 1796120836,
+    "minsBefore": 93,
+    "source": "kalshi market"
    }
   }
  ],
