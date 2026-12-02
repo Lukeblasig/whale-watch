@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796216237,
-    "minsBefore": 303,
+    "at": 1796216831,
+    "minsBefore": 293,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796216237,
-    "minsBefore": 4443,
+    "at": 1796216831,
+    "minsBefore": 4433,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796216237,
-    "minsBefore": 393,
+    "at": 1796216831,
+    "minsBefore": 383,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796216237,
-    "minsBefore": 693,
+    "at": 1796216831,
+    "minsBefore": 683,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796216237,
-    "minsBefore": 438,
+    "at": 1796216831,
+    "minsBefore": 428,
     "source": "polymarket book"
    }
   },
@@ -56975,8 +56975,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796216237,
-    "minsBefore": 73,
+    "at": 1796216831,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   },
@@ -57212,8 +57212,8 @@
     "bid": 0.4,
     "ask": 0.41,
     "mid": 0.405,
-    "at": 1796216237,
-    "minsBefore": 393,
+    "at": 1796216831,
+    "minsBefore": 383,
     "source": "polymarket book"
    }
   },
@@ -57441,8 +57441,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796216237,
-    "minsBefore": 393,
+    "at": 1796216831,
+    "minsBefore": 383,
     "source": "polymarket book"
    }
   },
@@ -57486,7 +57486,7 @@
     "at": 1796209643,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.56,
    "filledAt": 1796210219,
    "taker": false,
@@ -57500,7 +57500,12 @@
     "at": 1796209246,
     "minsBefore": 59,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7857,
+   "units": 0.7857,
+   "whaleUnits": 0.7857142857142856,
+   "settledAt": 1796216828
   },
   {
    "id": "1796210839-973",
@@ -57708,7 +57713,7 @@
     "at": 1796211403,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.64,
    "filledAt": 1796212022,
    "taker": false,
@@ -57722,7 +57727,12 @@
     "at": 1796212649,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.5625,
+   "units": 0.5625,
+   "whaleUnits": 0.5384615384615384,
+   "settledAt": 1796216828
   },
   {
    "id": "1796212022-977",
@@ -57762,7 +57772,7 @@
     "at": 1796212025,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.6,
    "filledAt": 1796212022,
    "taker": true,
@@ -57776,7 +57786,12 @@
     "at": 1796212649,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.028,
+   "whaleUnits": -1,
+   "settledAt": 1796216828
   },
   {
    "id": "1796212022-978",
@@ -57816,7 +57831,7 @@
     "at": 1796212025,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.63,
    "filledAt": 1796212022,
    "taker": true,
@@ -57830,7 +57845,12 @@
     "at": 1796212649,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0259,
+   "whaleUnits": -1,
+   "settledAt": 1796216828
   },
   {
    "id": "1796213246-979",
@@ -57881,8 +57901,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796216237,
-    "minsBefore": 453,
+    "at": 1796216831,
+    "minsBefore": 443,
     "source": "kalshi market"
    }
   },
@@ -57935,8 +57955,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796216237,
-    "minsBefore": 663,
+    "at": 1796216831,
+    "minsBefore": 653,
     "source": "polymarket book"
    }
   },
@@ -57989,14 +58009,13 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796216237,
-    "minsBefore": 663,
+    "at": 1796216831,
+    "minsBefore": 653,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFMATCH-26NOV30JIAREP-JIA|0|already tried this pick": 1796043600,
   "Kalshi|KXITFWMATCH-26NOV30NOZHUT-NOZ|0|starts in under 10 min": 1796047200,
   "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1|price 99¢ is over 90¢": 1796058000,
   "Kalshi|KXITFMATCH-26NOV30HERLUN-LUN|0|price 96¢ is over 90¢": 1796058000,
