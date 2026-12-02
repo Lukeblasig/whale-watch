@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796229394,
-    "minsBefore": 83,
+    "at": 1796230529,
+    "minsBefore": 65,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796229394,
-    "minsBefore": 4223,
+    "at": 1796230529,
+    "minsBefore": 4205,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796229394,
-    "minsBefore": 173,
+    "at": 1796230529,
+    "minsBefore": 155,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796229394,
-    "minsBefore": 473,
+    "at": 1796230529,
+    "minsBefore": 455,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796229394,
-    "minsBefore": 218,
+    "at": 1796230529,
+    "minsBefore": 200,
     "source": "polymarket book"
    }
   },
@@ -57214,8 +57214,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796229394,
-    "minsBefore": 173,
+    "at": 1796230530,
+    "minsBefore": 155,
     "source": "polymarket book"
    }
   },
@@ -57448,8 +57448,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796229394,
-    "minsBefore": 173,
+    "at": 1796230530,
+    "minsBefore": 155,
     "source": "polymarket book"
    }
   },
@@ -57918,8 +57918,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796229394,
-    "minsBefore": 233,
+    "at": 1796230529,
+    "minsBefore": 215,
     "source": "kalshi market"
    }
   },
@@ -57972,8 +57972,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796229394,
-    "minsBefore": 443,
+    "at": 1796230530,
+    "minsBefore": 425,
     "source": "polymarket book"
    }
   },
@@ -58026,8 +58026,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796229394,
-    "minsBefore": 443,
+    "at": 1796230530,
+    "minsBefore": 425,
     "source": "polymarket book"
    }
   },
@@ -58141,8 +58141,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796229395,
-    "minsBefore": 443,
+    "at": 1796230530,
+    "minsBefore": 425,
     "source": "polymarket book"
    }
   },
@@ -58186,7 +58186,7 @@
     "at": 1796220433,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -58200,7 +58200,9 @@
     "at": 1796223193,
     "minsBefore": 127,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796230528,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796220431-985",
@@ -58304,11 +58306,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1796229395,
-    "minsBefore": 4223,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796230530,
+    "minsBefore": 4205,
     "source": "polymarket book"
    }
   },
@@ -58419,8 +58421,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796229395,
-    "minsBefore": 473,
+    "at": 1796230530,
+    "minsBefore": 455,
     "source": "polymarket book"
    }
   },
@@ -58470,11 +58472,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1,
    "close": {
-    "bid": 0.55,
-    "ask": 0.57,
-    "mid": 0.56,
-    "at": 1796229395,
-    "minsBefore": 4223,
+    "bid": 0.52,
+    "ask": 0.54,
+    "mid": 0.53,
+    "at": 1796230530,
+    "minsBefore": 4205,
     "source": "polymarket book"
    }
   },
@@ -58583,8 +58585,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796229395,
-    "minsBefore": 83,
+    "at": 1796230530,
+    "minsBefore": 65,
     "source": "kalshi market"
    }
   },
@@ -58910,11 +58912,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.94,
+    "bid": null,
     "ask": 0.95,
-    "mid": 0.945,
-    "at": 1796229395,
-    "minsBefore": 113,
+    "mid": 0.95,
+    "at": 1796228640,
+    "minsBefore": 126,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796230528-998",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ae924-78c9-bf62-fae6-2d40235a8dd9|KXITFWMATCH-26DEC02FAJMON-MON|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02FAJMON-MON|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02FAJMON-MON",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02FAJMON-MON",
+   "idx": 1,
+   "name": "Not Michela Montori",
+   "title": "Michela Montori wins",
+   "slug": "KXITFWMATCH-26DEC02FAJMON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796232600,
+   "whale": {
+    "q": 0.73,
+    "usd": 1154,
+    "score": 52,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796229648,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796230528,
+   "quoteAtOrder": {
+    "ask": 0.73,
+    "bid": 0.7,
+    "mid": 0.715,
+    "depth": null,
+    "at": 1796230530,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.73,
+   "filledAt": 1796230528,
+   "taker": true,
+   "feeUnits": 0.0189,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.73,
+    "mid": 0.715,
+    "at": 1796230530,
+    "minsBefore": 35,
     "source": "kalshi market"
    }
   }
@@ -58976,7 +59032,8 @@
   "Kalshi|KXITFWMATCH-26DEC02GIMCEM-CEM|0|already tried this pick": 1796221800,
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
   "Kalshi|KXITFWMATCH-26DEC02MARBUL-BUL|0|price 91¢ is over 90¢": 1796230800,
-  "Kalshi|KXITFWMATCH-26DEC02PAWMAL-MAL|0|already tried this pick": 1796227200
+  "Kalshi|KXITFWMATCH-26DEC02PAWMAL-MAL|0|already tried this pick": 1796227200,
+  "Polymarket|0x27dd38decc1b790c9f35fe6d8d1665be79c2a819bce929e47360ab00f78409f5|1|starts in under 10 min": 1796230800
  },
  "firstAlert": {}
 }
