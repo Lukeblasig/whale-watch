@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796188617,
-    "minsBefore": 763,
+    "at": 1796189215,
+    "minsBefore": 753,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.58,
     "ask": 0.6,
     "mid": 0.59,
-    "at": 1796188617,
-    "minsBefore": 4903,
+    "at": 1796189216,
+    "minsBefore": 4893,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796188617,
-    "minsBefore": 853,
+    "at": 1796189216,
+    "minsBefore": 843,
     "source": "polymarket book"
    }
   },
@@ -56009,19 +56009,19 @@
     "at": 1796188617,
     "source": "kalshi market"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.44,
+   "filledAt": 1796189215,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "kalshi market",
+   "slippageCents": -15,
    "close": {
-    "bid": 0.66,
-    "ask": 0.73,
-    "mid": 0.695,
-    "at": 1796188617,
-    "minsBefore": 73,
+    "bid": 0.42,
+    "ask": 0.44,
+    "mid": 0.43,
+    "at": 1796189216,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   }
@@ -56085,7 +56085,8 @@
   "Kalshi|KXITFMATCH-26DEC01DJOARC-DJO|0|price 94¢ is over 90¢": 1796193000,
   "Kalshi|KXITFMATCH-26DEC01DJOARC-DJO|0|price 93¢ is over 90¢": 1796193000,
   "Kalshi|KXITFMATCH-26DEC01DJOARC-DJO|0|price is over 30 min old": 1796193000,
-  "Kalshi|KXITFWMATCH-26DEC01JADAUR-JAD|0|price 99¢ is over 90¢": 1796196600
+  "Kalshi|KXITFWMATCH-26DEC01JADAUR-JAD|0|price 99¢ is over 90¢": 1796196600,
+  "Kalshi|KXITFWMATCH-26DEC01JADAUR-JAD|0|price 97¢ is over 90¢": 1796196600
  },
  "firstAlert": {}
 }
