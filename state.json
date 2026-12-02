@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796224643,
-    "minsBefore": 163,
+    "at": 1796225249,
+    "minsBefore": 153,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796224643,
-    "minsBefore": 4303,
+    "at": 1796225250,
+    "minsBefore": 4293,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796224643,
-    "minsBefore": 253,
+    "at": 1796225250,
+    "minsBefore": 243,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796224643,
-    "minsBefore": 553,
+    "at": 1796225250,
+    "minsBefore": 543,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796224643,
-    "minsBefore": 298,
+    "at": 1796225250,
+    "minsBefore": 288,
     "source": "polymarket book"
    }
   },
@@ -57214,8 +57214,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796224643,
-    "minsBefore": 253,
+    "at": 1796225250,
+    "minsBefore": 243,
     "source": "polymarket book"
    }
   },
@@ -57448,8 +57448,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796224643,
-    "minsBefore": 253,
+    "at": 1796225250,
+    "minsBefore": 243,
     "source": "polymarket book"
    }
   },
@@ -57918,8 +57918,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796224643,
-    "minsBefore": 313,
+    "at": 1796225250,
+    "minsBefore": 303,
     "source": "kalshi market"
    }
   },
@@ -57972,8 +57972,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796224643,
-    "minsBefore": 523,
+    "at": 1796225250,
+    "minsBefore": 513,
     "source": "polymarket book"
    }
   },
@@ -58026,8 +58026,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796224643,
-    "minsBefore": 523,
+    "at": 1796225250,
+    "minsBefore": 513,
     "source": "polymarket book"
    }
   },
@@ -58136,8 +58136,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796224643,
-    "minsBefore": 523,
+    "at": 1796225250,
+    "minsBefore": 513,
     "source": "polymarket book"
    }
   },
@@ -58302,8 +58302,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796224644,
-    "minsBefore": 4303,
+    "at": 1796225250,
+    "minsBefore": 4293,
     "source": "polymarket book"
    }
   },
@@ -58414,8 +58414,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796224643,
-    "minsBefore": 553,
+    "at": 1796225251,
+    "minsBefore": 542,
     "source": "polymarket book"
    }
   },
@@ -58465,12 +58465,122 @@
    "priceSource": "polymarket book",
    "slippageCents": -1,
    "close": {
-    "bid": 0.5,
+    "bid": 0.51,
     "ask": 0.56,
-    "mid": 0.53,
-    "at": 1796224644,
-    "minsBefore": 4303,
+    "mid": 0.535,
+    "at": 1796225251,
+    "minsBefore": 4292,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796225249-990",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072aea37-7241-9c56-d220-8d691851fc99|KXITFWMATCH-26DEC02PAWMAL-PAW|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02PAWMAL-PAW|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02PAWMAL-PAW",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02PAWMAL-PAW",
+   "idx": 0,
+   "name": "Lucie Pawlak",
+   "title": "Lucie Pawlak wins",
+   "slug": "KXITFWMATCH-26DEC02PAWMAL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796227200,
+   "whale": {
+    "q": 0.54,
+    "usd": 6066,
+    "score": 77,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796225057,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.55,
+   "createdAt": 1796225249,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.44,
+    "mid": 0.445,
+    "depth": null,
+    "at": 1796225251,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.45,
+   "filledAt": 1796225249,
+   "taker": true,
+   "feeUnits": 0.0385,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796225251,
+    "minsBefore": 32,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796225249-991",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072aeb34-29c1-be9e-8ff5-a87731069e00|KXLALIGAGAME-26DEC02RSORMA-RSO|1",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC02RSORMA-RSO|1",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC02RSORMA-RSO",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC02RSORMA-RSO",
+   "idx": 1,
+   "name": "Not Real Sociedad",
+   "title": "Real Sociedad wins",
+   "slug": "KXLALIGAGAME-26DEC02RSORMA",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796234400,
+   "whale": {
+    "q": 0.86,
+    "usd": 2026,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796224652,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1796225249,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": null,
+    "at": 1796225250,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.86,
+   "filledAt": 1796225249,
+   "taker": true,
+   "feeUnits": 0.0098,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1796225250,
+    "minsBefore": 153,
+    "source": "kalshi market"
    }
   }
  ],
