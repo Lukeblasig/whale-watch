@@ -1,25 +1,25 @@
 {
- "updated": 1796200027,
+ "updated": 1796200685,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 625,
-  "fills": 513,
-  "settled": 498,
-  "w": 301,
-  "l": 197,
+  "orders": 627,
+  "fills": 514,
+  "settled": 500,
+  "w": 302,
+  "l": 198,
   "p": 0,
-  "netUnits": -0.69,
-  "grossUnits": 6.12,
-  "fees": 6.81,
-  "netRoi": -0.14,
-  "grossRoi": 1.23,
+  "netUnits": 0.08,
+  "grossUnits": 6.98,
+  "fees": 6.9,
+  "netRoi": 0.02,
+  "grossRoi": 1.4,
   "netRoiCI": [
-   -6.94,
-   6.66
+   -6.8,
+   6.83
   ],
-  "whaleUnits": -12.84,
-  "whaleRoi": -2.58,
+  "whaleUnits": -12.67,
+  "whaleRoi": -2.53,
   "clvN": 504,
   "clvAvgCents": 2.59,
   "clvAvgPct": 13.17,
@@ -30,10 +30,10 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -2.24,
-  "takerPct": 87.52,
+  "takerPct": 87.55,
   "liveQuotePct": 99.22,
-  "open": 15,
-  "resting": 0,
+  "open": 14,
+  "resting": 1,
   "cancelled": 112
  },
  "byRule": {
@@ -544,7 +544,7 @@
    "cancelled": 0
   },
   "ten70": {
-   "orders": 6,
+   "orders": 7,
    "fills": 6,
    "settled": 5,
    "w": 3,
@@ -568,7 +568,7 @@
    "takerPct": 100,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 0
   },
   "osoc70": {
@@ -714,21 +714,21 @@
   "itf4060s50": {
    "orders": 45,
    "fills": 40,
-   "settled": 38,
-   "w": 16,
-   "l": 22,
+   "settled": 40,
+   "w": 17,
+   "l": 23,
    "p": 0,
-   "netUnits": 2.31,
-   "grossUnits": 3.43,
-   "fees": 1.12,
-   "netRoi": 6.09,
-   "grossRoi": 9.03,
+   "netUnits": 3.08,
+   "grossUnits": 4.29,
+   "fees": 1.21,
+   "netRoi": 7.71,
+   "grossRoi": 10.72,
    "netRoiCI": [
-    -32.13,
-    44.31
+    -29.59,
+    45
    ],
-   "whaleUnits": -7.33,
-   "whaleRoi": -19.3,
+   "whaleUnits": -7.16,
+   "whaleRoi": -17.9,
    "clvN": 40,
    "clvAvgCents": 17.84,
    "clvAvgPct": 112.68,
@@ -741,13 +741,13 @@
    "avgSlipCents": -14.95,
    "takerPct": 67.5,
    "liveQuotePct": 100,
-   "open": 2,
+   "open": 0,
    "resting": 0,
    "cancelled": 5
   },
   "itf50": {
-   "orders": 77,
-   "fills": 61,
+   "orders": 78,
+   "fills": 62,
    "settled": 56,
    "w": 43,
    "l": 13,
@@ -772,10 +772,10 @@
     16.68
    ],
    "medianSlipCents": -6,
-   "avgSlipCents": -8.61,
-   "takerPct": 73.77,
-   "liveQuotePct": 93.44,
-   "open": 5,
+   "avgSlipCents": -8.48,
+   "takerPct": 74.19,
+   "liveQuotePct": 93.55,
+   "open": 6,
    "resting": 0,
    "cancelled": 16
   },
@@ -993,11 +993,11 @@
  },
  "byShadow": {},
  "openUnits": 15,
- "unitsToday": 9,
+ "unitsToday": 11,
  "drawdown": {
-  "units": -0.69,
+  "units": 0.08,
   "max": 27.23,
-  "current": 3.73
+  "current": 2.97
  },
  "lossStop": false,
  "gates": [
@@ -1012,22 +1012,22 @@
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.498,
-   "detail": "498 of 1000 settled; -0.14% so far"
+   "progress": 0.5,
+   "detail": "500 of 1000 settled; +0.02% so far"
   },
   {
    "id": "slip",
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 513 fills"
+   "detail": "Median 0.00¢ over 514 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.44959201388888886,
-   "detail": "1.8 weeks, 498 settled bets"
+   "progress": 0.4498640046296296,
+   "detail": "1.8 weeks, 500 settled bets"
   }
  ],
  "config": {
@@ -1268,18 +1268,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796200027,
+  "at": 1796200685,
   "status": "ok",
-  "candidates": 13,
-  "ordered": 0,
-  "filled": 0,
-  "rested": 0,
+  "candidates": 17,
+  "ordered": 2,
+  "filled": 1,
+  "rested": 1,
   "skipped": 0,
   "shadowOrdered": 0,
-  "settled": 0,
+  "settled": 2,
   "cancelled": 0,
   "closes": 9
  },
- "dataUpdated": 1796199910,
+ "dataUpdated": 1796200569,
  "killSwitch": false
 }

@@ -52723,8 +52723,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796200027,
-    "minsBefore": 573,
+    "at": 1796200687,
+    "minsBefore": 562,
     "source": "kalshi market"
    }
   },
@@ -54963,10 +54963,10 @@
    "slippageCents": 0,
    "close": {
     "bid": 0.58,
-    "ask": 0.6,
-    "mid": 0.59,
-    "at": 1796200027,
-    "minsBefore": 4713,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796200688,
+    "minsBefore": 4702,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796200027,
-    "minsBefore": 663,
+    "at": 1796200688,
+    "minsBefore": 652,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796200027,
-    "minsBefore": 963,
+    "at": 1796200688,
+    "minsBefore": 952,
     "source": "polymarket book"
    }
   },
@@ -56376,8 +56376,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796200027,
-    "minsBefore": 708,
+    "at": 1796200688,
+    "minsBefore": 697,
     "source": "polymarket book"
    }
   },
@@ -56421,7 +56421,7 @@
     "at": 1796195233,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.37,
    "filledAt": 1796195232,
    "taker": true,
@@ -56435,7 +56435,12 @@
     "at": 1796196438,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0441,
+   "whaleUnits": -1,
+   "settledAt": 1796200685
   },
   {
    "id": "1796195232-955",
@@ -56477,7 +56482,7 @@
     "at": 1796195233,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.35,
    "filledAt": 1796195232,
    "taker": true,
@@ -56491,7 +56496,12 @@
     "at": 1796196438,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.8571,
+   "units": 1.8116,
+   "whaleUnits": 1.173913043478261,
+   "settledAt": 1796200685
   },
   {
    "id": "1796195232-956",
@@ -56651,11 +56661,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -13,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796200027,
-    "minsBefore": 93,
+    "bid": 0.93,
+    "ask": 0.94,
+    "mid": 0.935,
+    "at": 1796200688,
+    "minsBefore": 82,
     "source": "kalshi market"
    }
   },
@@ -56705,11 +56715,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -16,
    "close": {
-    "bid": 0.17,
-    "ask": 0.18,
-    "mid": 0.175,
-    "at": 1796200027,
-    "minsBefore": 93,
+    "bid": 0.05,
+    "ask": 0.06,
+    "mid": 0.055,
+    "at": 1796200688,
+    "minsBefore": 82,
     "source": "kalshi market"
    }
   },
@@ -56759,11 +56769,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -2,
    "close": {
-    "bid": 0.71,
-    "ask": 0.72,
-    "mid": 0.715,
-    "at": 1796200027,
-    "minsBefore": 93,
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796200688,
+    "minsBefore": 82,
     "source": "kalshi market"
    }
   },
@@ -56819,9 +56829,120 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796200028,
-    "minsBefore": 33,
+    "at": 1796200688,
+    "minsBefore": 22,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796200685-962",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ae263-2089-bac4-0366-c7ce31ad08fc|KXITFWMATCH-26DEC02NOGDEL-NOG|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02NOGDEL-NOG|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02NOGDEL-NOG",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02NOGDEL-NOG",
+   "idx": 0,
+   "name": "Sae Noguchi",
+   "title": "Sae Noguchi wins",
+   "slug": "KXITFWMATCH-26DEC02NOGDEL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796205600,
+   "whale": {
+    "q": 0.72,
+    "usd": 2452,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796200264,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.73,
+   "createdAt": 1796200685,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": null,
+    "at": 1796200688,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1796200685,
+   "taker": true,
+   "feeUnits": 0.0203,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796200688,
+    "minsBefore": 82,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796200685-963",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ten70",
+   "alsoMatched": [
+    "tenK70",
+    "ten50"
+   ],
+   "sigKey": "anon:072ae2a5-d631-b8ef-4c3c-362757ffbd86|KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR|0",
+   "pickKey": "Kalshi|KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR|0",
+   "marketKey": "Kalshi|KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR",
+   "venue": "Kalshi",
+   "conditionId": "KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR",
+   "idx": 0,
+   "name": "Sonay Kartal",
+   "title": "Sonay Kartal wins",
+   "slug": "KXWTACHALLENGERMATCH-26DEC02KARMIN",
+   "league": "Tennis",
+   "marketType": "moneyline",
+   "start": 1796220600,
+   "whale": {
+    "q": 0.63,
+    "usd": 3051,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796200076,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796200685,
+   "quoteAtOrder": {
+    "ask": 0.65,
+    "bid": 0.64,
+    "mid": 0.645,
+    "depth": null,
+    "at": 1796200688,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796200688,
+    "minsBefore": 332,
+    "source": "kalshi market"
    }
   }
  ],
