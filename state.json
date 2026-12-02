@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796212649,
-    "minsBefore": 363,
+    "at": 1796213247,
+    "minsBefore": 353,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.58,
     "ask": 0.6,
     "mid": 0.59,
-    "at": 1796212649,
-    "minsBefore": 4503,
+    "at": 1796213248,
+    "minsBefore": 4493,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796212649,
-    "minsBefore": 453,
+    "at": 1796213248,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796212649,
-    "minsBefore": 753,
+    "at": 1796213248,
+    "minsBefore": 743,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796212649,
-    "minsBefore": 498,
+    "at": 1796213248,
+    "minsBefore": 488,
     "source": "polymarket book"
    }
   },
@@ -56975,8 +56975,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796212649,
-    "minsBefore": 133,
+    "at": 1796213248,
+    "minsBefore": 123,
     "source": "kalshi market"
    }
   },
@@ -57020,7 +57020,7 @@
     "at": 1796202428,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.52,
    "filledAt": 1796205451,
    "taker": false,
@@ -57034,7 +57034,12 @@
     "at": 1796206976,
     "minsBefore": 37,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.9231,
+   "units": 0.9231,
+   "whaleUnits": 0.7857142857142856,
+   "settledAt": 1796213246
   },
   {
    "id": "1796204210-965",
@@ -57197,8 +57202,8 @@
     "bid": 0.4,
     "ask": 0.41,
     "mid": 0.405,
-    "at": 1796212649,
-    "minsBefore": 453,
+    "at": 1796213248,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -57421,8 +57426,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796212649,
-    "minsBefore": 453,
+    "at": 1796213248,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -57591,8 +57596,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796212649,
-    "minsBefore": 33,
+    "at": 1796213248,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -57645,8 +57650,8 @@
     "bid": 0.92,
     "ask": 0.93,
     "mid": 0.925,
-    "at": 1796212649,
-    "minsBefore": 93,
+    "at": 1796213248,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -57809,6 +57814,60 @@
     "mid": 0.01,
     "at": 1796212649,
     "minsBefore": 3,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796213246-979",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072aec55-a821-9dc8-df3a-15ec1a4f7573|KXLALIGAGAME-26DEC02BARATM-ATM|1",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC02BARATM-ATM|1",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC02BARATM-ATM",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC02BARATM-ATM",
+   "idx": 1,
+   "name": "Not Atletico",
+   "title": "Atletico wins",
+   "slug": "KXLALIGAGAME-26DEC02BARATM",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796243400,
+   "whale": {
+    "q": 0.86,
+    "usd": 2863,
+    "score": 55,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796212705,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1796213246,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": null,
+    "at": 1796213248,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.86,
+   "filledAt": 1796213246,
+   "taker": true,
+   "feeUnits": 0.0098,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1796213248,
+    "minsBefore": 503,
     "source": "kalshi market"
    }
   }
