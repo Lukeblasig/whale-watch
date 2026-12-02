@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796225249,
-    "minsBefore": 153,
+    "at": 1796225836,
+    "minsBefore": 143,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796225250,
-    "minsBefore": 4293,
+    "at": 1796225836,
+    "minsBefore": 4283,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796225250,
-    "minsBefore": 243,
+    "at": 1796225836,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796225250,
-    "minsBefore": 543,
+    "at": 1796225836,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796225250,
-    "minsBefore": 288,
+    "at": 1796225836,
+    "minsBefore": 278,
     "source": "polymarket book"
    }
   },
@@ -57214,8 +57214,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796225250,
-    "minsBefore": 243,
+    "at": 1796225836,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -57448,8 +57448,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796225250,
-    "minsBefore": 243,
+    "at": 1796225836,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -57918,8 +57918,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796225250,
-    "minsBefore": 303,
+    "at": 1796225836,
+    "minsBefore": 293,
     "source": "kalshi market"
    }
   },
@@ -57972,8 +57972,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796225250,
-    "minsBefore": 513,
+    "at": 1796225836,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -58026,8 +58026,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796225250,
-    "minsBefore": 513,
+    "at": 1796225836,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -58071,7 +58071,7 @@
     "at": 1796218029,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.36,
    "filledAt": 1796218029,
    "taker": true,
@@ -58085,7 +58085,12 @@
     "at": 1796221663,
     "minsBefore": 2,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0448,
+   "whaleUnits": -1,
+   "settledAt": 1796225834
   },
   {
    "id": "1796219235-983",
@@ -58136,8 +58141,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796225250,
-    "minsBefore": 513,
+    "at": 1796225836,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -58300,10 +58305,10 @@
    "slippageCents": 1,
    "close": {
     "bid": 0.53,
-    "ask": 0.54,
-    "mid": 0.535,
-    "at": 1796225250,
-    "minsBefore": 4293,
+    "ask": 0.55,
+    "mid": 0.54,
+    "at": 1796225836,
+    "minsBefore": 4283,
     "source": "polymarket book"
    }
   },
@@ -58414,8 +58419,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796225251,
-    "minsBefore": 542,
+    "at": 1796225836,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -58468,8 +58473,8 @@
     "bid": 0.51,
     "ask": 0.56,
     "mid": 0.535,
-    "at": 1796225251,
-    "minsBefore": 4292,
+    "at": 1796225836,
+    "minsBefore": 4283,
     "source": "polymarket book"
    }
   },
@@ -58521,11 +58526,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -9,
    "close": {
-    "bid": 0.44,
-    "ask": 0.45,
-    "mid": 0.445,
-    "at": 1796225251,
-    "minsBefore": 32,
+    "bid": 0.13,
+    "ask": 0.14,
+    "mid": 0.135,
+    "at": 1796225836,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -58578,8 +58583,64 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796225250,
-    "minsBefore": 153,
+    "at": 1796225836,
+    "minsBefore": 143,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796225834-992",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072aea21-3959-9651-a2c6-5feb70033dca|KXITFWMATCH-26DEC02PAWMAL-MAL|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02PAWMAL-MAL|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02PAWMAL-MAL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02PAWMAL-MAL",
+   "idx": 0,
+   "name": "Eliz Maloney",
+   "title": "Eliz Maloney wins",
+   "slug": "KXITFWMATCH-26DEC02PAWMAL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796227200,
+   "whale": {
+    "q": 0.58,
+    "usd": 1943,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796225346,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796225834,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": 0.86,
+    "mid": 0.865,
+    "depth": null,
+    "at": 1796225836,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796225836,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   }
@@ -58640,7 +58701,8 @@
   "Kalshi|KXITFMATCH-26DEC02KHAKUK-KUK|0|already tried this pick": 1796212800,
   "Kalshi|KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR|0|already tried this pick": 1796220600,
   "Kalshi|KXITFWMATCH-26DEC02GIMCEM-CEM|0|already tried this pick": 1796221800,
-  "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800
+  "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
+  "Kalshi|KXITFWMATCH-26DEC02MARBUL-BUL|0|price 91¢ is over 90¢": 1796230800
  },
  "firstAlert": {}
 }
