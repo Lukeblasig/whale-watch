@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796253455,
-    "minsBefore": 3822,
+    "at": 1796254044,
+    "minsBefore": 3813,
     "source": "polymarket book"
    }
   },
@@ -56158,8 +56158,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796253455,
-    "minsBefore": 72,
+    "at": 1796254044,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -58002,8 +58002,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796253455,
-    "minsBefore": 42,
+    "at": 1796254044,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -58056,8 +58056,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796253455,
-    "minsBefore": 42,
+    "at": 1796254044,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -58171,8 +58171,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796253456,
-    "minsBefore": 42,
+    "at": 1796254044,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -58344,8 +58344,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796253456,
-    "minsBefore": 3822,
+    "at": 1796254044,
+    "minsBefore": 3813,
     "source": "polymarket book"
    }
   },
@@ -58456,8 +58456,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796253456,
-    "minsBefore": 72,
+    "at": 1796254044,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -58510,8 +58510,8 @@
     "bid": 0.51,
     "ask": 0.53,
     "mid": 0.52,
-    "at": 1796253456,
-    "minsBefore": 3822,
+    "at": 1796254044,
+    "minsBefore": 3813,
     "source": "polymarket book"
    }
   },
@@ -59332,8 +59332,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796253456,
-    "minsBefore": 102,
+    "at": 1796254044,
+    "minsBefore": 93,
     "source": "polymarket book"
    }
   },
@@ -59505,8 +59505,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796253456,
-    "minsBefore": 72,
+    "at": 1796254044,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -59910,8 +59910,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796253456,
-    "minsBefore": 72,
+    "at": 1796254045,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -60009,7 +60009,7 @@
     "at": 1796250451,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60017,13 +60017,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.49,
-    "ask": 0.54,
-    "mid": 0.515,
-    "at": 1796253456,
-    "minsBefore": 12,
-    "source": "kalshi market"
-   }
+    "bid": null,
+    "ask": 0.89,
+    "mid": 0.89,
+    "at": 1796252497,
+    "minsBefore": 28,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "cancelledAt": 1796254044,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796251035-1016",
@@ -60073,11 +60075,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.46,
-    "ask": 0.54,
-    "mid": 0.5,
-    "at": 1796253456,
-    "minsBefore": 12,
+    "bid": null,
+    "ask": 0.01,
+    "mid": 0.01,
+    "at": 1796254045,
+    "minsBefore": 3,
     "source": "kalshi market"
    }
   }
@@ -60145,7 +60147,8 @@
   "Kalshi|KXITFWMATCH-26DEC02LIXHER-LIX|1|already tried this pick": 1796243400,
   "Kalshi|KXLALIGASPREAD-26DEC02BARATM-BAR3|1|starts in under 10 min": 1796247000,
   "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|price 91¢ is over 90¢": 1796252400,
-  "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|starts in under 10 min": 1796252400
+  "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|starts in under 10 min": 1796252400,
+  "Kalshi|KXITFMATCH-26DEC02GON2PAL2-GON2|0|already tried this pick": 1796254200
  },
  "firstAlert": {}
 }
