@@ -1,5 +1,5 @@
 {
- "updated": 1796227049,
+ "updated": 1796227955,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,13 +20,13 @@
   ],
   "whaleUnits": -15.22,
   "whaleRoi": -2.93,
-  "clvN": 521,
-  "clvAvgCents": 2.53,
-  "clvAvgPct": 12.8,
-  "clvBeatPct": 45.3,
+  "clvN": 522,
+  "clvAvgCents": 2.45,
+  "clvAvgPct": 12.61,
+  "clvBeatPct": 45.21,
   "clvCI": [
-   1.54,
-   3.52
+   1.46,
+   3.45
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -2.42,
@@ -729,13 +729,13 @@
    ],
    "whaleUnits": -7.67,
    "whaleRoi": -16.66,
-   "clvN": 46,
-   "clvAvgCents": 16.97,
-   "clvAvgPct": 100.83,
-   "clvBeatPct": 78.26,
+   "clvN": 47,
+   "clvAvgCents": 15.79,
+   "clvAvgPct": 96.86,
+   "clvBeatPct": 76.6,
    "clvCI": [
-    11.68,
-    22.25
+    10.25,
+    21.33
    ],
    "medianSlipCents": -11,
    "avgSlipCents": -13.85,
@@ -1006,7 +1006,7 @@
    "label": "Beat the close after 500 bets",
    "status": "pass",
    "progress": 1,
-   "detail": "Average CLV +2.53¢ on 521 bets. Audit: stop if fills don't beat the close."
+   "detail": "Average CLV +2.45¢ on 522 bets. Audit: stop if fills don't beat the close."
   },
   {
    "id": "roi",
@@ -1026,7 +1026,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.4607618220899471,
+   "progress": 0.46113632605820104,
    "detail": "1.8 weeks, 519 settled bets"
   }
  ],
@@ -1268,18 +1268,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796227049,
+  "at": 1796227955,
   "status": "ok",
-  "candidates": 29,
-  "ordered": 4,
-  "filled": 2,
-  "rested": 2,
-  "skipped": 1,
+  "candidates": 25,
+  "ordered": 0,
+  "filled": 0,
+  "rested": 0,
+  "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 1,
-  "closes": 20
+  "cancelled": 0,
+  "closes": 22
  },
- "dataUpdated": 1796226929,
+ "dataUpdated": 1796227530,
  "killSwitch": false
 }
