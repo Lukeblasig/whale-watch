@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796219840,
-    "minsBefore": 243,
+    "at": 1796220433,
+    "minsBefore": 233,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796219840,
-    "minsBefore": 4383,
+    "at": 1796220433,
+    "minsBefore": 4373,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796219840,
-    "minsBefore": 333,
+    "at": 1796220433,
+    "minsBefore": 323,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796219840,
-    "minsBefore": 633,
+    "at": 1796220433,
+    "minsBefore": 623,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796219840,
-    "minsBefore": 378,
+    "at": 1796220433,
+    "minsBefore": 368,
     "source": "polymarket book"
    }
   },
@@ -56964,7 +56964,7 @@
     "at": 1796200688,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -56972,13 +56972,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
-    "ask": 0.72,
-    "mid": 0.715,
-    "at": 1796219840,
-    "minsBefore": 13,
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796220433,
+    "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "cancelledAt": 1796220431,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796202425-964",
@@ -57212,8 +57214,8 @@
     "bid": 0.4,
     "ask": 0.41,
     "mid": 0.405,
-    "at": 1796219841,
-    "minsBefore": 333,
+    "at": 1796220433,
+    "minsBefore": 323,
     "source": "polymarket book"
    }
   },
@@ -57257,7 +57259,7 @@
     "at": 1796204832,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.49,
    "filledAt": 1796204831,
    "taker": true,
@@ -57271,7 +57273,12 @@
     "at": 1796205453,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0153,
+   "whaleUnits": -1,
+   "settledAt": 1796220431
   },
   {
    "id": "1796205451-969",
@@ -57441,8 +57448,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796219841,
-    "minsBefore": 333,
+    "at": 1796220433,
+    "minsBefore": 323,
     "source": "polymarket book"
    }
   },
@@ -57906,8 +57913,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796219840,
-    "minsBefore": 393,
+    "at": 1796220433,
+    "minsBefore": 383,
     "source": "kalshi market"
    }
   },
@@ -57960,8 +57967,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796219841,
-    "minsBefore": 603,
+    "at": 1796220433,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -58014,8 +58021,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796219841,
-    "minsBefore": 603,
+    "at": 1796220433,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -58067,11 +58074,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -18,
    "close": {
-    "bid": 0.72,
-    "ask": 0.73,
-    "mid": 0.725,
-    "at": 1796219841,
-    "minsBefore": 33,
+    "bid": 0.58,
+    "ask": 0.6,
+    "mid": 0.59,
+    "at": 1796220433,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -58124,14 +58131,179 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796219841,
-    "minsBefore": 603,
+    "at": 1796220433,
+    "minsBefore": 593,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796220431-984",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072aed0b-1ce1-9274-5de6-f75835b949df|KXITFWMATCH-26DEC02AMAROU-AMA|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02AMAROU-AMA|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02AMAROU-AMA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02AMAROU-AMA",
+   "idx": 0,
+   "name": "Ilinca Dalina Amariei",
+   "title": "Ilinca Dalina Amariei wins",
+   "slug": "KXITFWMATCH-26DEC02AMAROU",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796230800,
+   "whale": {
+    "q": 0.53,
+    "usd": 3182,
+    "score": 58,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796218913,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.54,
+   "createdAt": 1796220431,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": null,
+    "at": 1796220433,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796220433,
+    "minsBefore": 173,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796220431-985",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072aeb31-2d29-b097-82b0-f51e09e9947f|KXITFWMATCH-26DEC02AMAROU-ROU|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02AMAROU-ROU|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02AMAROU-ROU",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02AMAROU-ROU",
+   "idx": 1,
+   "name": "Not Ruth Roura Llaverias",
+   "title": "Ruth Roura Llaverias wins",
+   "slug": "KXITFWMATCH-26DEC02AMAROU",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796230800,
+   "whale": {
+    "q": 0.58,
+    "usd": 6789,
+    "score": 74,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796220095,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796220431,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": null,
+    "at": 1796220433,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796220433,
+    "minsBefore": 173,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796220431-986",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ufc5070",
+   "alsoMatched": [],
+   "sigKey": "0xcf6c5492124794394dd9eac46498a8babbe47e66|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35|0",
+   "pickKey": "Polymarket|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35|0",
+   "marketKey": "Polymarket|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35",
+   "venue": "Polymarket",
+   "conditionId": "0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35",
+   "idx": 0,
+   "name": "Israel Adesanya",
+   "title": "UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)",
+   "slug": "ufc-isr-sha28-2026-12-05",
+   "league": "UFC",
+   "marketType": "moneyline",
+   "start": 1796482800,
+   "whale": {
+    "q": 0.56,
+    "usd": 1855,
+    "score": 19,
+    "sharp": false,
+    "flow": "disagree",
+    "ts": 1796219915,
+    "wallet": "0xcf6c5492124794394dd9eac46498a8babbe47e66"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796220431,
+   "quoteAtOrder": {
+    "ask": 0.57,
+    "bid": 0.56,
+    "mid": 0.565,
+    "depth": 7205.24,
+    "at": 1796220433,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.57,
+   "filledAt": 1796220431,
+   "taker": true,
+   "feeUnits": 0.0129,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1796220433,
+    "minsBefore": 4373,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFWMATCH-26NOV30NOZHUT-NOZ|0|starts in under 10 min": 1796047200,
   "Kalshi|KXITFMATCH-26NOV30LEAROV-LEA|1|price 99¢ is over 90¢": 1796058000,
   "Kalshi|KXITFMATCH-26NOV30HERLUN-LUN|0|price 96¢ is over 90¢": 1796058000,
   "Polymarket|0x1b75e289bb0ab930b7aac406bee2770e431697012390a7c0bca31699e17320e5|0|starts in under 10 min": 1796054400,
@@ -58184,7 +58356,8 @@
   "Kalshi|KXITFWMATCH-26DEC02KAPLIN-LIN|1|price 95¢ is over 90¢": 1796202000,
   "Kalshi|KXITFWMATCH-26DEC02KAPLIN-LIN|1|price is over 30 min old": 1796202000,
   "Kalshi|KXITFWMATCH-26DEC02ROTHRA-HRA|0|price 93¢ is over 90¢": 1796209200,
-  "Kalshi|KXITFMATCH-26DEC02KHAKUK-KUK|0|already tried this pick": 1796212800
+  "Kalshi|KXITFMATCH-26DEC02KHAKUK-KUK|0|already tried this pick": 1796212800,
+  "Kalshi|KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR|0|already tried this pick": 1796220600
  },
  "firstAlert": {}
 }
