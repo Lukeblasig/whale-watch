@@ -1,10 +1,10 @@
 {
- "updated": 1796204831,
+ "updated": 1796205451,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 632,
-  "fills": 518,
+  "orders": 633,
+  "fills": 519,
   "settled": 502,
   "w": 303,
   "l": 199,
@@ -30,9 +30,9 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -2.24,
-  "takerPct": 87.64,
+  "takerPct": 87.48,
   "liveQuotePct": 99.23,
-  "open": 16,
+  "open": 17,
   "resting": 2,
   "cancelled": 112
  },
@@ -712,8 +712,8 @@
    "cancelled": 0
   },
   "itf4060s50": {
-   "orders": 47,
-   "fills": 41,
+   "orders": 48,
+   "fills": 42,
    "settled": 40,
    "w": 17,
    "l": 23,
@@ -738,10 +738,10 @@
     23.5
    ],
    "medianSlipCents": -11,
-   "avgSlipCents": -14.76,
-   "takerPct": 68.29,
+   "avgSlipCents": -14.5,
+   "takerPct": 66.67,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 2,
    "resting": 1,
    "cancelled": 5
   },
@@ -992,8 +992,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 18,
- "unitsToday": 16,
+ "openUnits": 19,
+ "unitsToday": 17,
  "drawdown": {
   "units": -0.72,
   "max": 27.23,
@@ -1020,13 +1020,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 518 fills"
+   "detail": "Median 0.00¢ over 519 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.4515777943121693,
+   "progress": 0.4518340773809524,
    "detail": "1.8 weeks, 502 settled bets"
   }
  ],
@@ -1268,18 +1268,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796204831,
+  "at": 1796205451,
   "status": "ok",
-  "candidates": 18,
+  "candidates": 21,
   "ordered": 1,
   "filled": 1,
-  "rested": 0,
-  "skipped": 0,
+  "rested": 1,
+  "skipped": 1,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 14
+  "closes": 15
  },
- "dataUpdated": 1796204723,
+ "dataUpdated": 1796205334,
  "killSwitch": false
 }
