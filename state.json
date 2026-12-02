@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796244465,
-    "minsBefore": 3972,
+    "at": 1796245065,
+    "minsBefore": 3962,
     "source": "polymarket book"
    }
   },
@@ -56153,8 +56153,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796244465,
-    "minsBefore": 222,
+    "at": 1796245065,
+    "minsBefore": 212,
     "source": "polymarket book"
    }
   },
@@ -57977,8 +57977,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796244465,
-    "minsBefore": 192,
+    "at": 1796245065,
+    "minsBefore": 182,
     "source": "polymarket book"
    }
   },
@@ -58031,8 +58031,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796244465,
-    "minsBefore": 192,
+    "at": 1796245065,
+    "minsBefore": 182,
     "source": "polymarket book"
    }
   },
@@ -58146,8 +58146,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796244465,
-    "minsBefore": 192,
+    "at": 1796245066,
+    "minsBefore": 182,
     "source": "polymarket book"
    }
   },
@@ -58319,8 +58319,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796244465,
-    "minsBefore": 3972,
+    "at": 1796245066,
+    "minsBefore": 3962,
     "source": "polymarket book"
    }
   },
@@ -58431,8 +58431,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796244465,
-    "minsBefore": 222,
+    "at": 1796245066,
+    "minsBefore": 212,
     "source": "polymarket book"
    }
   },
@@ -58485,8 +58485,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796244465,
-    "minsBefore": 3972,
+    "at": 1796245066,
+    "minsBefore": 3962,
     "source": "polymarket book"
    }
   },
@@ -59297,8 +59297,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796244465,
-    "minsBefore": 252,
+    "at": 1796245066,
+    "minsBefore": 242,
     "source": "polymarket book"
    }
   },
@@ -59465,8 +59465,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796244466,
-    "minsBefore": 222,
+    "at": 1796245066,
+    "minsBefore": 212,
     "source": "polymarket book"
    }
   },
@@ -59751,6 +59751,60 @@
    },
    "cancelledAt": 1796243269,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796245065-1012",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad947-93e1-ba67-fcdf-c9b2e7219d4e|KXLALIGATOTAL-26DEC02BARATM-3|0",
+   "pickKey": "Kalshi|KXLALIGATOTAL-26DEC02BARATM-3|0",
+   "marketKey": "Kalshi|KXLALIGATOTAL-26DEC02BARATM-3",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGATOTAL-26DEC02BARATM-3",
+   "idx": 0,
+   "name": "Over 2.5 goals scored",
+   "title": "Will over 2.5 goals be scored?",
+   "slug": "KXLALIGATOTAL-26DEC02BARATM",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1796247000,
+   "whale": {
+    "q": 0.75,
+    "usd": 2536,
+    "score": 66,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796241972,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.76,
+   "createdAt": 1796245065,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.71,
+    "mid": 0.725,
+    "depth": null,
+    "at": 1796245066,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.74,
+   "filledAt": 1796245065,
+   "taker": true,
+   "feeUnits": 0.0182,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.71,
+    "ask": 0.74,
+    "mid": 0.725,
+    "at": 1796245066,
+    "minsBefore": 32,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
