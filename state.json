@@ -52723,8 +52723,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796203641,
-    "minsBefore": 513,
+    "at": 1796204211,
+    "minsBefore": 503,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796203641,
-    "minsBefore": 4653,
+    "at": 1796204211,
+    "minsBefore": 4643,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796203642,
-    "minsBefore": 603,
+    "at": 1796204211,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796203641,
-    "minsBefore": 903,
+    "at": 1796204211,
+    "minsBefore": 893,
     "source": "polymarket book"
    }
   },
@@ -56378,11 +56378,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.6,
-    "ask": 0.61,
-    "mid": 0.605,
-    "at": 1796203641,
-    "minsBefore": 648,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796204211,
+    "minsBefore": 638,
     "source": "polymarket book"
    }
   },
@@ -56779,12 +56779,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -2,
    "close": {
-    "bid": 0.92,
-    "ask": 0.93,
-    "mid": 0.925,
-    "at": 1796203642,
-    "minsBefore": 33,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.97,
+    "mid": 0.97,
+    "at": 1796203826,
+    "minsBefore": 30,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -56890,12 +56890,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.92,
-    "ask": 0.93,
-    "mid": 0.925,
-    "at": 1796203642,
-    "minsBefore": 33,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.81,
+    "mid": 0.81,
+    "at": 1796203320,
+    "minsBefore": 38,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -56950,8 +56950,8 @@
     "bid": 0.64,
     "ask": 0.65,
     "mid": 0.645,
-    "at": 1796203642,
-    "minsBefore": 283,
+    "at": 1796204211,
+    "minsBefore": 273,
     "source": "kalshi market"
    }
   },
@@ -57003,21 +57003,182 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.89,
-    "ask": 0.9,
-    "mid": 0.895,
-    "at": 1796203642,
-    "minsBefore": 93,
+    "bid": 0.67,
+    "ask": 0.68,
+    "mid": 0.675,
+    "at": 1796204211,
+    "minsBefore": 83,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796204210-965",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072aee4f-6f81-99c6-9566-90e9cadd4060|KXITFMATCH-26DEC02SHEBUR-BUR|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC02SHEBUR-BUR|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC02SHEBUR-BUR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC02SHEBUR-BUR",
+   "idx": 0,
+   "name": "Adrien Burdet",
+   "title": "Adrien Burdet wins",
+   "slug": "KXITFMATCH-26DEC02SHEBUR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796211000,
+   "whale": {
+    "q": 0.52,
+    "usd": 1040,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796203760,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.53,
+   "createdAt": 1796204210,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.44,
+    "mid": 0.445,
+    "depth": null,
+    "at": 1796204212,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.45,
+   "filledAt": 1796204210,
+   "taker": true,
+   "feeUnits": 0.0385,
+   "priceSource": "kalshi market",
+   "slippageCents": -7,
+   "close": {
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796204212,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796204210-966",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072aee7c-7171-8b33-7f7e-e33f2a9283d8|KXITFWMATCH-26DEC02SAHVOS-SAH|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02SAHVOS-SAH|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02SAHVOS-SAH",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02SAHVOS-SAH",
+   "idx": 0,
+   "name": "nour sahnoun",
+   "title": "nour sahnoun wins",
+   "slug": "KXITFWMATCH-26DEC02SAHVOS",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796211000,
+   "whale": {
+    "q": 0.89,
+    "usd": 4378,
+    "score": 64,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796203946,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.9,
+   "createdAt": 1796204210,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": 0.85,
+    "mid": 0.86,
+    "depth": null,
+    "at": 1796204211,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.87,
+   "filledAt": 1796204210,
+   "taker": true,
+   "feeUnits": 0.0091,
+   "priceSource": "kalshi market",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.87,
+    "mid": 0.86,
+    "at": 1796204211,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796204210-967",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xf80f9b46df603ac061c7c52e9f98b2a703e15b8e|0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d|1",
+   "pickKey": "Polymarket|0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d|1",
+   "marketKey": "Polymarket|0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d",
+   "venue": "Polymarket",
+   "conditionId": "0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Chelsea FC win on 2026-12-02?",
+   "slug": "epl-che-cry-2026-12-02",
+   "league": "EPL",
+   "marketType": "moneyline",
+   "start": 1796239800,
+   "whale": {
+    "q": 0.4,
+    "usd": 1254,
+    "score": 48,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796203729,
+    "wallet": "0xf80f9b46df603ac061c7c52e9f98b2a703e15b8e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.41,
+   "createdAt": 1796204210,
+   "quoteAtOrder": {
+    "ask": 0.41,
+    "bid": 0.4,
+    "mid": 0.405,
+    "depth": 28411.93,
+    "at": 1796204212,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.41,
+   "filledAt": 1796204210,
+   "taker": true,
+   "feeUnits": 0.0177,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1796204212,
+    "minsBefore": 593,
+    "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFWMATCH-26NOV30ERVANU-ANU|0|price 95¢ is over 90¢": 1796031000,
-  "Kalshi|KXITFWMATCH-26NOV30ERVANU-ANU|0|price is over 30 min old": 1796031000,
-  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price 96¢ is over 90¢": 1796031000,
-  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price 95¢ is over 90¢": 1796031000,
-  "Kalshi|KXITFWMATCH-26NOV30POTJAD-JAD|0|price is over 30 min old": 1796031000,
   "Kalshi|KXITFWMATCH-26NOV30RICKIM-KIM|1|price 97¢ is over 90¢": 1796036400,
   "Kalshi|KXITFWMATCH-26NOV30RICKIM-KIM|1|price 93¢ is over 90¢": 1796036400,
   "Polymarket|0x7fdcc2504f8a8d5471e37fb760f39c35cb65ceda33c4739f4ff6ecd4c705c40a|1|already tried this pick": 1796034600,
