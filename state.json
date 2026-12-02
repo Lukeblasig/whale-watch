@@ -52723,8 +52723,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796210840,
-    "minsBefore": 393,
+    "at": 1796211403,
+    "minsBefore": 383,
     "source": "kalshi market"
    }
   },
@@ -54965,8 +54965,8 @@
     "bid": 0.58,
     "ask": 0.6,
     "mid": 0.59,
-    "at": 1796210840,
-    "minsBefore": 4533,
+    "at": 1796211403,
+    "minsBefore": 4523,
     "source": "polymarket book"
    }
   },
@@ -55677,8 +55677,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796210840,
-    "minsBefore": 483,
+    "at": 1796211403,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -56148,8 +56148,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796210840,
-    "minsBefore": 783,
+    "at": 1796211403,
+    "minsBefore": 773,
     "source": "polymarket book"
    }
   },
@@ -56381,8 +56381,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796210840,
-    "minsBefore": 528,
+    "at": 1796211403,
+    "minsBefore": 518,
     "source": "polymarket book"
    }
   },
@@ -56970,8 +56970,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796210840,
-    "minsBefore": 163,
+    "at": 1796211403,
+    "minsBefore": 153,
     "source": "kalshi market"
    }
   },
@@ -57192,8 +57192,8 @@
     "bid": 0.4,
     "ask": 0.41,
     "mid": 0.405,
-    "at": 1796210840,
-    "minsBefore": 483,
+    "at": 1796211404,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -57416,8 +57416,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796210841,
-    "minsBefore": 483,
+    "at": 1796211403,
+    "minsBefore": 473,
     "source": "polymarket book"
    }
   },
@@ -57525,11 +57525,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.6,
-    "ask": 0.61,
-    "mid": 0.605,
-    "at": 1796210840,
-    "minsBefore": 33,
+    "bid": 0.68,
+    "ask": 0.7,
+    "mid": 0.69,
+    "at": 1796211403,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -57581,11 +57581,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796210840,
-    "minsBefore": 63,
+    "bid": 0.83,
+    "ask": 0.85,
+    "mid": 0.84,
+    "at": 1796211404,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -57635,11 +57635,65 @@
    "priceSource": "kalshi market",
    "slippageCents": 0,
    "close": {
-    "bid": 0.71,
-    "ask": 0.72,
-    "mid": 0.715,
-    "at": 1796210840,
-    "minsBefore": 123,
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796211404,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796211403-976",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072aec84-af19-a020-a997-f5037a43d483|KXITFMATCH-26DEC02KHAKUK-KHA|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC02KHAKUK-KHA|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC02KHAKUK-KHA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC02KHAKUK-KHA",
+   "idx": 1,
+   "name": "Not Roman Kharlamov",
+   "title": "Roman Kharlamov wins",
+   "slug": "KXITFMATCH-26DEC02KHAKUK",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796212800,
+   "whale": {
+    "q": 0.65,
+    "usd": 4225,
+    "score": 54,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796210784,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1796211403,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.68,
+    "mid": 0.69,
+    "depth": null,
+    "at": 1796211403,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.7,
+    "mid": 0.69,
+    "at": 1796211403,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   }

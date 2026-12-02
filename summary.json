@@ -1,9 +1,9 @@
 {
- "updated": 1796210839,
+ "updated": 1796211403,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 639,
+  "orders": 640,
   "fills": 523,
   "settled": 506,
   "w": 306,
@@ -20,20 +20,20 @@
   ],
   "whaleUnits": -13.17,
   "whaleRoi": -2.6,
-  "clvN": 511,
-  "clvAvgCents": 2.68,
-  "clvAvgPct": 13.2,
-  "clvBeatPct": 45.01,
+  "clvN": 514,
+  "clvAvgCents": 2.77,
+  "clvAvgPct": 13.37,
+  "clvBeatPct": 45.33,
   "clvCI": [
-   1.77,
-   3.58
+   1.86,
+   3.68
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -2.27,
   "takerPct": 87.19,
   "liveQuotePct": 99.04,
   "open": 17,
-  "resting": 3,
+  "resting": 4,
   "cancelled": 113
  },
  "byRule": {
@@ -729,13 +729,13 @@
    ],
    "whaleUnits": -7.16,
    "whaleRoi": -17.9,
-   "clvN": 41,
-   "clvAvgCents": 18.18,
-   "clvAvgPct": 111.43,
-   "clvBeatPct": 80.49,
+   "clvN": 43,
+   "clvAvgCents": 18.55,
+   "clvAvgPct": 109.1,
+   "clvBeatPct": 81.4,
    "clvCI": [
-    12.63,
-    23.73
+    13.23,
+    23.87
    ],
    "medianSlipCents": -11,
    "avgSlipCents": -14.39,
@@ -746,7 +746,7 @@
    "cancelled": 6
   },
   "itf50": {
-   "orders": 80,
+   "orders": 81,
    "fills": 64,
    "settled": 62,
    "w": 47,
@@ -763,20 +763,20 @@
    ],
    "whaleUnits": 0.25,
    "whaleRoi": 0.4,
-   "clvN": 62,
-   "clvAvgCents": 12.05,
-   "clvAvgPct": 38.26,
-   "clvBeatPct": 74.19,
+   "clvN": 63,
+   "clvAvgCents": 11.95,
+   "clvAvgPct": 37.76,
+   "clvBeatPct": 74.6,
    "clvCI": [
-    7.85,
-    16.25
+    7.82,
+    16.09
    ],
    "medianSlipCents": -6,
    "avgSlipCents": -8.25,
    "takerPct": 75,
    "liveQuotePct": 93.75,
    "open": 2,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 16
   },
   "soc7090agree40": {
@@ -992,8 +992,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 20,
- "unitsToday": 22,
+ "openUnits": 21,
+ "unitsToday": 23,
  "drawdown": {
   "units": -0.02,
   "max": 27.23,
@@ -1006,7 +1006,7 @@
    "label": "Beat the close after 500 bets",
    "status": "pass",
    "progress": 1,
-   "detail": "Average CLV +2.68¢ on 511 bets. Audit: stop if fills don't beat the close."
+   "detail": "Average CLV +2.77¢ on 514 bets. Audit: stop if fills don't beat the close."
   },
   {
    "id": "roi",
@@ -1026,7 +1026,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.4540612599206349,
+   "progress": 0.4542943948412698,
    "detail": "1.8 weeks, 506 settled bets"
   }
  ],
@@ -1268,18 +1268,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796210839,
+  "at": 1796211403,
   "status": "ok",
-  "candidates": 19,
-  "ordered": 3,
-  "filled": 1,
-  "rested": 2,
+  "candidates": 18,
+  "ordered": 1,
+  "filled": 0,
+  "rested": 1,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 1,
-  "closes": 13
+  "cancelled": 0,
+  "closes": 12
  },
- "dataUpdated": 1796210726,
+ "dataUpdated": 1796211309,
  "killSwitch": false
 }
