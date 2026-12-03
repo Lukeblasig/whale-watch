@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796264260,
-    "minsBefore": 3642,
+    "at": 1796264863,
+    "minsBefore": 3632,
     "source": "polymarket book"
    }
   },
@@ -57991,7 +57991,7 @@
     "at": 1796215024,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.67,
    "filledAt": 1796215023,
    "taker": true,
@@ -58005,7 +58005,12 @@
     "at": 1796255822,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0099,
+   "whaleUnits": -1,
+   "settledAt": 1796264860
   },
   {
    "id": "1796215023-981",
@@ -58045,7 +58050,7 @@
     "at": 1796215024,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.73,
    "filledAt": 1796215023,
    "taker": true,
@@ -58059,7 +58064,12 @@
     "at": 1796255823,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.3699,
+   "units": 0.3618,
+   "whaleUnits": 0.38888888888888895,
+   "settledAt": 1796264860
   },
   {
    "id": "1796218029-982",
@@ -58160,7 +58170,7 @@
     "at": 1796219236,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.56,
    "filledAt": 1796219235,
    "taker": true,
@@ -58174,7 +58184,12 @@
     "at": 1796255823,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7857,
+   "units": 0.7725,
+   "whaleUnits": 0.818181818181818,
+   "settledAt": 1796264860
   },
   {
    "id": "1796220431-984",
@@ -58344,8 +58359,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796264260,
-    "minsBefore": 3642,
+    "at": 1796264863,
+    "minsBefore": 3632,
     "source": "polymarket book"
    }
   },
@@ -58510,8 +58525,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796264260,
-    "minsBefore": 3642,
+    "at": 1796264863,
+    "minsBefore": 3632,
     "source": "polymarket book"
    }
   },
