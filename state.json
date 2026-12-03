@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796261246,
-    "minsBefore": 3693,
+    "at": 1796261816,
+    "minsBefore": 3683,
     "source": "polymarket book"
    }
   },
@@ -58344,8 +58344,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796261246,
-    "minsBefore": 3693,
+    "at": 1796261816,
+    "minsBefore": 3683,
     "source": "polymarket book"
    }
   },
@@ -58510,8 +58510,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796261246,
-    "minsBefore": 3693,
+    "at": 1796261816,
+    "minsBefore": 3683,
     "source": "polymarket book"
    }
   },
@@ -60146,6 +60146,118 @@
     "mid": 0.525,
     "at": 1796257659,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796261816-1018",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x95c6c9a6727ed203e97230dda61ab19a020e1508|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0",
+   "pickKey": "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0",
+   "marketKey": "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805",
+   "venue": "Polymarket",
+   "conditionId": "0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Deportivo Toluca FC win on 2026-12-02?",
+   "slug": "mex-tol-caz-2026-12-02",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796263200,
+   "whale": {
+    "q": 0.43,
+    "usd": 1720,
+    "score": 46,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796260330,
+    "wallet": "0x95c6c9a6727ed203e97230dda61ab19a020e1508"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1796261816,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.44,
+    "mid": 0.445,
+    "depth": 103396.11,
+    "at": 1796261816,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796261816,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796261816-1019",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl7090s70_3h",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0xd321511a1ad6a71f4ea9ba4333ab7585f238aca8d60d74875f068bbbfa473da6|1",
+   "pickKey": "Polymarket|0xd321511a1ad6a71f4ea9ba4333ab7585f238aca8d60d74875f068bbbfa473da6|1",
+   "marketKey": "Polymarket|0xd321511a1ad6a71f4ea9ba4333ab7585f238aca8d60d74875f068bbbfa473da6",
+   "venue": "Polymarket",
+   "conditionId": "0xd321511a1ad6a71f4ea9ba4333ab7585f238aca8d60d74875f068bbbfa473da6",
+   "idx": 1,
+   "name": "Suns",
+   "title": "Kings vs. Suns",
+   "slug": "nba-sac-phx-2026-12-02",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796263200,
+   "whale": {
+    "q": 0.75,
+    "usd": 67500,
+    "score": 88,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796261017,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.76,
+   "createdAt": 1796261816,
+   "quoteAtOrder": {
+    "ask": 0.76,
+    "bid": 0.75,
+    "mid": 0.755,
+    "depth": 99794.66,
+    "at": 1796261816,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.76,
+   "filledAt": 1796261816,
+   "taker": true,
+   "feeUnits": 0.0072,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796261816,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
