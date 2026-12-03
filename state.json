@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796278659,
-    "minsBefore": 3402,
+    "at": 1796279213,
+    "minsBefore": 3393,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796278659,
-    "minsBefore": 3402,
+    "at": 1796279213,
+    "minsBefore": 3393,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796278659,
-    "minsBefore": 3402,
+    "at": 1796279213,
+    "minsBefore": 3393,
     "source": "polymarket book"
    }
   },
@@ -60359,8 +60359,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796278658,
-    "minsBefore": 12,
+    "at": 1796279213,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   },
@@ -60458,7 +60458,7 @@
     "at": 1796273217,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60472,7 +60472,9 @@
     "at": 1796274085,
     "minsBefore": 89,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796279212,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796276244-1023",
@@ -60630,11 +60632,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.84,
-    "ask": 0.85,
-    "mid": 0.845,
-    "at": 1796278659,
-    "minsBefore": 72,
+    "bid": 0.85,
+    "ask": 0.87,
+    "mid": 0.86,
+    "at": 1796279213,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   },
@@ -60684,11 +60686,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.84,
-    "ask": 0.85,
-    "mid": 0.845,
-    "at": 1796278659,
-    "minsBefore": 72,
+    "bid": 0.9,
+    "ask": 0.91,
+    "mid": 0.905,
+    "at": 1796279213,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   }
@@ -60761,7 +60763,8 @@
   "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600,
   "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0|already tried this pick": 1796263200,
   "Polymarket|0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5|0|starts in under 10 min": 1796268600,
-  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 91¢ is over 90¢": 1796284800
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 91¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 97¢ is over 90¢": 1796284800
  },
  "firstAlert": {}
 }
