@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796301421,
-    "minsBefore": 3023,
+    "at": 1796302024,
+    "minsBefore": 3013,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796301421,
-    "minsBefore": 3023,
+    "at": 1796302024,
+    "minsBefore": 3013,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796301422,
-    "minsBefore": 3023,
+    "at": 1796302024,
+    "minsBefore": 3013,
     "source": "polymarket book"
    }
   },
@@ -61445,11 +61445,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -13,
    "close": {
-    "bid": 0.7,
-    "ask": 0.71,
-    "mid": 0.705,
-    "at": 1796301421,
-    "minsBefore": 53,
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796302024,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -61506,8 +61506,62 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796301422,
-    "minsBefore": 128,
+    "at": 1796302024,
+    "minsBefore": 118,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796302023-1041",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x0a39b3b29ab3b7dd753aa96fde4ecab3f2dbb0b9|0x9c9e017e724621b77e4a80c9e38aeb7731c4535c8b95eb537ff452e352cbb8ab|0",
+   "pickKey": "Polymarket|0x9c9e017e724621b77e4a80c9e38aeb7731c4535c8b95eb537ff452e352cbb8ab|0",
+   "marketKey": "Polymarket|0x9c9e017e724621b77e4a80c9e38aeb7731c4535c8b95eb537ff452e352cbb8ab",
+   "venue": "Polymarket",
+   "conditionId": "0x9c9e017e724621b77e4a80c9e38aeb7731c4535c8b95eb537ff452e352cbb8ab",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Al Shabab Saudi Club win on 2026-12-03?",
+   "slug": "spl-sha-ett-2026-12-03",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796308800,
+   "whale": {
+    "q": 0.5,
+    "usd": 9287,
+    "score": 40,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796300880,
+    "wallet": "0x0a39b3b29ab3b7dd753aa96fde4ecab3f2dbb0b9"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796302023,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.49,
+    "mid": 0.495,
+    "depth": 9938.1,
+    "at": 1796302024,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1796302023,
+   "taker": true,
+   "feeUnits": 0.015,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.49,
+    "ask": 0.5,
+    "mid": 0.495,
+    "at": 1796302024,
+    "minsBefore": 113,
     "source": "polymarket book"
    }
   }
