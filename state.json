@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796323653,
-    "minsBefore": 2652,
+    "at": 1796324244,
+    "minsBefore": 2643,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796323653,
-    "minsBefore": 2652,
+    "at": 1796324244,
+    "minsBefore": 2643,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796323653,
-    "minsBefore": 2652,
+    "at": 1796324244,
+    "minsBefore": 2643,
     "source": "polymarket book"
    }
   },
@@ -61520,7 +61520,7 @@
     "at": 1796300232,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.79,
    "filledAt": 1796300230,
    "taker": true,
@@ -61534,7 +61534,12 @@
     "at": 1796308639,
     "minsBefore": 8,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.2658,
+   "units": 0.2595,
+   "whaleUnits": 0.282051282051282,
+   "settledAt": 1796324242
   },
   {
    "id": "1796302023-1041",
@@ -62157,11 +62162,65 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.4,
    "close": {
-    "bid": 0.5,
-    "ask": 0.51,
-    "mid": 0.505,
-    "at": 1796323653,
-    "minsBefore": 72,
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
+    "at": 1796324244,
+    "minsBefore": 63,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796324242-1052",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0xdaa11bd6a04364877c00f92b8c8d12ac65c8cc9b8af73b5f551c2e71b7d03f5e|1",
+   "pickKey": "Polymarket|0xdaa11bd6a04364877c00f92b8c8d12ac65c8cc9b8af73b5f551c2e71b7d03f5e|1",
+   "marketKey": "Polymarket|0xdaa11bd6a04364877c00f92b8c8d12ac65c8cc9b8af73b5f551c2e71b7d03f5e",
+   "venue": "Polymarket",
+   "conditionId": "0xdaa11bd6a04364877c00f92b8c8d12ac65c8cc9b8af73b5f551c2e71b7d03f5e",
+   "idx": 1,
+   "name": "Fulham FC",
+   "title": "Spread: Tottenham Hotspur FC (-1.5)",
+   "slug": "epl-tot-ful-2026-12-03-more-markets",
+   "league": "EPL",
+   "marketType": "spread",
+   "start": 1796328000,
+   "whale": {
+    "q": 0.71,
+    "usd": 4386,
+    "score": 61,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796323688,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796324242,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": 1121,
+    "at": 1796324244,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796324244,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   }
