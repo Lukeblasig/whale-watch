@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796299637,
-    "minsBefore": 3053,
+    "at": 1796300231,
+    "minsBefore": 3043,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796299637,
-    "minsBefore": 3053,
+    "at": 1796300231,
+    "minsBefore": 3043,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796299637,
-    "minsBefore": 3053,
+    "at": 1796300231,
+    "minsBefore": 3043,
     "source": "polymarket book"
    }
   },
@@ -61225,11 +61225,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.73,
-    "ask": 0.78,
-    "mid": 0.755,
-    "at": 1796299637,
-    "minsBefore": 53,
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796300231,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -61391,11 +61391,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.3,
-    "ask": 0.31,
-    "mid": 0.305,
-    "at": 1796299637,
-    "minsBefore": 53,
+    "bid": 0.03,
+    "ask": 0.06,
+    "mid": 0.045,
+    "at": 1796300231,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -61445,12 +61445,70 @@
    "priceSource": "kalshi market",
    "slippageCents": -13,
    "close": {
-    "bid": 0.48,
-    "ask": 0.5,
-    "mid": 0.49,
-    "at": 1796299637,
-    "minsBefore": 83,
+    "bid": 0.38,
+    "ask": 0.46,
+    "mid": 0.42,
+    "at": 1796300231,
+    "minsBefore": 73,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796300230-1040",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl7090s70_3h",
+   "alsoMatched": [
+    "soc7090s60",
+    "sharpMl70",
+    "osoc70"
+   ],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x01d5700b635217b8805796e23cc22f73077f7a381022056bef6227aca0745a55|1",
+   "pickKey": "Polymarket|0x01d5700b635217b8805796e23cc22f73077f7a381022056bef6227aca0745a55|1",
+   "marketKey": "Polymarket|0x01d5700b635217b8805796e23cc22f73077f7a381022056bef6227aca0745a55",
+   "venue": "Polymarket",
+   "conditionId": "0x01d5700b635217b8805796e23cc22f73077f7a381022056bef6227aca0745a55",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Abha Saudi Club win on 2026-12-03?",
+   "slug": "spl-taa-abh-2026-12-03",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796309100,
+   "whale": {
+    "q": 0.78,
+    "usd": 6159,
+    "score": 71,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796299356,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796300230,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 3804.65,
+    "at": 1796300232,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796300230,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796300232,
+    "minsBefore": 148,
+    "source": "polymarket book"
    }
   }
  ],
@@ -61531,7 +61589,8 @@
   "Kalshi|KXITFWMATCH-26DEC03STAPED-PED|0|already tried this pick": 1796295600,
   "Kalshi|KXITFWMATCH-26DEC03SMIMAT-MAT|0|already tried this pick": 1796299200,
   "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 98¢ is over 90¢": 1796302800,
-  "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 97¢ is over 90¢": 1796302800
+  "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 97¢ is over 90¢": 1796302800,
+  "Kalshi|KXITFWMATCH-26DEC03BLAAND-AND|1|price 92¢ is over 90¢": 1796302800
  },
  "firstAlert": {}
 }
