@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796282820,
-    "minsBefore": 3333,
+    "at": 1796283412,
+    "minsBefore": 3323,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796282820,
-    "minsBefore": 3333,
+    "at": 1796283412,
+    "minsBefore": 3323,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796282820,
-    "minsBefore": 3333,
+    "at": 1796283412,
+    "minsBefore": 3323,
     "source": "polymarket book"
    }
   },
@@ -60404,7 +60404,7 @@
     "at": 1796272032,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.27,
    "filledAt": 1796272031,
    "taker": true,
@@ -60418,7 +60418,12 @@
     "at": 1796272183,
     "minsBefore": 120,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0511,
+   "whaleUnits": -1,
+   "settledAt": 1796283411
   },
   {
    "id": "1796273214-1022",
@@ -60746,11 +60751,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.91,
-    "ask": 0.93,
-    "mid": 0.92,
-    "at": 1796282821,
-    "minsBefore": 33,
+    "bid": 0.94,
+    "ask": 0.95,
+    "mid": 0.945,
+    "at": 1796283412,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -60802,11 +60807,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.91,
-    "ask": 0.93,
-    "mid": 0.92,
-    "at": 1796282821,
-    "minsBefore": 33,
+    "bid": 0.94,
+    "ask": 0.95,
+    "mid": 0.945,
+    "at": 1796283412,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -60856,11 +60861,67 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.78,
-    "ask": 0.81,
-    "mid": 0.795,
-    "at": 1796282821,
-    "minsBefore": 33,
+    "bid": 0.75,
+    "ask": 0.79,
+    "mid": 0.77,
+    "at": 1796283412,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796283411-1030",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad1f5-3501-b16a-b1ab-28e5d41f77bf|KXITFMATCH-26DEC03SODLOM-LOM|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03SODLOM-LOM|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03SODLOM-LOM",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03SODLOM-LOM",
+   "idx": 0,
+   "name": "Grigoriy Lomakin",
+   "title": "Grigoriy Lomakin wins",
+   "slug": "KXITFMATCH-26DEC03SODLOM",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796288400,
+   "whale": {
+    "q": 0.42,
+    "usd": 1012,
+    "score": 52,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796282973,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796283411,
+   "quoteAtOrder": {
+    "ask": 0.54,
+    "bid": 0.53,
+    "mid": 0.535,
+    "depth": null,
+    "at": 1796283413,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796283413,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   }
@@ -60869,7 +60930,6 @@
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA|0|price 98¢ is over 90¢": 1796112000,
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA|0|price 92¢ is over 90¢": 1796112000,
   "Kalshi|KXITFMATCH-26DEC01CHACHA2-CHA2|1|price 92¢ is over 90¢": 1796112000,
-  "Kalshi|KXITFWMATCH-26NOV30MIKAAH-AAH|1|already tried this pick": 1796110200,
   "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|price 96¢ is over 90¢": 1796115600,
   "Kalshi|KXITFMATCH-26DEC01MIRIAN-MIR|1|starts in under 10 min": 1796115600,
   "Kalshi|KXITFMATCH-26DEC01MADMUJ-MAD|0|starts in under 10 min": 1796126400,
