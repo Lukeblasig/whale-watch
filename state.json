@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796324244,
-    "minsBefore": 2643,
+    "at": 1796324866,
+    "minsBefore": 2632,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796324244,
-    "minsBefore": 2643,
+    "at": 1796324866,
+    "minsBefore": 2632,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796324244,
-    "minsBefore": 2643,
+    "at": 1796324866,
+    "minsBefore": 2632,
     "source": "polymarket book"
    }
   },
@@ -61932,7 +61932,7 @@
     "at": 1796311624,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.38,
    "filledAt": 1796311623,
    "taker": true,
@@ -61946,7 +61946,12 @@
     "at": 1796319840,
     "minsBefore": 16,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.6316,
+   "units": 1.5882,
+   "whaleUnits": 0.7857142857142856,
+   "settledAt": 1796324864
   },
   {
    "id": "1796321223-1048",
@@ -62162,11 +62167,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.4,
    "close": {
-    "bid": 0.52,
-    "ask": 0.53,
-    "mid": 0.525,
-    "at": 1796324244,
-    "minsBefore": 63,
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796324866,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -62216,18 +62221,126 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.73,
-    "ask": 0.74,
-    "mid": 0.735,
-    "at": 1796324244,
-    "minsBefore": 63,
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796324866,
+    "minsBefore": 52,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796324864-1053",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0xf64fb64fd09dfd62e14dd9b4f4486cb5cc7beed7|0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e|1",
+   "pickKey": "Polymarket|0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e|1",
+   "marketKey": "Polymarket|0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e",
+   "venue": "Polymarket",
+   "conditionId": "0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Tottenham Hotspur FC win on 2026-12-03?",
+   "slug": "epl-tot-ful-2026-12-03",
+   "league": "EPL",
+   "marketType": "moneyline",
+   "start": 1796328000,
+   "whale": {
+    "q": 0.49,
+    "usd": 7465,
+    "score": 44,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796324240,
+    "wallet": "0xf64fb64fd09dfd62e14dd9b4f4486cb5cc7beed7"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796324864,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.49,
+    "mid": 0.495,
+    "depth": 45330.62,
+    "at": 1796324866,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1796324864,
+   "taker": true,
+   "feeUnits": 0.015,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.49,
+    "ask": 0.5,
+    "mid": 0.495,
+    "at": 1796324866,
+    "minsBefore": 52,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796324864-1054",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029|0x6ab9743b318739e38ff6d702fcd661a95a234ba7faeacb2c690f1824d09a6b3e|1",
+   "pickKey": "Polymarket|0x6ab9743b318739e38ff6d702fcd661a95a234ba7faeacb2c690f1824d09a6b3e|1",
+   "marketKey": "Polymarket|0x6ab9743b318739e38ff6d702fcd661a95a234ba7faeacb2c690f1824d09a6b3e",
+   "venue": "Polymarket",
+   "conditionId": "0x6ab9743b318739e38ff6d702fcd661a95a234ba7faeacb2c690f1824d09a6b3e",
+   "idx": 1,
+   "name": "Rams",
+   "title": "Chiefs vs. Rams",
+   "slug": "nfl-kc-la-2026-12-04",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1796346900,
+   "whale": {
+    "q": 0.48,
+    "usd": 50000,
+    "score": 87,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796324312,
+    "wallet": "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.49,
+   "createdAt": 1796324864,
+   "quoteAtOrder": {
+    "ask": 0.49,
+    "bid": 0.48,
+    "mid": 0.485,
+    "depth": 1481283.5,
+    "at": 1796324866,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.49,
+   "filledAt": 1796324864,
+   "taker": true,
+   "feeUnits": 0.0153,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.48,
+    "ask": 0.49,
+    "mid": 0.485,
+    "at": 1796324866,
+    "minsBefore": 367,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFMATCH-26DEC01TIMNOL-NOL|0|starts in under 10 min": 1796151600,
-  "Kalshi|KXITFWMATCH-26DEC01PUMCAT-PUM|1|starts in under 10 min": 1796151600,
   "Kalshi|KXITFMATCH-26DEC01ALMAME-AME|1|price 97¢ is over 90¢": 1796155200,
   "Polymarket|0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d|1|already tried this pick": 1796154300,
   "Kalshi|KXITFMATCH-26DEC01ALMAME-AME|1|price 96¢ is over 90¢": 1796155200,
@@ -62301,7 +62414,8 @@
   "Kalshi|KXITFMATCH-26DEC03GONHER-HER|0|starts in under 10 min": 1796313600,
   "Polymarket|0x6a1e84cfa69d40e88bcd11f60d3802440c61e751d6206bce2d68dbb80559e31c|0|starts in under 10 min": 1796319000,
   "Kalshi|KXITFMATCH-26DEC03SCHDOM-DOM|0|starts in under 10 min": 1796320800,
-  "Kalshi|KXITFMATCH-26DEC03ZEICON-ZEI|0|already tried this pick": 1796322600
+  "Kalshi|KXITFMATCH-26DEC03ZEICON-ZEI|0|already tried this pick": 1796322600,
+  "Kalshi|KXWTACHALLENGERMATCH-26DEC03JACFAL-JAC|0|starts in under 10 min": 1796325000
  },
  "firstAlert": {}
 }
