@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796320649,
-    "minsBefore": 2703,
+    "at": 1796321224,
+    "minsBefore": 2693,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796320649,
-    "minsBefore": 2703,
+    "at": 1796321224,
+    "minsBefore": 2693,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796320649,
-    "minsBefore": 2703,
+    "at": 1796321224,
+    "minsBefore": 2693,
     "source": "polymarket book"
    }
   },
@@ -61932,11 +61932,119 @@
     "minsBefore": 16,
     "source": "last fill in feed (not a live quote)"
    }
+  },
+  {
+   "id": "1796321223-1048",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ac93a-7f39-9309-c0be-5b65347be965|KXITFMATCH-26DEC03ZEICON-ZEI|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03ZEICON-ZEI|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03ZEICON-ZEI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03ZEICON-ZEI",
+   "idx": 0,
+   "name": "Gonzalo Zeitune",
+   "title": "Gonzalo Zeitune wins",
+   "slug": "KXITFMATCH-26DEC03ZEICON",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796322600,
+   "whale": {
+    "q": 0.46,
+    "usd": 1674,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796320640,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.47,
+   "createdAt": 1796321223,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": null,
+    "at": 1796321224,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796321224,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796321223-1049",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac940-d631-8357-2697-6898a3df88e6|KXITFMATCH-26DEC03MANMUN-MUN|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03MANMUN-MUN|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03MANMUN-MUN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03MANMUN-MUN",
+   "idx": 0,
+   "name": "Patrik Munkhammar",
+   "title": "Patrik Munkhammar wins",
+   "slug": "KXITFMATCH-26DEC03MANMUN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796324400,
+   "whale": {
+    "q": 0.78,
+    "usd": 3631,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796321074,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796321223,
+   "quoteAtOrder": {
+    "ask": 0.76,
+    "bid": 0.75,
+    "mid": 0.755,
+    "depth": null,
+    "at": 1796321224,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.76,
+   "filledAt": 1796321223,
+   "taker": true,
+   "feeUnits": 0.0168,
+   "priceSource": "kalshi market",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796321224,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
-  "Kalshi|KXITFMATCH-26DEC01GARSWE-GAR|0|price 92¢ is over 90¢": 1796148000,
-  "Kalshi|KXITFMATCH-26DEC01GARSWE-GAR|0|starts in under 10 min": 1796148000,
   "Kalshi|KXITFMATCH-26DEC01ORTCOO-COO|0|starts in under 10 min": 1796149800,
   "Kalshi|KXITFMATCH-26DEC01TIMNOL-NOL|0|starts in under 10 min": 1796151600,
   "Kalshi|KXITFWMATCH-26DEC01PUMCAT-PUM|1|starts in under 10 min": 1796151600,
