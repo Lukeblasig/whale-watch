@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796305670,
-    "minsBefore": 2952,
+    "at": 1796306244,
+    "minsBefore": 2943,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796305670,
-    "minsBefore": 2952,
+    "at": 1796306244,
+    "minsBefore": 2943,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796305670,
-    "minsBefore": 2952,
+    "at": 1796306244,
+    "minsBefore": 2943,
     "source": "polymarket book"
    }
   },
@@ -61516,8 +61516,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796305670,
-    "minsBefore": 57,
+    "at": 1796306244,
+    "minsBefore": 48,
     "source": "polymarket book"
    }
   },
@@ -61570,9 +61570,117 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796305670,
-    "minsBefore": 52,
+    "at": 1796306244,
+    "minsBefore": 43,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796306243-1042",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072acc99-4df9-acf3-bfa8-e7c54f7682f6|KXITFWMATCH-26DEC03CEURUS-CEU|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03CEURUS-CEU|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03CEURUS-CEU",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03CEURUS-CEU",
+   "idx": 1,
+   "name": "Not Ann Akasha Ceuca",
+   "title": "Ann Akasha Ceuca wins",
+   "slug": "KXITFWMATCH-26DEC03CEURUS",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796313600,
+   "whale": {
+    "q": 0.83,
+    "usd": 2190,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796305916,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.84,
+   "createdAt": 1796306243,
+   "quoteAtOrder": {
+    "ask": 0.78,
+    "bid": 0.76,
+    "mid": 0.77,
+    "depth": null,
+    "at": 1796306244,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.78,
+   "filledAt": 1796306243,
+   "taker": true,
+   "feeUnits": 0.0154,
+   "priceSource": "kalshi market",
+   "slippageCents": -5,
+   "close": {
+    "bid": 0.76,
+    "ask": 0.78,
+    "mid": 0.77,
+    "at": 1796306244,
+    "minsBefore": 123,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796306243-1043",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072acc94-f571-bee5-182a-5c5195a4a47f|KXITFMATCH-26DEC03OLINOA-NOA|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03OLINOA-NOA|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03OLINOA-NOA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03OLINOA-NOA",
+   "idx": 1,
+   "name": "Not Kaue Noatto",
+   "title": "Kaue Noatto wins",
+   "slug": "KXITFMATCH-26DEC03OLINOA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796313600,
+   "whale": {
+    "q": 0.74,
+    "usd": 3800,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796306019,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.75,
+   "createdAt": 1796306243,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796306244,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796306244,
+    "minsBefore": 123,
+    "source": "kalshi market"
    }
   }
  ],
