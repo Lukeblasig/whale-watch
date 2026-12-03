@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796281037,
-    "minsBefore": 3363,
+    "at": 1796281624,
+    "minsBefore": 3353,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796281037,
-    "minsBefore": 3363,
+    "at": 1796281624,
+    "minsBefore": 3353,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796281037,
-    "minsBefore": 3363,
+    "at": 1796281624,
+    "minsBefore": 3353,
     "source": "polymarket book"
    }
   },
@@ -60697,6 +60697,60 @@
     "minsBefore": 55,
     "source": "last fill in feed (not a live quote)"
    }
+  },
+  {
+   "id": "1796281623-1027",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad06f-0871-8c77-9e6d-09a9747f7b00|KXITFWMATCH-26DEC03PANJAM-PAN|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03PANJAM-PAN|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03PANJAM-PAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03PANJAM-PAN",
+   "idx": 0,
+   "name": "Maria Pankratova",
+   "title": "Maria Pankratova wins",
+   "slug": "KXITFWMATCH-26DEC03PANJAM",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796284800,
+   "whale": {
+    "q": 0.73,
+    "usd": 4114,
+    "score": 71,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796281378,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796281623,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796281624,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796281624,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
@@ -60768,7 +60822,10 @@
   "Polymarket|0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5|0|starts in under 10 min": 1796268600,
   "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 91¢ is over 90¢": 1796284800,
   "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 97¢ is over 90¢": 1796284800,
-  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price is over 30 min old": 1796284800
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price is over 30 min old": 1796284800,
+  "Polymarket|0xa43ebfd5e5d558a051ed33c001320e1b0f91df95ebe537787c39d28f7e8031e3|1|starts in under 10 min": 1796282100,
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 91¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 91¢ is over 90¢": 1796284800
  },
  "firstAlert": {}
 }
