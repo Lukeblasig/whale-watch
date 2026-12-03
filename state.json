@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796296027,
-    "minsBefore": 3113,
+    "at": 1796296653,
+    "minsBefore": 3102,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796296027,
-    "minsBefore": 3113,
+    "at": 1796296653,
+    "minsBefore": 3102,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796296027,
-    "minsBefore": 3113,
+    "at": 1796296653,
+    "minsBefore": 3102,
     "source": "polymarket book"
    }
   },
@@ -61164,12 +61164,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.93,
-    "ask": 0.95,
-    "mid": 0.94,
-    "at": 1796296027,
-    "minsBefore": 83,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.96,
+    "mid": 0.96,
+    "at": 1796296083,
+    "minsBefore": 82,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -61220,11 +61220,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.91,
-    "ask": 0.92,
-    "mid": 0.915,
-    "at": 1796296027,
-    "minsBefore": 113,
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796296653,
+    "minsBefore": 102,
     "source": "kalshi market"
    }
   },
@@ -61275,10 +61275,120 @@
    "slippageCents": null,
    "close": {
     "bid": 0.73,
-    "ask": 0.78,
-    "mid": 0.755,
-    "at": 1796296027,
-    "minsBefore": 53,
+    "ask": 0.77,
+    "mid": 0.75,
+    "at": 1796296653,
+    "minsBefore": 42,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796296652-1037",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad5f7-1f59-a770-968e-5bb9914e0c08|KXITFWMATCH-26DEC03SPIMAR-MAR|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03SPIMAR-MAR|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03SPIMAR-MAR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03SPIMAR-MAR",
+   "idx": 0,
+   "name": "Carlota Martinez Cirez",
+   "title": "Carlota Martinez Cirez wins",
+   "slug": "KXITFWMATCH-26DEC03SPIMAR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796301000,
+   "whale": {
+    "q": 0.71,
+    "usd": 2356,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796296156,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796296652,
+   "quoteAtOrder": {
+    "ask": 0.63,
+    "bid": 0.62,
+    "mid": 0.625,
+    "depth": null,
+    "at": 1796296653,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.63,
+   "filledAt": 1796296652,
+   "taker": true,
+   "feeUnits": 0.0259,
+   "priceSource": "kalshi market",
+   "slippageCents": -8,
+   "close": {
+    "bid": 0.62,
+    "ask": 0.63,
+    "mid": 0.625,
+    "at": 1796296653,
+    "minsBefore": 72,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796296652-1038",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad6ad-0bc9-b0ac-11f6-4d3f08107c92|KXITFWMATCH-26DEC03ESQZAA-ZAA|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03ESQZAA-ZAA|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03ESQZAA-ZAA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03ESQZAA-ZAA",
+   "idx": 0,
+   "name": "Lisa Zaar",
+   "title": "Lisa Zaar wins",
+   "slug": "KXITFWMATCH-26DEC03ESQZAA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796302800,
+   "whale": {
+    "q": 0.56,
+    "usd": 1270,
+    "score": 67,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796293574,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796296652,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.69,
+    "mid": 0.695,
+    "depth": null,
+    "at": 1796296653,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796296653,
+    "minsBefore": 102,
     "source": "kalshi market"
    }
   }
