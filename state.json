@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796280410,
-    "minsBefore": 3373,
+    "at": 1796281037,
+    "minsBefore": 3363,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796280410,
-    "minsBefore": 3373,
+    "at": 1796281037,
+    "minsBefore": 3363,
     "source": "polymarket book"
    }
   },
@@ -58532,11 +58532,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1,
    "close": {
-    "bid": 0.51,
+    "bid": 0.5,
     "ask": 0.52,
-    "mid": 0.515,
-    "at": 1796280410,
-    "minsBefore": 3373,
+    "mid": 0.51,
+    "at": 1796281037,
+    "minsBefore": 3363,
     "source": "polymarket book"
    }
   },
@@ -60514,7 +60514,7 @@
     "at": 1796276246,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60528,7 +60528,9 @@
     "at": 1796277731,
     "minsBefore": 58,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796281036,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796276244-1024",
@@ -60568,7 +60570,7 @@
     "at": 1796276246,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60582,7 +60584,9 @@
     "at": 1796277799,
     "minsBefore": 57,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796281036,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796278036-1025",
@@ -60763,7 +60767,8 @@
   "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0|already tried this pick": 1796263200,
   "Polymarket|0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5|0|starts in under 10 min": 1796268600,
   "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 91¢ is over 90¢": 1796284800,
-  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 97¢ is over 90¢": 1796284800
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 97¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price is over 30 min old": 1796284800
  },
  "firstAlert": {}
 }

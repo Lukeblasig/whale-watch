@@ -692,3 +692,7 @@
 {"t":1796279213,"type":"run","status":"ok","candidates":10,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":1,"closes":10,"openUnits":11,"unitsToday":2}
 {"t":1796279825,"type":"run","status":"ok","candidates":10,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":7,"openUnits":11,"unitsToday":2}
 {"t":1796280411,"type":"run","status":"ok","candidates":8,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":7,"openUnits":11,"unitsToday":2}
+{"t":1796281037,"type":"cancel","id":"1796276244-1023","rule":"itf50","shadow":false,"reason":"unfilled at the start-time cutoff"}
+{"t":1796281037,"type":"cancel","id":"1796276244-1024","rule":"itf50","shadow":false,"reason":"unfilled at the start-time cutoff"}
+{"t":1796281037,"type":"skip","reason":"price is over 30 min old","rule":"itf50","pick":{"venue":"Kalshi","league":"ITF tennis","title":"Radimir Lutkovskii wins","side":"Radimir Lutkovskii","start":1796284800,"whaleKey":"anon:072ad096-2f59-bd51-d437-1da10d64bb60|KXITFMATCH-26DEC03LUTIAN-LUT|0","q":0.73,"score":70,"sharp":false,"marketType":"moneyline"},"quote":{"ask":0.97,"source":"last fill in feed (not a live quote)"}}
+{"t":1796281037,"type":"run","status":"ok","candidates":8,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":2,"closes":7,"openUnits":9,"unitsToday":2}
