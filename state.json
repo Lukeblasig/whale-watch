@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796278037,
-    "minsBefore": 3413,
+    "at": 1796278659,
+    "minsBefore": 3402,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796278037,
-    "minsBefore": 3413,
+    "at": 1796278659,
+    "minsBefore": 3402,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796278037,
-    "minsBefore": 3413,
+    "at": 1796278659,
+    "minsBefore": 3402,
     "source": "polymarket book"
    }
   },
@@ -60356,11 +60356,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.6,
-    "ask": 0.61,
-    "mid": 0.605,
-    "at": 1796278037,
-    "minsBefore": 23,
+    "bid": 0.61,
+    "ask": 0.62,
+    "mid": 0.615,
+    "at": 1796278658,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -60630,11 +60630,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.49,
-    "ask": 0.5,
-    "mid": 0.495,
-    "at": 1796278037,
-    "minsBefore": 83,
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796278659,
+    "minsBefore": 72,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796278658-1026",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad0ac-6a49-ba6f-4142-61eba1d326a0|KXITFMATCH-26DEC02VERMEH-MEH|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC02VERMEH-MEH|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC02VERMEH-MEH",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC02VERMEH-MEH",
+   "idx": 1,
+   "name": "Not Rohan Mehra",
+   "title": "Rohan Mehra wins",
+   "slug": "KXITFMATCH-26DEC02VERMEH",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796283000,
+   "whale": {
+    "q": 0.77,
+    "usd": 2437,
+    "score": 51,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796278406,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796278658,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": null,
+    "at": 1796278659,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796278659,
+    "minsBefore": 72,
     "source": "kalshi market"
    }
   }
@@ -60706,7 +60760,8 @@
   "Polymarket|0x151f341e6f66f4aa7864e6bd8ac9c872c6ac6ded4abda903fe5c03cdbcc910f1|0|starts in under 10 min": 1796256000,
   "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600,
   "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0|already tried this pick": 1796263200,
-  "Polymarket|0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5|0|starts in under 10 min": 1796268600
+  "Polymarket|0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5|0|starts in under 10 min": 1796268600,
+  "Kalshi|KXITFMATCH-26DEC03LUTIAN-LUT|0|price 91¢ is over 90¢": 1796284800
  },
  "firstAlert": {}
 }
