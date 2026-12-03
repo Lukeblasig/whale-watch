@@ -828,3 +828,5 @@
 {"t":1796320016,"type":"settle","id":"1796306243-1042","rule":"itf50","shadow":false,"result":"W","units":0.2667,"fee":0.0154,"whaleUnits":0.20481927710843378,"fill":0.78,"whaleQ":0.83,"closeMid":0.835}
 {"t":1796320016,"type":"settle","id":"1796306824-1045","rule":"itf50","shadow":false,"result":"W","units":0.2069,"fee":0.0126,"whaleUnits":0.17647058823529416,"fill":0.82,"whaleQ":0.85,"closeMid":0.84}
 {"t":1796320017,"type":"run","status":"ok","candidates":7,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":2,"cancelled":0,"closes":4,"openUnits":9,"unitsToday":15}
+{"t":1796320649,"type":"skip","reason":"starts in under 10 min","rule":"itf50","pick":{"venue":"Kalshi","league":"ITF tennis","title":"Mathys Domenc wins","side":"Mathys Domenc","start":1796320800,"whaleKey":"anon:072ac90d-bcf1-be86-ea65-b439172eac3b|KXITFMATCH-26DEC03SCHDOM-DOM|0","q":0.81,"score":55,"sharp":false,"marketType":"moneyline"},"quote":{"ask":0.96,"source":"kalshi market"}}
+{"t":1796320649,"type":"run","status":"ok","candidates":8,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":4,"openUnits":9,"unitsToday":15}
