@@ -1,5 +1,5 @@
 {
- "updated": 1796287602,
+ "updated": 1796288227,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -33,8 +33,8 @@
   "takerPct": 87.12,
   "liveQuotePct": 98.93,
   "open": 7,
-  "resting": 2,
-  "cancelled": 134
+  "resting": 1,
+  "cancelled": 135
  },
  "byRule": {
   "ucl7090s60": {
@@ -748,8 +748,8 @@
    "takerPct": 63.46,
    "liveQuotePct": 96.15,
    "open": 0,
-   "resting": 2,
-   "cancelled": 16
+   "resting": 1,
+   "cancelled": 17
   },
   "itf50": {
    "orders": 95,
@@ -1026,8 +1026,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 9,
- "unitsToday": 4,
+ "openUnits": 8,
+ "unitsToday": 3,
  "drawdown": {
   "units": -6.11,
   "max": 27.23,
@@ -1060,7 +1060,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.48579199735449735,
+   "progress": 0.48605034722222223,
    "detail": "1.9 weeks, 552 settled bets"
   }
  ],
@@ -1308,18 +1308,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796287602,
+  "at": 1796288227,
   "status": "ok",
   "candidates": 8,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
-  "skipped": 0,
+  "skipped": 1,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 0,
+  "cancelled": 1,
   "closes": 5
  },
- "dataUpdated": 1796287504,
+ "dataUpdated": 1796288119,
  "killSwitch": false
 }
