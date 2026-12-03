@@ -1,10 +1,10 @@
 {
- "updated": 1796321223,
+ "updated": 1796321857,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 713,
-  "fills": 573,
+  "orders": 714,
+  "fills": 574,
   "settled": 563,
   "w": 339,
   "l": 224,
@@ -29,10 +29,10 @@
    3.59
   ],
   "medianSlipCents": 0,
-  "avgSlipCents": -2.66,
-  "takerPct": 87.09,
+  "avgSlipCents": -2.68,
+  "takerPct": 87.11,
   "liveQuotePct": 98.95,
-  "open": 10,
+  "open": 11,
   "resting": 1,
   "cancelled": 139
  },
@@ -718,8 +718,8 @@
    "cancelled": 3
   },
   "itf4060s50": {
-   "orders": 76,
-   "fills": 56,
+   "orders": 77,
+   "fills": 57,
    "settled": 55,
    "w": 23,
    "l": 32,
@@ -744,10 +744,10 @@
     21.79
    ],
    "medianSlipCents": -11,
-   "avgSlipCents": -14.14,
-   "takerPct": 62.5,
-   "liveQuotePct": 96.43,
-   "open": 1,
+   "avgSlipCents": -14.09,
+   "takerPct": 63.16,
+   "liveQuotePct": 96.49,
+   "open": 2,
    "resting": 1,
    "cancelled": 19
   },
@@ -1026,8 +1026,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 11,
- "unitsToday": 17,
+ "openUnits": 12,
+ "unitsToday": 18,
  "drawdown": {
   "units": -6.68,
   "max": 27.23,
@@ -1054,13 +1054,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 573 fills"
+   "detail": "Median 0.00¢ over 574 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.4996895667989418,
+   "progress": 0.4999516369047619,
    "detail": "2.0 weeks, 563 settled bets"
   }
  ],
@@ -1308,18 +1308,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796321223,
+  "at": 1796321857,
   "status": "ok",
-  "candidates": 8,
-  "ordered": 2,
+  "candidates": 10,
+  "ordered": 1,
   "filled": 1,
-  "rested": 1,
+  "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 3
+  "closes": 5
  },
- "dataUpdated": 1796321118,
+ "dataUpdated": 1796321732,
  "killSwitch": false
 }
