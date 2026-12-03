@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796339811,
-    "minsBefore": 2383,
+    "at": 1796340430,
+    "minsBefore": 2373,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796339811,
-    "minsBefore": 2383,
+    "at": 1796340430,
+    "minsBefore": 2373,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796339811,
-    "minsBefore": 2383,
+    "at": 1796340430,
+    "minsBefore": 2373,
     "source": "polymarket book"
    }
   },
@@ -62356,8 +62356,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796339811,
-    "minsBefore": 118,
+    "at": 1796340430,
+    "minsBefore": 108,
     "source": "polymarket book"
    }
   },
@@ -62632,11 +62632,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.47,
-    "ask": 0.49,
-    "mid": 0.48,
-    "at": 1796339811,
-    "minsBefore": 88,
+    "bid": 0.46,
+    "ask": 0.48,
+    "mid": 0.47,
+    "at": 1796340430,
+    "minsBefore": 78,
     "source": "kalshi market"
    }
   },
@@ -62688,11 +62688,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -15,
    "close": {
-    "bid": 0.27,
-    "ask": 0.3,
-    "mid": 0.285,
-    "at": 1796339811,
-    "minsBefore": 88,
+    "bid": 0.28,
+    "ask": 0.39,
+    "mid": 0.335,
+    "at": 1796340430,
+    "minsBefore": 78,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796340429-1061",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac3b6-c401-b1c2-3356-8a28d00eac4f|KXLALIGAGAME-26DEC05BARRCC-BAR|0",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC05BARRCC-BAR|0",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC05BARRCC-BAR",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+   "idx": 0,
+   "name": "Barcelona",
+   "title": "Barcelona wins",
+   "slug": "KXLALIGAGAME-26DEC05BARRCC",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796500800,
+   "whale": {
+    "q": 0.87,
+    "usd": 12440,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796339955,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.88,
+   "createdAt": 1796340429,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": null,
+    "at": 1796340430,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.86,
+   "filledAt": 1796340429,
+   "taker": true,
+   "feeUnits": 0.0098,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1796340430,
+    "minsBefore": 2673,
     "source": "kalshi market"
    }
   }
