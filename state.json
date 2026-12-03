@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796275632,
-    "minsBefore": 3453,
+    "at": 1796276246,
+    "minsBefore": 3443,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796275632,
-    "minsBefore": 3453,
+    "at": 1796276245,
+    "minsBefore": 3443,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796275632,
-    "minsBefore": 3453,
+    "at": 1796276246,
+    "minsBefore": 3443,
     "source": "polymarket book"
    }
   },
@@ -60359,8 +60359,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796275632,
-    "minsBefore": 63,
+    "at": 1796276245,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -60472,6 +60472,114 @@
     "at": 1796274085,
     "minsBefore": 89,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796276244-1023",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad3e4-4cb1-9232-529a-292f3fd66c5a|KXITFWMATCH-26DEC02SAWAHL-AHL|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02SAWAHL-AHL|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02SAWAHL-AHL",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02SAWAHL-AHL",
+   "idx": 0,
+   "name": "Shruti Ahlawat",
+   "title": "Shruti Ahlawat wins",
+   "slug": "KXITFWMATCH-26DEC02SAWAHL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796281200,
+   "whale": {
+    "q": 0.67,
+    "usd": 2720,
+    "score": 70,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796275766,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.68,
+   "createdAt": 1796276244,
+   "quoteAtOrder": {
+    "ask": 0.76,
+    "bid": 0.75,
+    "mid": 0.755,
+    "depth": null,
+    "at": 1796276246,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796276246,
+    "minsBefore": 83,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796276244-1024",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad3e8-2651-9e49-d75a-78ac3a982ced|KXITFWMATCH-26DEC02SAWAHL-SAW|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC02SAWAHL-SAW|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC02SAWAHL-SAW",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC02SAWAHL-SAW",
+   "idx": 1,
+   "name": "Not Madhurima Sawant",
+   "title": "Madhurima Sawant wins",
+   "slug": "KXITFWMATCH-26DEC02SAWAHL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796281200,
+   "whale": {
+    "q": 0.67,
+    "usd": 3460,
+    "score": 70,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796275837,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.68,
+   "createdAt": 1796276244,
+   "quoteAtOrder": {
+    "ask": 0.73,
+    "bid": 0.72,
+    "mid": 0.725,
+    "depth": null,
+    "at": 1796276246,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796276246,
+    "minsBefore": 83,
+    "source": "kalshi market"
    }
   }
  ],
