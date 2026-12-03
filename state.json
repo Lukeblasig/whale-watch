@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796295408,
-    "minsBefore": 3123,
+    "at": 1796296027,
+    "minsBefore": 3113,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796295408,
-    "minsBefore": 3123,
+    "at": 1796296027,
+    "minsBefore": 3113,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796295409,
-    "minsBefore": 3123,
+    "at": 1796296027,
+    "minsBefore": 3113,
     "source": "polymarket book"
    }
   },
@@ -61164,11 +61164,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.75,
-    "ask": 0.78,
-    "mid": 0.765,
-    "at": 1796295409,
-    "minsBefore": 93,
+    "bid": 0.93,
+    "ask": 0.95,
+    "mid": 0.94,
+    "at": 1796296027,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -61220,11 +61220,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796295409,
-    "minsBefore": 123,
+    "bid": 0.91,
+    "ask": 0.92,
+    "mid": 0.915,
+    "at": 1796296027,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796296026-1036",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad5b4-5901-b9c6-d335-2b852c8e4f42|KXITFWMATCH-26DEC03SMIMAT-MAT|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03SMIMAT-MAT|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03SMIMAT-MAT",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03SMIMAT-MAT",
+   "idx": 0,
+   "name": "Martha Matoula",
+   "title": "Martha Matoula wins",
+   "slug": "KXITFWMATCH-26DEC03SMIMAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796299200,
+   "whale": {
+    "q": 0.74,
+    "usd": 2919,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796295540,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.75,
+   "createdAt": 1796296026,
+   "quoteAtOrder": {
+    "ask": 0.78,
+    "bid": 0.73,
+    "mid": 0.755,
+    "depth": null,
+    "at": 1796296027,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.78,
+    "mid": 0.755,
+    "at": 1796296027,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   }
