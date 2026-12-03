@@ -54970,8 +54970,8 @@
     "bid": 0.57,
     "ask": 0.59,
     "mid": 0.58,
-    "at": 1796327228,
-    "minsBefore": 2593,
+    "at": 1796327885,
+    "minsBefore": 2582,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796327228,
-    "minsBefore": 2593,
+    "at": 1796327885,
+    "minsBefore": 2582,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796327228,
-    "minsBefore": 2593,
+    "at": 1796327885,
+    "minsBefore": 2582,
     "source": "polymarket book"
    }
   },
@@ -62175,8 +62175,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796327228,
-    "minsBefore": 13,
+    "at": 1796327885,
+    "minsBefore": 2,
     "source": "polymarket book"
    }
   },
@@ -62218,7 +62218,7 @@
     "at": 1796324244,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -62229,10 +62229,12 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796327228,
-    "minsBefore": 13,
+    "at": 1796327885,
+    "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1796327885,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796324864-1053",
@@ -62283,8 +62285,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796327228,
-    "minsBefore": 13,
+    "at": 1796327885,
+    "minsBefore": 2,
     "source": "polymarket book"
    }
   },
@@ -62339,9 +62341,63 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796327228,
-    "minsBefore": 328,
+    "at": 1796327885,
+    "minsBefore": 317,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796327885-1055",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac8a7-8651-b858-b556-ea78ff2e1302|KXITFMATCH-26DEC03KAPCRI-KAP|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03KAPCRI-KAP|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03KAPCRI-KAP",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03KAPCRI-KAP",
+   "idx": 1,
+   "name": "Not Kabeer Kapasi",
+   "title": "Kabeer Kapasi wins",
+   "slug": "KXITFMATCH-26DEC03KAPCRI",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796332025,
+   "whale": {
+    "q": 0.88,
+    "usd": 1550,
+    "score": 57,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796327401,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.89,
+   "createdAt": 1796327885,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.81,
+    "mid": 0.815,
+    "depth": null,
+    "at": 1796327886,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.82,
+   "filledAt": 1796327885,
+   "taker": true,
+   "feeUnits": 0.0126,
+   "priceSource": "kalshi market",
+   "slippageCents": -6,
+   "close": {
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796327886,
+    "minsBefore": 69,
+    "source": "kalshi market"
    }
   }
  ],
@@ -62419,7 +62475,8 @@
   "Polymarket|0x6a1e84cfa69d40e88bcd11f60d3802440c61e751d6206bce2d68dbb80559e31c|0|starts in under 10 min": 1796319000,
   "Kalshi|KXITFMATCH-26DEC03SCHDOM-DOM|0|starts in under 10 min": 1796320800,
   "Kalshi|KXITFMATCH-26DEC03ZEICON-ZEI|0|already tried this pick": 1796322600,
-  "Kalshi|KXWTACHALLENGERMATCH-26DEC03JACFAL-JAC|0|starts in under 10 min": 1796325000
+  "Kalshi|KXWTACHALLENGERMATCH-26DEC03JACFAL-JAC|0|starts in under 10 min": 1796325000,
+  "Polymarket|0xdaa11bd6a04364877c00f92b8c8d12ac65c8cc9b8af73b5f551c2e71b7d03f5e|1|already tried this pick": 1796328000
  },
  "firstAlert": {}
 }
