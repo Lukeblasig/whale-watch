@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796293599,
-    "minsBefore": 3153,
+    "at": 1796294215,
+    "minsBefore": 3143,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796293599,
-    "minsBefore": 3153,
+    "at": 1796294215,
+    "minsBefore": 3143,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796293599,
-    "minsBefore": 3153,
+    "at": 1796294215,
+    "minsBefore": 3143,
     "source": "polymarket book"
    }
   },
@@ -61047,11 +61047,121 @@
    "priceSource": "kalshi market",
    "slippageCents": -40,
    "close": {
-    "bid": 0.02,
-    "ask": 0.03,
-    "mid": 0.025,
-    "at": 1796293599,
-    "minsBefore": 33,
+    "bid": null,
+    "ask": 0.31,
+    "mid": 0.31,
+    "at": 1796292878,
+    "minsBefore": 45,
+    "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796294214-1033",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad6eb-0219-845b-15e6-a5c475381ad5|KXITFWMATCH-26DEC03STAPED-PED|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03STAPED-PED|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03STAPED-PED",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03STAPED-PED",
+   "idx": 0,
+   "name": "Giorgia Pedone",
+   "title": "Giorgia Pedone wins",
+   "slug": "KXITFWMATCH-26DEC03STAPED",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796295600,
+   "whale": {
+    "q": 0.47,
+    "usd": 1550,
+    "score": 56,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796292628,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1796294214,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796294215,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796294215,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796294214-1034",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad6ab-a089-b653-b4e1-4bb1ea206837|KXITFWMATCH-26DEC03VAZGAI-VAZ|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03VAZGAI-VAZ|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03VAZGAI-VAZ",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03VAZGAI-VAZ",
+   "idx": 0,
+   "name": "Carla Vazquez Alcudia",
+   "title": "Carla Vazquez Alcudia wins",
+   "slug": "KXITFWMATCH-26DEC03VAZGAI",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796301000,
+   "whale": {
+    "q": 0.82,
+    "usd": 6228,
+    "score": 66,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796294006,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.83,
+   "createdAt": 1796294214,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.75,
+    "mid": 0.77,
+    "depth": null,
+    "at": 1796294215,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796294214,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "kalshi market",
+   "slippageCents": -3,
+   "close": {
+    "bid": 0.75,
+    "ask": 0.79,
+    "mid": 0.77,
+    "at": 1796294215,
+    "minsBefore": 113,
     "source": "kalshi market"
    }
   }
