@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796306244,
-    "minsBefore": 2943,
+    "at": 1796306826,
+    "minsBefore": 2933,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796306244,
-    "minsBefore": 2943,
+    "at": 1796306826,
+    "minsBefore": 2933,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796306244,
-    "minsBefore": 2943,
+    "at": 1796306826,
+    "minsBefore": 2933,
     "source": "polymarket book"
    }
   },
@@ -61222,7 +61222,7 @@
     "at": 1796294810,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.51,
    "filledAt": 1796298433,
    "taker": false,
@@ -61236,7 +61236,12 @@
     "at": 1796300900,
     "minsBefore": 32,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.9608,
+   "units": 0.9608,
+   "whaleUnits": 0.6949152542372882,
+   "settledAt": 1796306824
   },
   {
    "id": "1796296026-1036",
@@ -61393,7 +61398,7 @@
     "at": 1796296653,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.48,
    "filledAt": 1796298433,
    "taker": false,
@@ -61407,7 +61412,12 @@
     "at": 1796296415,
     "minsBefore": 106,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1796306824
   },
   {
    "id": "1796299635-1039",
@@ -61516,8 +61526,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796306244,
-    "minsBefore": 48,
+    "at": 1796306826,
+    "minsBefore": 38,
     "source": "polymarket book"
    }
   },
@@ -61570,8 +61580,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796306244,
-    "minsBefore": 43,
+    "at": 1796306826,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -61621,11 +61631,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.76,
-    "ask": 0.78,
-    "mid": 0.77,
-    "at": 1796306244,
-    "minsBefore": 123,
+    "bid": 0.78,
+    "ask": 0.84,
+    "mid": 0.81,
+    "at": 1796306826,
+    "minsBefore": 113,
     "source": "kalshi market"
    }
   },
@@ -61675,11 +61685,119 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796306244,
-    "minsBefore": 123,
+    "bid": 0.94,
+    "ask": 0.95,
+    "mid": 0.945,
+    "at": 1796306826,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796306824-1044",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072accfc-a3d1-bf2e-927f-7c59b2446d70|KXITFMATCH-26DEC03PINDES-DES|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03PINDES-DES|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03PINDES-DES",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03PINDES-DES",
+   "idx": 0,
+   "name": "Kenny De Schepper",
+   "title": "Kenny De Schepper wins",
+   "slug": "KXITFMATCH-26DEC03PINDES",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796308200,
+   "whale": {
+    "q": 0.66,
+    "usd": 2880,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796306356,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.67,
+   "createdAt": 1796306824,
+   "quoteAtOrder": {
+    "ask": 0.21,
+    "bid": 0.2,
+    "mid": 0.205,
+    "depth": null,
+    "at": 1796306826,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.21,
+   "filledAt": 1796306824,
+   "taker": true,
+   "feeUnits": 0.0553,
+   "priceSource": "kalshi market",
+   "slippageCents": -45,
+   "close": {
+    "bid": 0.2,
+    "ask": 0.21,
+    "mid": 0.205,
+    "at": 1796306826,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796306824-1045",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072acc99-4df9-9d44-1a25-6a93c7d0a037|KXITFWMATCH-26DEC03CEURUS-RUS|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03CEURUS-RUS|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03CEURUS-RUS",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03CEURUS-RUS",
+   "idx": 0,
+   "name": "Arantxa Rus",
+   "title": "Arantxa Rus wins",
+   "slug": "KXITFWMATCH-26DEC03CEURUS",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796313600,
+   "whale": {
+    "q": 0.85,
+    "usd": 4126,
+    "score": 52,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796305916,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.86,
+   "createdAt": 1796306824,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.79,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796306826,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.82,
+   "filledAt": 1796306824,
+   "taker": true,
+   "feeUnits": 0.0126,
+   "priceSource": "kalshi market",
+   "slippageCents": -3,
+   "close": {
+    "bid": 0.79,
+    "ask": 0.82,
+    "mid": 0.805,
+    "at": 1796306826,
+    "minsBefore": 113,
     "source": "kalshi market"
    }
   }
@@ -61763,7 +61881,8 @@
   "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 98¢ is over 90¢": 1796302800,
   "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 97¢ is over 90¢": 1796302800,
   "Kalshi|KXITFWMATCH-26DEC03BLAAND-AND|1|price 92¢ is over 90¢": 1796302800,
-  "Kalshi|KXITFWMATCH-26DEC03BLAAND-AND|1|price 98¢ is over 90¢": 1796302800
+  "Kalshi|KXITFWMATCH-26DEC03BLAAND-AND|1|price 98¢ is over 90¢": 1796302800,
+  "Kalshi|KXITFMATCH-26DEC03OLINOA-OLI|0|price 95¢ is over 90¢": 1796313600
  },
  "firstAlert": {}
 }
