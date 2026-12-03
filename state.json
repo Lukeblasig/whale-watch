@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796262461,
-    "minsBefore": 3672,
+    "at": 1796263033,
+    "minsBefore": 3663,
     "source": "polymarket book"
    }
   },
@@ -58344,8 +58344,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796262461,
-    "minsBefore": 3672,
+    "at": 1796263033,
+    "minsBefore": 3663,
     "source": "polymarket book"
    }
   },
@@ -58510,8 +58510,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796262461,
-    "minsBefore": 3672,
+    "at": 1796263033,
+    "minsBefore": 3663,
     "source": "polymarket book"
    }
   },
@@ -60189,7 +60189,7 @@
     "at": 1796261816,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60200,10 +60200,12 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796262461,
-    "minsBefore": 12,
+    "at": 1796263033,
+    "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1796263032,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796261816-1019",
@@ -60256,8 +60258,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796262461,
-    "minsBefore": 12,
+    "at": 1796263033,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   }
@@ -60327,7 +60329,8 @@
   "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|starts in under 10 min": 1796252400,
   "Kalshi|KXITFMATCH-26DEC02GON2PAL2-GON2|0|already tried this pick": 1796254200,
   "Polymarket|0x151f341e6f66f4aa7864e6bd8ac9c872c6ac6ded4abda903fe5c03cdbcc910f1|0|starts in under 10 min": 1796256000,
-  "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600
+  "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600,
+  "Polymarket|0x671d22743bba0f247c790b91b44bd98b6bc6bebbca412c9996b6db3163b28805|0|already tried this pick": 1796263200
  },
  "firstAlert": {}
 }
