@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796271442,
-    "minsBefore": 3523,
+    "at": 1796272032,
+    "minsBefore": 3513,
     "source": "polymarket book"
    }
   },
@@ -58359,8 +58359,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796271442,
-    "minsBefore": 3523,
+    "at": 1796272032,
+    "minsBefore": 3513,
     "source": "polymarket book"
    }
   },
@@ -58525,8 +58525,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796271442,
-    "minsBefore": 3523,
+    "at": 1796272032,
+    "minsBefore": 3513,
     "source": "polymarket book"
    }
   },
@@ -60329,9 +60329,65 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796271442,
-    "minsBefore": 133,
+    "at": 1796272032,
+    "minsBefore": 123,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796272031-1021",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad241-bd31-893c-d8b9-402472e22b76|KXITFMATCH-26DEC02KAMCHA-CHA|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC02KAMCHA-CHA|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC02KAMCHA-CHA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC02KAMCHA-CHA",
+   "idx": 0,
+   "name": "Hitesh Chauhan",
+   "title": "Hitesh Chauhan wins",
+   "slug": "KXITFMATCH-26DEC02KAMCHA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796279400,
+   "whale": {
+    "q": 0.4,
+    "usd": 2603,
+    "score": 71,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796270754,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.41,
+   "createdAt": 1796272031,
+   "quoteAtOrder": {
+    "ask": 0.27,
+    "bid": 0.26,
+    "mid": 0.265,
+    "depth": null,
+    "at": 1796272032,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.27,
+   "filledAt": 1796272031,
+   "taker": true,
+   "feeUnits": 0.0511,
+   "priceSource": "kalshi market",
+   "slippageCents": -13,
+   "close": {
+    "bid": 0.26,
+    "ask": 0.27,
+    "mid": 0.265,
+    "at": 1796272032,
+    "minsBefore": 123,
+    "source": "kalshi market"
    }
   }
  ],
