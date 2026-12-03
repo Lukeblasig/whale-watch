@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796258801,
-    "minsBefore": 3733,
+    "at": 1796259427,
+    "minsBefore": 3723,
     "source": "polymarket book"
    }
   },
@@ -58344,8 +58344,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796258801,
-    "minsBefore": 3733,
+    "at": 1796259427,
+    "minsBefore": 3723,
     "source": "polymarket book"
    }
   },
@@ -58510,8 +58510,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796258801,
-    "minsBefore": 3733,
+    "at": 1796259427,
+    "minsBefore": 3723,
     "source": "polymarket book"
    }
   },
@@ -59321,7 +59321,7 @@
     "at": 1796235660,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -59332,10 +59332,12 @@
     "bid": 0.89,
     "ask": 0.9,
     "mid": 0.895,
-    "at": 1796258801,
-    "minsBefore": 13,
+    "at": 1796259427,
+    "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1796259426,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796236133-1004",
@@ -60212,7 +60214,8 @@
   "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|price 91¢ is over 90¢": 1796252400,
   "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|starts in under 10 min": 1796252400,
   "Kalshi|KXITFMATCH-26DEC02GON2PAL2-GON2|0|already tried this pick": 1796254200,
-  "Polymarket|0x151f341e6f66f4aa7864e6bd8ac9c872c6ac6ded4abda903fe5c03cdbcc910f1|0|starts in under 10 min": 1796256000
+  "Polymarket|0x151f341e6f66f4aa7864e6bd8ac9c872c6ac6ded4abda903fe5c03cdbcc910f1|0|starts in under 10 min": 1796256000,
+  "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600
  },
  "firstAlert": {}
 }
