@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796293039,
-    "minsBefore": 3163,
+    "at": 1796293599,
+    "minsBefore": 3153,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796293039,
-    "minsBefore": 3163,
+    "at": 1796293599,
+    "minsBefore": 3153,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796293039,
-    "minsBefore": 3163,
+    "at": 1796293599,
+    "minsBefore": 3153,
     "source": "polymarket book"
    }
   },
@@ -60998,6 +60998,62 @@
    },
    "cancelledAt": 1796291830,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796293599-1032",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad6eb-3151-b987-4cb1-1f647383e2f7|KXITFWMATCH-26DEC03ALLGRA-GRA|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03ALLGRA-GRA|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03ALLGRA-GRA",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03ALLGRA-GRA",
+   "idx": 0,
+   "name": "Valentini Grammatikopoulou",
+   "title": "Valentini Grammatikopoulou wins",
+   "slug": "KXITFWMATCH-26DEC03ALLGRA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796295600,
+   "whale": {
+    "q": 0.43,
+    "usd": 2342,
+    "score": 63,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796292632,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1796293599,
+   "quoteAtOrder": {
+    "ask": 0.03,
+    "bid": 0.02,
+    "mid": 0.025,
+    "depth": null,
+    "at": 1796293599,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.03,
+   "filledAt": 1796293599,
+   "taker": true,
+   "feeUnits": 0.0679,
+   "priceSource": "kalshi market",
+   "slippageCents": -40,
+   "close": {
+    "bid": 0.02,
+    "ask": 0.03,
+    "mid": 0.025,
+    "at": 1796293599,
+    "minsBefore": 33,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
