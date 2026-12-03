@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796311065,
-    "minsBefore": 2862,
+    "at": 1796311624,
+    "minsBefore": 2853,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796311065,
-    "minsBefore": 2862,
+    "at": 1796311624,
+    "minsBefore": 2853,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796311065,
-    "minsBefore": 2862,
+    "at": 1796311624,
+    "minsBefore": 2853,
     "source": "polymarket book"
    }
   },
@@ -61636,11 +61636,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -5,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796311065,
-    "minsBefore": 42,
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796311624,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -61798,11 +61798,121 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796311065,
-    "minsBefore": 42,
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796311624,
+    "minsBefore": 33,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796311623-1046",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ace82-ba11-9e00-9796-4b40689fa621|KXITFWMATCH-26DEC03LESROD-ROD|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03LESROD-ROD|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03LESROD-ROD",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03LESROD-ROD",
+   "idx": 0,
+   "name": "Camila Rodero",
+   "title": "Camila Rodero wins",
+   "slug": "KXITFWMATCH-26DEC03LESROD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796319000,
+   "whale": {
+    "q": 0.68,
+    "usd": 8803,
+    "score": 53,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796311388,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.69,
+   "createdAt": 1796311623,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": null,
+    "at": 1796311624,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.58,
+   "filledAt": 1796311623,
+   "taker": true,
+   "feeUnits": 0.0294,
+   "priceSource": "kalshi market",
+   "slippageCents": -10,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1796311624,
+    "minsBefore": 123,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796311623-1047",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072acda8-0431-9d75-2319-ef5b2ee9ae3f|KXITFMATCH-26DEC03MCCALM-MCC|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03MCCALM-MCC|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03MCCALM-MCC",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03MCCALM-MCC",
+   "idx": 0,
+   "name": "Tristan McCormick",
+   "title": "Tristan McCormick wins",
+   "slug": "KXITFMATCH-26DEC03MCCALM",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796320800,
+   "whale": {
+    "q": 0.56,
+    "usd": 1902,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796310814,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796311623,
+   "quoteAtOrder": {
+    "ask": 0.38,
+    "bid": 0.37,
+    "mid": 0.375,
+    "depth": null,
+    "at": 1796311624,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.38,
+   "filledAt": 1796311623,
+   "taker": true,
+   "feeUnits": 0.0434,
+   "priceSource": "kalshi market",
+   "slippageCents": -18,
+   "close": {
+    "bid": 0.37,
+    "ask": 0.38,
+    "mid": 0.375,
+    "at": 1796311624,
+    "minsBefore": 153,
     "source": "kalshi market"
    }
   }
