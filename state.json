@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796284014,
-    "minsBefore": 3313,
+    "at": 1796284613,
+    "minsBefore": 3303,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796284014,
-    "minsBefore": 3313,
+    "at": 1796284613,
+    "minsBefore": 3303,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796284014,
-    "minsBefore": 3313,
+    "at": 1796284613,
+    "minsBefore": 3303,
     "source": "polymarket book"
    }
   },
@@ -60799,7 +60799,7 @@
     "at": 1796282222,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60807,13 +60807,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.98,
-    "ask": 0.99,
-    "mid": 0.985,
-    "at": 1796284014,
-    "minsBefore": 13,
-    "source": "kalshi market"
-   }
+    "bid": null,
+    "ask": 0.95,
+    "mid": 0.95,
+    "at": 1796283411,
+    "minsBefore": 23,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "cancelledAt": 1796284612,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796282819-1029",
@@ -60853,7 +60855,7 @@
     "at": 1796282821,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60861,13 +60863,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.81,
-    "ask": 0.82,
-    "mid": 0.815,
-    "at": 1796284014,
-    "minsBefore": 13,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796284613,
+    "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "cancelledAt": 1796284612,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796283411-1030",
@@ -60917,11 +60921,67 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.7,
-    "ask": 0.72,
-    "mid": 0.71,
-    "at": 1796284014,
-    "minsBefore": 73,
+    "bid": 0.84,
+    "ask": 0.87,
+    "mid": 0.855,
+    "at": 1796284613,
+    "minsBefore": 63,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796284612-1031",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ad1af-4b09-a795-141e-1fca5efd2e00|KXITFWMATCH-26DEC03NOGBRU-NOG|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03NOGBRU-NOG|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03NOGBRU-NOG",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03NOGBRU-NOG",
+   "idx": 0,
+   "name": "Sae Noguchi",
+   "title": "Sae Noguchi wins",
+   "slug": "KXITFWMATCH-26DEC03NOGBRU",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796292000,
+   "whale": {
+    "q": 0.53,
+    "usd": 3585,
+    "score": 75,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796283902,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.54,
+   "createdAt": 1796284612,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": null,
+    "at": 1796284613,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796284613,
+    "minsBefore": 123,
     "source": "kalshi market"
    }
   }
@@ -61001,7 +61061,8 @@
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 94¢ is over 90¢": 1796284800,
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 93¢ is over 90¢": 1796284800,
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 93¢ is over 90¢": 1796284800,
-  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 95¢ is over 90¢": 1796284800
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 95¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFWMATCH-26DEC03DESDIP-DIP|0|already tried this pick": 1796284800
  },
  "firstAlert": {}
 }
