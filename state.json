@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796299014,
-    "minsBefore": 3063,
+    "at": 1796299637,
+    "minsBefore": 3053,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796299014,
-    "minsBefore": 3063,
+    "at": 1796299637,
+    "minsBefore": 3053,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796299014,
-    "minsBefore": 3063,
+    "at": 1796299637,
+    "minsBefore": 3053,
     "source": "polymarket book"
    }
   },
@@ -61044,7 +61044,7 @@
     "at": 1796293599,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.03,
    "filledAt": 1796293599,
    "taker": true,
@@ -61058,7 +61058,12 @@
     "at": 1796292878,
     "minsBefore": 45,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0679,
+   "whaleUnits": -1,
+   "settledAt": 1796299635
   },
   {
    "id": "1796294214-1033",
@@ -61220,11 +61225,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -8,
    "close": {
-    "bid": 0.63,
-    "ask": 0.64,
-    "mid": 0.635,
-    "at": 1796299014,
-    "minsBefore": 63,
+    "bid": 0.73,
+    "ask": 0.78,
+    "mid": 0.755,
+    "at": 1796299637,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -61389,14 +61394,67 @@
     "bid": 0.3,
     "ask": 0.31,
     "mid": 0.305,
-    "at": 1796299014,
-    "minsBefore": 63,
+    "at": 1796299637,
+    "minsBefore": 53,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796299635-1039",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad4ec-9201-9f6c-0fc0-13f81d1feaa8|KXITFWMATCH-26DEC03GIRTEI-TEI|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03GIRTEI-TEI|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03GIRTEI-TEI",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03GIRTEI-TEI",
+   "idx": 0,
+   "name": "Ares Teixido Garcia",
+   "title": "Ares Teixido Garcia wins",
+   "slug": "KXITFWMATCH-26DEC03GIRTEI",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796304600,
+   "whale": {
+    "q": 0.63,
+    "usd": 2310,
+    "score": 58,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796299364,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796299635,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.48,
+    "mid": 0.49,
+    "depth": null,
+    "at": 1796299637,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1796299635,
+   "taker": true,
+   "feeUnits": 0.035,
+   "priceSource": "kalshi market",
+   "slippageCents": -13,
+   "close": {
+    "bid": 0.48,
+    "ask": 0.5,
+    "mid": 0.49,
+    "at": 1796299637,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFMATCH-26DEC01MADMUJ-MAD|0|starts in under 10 min": 1796126400,
   "Kalshi|KXITFMATCH-26DEC01DEASCH-DEA|1|price 99¢ is over 90¢": 1796144400,
   "Kalshi|KXITFWMATCH-26DEC01FIRAGR-FIR|0|already tried this pick": 1796140800,
   "Kalshi|KXITFMATCH-26DEC01OLIWEN-WEN|1|price 95¢ is over 90¢": 1796144400,
@@ -61472,7 +61530,8 @@
   "Kalshi|KXITFWMATCH-26DEC03NOGBRU-NOG|0|already tried this pick": 1796292000,
   "Kalshi|KXITFWMATCH-26DEC03STAPED-PED|0|already tried this pick": 1796295600,
   "Kalshi|KXITFWMATCH-26DEC03SMIMAT-MAT|0|already tried this pick": 1796299200,
-  "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 98¢ is over 90¢": 1796302800
+  "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 98¢ is over 90¢": 1796302800,
+  "Kalshi|KXITFMATCH-26DEC03LEOMUN-MUN|0|price 97¢ is over 90¢": 1796302800
  },
  "firstAlert": {}
 }
