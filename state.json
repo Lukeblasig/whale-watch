@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796272621,
-    "minsBefore": 3503,
+    "at": 1796273217,
+    "minsBefore": 3493,
     "source": "polymarket book"
    }
   },
@@ -58359,8 +58359,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796272621,
-    "minsBefore": 3503,
+    "at": 1796273216,
+    "minsBefore": 3493,
     "source": "polymarket book"
    }
   },
@@ -58525,8 +58525,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796272621,
-    "minsBefore": 3503,
+    "at": 1796273217,
+    "minsBefore": 3493,
     "source": "polymarket book"
    }
   },
@@ -60262,7 +60262,7 @@
     "at": 1796261816,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.76,
    "filledAt": 1796261816,
    "taker": true,
@@ -60276,7 +60276,12 @@
     "at": 1796263033,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.3158,
+   "units": 0.3086,
+   "whaleUnits": 0.321353065539112,
+   "settledAt": 1796273214
   },
   {
    "id": "1796270235-1020",
@@ -60329,8 +60334,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796272621,
-    "minsBefore": 113,
+    "at": 1796273217,
+    "minsBefore": 103,
     "source": "polymarket book"
    }
   },
@@ -60382,11 +60387,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -13,
    "close": {
-    "bid": 0.26,
-    "ask": 0.27,
-    "mid": 0.265,
-    "at": 1796272621,
-    "minsBefore": 113,
+    "bid": 0.18,
+    "ask": 0.2,
+    "mid": 0.19,
+    "at": 1796273217,
+    "minsBefore": 103,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796273214-1022",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad2f4-68f1-8d06-187e-1e1712522f7d|KXITFMATCH-26DEC02KAMCHA-KAM|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC02KAMCHA-KAM|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC02KAMCHA-KAM",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC02KAMCHA-KAM",
+   "idx": 0,
+   "name": "Madhwin Kamath",
+   "title": "Madhwin Kamath wins",
+   "slug": "KXITFMATCH-26DEC02KAMCHA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796279400,
+   "whale": {
+    "q": 0.76,
+    "usd": 6307,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796272624,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796273214,
+   "quoteAtOrder": {
+    "ask": 0.83,
+    "bid": 0.78,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796273217,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.83,
+    "mid": 0.805,
+    "at": 1796273217,
+    "minsBefore": 103,
     "source": "kalshi market"
    }
   }
