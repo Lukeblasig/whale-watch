@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796282222,
-    "minsBefore": 3343,
+    "at": 1796282820,
+    "minsBefore": 3333,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796282222,
-    "minsBefore": 3343,
+    "at": 1796282820,
+    "minsBefore": 3333,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796282222,
-    "minsBefore": 3343,
+    "at": 1796282820,
+    "minsBefore": 3333,
     "source": "polymarket book"
    }
   },
@@ -60682,7 +60682,7 @@
     "at": 1796278659,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -60696,7 +60696,9 @@
     "at": 1796279685,
     "minsBefore": 55,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796282819,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796281623-1027",
@@ -60744,11 +60746,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.7,
-    "ask": 0.74,
-    "mid": 0.72,
-    "at": 1796282222,
-    "minsBefore": 43,
+    "bid": 0.91,
+    "ask": 0.93,
+    "mid": 0.92,
+    "at": 1796282821,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -60800,11 +60802,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.71,
-    "ask": 0.72,
-    "mid": 0.715,
-    "at": 1796282222,
-    "minsBefore": 43,
+    "bid": 0.91,
+    "ask": 0.93,
+    "mid": 0.92,
+    "at": 1796282821,
+    "minsBefore": 33,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796282819-1029",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ad1d9-9989-aa9c-6708-3cedd1633a22|KXITFWMATCH-26DEC03DESDIP-DIP|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03DESDIP-DIP|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03DESDIP-DIP",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03DESDIP-DIP",
+   "idx": 0,
+   "name": "Jensi Dipakbhai Kanabar",
+   "title": "Jensi Dipakbhai Kanabar wins",
+   "slug": "KXITFWMATCH-26DEC03DESDIP",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796284800,
+   "whale": {
+    "q": 0.75,
+    "usd": 1831,
+    "score": 65,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796282508,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.76,
+   "createdAt": 1796282819,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.78,
+    "mid": 0.795,
+    "depth": null,
+    "at": 1796282821,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.81,
+    "mid": 0.795,
+    "at": 1796282821,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   }
@@ -60883,7 +60939,9 @@
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 91¢ is over 90¢": 1796284800,
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 91¢ is over 90¢": 1796284800,
   "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 94¢ is over 90¢": 1796284800,
-  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 93¢ is over 90¢": 1796284800
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 93¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-CHE|0|price 93¢ is over 90¢": 1796284800,
+  "Kalshi|KXITFMATCH-26DEC03CHEDOL-DOL|1|price 95¢ is over 90¢": 1796284800
  },
  "firstAlert": {}
 }
