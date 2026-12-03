@@ -54970,8 +54970,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796269646,
-    "minsBefore": 3553,
+    "at": 1796270236,
+    "minsBefore": 3543,
     "source": "polymarket book"
    }
   },
@@ -58359,8 +58359,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796269646,
-    "minsBefore": 3553,
+    "at": 1796270236,
+    "minsBefore": 3543,
     "source": "polymarket book"
    }
   },
@@ -58525,8 +58525,8 @@
     "bid": 0.5,
     "ask": 0.52,
     "mid": 0.51,
-    "at": 1796269646,
-    "minsBefore": 3553,
+    "at": 1796270236,
+    "minsBefore": 3543,
     "source": "polymarket book"
    }
   },
@@ -60275,6 +60275,62 @@
     "mid": 0.755,
     "at": 1796263033,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796270235-1020",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [
+    "esp6090s70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x3ac50c55a94df0e990c132efc49a74964579811458b48a9d43b4a1c4f9ad3774|0",
+   "pickKey": "Polymarket|0x3ac50c55a94df0e990c132efc49a74964579811458b48a9d43b4a1c4f9ad3774|0",
+   "marketKey": "Polymarket|0x3ac50c55a94df0e990c132efc49a74964579811458b48a9d43b4a1c4f9ad3774",
+   "venue": "Polymarket",
+   "conditionId": "0x3ac50c55a94df0e990c132efc49a74964579811458b48a9d43b4a1c4f9ad3774",
+   "idx": 0,
+   "name": "BetBoom Team",
+   "title": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+   "slug": "cs2-bb3-lgc-2026-12-03",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1796279400,
+   "whale": {
+    "q": 0.61,
+    "usd": 69540,
+    "score": 88,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796269524,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.62,
+   "createdAt": 1796270235,
+   "quoteAtOrder": {
+    "ask": 0.61,
+    "bid": 0.6,
+    "mid": 0.605,
+    "depth": 174490.53,
+    "at": 1796270236,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.61,
+   "filledAt": 1796270235,
+   "taker": true,
+   "feeUnits": 0.0117,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.6,
+    "ask": 0.61,
+    "mid": 0.605,
+    "at": 1796270236,
+    "minsBefore": 153,
     "source": "polymarket book"
    }
   }
