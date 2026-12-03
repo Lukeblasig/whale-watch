@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796335649,
-    "minsBefore": 2453,
+    "at": 1796336235,
+    "minsBefore": 2443,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796335649,
-    "minsBefore": 2453,
+    "at": 1796336235,
+    "minsBefore": 2443,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796335649,
-    "minsBefore": 2453,
+    "at": 1796336235,
+    "minsBefore": 2443,
     "source": "polymarket book"
    }
   },
@@ -62169,7 +62169,7 @@
     "at": 1796322418,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.51,
    "filledAt": 1796322417,
    "taker": true,
@@ -62183,7 +62183,12 @@
     "at": 1796327885,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.9608,
+   "units": 0.9461,
+   "whaleUnits": 0.9455252918287937,
+   "settledAt": 1796336234
   },
   {
    "id": "1796324242-1052",
@@ -62279,7 +62284,7 @@
     "at": 1796324866,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.5,
    "filledAt": 1796324864,
    "taker": true,
@@ -62293,7 +62298,12 @@
     "at": 1796327885,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1,
+   "units": 0.985,
+   "whaleUnits": 1.0408163265306123,
+   "settledAt": 1796336234
   },
   {
    "id": "1796324864-1054",
@@ -62346,8 +62356,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796335649,
-    "minsBefore": 188,
+    "at": 1796336235,
+    "minsBefore": 178,
     "source": "polymarket book"
    }
   },
