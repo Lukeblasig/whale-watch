@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796369223,
-    "minsBefore": 1893,
+    "at": 1796369808,
+    "minsBefore": 1883,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796369223,
-    "minsBefore": 1893,
+    "at": 1796369808,
+    "minsBefore": 1883,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796369223,
-    "minsBefore": 1893,
+    "at": 1796369808,
+    "minsBefore": 1883,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796369223,
-    "minsBefore": 2193,
+    "at": 1796369808,
+    "minsBefore": 2183,
     "source": "kalshi market"
    }
   },
@@ -63319,11 +63319,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.65,
-    "ask": 0.66,
-    "mid": 0.655,
-    "at": 1796369223,
-    "minsBefore": 33,
+    "bid": 0.67,
+    "ask": 0.68,
+    "mid": 0.675,
+    "at": 1796369808,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -63373,11 +63373,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.91,
-    "ask": 0.93,
-    "mid": 0.92,
-    "at": 1796369223,
-    "minsBefore": 33,
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796369808,
+    "minsBefore": 23,
     "source": "kalshi market"
    }
   },
@@ -63427,11 +63427,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.4,
-    "ask": 0.41,
-    "mid": 0.405,
-    "at": 1796369223,
-    "minsBefore": 63,
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796369808,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -63483,11 +63483,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.59,
-    "ask": 0.62,
-    "mid": 0.605,
-    "at": 1796369223,
-    "minsBefore": 63,
+    "bid": 0.3,
+    "ask": 0.33,
+    "mid": 0.315,
+    "at": 1796369808,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -63540,19 +63540,70 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796369223,
-    "minsBefore": 468,
+    "at": 1796369808,
+    "minsBefore": 458,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796369807-1076",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac040-18d1-95dd-eafd-2fa56043967b|KXITFMATCH-26DEC04KAMSOD-SOD|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04KAMSOD-SOD",
+   "idx": 1,
+   "name": "Not Saheb Sodhi",
+   "title": "Saheb Sodhi wins",
+   "slug": "KXITFMATCH-26DEC04KAMSOD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796371200,
+   "whale": {
+    "q": 0.79,
+    "usd": 2004,
+    "score": 64,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796368669,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796369807,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.8,
+    "mid": 0.81,
+    "depth": null,
+    "at": 1796369808,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.82,
+    "mid": 0.81,
+    "at": 1796369808,
+    "minsBefore": 23,
+    "source": "kalshi market"
    }
   }
  ],
  "logged": {
-  "Kalshi|KXITFWMATCH-26DEC01JADAUR-JAD|0|price 99¢ is over 90¢": 1796196600,
-  "Kalshi|KXITFWMATCH-26DEC01JADAUR-JAD|0|price 97¢ is over 90¢": 1796196600,
   "Kalshi|KXITFMATCH-26DEC02ALKDOL-DOL|0|price 97¢ is over 90¢": 1796198400,
   "Kalshi|KXITFMATCH-26DEC02BUTKHA-BUT|0|price 98¢ is over 90¢": 1796198400,
   "Kalshi|KXITFMATCH-26DEC02BUTKHA-BUT|0|price 92¢ is over 90¢": 1796198400,
-  "Kalshi|KXITFMATCH-26DEC01JAILOM-JAI|0|already tried this pick": 1796196600,
   "Kalshi|KXITFWMATCH-26DEC02KAPLIN-LIN|1|price 95¢ is over 90¢": 1796202000,
   "Kalshi|KXITFWMATCH-26DEC02KAPLIN-LIN|1|price is over 30 min old": 1796202000,
   "Kalshi|KXITFWMATCH-26DEC02ROTHRA-HRA|0|price 93¢ is over 90¢": 1796209200,
