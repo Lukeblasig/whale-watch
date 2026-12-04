@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796357831,
-    "minsBefore": 2083,
+    "at": 1796358416,
+    "minsBefore": 2073,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796357831,
-    "minsBefore": 2083,
+    "at": 1796358417,
+    "minsBefore": 2073,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796357831,
-    "minsBefore": 2083,
+    "at": 1796358417,
+    "minsBefore": 2073,
     "source": "polymarket book"
    }
   },
@@ -62345,7 +62345,7 @@
     "at": 1796324866,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.49,
    "filledAt": 1796324864,
    "taker": true,
@@ -62359,7 +62359,12 @@
     "at": 1796346633,
     "minsBefore": 4,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0153,
+   "whaleUnits": -1,
+   "settledAt": 1796358415
   },
   {
    "id": "1796327885-1055",
@@ -62745,8 +62750,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796357831,
-    "minsBefore": 2383,
+    "at": 1796358416,
+    "minsBefore": 2373,
     "source": "kalshi market"
    }
   },
@@ -62971,6 +62976,60 @@
    },
    "cancelledAt": 1796353015,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796358415-1066",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac44e-1281-9734-af2c-709d4bbf7df7|KXITFMATCH-26DEC03REJRAT-REJ|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC03REJRAT-REJ|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC03REJRAT-REJ",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC03REJRAT-REJ",
+   "idx": 0,
+   "name": "William Rejchtman Vinciguerra",
+   "title": "William Rejchtman Vinciguerra wins",
+   "slug": "KXITFMATCH-26DEC03REJRAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796367600,
+   "whale": {
+    "q": 0.84,
+    "usd": 1680,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796349060,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.85,
+   "createdAt": 1796358415,
+   "quoteAtOrder": {
+    "ask": 0.53,
+    "bid": 0.52,
+    "mid": 0.525,
+    "depth": null,
+    "at": 1796358417,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.53,
+   "filledAt": 1796358415,
+   "taker": true,
+   "feeUnits": 0.0329,
+   "priceSource": "kalshi market",
+   "slippageCents": -31,
+   "close": {
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
+    "at": 1796358417,
+    "minsBefore": 153,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
