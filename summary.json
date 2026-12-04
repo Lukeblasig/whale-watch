@@ -1,5 +1,5 @@
 {
- "updated": 1796346632,
+ "updated": 1796347045,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,10 +20,10 @@
   ],
   "whaleUnits": -18.1,
   "whaleRoi": -3.16,
-  "clvN": 579,
+  "clvN": 580,
   "clvAvgCents": 2.54,
-  "clvAvgPct": 13.76,
-  "clvBeatPct": 45.94,
+  "clvAvgPct": 13.75,
+  "clvBeatPct": 46.03,
   "clvCI": [
    1.51,
    3.57
@@ -83,12 +83,12 @@
    ],
    "whaleUnits": 2.12,
    "whaleRoi": 10.59,
-   "clvN": 20,
-   "clvAvgCents": 1.12,
-   "clvAvgPct": 2.05,
-   "clvBeatPct": 50,
+   "clvN": 21,
+   "clvAvgCents": 1.19,
+   "clvAvgPct": 2.2,
+   "clvBeatPct": 52.38,
    "clvCI": [
-    -0.28,
+    -0.15,
     2.53
    ],
    "medianSlipCents": 1,
@@ -1040,7 +1040,7 @@
    "label": "Beat the close after 500 bets",
    "status": "pass",
    "progress": 1,
-   "detail": "Average CLV +2.54¢ on 579 bets. Audit: stop if fills don't beat the close."
+   "detail": "Average CLV +2.54¢ on 580 bets. Audit: stop if fills don't beat the close."
   },
   {
    "id": "roi",
@@ -1060,7 +1060,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.5101926256613757,
+   "progress": 0.5103633432539683,
    "detail": "2.0 weeks, 572 settled bets"
   }
  ],
@@ -1308,9 +1308,9 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796346632,
+  "at": 1796347045,
   "status": "ok",
-  "candidates": 8,
+  "candidates": 6,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
@@ -1318,8 +1318,8 @@
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 5
+  "closes": 4
  },
- "dataUpdated": 1796346381,
+ "dataUpdated": 1796346926,
  "killSwitch": false
 }
