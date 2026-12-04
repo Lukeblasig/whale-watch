@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796411244,
-    "minsBefore": 1193,
+    "at": 1796411841,
+    "minsBefore": 1183,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796411244,
-    "minsBefore": 1493,
+    "at": 1796411840,
+    "minsBefore": 1483,
     "source": "kalshi market"
    }
   },
@@ -63781,7 +63781,7 @@
     "at": 1796368798,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.79,
    "filledAt": 1796368797,
    "taker": true,
@@ -63795,7 +63795,12 @@
     "at": 1796396870,
     "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.2658,
+   "units": 0.2595,
+   "whaleUnits": 0.260239445494644,
+   "settledAt": 1796411838
   },
   {
    "id": "1796369807-1076",
@@ -63961,11 +63966,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.6,
    "close": {
-    "bid": 0.49,
-    "ask": 0.5,
-    "mid": 0.495,
-    "at": 1796411244,
-    "minsBefore": 38,
+    "bid": 0.48,
+    "ask": 0.49,
+    "mid": 0.485,
+    "at": 1796411841,
+    "minsBefore": 28,
     "source": "polymarket book"
    }
   },
@@ -64609,8 +64614,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796411244,
-    "minsBefore": 1043,
+    "at": 1796411841,
+    "minsBefore": 1033,
     "source": "polymarket book"
    }
   },
@@ -64663,8 +64668,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796411244,
-    "minsBefore": 5813,
+    "at": 1796411841,
+    "minsBefore": 5803,
     "source": "polymarket book"
    }
   },
@@ -65187,8 +65192,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796411244,
-    "minsBefore": 23,
+    "at": 1796411841,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -65301,8 +65306,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796411244,
-    "minsBefore": 1133,
+    "at": 1796411841,
+    "minsBefore": 1123,
     "source": "polymarket book"
    }
   },
@@ -65640,8 +65645,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796411244,
-    "minsBefore": 1193,
+    "at": 1796411841,
+    "minsBefore": 1183,
     "source": "polymarket book"
    }
   },
@@ -65694,9 +65699,119 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796411245,
-    "minsBefore": 38,
+    "at": 1796411841,
+    "minsBefore": 28,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796411838-1109",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [
+    "socSharp4060agree60"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x141a670526f3f5af69bdb5cb290bcb02dbc1d82cba19ed2ac4ae591ca2cc77aa|0",
+   "pickKey": "Polymarket|0x141a670526f3f5af69bdb5cb290bcb02dbc1d82cba19ed2ac4ae591ca2cc77aa|0",
+   "marketKey": "Polymarket|0x141a670526f3f5af69bdb5cb290bcb02dbc1d82cba19ed2ac4ae591ca2cc77aa",
+   "venue": "Polymarket",
+   "conditionId": "0x141a670526f3f5af69bdb5cb290bcb02dbc1d82cba19ed2ac4ae591ca2cc77aa",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Deportivo Alavés win on 2026-12-04?",
+   "slug": "lal-ala-esp-2026-12-04",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796414400,
+   "whale": {
+    "q": 0.52,
+    "usd": 1203,
+    "score": 61,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796411201,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.53,
+   "createdAt": 1796411838,
+   "quoteAtOrder": {
+    "ask": 0.54,
+    "bid": 0.53,
+    "mid": 0.535,
+    "depth": 64865.5,
+    "at": 1796411841,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796411841,
+    "minsBefore": 43,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796411838-1110",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4ba5-ed91-b379-50d3-557422b0a392|KXLALIGAGAME-26DEC04ALAESP-ESP|1",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC04ALAESP-ESP|1",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC04ALAESP-ESP",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC04ALAESP-ESP",
+   "idx": 1,
+   "name": "Not Espanyol",
+   "title": "Espanyol wins",
+   "slug": "KXLALIGAGAME-26DEC04ALAESP",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796414400,
+   "whale": {
+    "q": 0.79,
+    "usd": 2739,
+    "score": 74,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796411201,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796411838,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796411841,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796411841,
+    "minsBefore": 43,
+    "source": "kalshi market"
    }
   }
  ],
