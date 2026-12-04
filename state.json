@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796380650,
-    "minsBefore": 1703,
+    "at": 1796381221,
+    "minsBefore": 1693,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796380650,
-    "minsBefore": 2003,
+    "at": 1796381221,
+    "minsBefore": 1993,
     "source": "kalshi market"
    }
   },
@@ -63575,8 +63575,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1796380651,
-    "minsBefore": 277,
+    "at": 1796381221,
+    "minsBefore": 268,
     "source": "polymarket book"
    }
   },
@@ -63741,8 +63741,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796380651,
-    "minsBefore": 547,
+    "at": 1796381221,
+    "minsBefore": 538,
     "source": "polymarket book"
    }
   },
@@ -63848,11 +63848,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.37,
-    "ask": 0.39,
-    "mid": 0.38,
-    "at": 1796380651,
-    "minsBefore": 82,
+    "bid": 0.39,
+    "ask": 0.4,
+    "mid": 0.395,
+    "at": 1796381221,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -63956,11 +63956,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.77,
-    "ask": 0.78,
-    "mid": 0.775,
-    "at": 1796380651,
-    "minsBefore": 22,
+    "bid": 0.83,
+    "ask": 0.84,
+    "mid": 0.835,
+    "at": 1796381221,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -64012,11 +64012,65 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.68,
-    "ask": 0.69,
-    "mid": 0.685,
-    "at": 1796380651,
-    "minsBefore": 142,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796381221,
+    "minsBefore": 133,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796381220-1084",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4225-8f99-8aeb-5a72-dfb4e7e0143e|KXITFWMATCH-26DEC04SHYLAB-LAB|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04SHYLAB-LAB|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04SHYLAB-LAB",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04SHYLAB-LAB",
+   "idx": 0,
+   "name": "Aneta Laboutkova",
+   "title": "Aneta Laboutkova wins",
+   "slug": "KXITFWMATCH-26DEC04SHYLAB",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796389200,
+   "whale": {
+    "q": 0.79,
+    "usd": 3950,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796380632,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796381220,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": 0.86,
+    "mid": 0.865,
+    "depth": null,
+    "at": 1796381221,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796381221,
+    "minsBefore": 133,
     "source": "kalshi market"
    }
   }
