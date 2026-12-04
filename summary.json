@@ -1,9 +1,9 @@
 {
- "updated": 1796350620,
+ "updated": 1796351224,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 728,
+  "orders": 729,
   "fills": 586,
   "settled": 572,
   "w": 346,
@@ -33,7 +33,7 @@
   "takerPct": 87.2,
   "liveQuotePct": 98.98,
   "open": 14,
-  "resting": 0,
+  "resting": 1,
   "cancelled": 142
  },
  "byRule": {
@@ -156,7 +156,7 @@
    "cancelled": 0
   },
   "soc4050ml40": {
-   "orders": 49,
+   "orders": 50,
    "fills": 37,
    "settled": 37,
    "w": 17,
@@ -186,7 +186,7 @@
    "takerPct": 91.89,
    "liveQuotePct": 100,
    "open": 0,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 12
   },
   "mls50": {
@@ -1026,8 +1026,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 14,
- "unitsToday": 29,
+ "openUnits": 15,
+ "unitsToday": 30,
  "drawdown": {
   "units": -3.48,
   "max": 27.23,
@@ -1060,7 +1060,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.5118411044973545,
+   "progress": 0.5120907738095238,
    "detail": "2.0 weeks, 572 settled bets"
   }
  ],
@@ -1308,18 +1308,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796350620,
+  "at": 1796351224,
   "status": "ok",
-  "candidates": 9,
-  "ordered": 0,
+  "candidates": 11,
+  "ordered": 1,
   "filled": 0,
-  "rested": 0,
+  "rested": 1,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
   "closes": 6
  },
- "dataUpdated": 1796350517,
+ "dataUpdated": 1796351110,
  "killSwitch": false
 }
