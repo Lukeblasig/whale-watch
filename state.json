@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796420850,
-    "minsBefore": 1033,
+    "at": 1796421432,
+    "minsBefore": 1023,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796420850,
-    "minsBefore": 1333,
+    "at": 1796421432,
+    "minsBefore": 1323,
     "source": "kalshi market"
    }
   },
@@ -63958,7 +63958,7 @@
     "at": 1796371046,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.45,
    "filledAt": 1796387850,
    "taker": false,
@@ -63972,7 +63972,12 @@
     "at": 1796413074,
     "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.2222,
+   "units": 1.2222,
+   "whaleUnits": 1.2517451024544024,
+   "settledAt": 1796421429
   },
   {
    "id": "1796374613-1079",
@@ -64614,8 +64619,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796420850,
-    "minsBefore": 883,
+    "at": 1796421432,
+    "minsBefore": 873,
     "source": "polymarket book"
    }
   },
@@ -64668,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796420850,
-    "minsBefore": 5653,
+    "at": 1796421432,
+    "minsBefore": 5643,
     "source": "polymarket book"
    }
   },
@@ -65316,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796420850,
-    "minsBefore": 973,
+    "at": 1796421432,
+    "minsBefore": 963,
     "source": "polymarket book"
    }
   },
@@ -65665,8 +65670,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796420850,
-    "minsBefore": 1033,
+    "at": 1796421432,
+    "minsBefore": 1023,
     "source": "polymarket book"
    }
   },
@@ -65953,6 +65958,62 @@
    },
    "cancelledAt": 1796415425,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796421429-1113",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98|0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d|0",
+   "pickKey": "Polymarket|0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d|0",
+   "marketKey": "Polymarket|0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d",
+   "venue": "Polymarket",
+   "conditionId": "0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d",
+   "idx": 0,
+   "name": "Sharks",
+   "title": "Sharks vs. Islanders",
+   "slug": "nhl-sj-nyi-2026-12-04",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796428800,
+   "whale": {
+    "q": 0.41,
+    "usd": 13587,
+    "score": 79,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796421056,
+    "wallet": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.42,
+   "createdAt": 1796421429,
+   "quoteAtOrder": {
+    "ask": 0.41,
+    "bid": 0.4,
+    "mid": 0.405,
+    "depth": 600.61,
+    "at": 1796421432,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.41,
+   "filledAt": 1796421429,
+   "taker": true,
+   "feeUnits": 0.0177,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1796421432,
+    "minsBefore": 123,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
