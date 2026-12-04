@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796391452,
-    "minsBefore": 1522,
+    "at": 1796392046,
+    "minsBefore": 1513,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796391452,
-    "minsBefore": 1822,
+    "at": 1796392045,
+    "minsBefore": 1813,
     "source": "kalshi market"
    }
   },
@@ -63580,8 +63580,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796391452,
-    "minsBefore": 97,
+    "at": 1796392046,
+    "minsBefore": 88,
     "source": "polymarket book"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796391452,
-    "minsBefore": 367,
+    "at": 1796392046,
+    "minsBefore": 358,
     "source": "polymarket book"
    }
   },
@@ -64370,8 +64370,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796391452,
-    "minsBefore": 1372,
+    "at": 1796392046,
+    "minsBefore": 1363,
     "source": "polymarket book"
    }
   },
@@ -64424,9 +64424,173 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796391452,
-    "minsBefore": 6142,
+    "at": 1796392046,
+    "minsBefore": 6133,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796392045-1091",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072b446b-0999-aaee-8b54-9d05de8c460a|KXITFWMATCH-26DEC04MAKTIA-MAK|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04MAKTIA-MAK|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04MAKTIA-MAK",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04MAKTIA-MAK",
+   "idx": 0,
+   "name": "Mariia Makarova",
+   "title": "Mariia Makarova wins",
+   "slug": "KXITFWMATCH-26DEC04MAKTIA",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796392800,
+   "whale": {
+    "q": 0.5,
+    "usd": 5152,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796391628,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796392045,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": null,
+    "at": 1796392046,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796392046,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796392045-1092",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b446f-bea9-b1ee-2bd2-5a9af9c2a855|KXITFWMATCH-26DEC04SERCVE-SER|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04SERCVE-SER|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04SERCVE-SER",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04SERCVE-SER",
+   "idx": 0,
+   "name": "Raluca Georgiana Serban",
+   "title": "Raluca Georgiana Serban wins",
+   "slug": "KXITFWMATCH-26DEC04SERCVE",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796392800,
+   "whale": {
+    "q": 0.74,
+    "usd": 4077,
+    "score": 73,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796391675,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.75,
+   "createdAt": 1796392045,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": 0.79,
+    "mid": 0.795,
+    "depth": null,
+    "at": 1796392046,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796392046,
+    "minsBefore": 13,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796392045-1093",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4462-dbd1-bc1b-b141-f375db5e17bb|KXITFWMATCH-26DEC04NEPMAR-MAR|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04NEPMAR-MAR|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04NEPMAR-MAR",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04NEPMAR-MAR",
+   "idx": 0,
+   "name": "Carlota Martinez Cirez",
+   "title": "Carlota Martinez Cirez wins",
+   "slug": "KXITFWMATCH-26DEC04NEPMAR",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796396400,
+   "whale": {
+    "q": 0.77,
+    "usd": 6982,
+    "score": 76,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796391751,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796392045,
+   "quoteAtOrder": {
+    "ask": 0.61,
+    "bid": 0.6,
+    "mid": 0.605,
+    "depth": null,
+    "at": 1796392046,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.61,
+   "filledAt": 1796392045,
+   "taker": true,
+   "feeUnits": 0.0273,
+   "priceSource": "kalshi market",
+   "slippageCents": -16,
+   "close": {
+    "bid": 0.6,
+    "ask": 0.61,
+    "mid": 0.605,
+    "at": 1796392046,
+    "minsBefore": 73,
+    "source": "kalshi market"
    }
   }
  ],
@@ -64501,7 +64665,8 @@
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 99¢ is over 90¢": 1796382000,
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price is over 30 min old": 1796382000,
   "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 92¢ is over 90¢": 1796392800,
-  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 98¢ is over 90¢": 1796392800
+  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 98¢ is over 90¢": 1796392800,
+  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 97¢ is over 90¢": 1796392800
  },
  "firstAlert": {}
 }
