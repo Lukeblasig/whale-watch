@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796393858,
-    "minsBefore": 1482,
+    "at": 1796394424,
+    "minsBefore": 1473,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796393858,
-    "minsBefore": 1782,
+    "at": 1796394424,
+    "minsBefore": 1773,
     "source": "kalshi market"
    }
   },
@@ -63577,11 +63577,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.3,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796393858,
-    "minsBefore": 57,
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796394424,
+    "minsBefore": 48,
     "source": "polymarket book"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796393858,
-    "minsBefore": 327,
+    "at": 1796394424,
+    "minsBefore": 318,
     "source": "polymarket book"
    }
   },
@@ -64310,7 +64310,7 @@
     "at": 1796389668,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -64324,7 +64324,9 @@
     "at": 1796390595,
     "minsBefore": 67,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796394423,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796390231-1089",
@@ -64375,8 +64377,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796393858,
-    "minsBefore": 1332,
+    "at": 1796394424,
+    "minsBefore": 1323,
     "source": "polymarket book"
    }
   },
@@ -64429,8 +64431,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796393858,
-    "minsBefore": 6102,
+    "at": 1796394424,
+    "minsBefore": 6093,
     "source": "polymarket book"
    }
   },
@@ -64594,11 +64596,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -16,
    "close": {
-    "bid": 0.28,
-    "ask": 0.3,
-    "mid": 0.29,
-    "at": 1796393858,
-    "minsBefore": 42,
+    "bid": 0.27,
+    "ask": 0.28,
+    "mid": 0.275,
+    "at": 1796394424,
+    "minsBefore": 33,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796394423-1094",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b44c0-e5a9-9dc1-bc11-7f5d135268ee|KXITFWMATCH-26DEC04STOPED-STO|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04STOPED-STO|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04STOPED-STO",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04STOPED-STO",
+   "idx": 0,
+   "name": "Antonia Stoyanov",
+   "title": "Antonia Stoyanov wins",
+   "slug": "KXITFWMATCH-26DEC04STOPED",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796396400,
+   "whale": {
+    "q": 0.78,
+    "usd": 7291,
+    "score": 75,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796393836,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796394423,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": null,
+    "at": 1796394424,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.58,
+   "filledAt": 1796394423,
+   "taker": true,
+   "feeUnits": 0.0294,
+   "priceSource": "kalshi market",
+   "slippageCents": -20,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1796394424,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   }
