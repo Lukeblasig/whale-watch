@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796383045,
-    "minsBefore": 1663,
+    "at": 1796383619,
+    "minsBefore": 1653,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796383045,
-    "minsBefore": 1963,
+    "at": 1796383619,
+    "minsBefore": 1953,
     "source": "kalshi market"
    }
   },
@@ -63575,8 +63575,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1796383046,
-    "minsBefore": 238,
+    "at": 1796383619,
+    "minsBefore": 228,
     "source": "polymarket book"
    }
   },
@@ -63741,8 +63741,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796383045,
-    "minsBefore": 508,
+    "at": 1796383619,
+    "minsBefore": 498,
     "source": "polymarket book"
    }
   },
@@ -63850,11 +63850,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.59,
-    "ask": 0.63,
-    "mid": 0.61,
-    "at": 1796383046,
-    "minsBefore": 43,
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1796383619,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -64014,11 +64014,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.64,
-    "ask": 0.65,
-    "mid": 0.645,
-    "at": 1796383046,
-    "minsBefore": 103,
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796383619,
+    "minsBefore": 93,
     "source": "kalshi market"
    }
   },
@@ -64068,11 +64068,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796383046,
-    "minsBefore": 103,
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796383619,
+    "minsBefore": 93,
     "source": "kalshi market"
    }
   },
@@ -64125,9 +64125,63 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1796383046,
-    "minsBefore": 13,
+    "at": 1796383619,
+    "minsBefore": 3,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796383618-1086",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b43e9-af09-8ccd-c8ab-f491e851796c|KXITFWMATCH-26DEC04SHYLAB-SHY|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04SHYLAB-SHY|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04SHYLAB-SHY",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04SHYLAB-SHY",
+   "idx": 1,
+   "name": "Not Iryna Shymanovich",
+   "title": "Iryna Shymanovich wins",
+   "slug": "KXITFWMATCH-26DEC04SHYLAB",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796389200,
+   "whale": {
+    "q": 0.74,
+    "usd": 1112,
+    "score": 65,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796383210,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.75,
+   "createdAt": 1796383618,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": null,
+    "mid": 0.74,
+    "depth": null,
+    "at": 1796383210,
+    "source": "last fill in feed (not a live quote)"
+   },
+   "status": "filled",
+   "fillPrice": 0.74,
+   "filledAt": 1796383618,
+   "taker": true,
+   "feeUnits": 0.0182,
+   "priceSource": "last fill in feed (not a live quote)",
+   "slippageCents": 0,
+   "close": {
+    "bid": null,
+    "ask": 0.74,
+    "mid": 0.74,
+    "at": 1796383210,
+    "minsBefore": 100,
+    "source": "last fill in feed (not a live quote)"
    }
   }
  ],
