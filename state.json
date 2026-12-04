@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796362044,
-    "minsBefore": 2013,
+    "at": 1796362631,
+    "minsBefore": 2003,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796362044,
-    "minsBefore": 2013,
+    "at": 1796362631,
+    "minsBefore": 2003,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796362044,
-    "minsBefore": 2013,
+    "at": 1796362631,
+    "minsBefore": 2003,
     "source": "polymarket book"
    }
   },
@@ -62750,8 +62750,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796362044,
-    "minsBefore": 2313,
+    "at": 1796362631,
+    "minsBefore": 2303,
     "source": "kalshi market"
    }
   },
@@ -63023,11 +63023,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -31,
    "close": {
-    "bid": 0.27,
-    "ask": 0.33,
-    "mid": 0.3,
-    "at": 1796362044,
-    "minsBefore": 93,
+    "bid": 0.24,
+    "ask": 0.25,
+    "mid": 0.245,
+    "at": 1796362631,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   },
@@ -63077,12 +63077,66 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.71,
-    "ask": 0.72,
-    "mid": 0.715,
-    "at": 1796362044,
-    "minsBefore": 93,
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796362631,
+    "minsBefore": 83,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796362630-1068",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x01b9b5654cae84382a823a0c97170b64ce000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x01b9b5654cae84382a823a0c97170b64ce000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x01b9b5654cae84382a823a0c97170b64ce000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01b9b5654cae84382a823a0c97170b64ce000000000000000000000000000000",
+   "idx": 0,
+   "name": "Natus Vincere",
+   "title": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3",
+   "slug": "cs2-navi-vit-2026-12-04",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1796365800,
+   "whale": {
+    "q": 0.37,
+    "usd": 28598,
+    "score": 84,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796361774,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.38,
+   "createdAt": 1796362630,
+   "quoteAtOrder": {
+    "ask": 0.38,
+    "bid": 0.37,
+    "mid": 0.375,
+    "depth": 99039.52,
+    "at": 1796362631,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.38,
+   "filledAt": 1796362630,
+   "taker": true,
+   "feeUnits": 0.0186,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.37,
+    "ask": 0.38,
+    "mid": 0.375,
+    "at": 1796362631,
+    "minsBefore": 53,
+    "source": "polymarket book"
    }
   }
  ],
