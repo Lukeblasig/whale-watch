@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796366827,
-    "minsBefore": 1933,
+    "at": 1796367398,
+    "minsBefore": 1923,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796366827,
-    "minsBefore": 1933,
+    "at": 1796367398,
+    "minsBefore": 1923,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796366827,
-    "minsBefore": 1933,
+    "at": 1796367398,
+    "minsBefore": 1923,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796366827,
-    "minsBefore": 2233,
+    "at": 1796367398,
+    "minsBefore": 2223,
     "source": "kalshi market"
    }
   },
@@ -63312,11 +63312,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.64,
-    "ask": 0.65,
-    "mid": 0.645,
-    "at": 1796366827,
-    "minsBefore": 73,
+    "bid": 0.66,
+    "ask": 0.68,
+    "mid": 0.67,
+    "at": 1796367398,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   },
@@ -63366,11 +63366,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.64,
-    "ask": 0.66,
-    "mid": 0.65,
-    "at": 1796366827,
-    "minsBefore": 73,
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796367398,
+    "minsBefore": 63,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796367397-1073",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac095-e9b9-ad99-71a8-59dafc733a2a|KXITFWMATCH-26DEC04PANPAT-PAT|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04PANPAT-PAT|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04PANPAT-PAT",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04PANPAT-PAT",
+   "idx": 0,
+   "name": "Sonal Patil",
+   "title": "Sonal Patil wins",
+   "slug": "KXITFWMATCH-26DEC04PANPAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796373000,
+   "whale": {
+    "q": 0.39,
+    "usd": 1475,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796367007,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.4,
+   "createdAt": 1796367397,
+   "quoteAtOrder": {
+    "ask": 0.35,
+    "bid": 0.33,
+    "mid": 0.34,
+    "depth": null,
+    "at": 1796367399,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.35,
+   "filledAt": 1796367397,
+   "taker": true,
+   "feeUnits": 0.0455,
+   "priceSource": "kalshi market",
+   "slippageCents": -4,
+   "close": {
+    "bid": 0.33,
+    "ask": 0.35,
+    "mid": 0.34,
+    "at": 1796367399,
+    "minsBefore": 93,
     "source": "kalshi market"
    }
   }
@@ -63445,7 +63499,8 @@
   "Polymarket|0x58d955d96d7009df4d7d5ba3dc26076392f93b0e30e8943224a8585fdc64a254|0|already tried this pick": 1796353200,
   "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 95¢ is over 90¢": 1796371200,
   "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 94¢ is over 90¢": 1796371200,
-  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 98¢ is over 90¢": 1796373000
+  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 98¢ is over 90¢": 1796373000,
+  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 97¢ is over 90¢": 1796373000
  },
  "firstAlert": {}
 }
