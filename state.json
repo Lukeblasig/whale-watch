@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796381221,
-    "minsBefore": 1693,
+    "at": 1796381822,
+    "minsBefore": 1683,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796381221,
-    "minsBefore": 1993,
+    "at": 1796381822,
+    "minsBefore": 1983,
     "source": "kalshi market"
    }
   },
@@ -63575,8 +63575,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1796381221,
-    "minsBefore": 268,
+    "at": 1796381822,
+    "minsBefore": 258,
     "source": "polymarket book"
    }
   },
@@ -63741,8 +63741,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796381221,
-    "minsBefore": 538,
+    "at": 1796381822,
+    "minsBefore": 528,
     "source": "polymarket book"
    }
   },
@@ -63784,7 +63784,7 @@
     "at": 1796374614,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -63798,7 +63798,9 @@
     "at": 1796375233,
     "minsBefore": 113,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796381821,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796377633-1080",
@@ -63848,11 +63850,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.39,
-    "ask": 0.4,
-    "mid": 0.395,
-    "at": 1796381221,
-    "minsBefore": 73,
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1796381822,
+    "minsBefore": 63,
     "source": "kalshi market"
    }
   },
@@ -63956,12 +63958,12 @@
    "priceSource": "kalshi market",
    "slippageCents": -20,
    "close": {
-    "bid": 0.83,
-    "ask": 0.84,
-    "mid": 0.835,
-    "at": 1796381221,
-    "minsBefore": 13,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.96,
+    "mid": 0.96,
+    "at": 1796381619,
+    "minsBefore": 6,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -64012,11 +64014,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.5,
-    "ask": 0.51,
-    "mid": 0.505,
-    "at": 1796381221,
-    "minsBefore": 133,
+    "bid": 0.6,
+    "ask": 0.61,
+    "mid": 0.605,
+    "at": 1796381822,
+    "minsBefore": 123,
     "source": "kalshi market"
    }
   },
@@ -64066,12 +64068,66 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.86,
-    "ask": 0.87,
-    "mid": 0.865,
-    "at": 1796381221,
-    "minsBefore": 133,
+    "bid": 0.96,
+    "ask": 0.97,
+    "mid": 0.965,
+    "at": 1796381822,
+    "minsBefore": 123,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796381821-1085",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp8090agree",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x01901aebc43cbdb7ceec5cea2e926c1a2c000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x01901aebc43cbdb7ceec5cea2e926c1a2c000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x01901aebc43cbdb7ceec5cea2e926c1a2c000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01901aebc43cbdb7ceec5cea2e926c1a2c000000000000000000000000000000",
+   "idx": 0,
+   "name": "FURIA",
+   "title": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+   "slug": "cs2-furia-one6-2026-12-03",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1796383800,
+   "whale": {
+    "q": 0.81,
+    "usd": 72655,
+    "score": 69,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796381466,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.82,
+   "createdAt": 1796381821,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.81,
+    "mid": 0.815,
+    "depth": 167193.77,
+    "at": 1796381822,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.82,
+   "filledAt": 1796381821,
+   "taker": true,
+   "feeUnits": 0.0054,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796381822,
+    "minsBefore": 33,
+    "source": "polymarket book"
    }
   }
  ],
