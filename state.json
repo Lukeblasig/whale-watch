@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796349430,
-    "minsBefore": 2223,
+    "at": 1796350008,
+    "minsBefore": 2213,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796349430,
-    "minsBefore": 2223,
+    "at": 1796350008,
+    "minsBefore": 2213,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796349430,
-    "minsBefore": 2223,
+    "at": 1796350008,
+    "minsBefore": 2213,
     "source": "polymarket book"
    }
   },
@@ -62745,8 +62745,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796349430,
-    "minsBefore": 2523,
+    "at": 1796350008,
+    "minsBefore": 2513,
     "source": "kalshi market"
    }
   },
@@ -62853,8 +62853,64 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796349431,
-    "minsBefore": 63,
+    "at": 1796350008,
+    "minsBefore": 53,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796350007-1064",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl7090s70_3h",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0xdae2cd3fc95c035b1059aed061256a79d59b6f6ee188fe4f4a884a896bb81e61|1",
+   "pickKey": "Polymarket|0xdae2cd3fc95c035b1059aed061256a79d59b6f6ee188fe4f4a884a896bb81e61|1",
+   "marketKey": "Polymarket|0xdae2cd3fc95c035b1059aed061256a79d59b6f6ee188fe4f4a884a896bb81e61",
+   "venue": "Polymarket",
+   "conditionId": "0xdae2cd3fc95c035b1059aed061256a79d59b6f6ee188fe4f4a884a896bb81e61",
+   "idx": 1,
+   "name": "Trail Blazers",
+   "title": "Jazz vs. Trail Blazers",
+   "slug": "nba-uta-por-2026-12-03",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796353200,
+   "whale": {
+    "q": 0.79,
+    "usd": 29151,
+    "score": 71,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796349130,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796350007,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": 0.79,
+    "mid": 0.795,
+    "depth": 513354.58,
+    "at": 1796350008,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.8,
+   "filledAt": 1796350007,
+   "taker": true,
+   "feeUnits": 0.006,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796350008,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   }
