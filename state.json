@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796378228,
-    "minsBefore": 1743,
+    "at": 1796378840,
+    "minsBefore": 1733,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796378228,
-    "minsBefore": 1743,
+    "at": 1796378841,
+    "minsBefore": 1733,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796378228,
-    "minsBefore": 1743,
+    "at": 1796378840,
+    "minsBefore": 1733,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796378228,
-    "minsBefore": 2043,
+    "at": 1796378840,
+    "minsBefore": 2033,
     "source": "kalshi market"
    }
   },
@@ -63570,8 +63570,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796378229,
-    "minsBefore": 318,
+    "at": 1796378841,
+    "minsBefore": 308,
     "source": "polymarket book"
    }
   },
@@ -63736,8 +63736,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796378229,
-    "minsBefore": 588,
+    "at": 1796378841,
+    "minsBefore": 578,
     "source": "polymarket book"
    }
   },
@@ -63843,11 +63843,119 @@
    "priceSource": "kalshi market",
    "slippageCents": -3,
    "close": {
-    "bid": 0.43,
-    "ask": 0.47,
-    "mid": 0.45,
-    "at": 1796378229,
-    "minsBefore": 123,
+    "bid": 0.37,
+    "ask": 0.39,
+    "mid": 0.38,
+    "at": 1796378841,
+    "minsBefore": 113,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796378840-1081",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4183-1369-82c0-232d-4bd5de2b5bfc|KXITFWMATCH-26DEC04NOGTRE-TRE|1",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04NOGTRE-TRE|1",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04NOGTRE-TRE",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04NOGTRE-TRE",
+   "idx": 1,
+   "name": "Not Federica Trevisan",
+   "title": "Federica Trevisan wins",
+   "slug": "KXITFWMATCH-26DEC04NOGTRE",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796380200,
+   "whale": {
+    "q": 0.76,
+    "usd": 1135,
+    "score": 50,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796378416,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796378840,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.76,
+    "mid": 0.785,
+    "depth": null,
+    "at": 1796378841,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.76,
+    "ask": 0.81,
+    "mid": 0.785,
+    "at": 1796378841,
+    "minsBefore": 23,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796378840-1082",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4191-5481-900b-bacc-e9ce9456a7b8|KXITFWMATCH-26DEC04TERPER-PER|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04TERPER-PER|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04TERPER-PER",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04TERPER-PER",
+   "idx": 0,
+   "name": "Yuliya Perapekhina",
+   "title": "Yuliya Perapekhina wins",
+   "slug": "KXITFWMATCH-26DEC04TERPER",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796382000,
+   "whale": {
+    "q": 0.87,
+    "usd": 1160,
+    "score": 54,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796378073,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.88,
+   "createdAt": 1796378840,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.62,
+    "mid": 0.645,
+    "depth": null,
+    "at": 1796378841,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1796378840,
+   "taker": true,
+   "feeUnits": 0.0231,
+   "priceSource": "kalshi market",
+   "slippageCents": -20,
+   "close": {
+    "bid": 0.62,
+    "ask": 0.67,
+    "mid": 0.645,
+    "at": 1796378841,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   }
@@ -63921,7 +64029,8 @@
   "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD|1|already tried this pick": 1796371200,
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 95¢ is over 90¢": 1796382000,
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 96¢ is over 90¢": 1796382000,
-  "Kalshi|KXITFWMATCH-26DEC04TERPER-PER|0|price 97¢ is over 90¢": 1796382000
+  "Kalshi|KXITFWMATCH-26DEC04TERPER-PER|0|price 97¢ is over 90¢": 1796382000,
+  "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 99¢ is over 90¢": 1796382000
  },
  "firstAlert": {}
 }
