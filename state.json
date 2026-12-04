@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796396870,
-    "minsBefore": 1432,
+    "at": 1796397444,
+    "minsBefore": 1423,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796396870,
-    "minsBefore": 1732,
+    "at": 1796397444,
+    "minsBefore": 1723,
     "source": "kalshi market"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796396870,
-    "minsBefore": 277,
+    "at": 1796397444,
+    "minsBefore": 268,
     "source": "polymarket book"
    }
   },
@@ -64377,8 +64377,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796396870,
-    "minsBefore": 1282,
+    "at": 1796397444,
+    "minsBefore": 1273,
     "source": "polymarket book"
    }
   },
@@ -64431,8 +64431,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796396871,
-    "minsBefore": 6052,
+    "at": 1796397444,
+    "minsBefore": 6043,
     "source": "polymarket book"
    }
   },
@@ -64655,6 +64655,60 @@
     "mid": 0.585,
     "at": 1796396241,
     "minsBefore": 3,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796397443-1095",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b47eb-1889-90ac-4bd1-9fb88eb5cfa7|KXITFMATCH-26DEC04GAVZAN-ZAN|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04GAVZAN-ZAN|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04GAVZAN-ZAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04GAVZAN-ZAN",
+   "idx": 0,
+   "name": "Nicolas Zanellato",
+   "title": "Nicolas Zanellato wins",
+   "slug": "KXITFMATCH-26DEC04GAVZAN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796403600,
+   "whale": {
+    "q": 0.87,
+    "usd": 2493,
+    "score": 61,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796397182,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.88,
+   "createdAt": 1796397443,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": null,
+    "at": 1796397444,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.85,
+   "filledAt": 1796397443,
+   "taker": true,
+   "feeUnits": 0.0105,
+   "priceSource": "kalshi market",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796397444,
+    "minsBefore": 103,
     "source": "kalshi market"
    }
   }
