@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796376992,
-    "minsBefore": 1763,
+    "at": 1796377634,
+    "minsBefore": 1753,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796376992,
-    "minsBefore": 1763,
+    "at": 1796377634,
+    "minsBefore": 1753,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796376992,
-    "minsBefore": 1763,
+    "at": 1796377634,
+    "minsBefore": 1753,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796376992,
-    "minsBefore": 2063,
+    "at": 1796377634,
+    "minsBefore": 2053,
     "source": "kalshi market"
    }
   },
@@ -63570,8 +63570,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796376992,
-    "minsBefore": 338,
+    "at": 1796377634,
+    "minsBefore": 328,
     "source": "polymarket book"
    }
   },
@@ -63736,8 +63736,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796376992,
-    "minsBefore": 608,
+    "at": 1796377634,
+    "minsBefore": 598,
     "source": "polymarket book"
    }
   },
@@ -63793,6 +63793,62 @@
     "at": 1796375233,
     "minsBefore": 113,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796377633-1080",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072b41c1-33c1-83e1-5f29-210ea50b2980|KXITFMATCH-26DEC04SAHRAH-RAH|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04SAHRAH-RAH|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04SAHRAH-RAH",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04SAHRAH-RAH",
+   "idx": 0,
+   "name": "Kasra Rahmani",
+   "title": "Kasra Rahmani wins",
+   "slug": "KXITFMATCH-26DEC04SAHRAH",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796385600,
+   "whale": {
+    "q": 0.46,
+    "usd": 2148,
+    "score": 71,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796377080,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.47,
+   "createdAt": 1796377633,
+   "quoteAtOrder": {
+    "ask": 0.43,
+    "bid": 0.41,
+    "mid": 0.42,
+    "depth": null,
+    "at": 1796377634,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.43,
+   "filledAt": 1796377633,
+   "taker": true,
+   "feeUnits": 0.0399,
+   "priceSource": "kalshi market",
+   "slippageCents": -3,
+   "close": {
+    "bid": 0.41,
+    "ask": 0.43,
+    "mid": 0.42,
+    "at": 1796377634,
+    "minsBefore": 133,
+    "source": "kalshi market"
    }
   }
  ],
@@ -63862,7 +63918,8 @@
   "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 97¢ is over 90¢": 1796373000,
   "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price is over 30 min old": 1796373000,
   "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD|1|price 93¢ is over 90¢": 1796371200,
-  "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD|1|already tried this pick": 1796371200
+  "Kalshi|KXITFMATCH-26DEC04KAMSOD-SOD|1|already tried this pick": 1796371200,
+  "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 95¢ is over 90¢": 1796382000
  },
  "firstAlert": {}
 }
