@@ -130,8 +130,8 @@ footer{color:var(--muted);font-size:12px;margin-top:20px;line-height:1.6}
   <footer id="foot"></footer>
 </div>
 
-<script src="filters.js"></script>
-<script src="bot/stats.js"></script>
+<script>/* fresh copy at most a minute old, so a filter change shows up without a hard refresh */document.write('<script src="filters.js?m=' + Math.floor(Date.now() / 60000) + '"><\/script>')</script>
+<script>/* fresh copy at most a minute old, so a filter change shows up without a hard refresh */document.write('<script src="bot/stats.js?m=' + Math.floor(Date.now() / 60000) + '"><\/script>')</script>
 <script>
 "use strict";
 const F = window.WWFilters, W = window.WWStats;
