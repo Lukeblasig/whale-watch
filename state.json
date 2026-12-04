@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796411841,
-    "minsBefore": 1183,
+    "at": 1796412465,
+    "minsBefore": 1172,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796411840,
-    "minsBefore": 1483,
+    "at": 1796412465,
+    "minsBefore": 1472,
     "source": "kalshi market"
    }
   },
@@ -63966,11 +63966,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.6,
    "close": {
-    "bid": 0.48,
-    "ask": 0.49,
-    "mid": 0.485,
-    "at": 1796411841,
-    "minsBefore": 28,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796412465,
+    "minsBefore": 17,
     "source": "polymarket book"
    }
   },
@@ -64614,8 +64614,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796411841,
-    "minsBefore": 1033,
+    "at": 1796412466,
+    "minsBefore": 1022,
     "source": "polymarket book"
    }
   },
@@ -64668,8 +64668,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796411841,
-    "minsBefore": 5803,
+    "at": 1796412466,
+    "minsBefore": 5792,
     "source": "polymarket book"
    }
   },
@@ -65192,8 +65192,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1796411841,
-    "minsBefore": 13,
+    "at": 1796412466,
+    "minsBefore": 2,
     "source": "polymarket book"
    }
   },
@@ -65306,8 +65306,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796411841,
-    "minsBefore": 1123,
+    "at": 1796412466,
+    "minsBefore": 1112,
     "source": "polymarket book"
    }
   },
@@ -65645,8 +65645,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796411841,
-    "minsBefore": 1183,
+    "at": 1796412466,
+    "minsBefore": 1172,
     "source": "polymarket book"
    }
   },
@@ -65699,8 +65699,8 @@
     "bid": 0.73,
     "ask": 0.74,
     "mid": 0.735,
-    "at": 1796411841,
-    "minsBefore": 28,
+    "at": 1796412466,
+    "minsBefore": 17,
     "source": "polymarket book"
    }
   },
@@ -65755,8 +65755,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796411841,
-    "minsBefore": 43,
+    "at": 1796412466,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   },
@@ -65809,9 +65809,63 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1796411841,
-    "minsBefore": 43,
+    "at": 1796412466,
+    "minsBefore": 32,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796412465-1111",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090agree40",
+   "alsoMatched": [],
+   "sigKey": "0x0af15d8da2dea3f6dab30e591d3ed14a793b3e28|0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80|0",
+   "pickKey": "Polymarket|0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80|0",
+   "marketKey": "Polymarket|0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80",
+   "venue": "Polymarket",
+   "conditionId": "0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Paris Saint-Germain FC win on 2026-12-04?",
+   "slug": "fl1-tou-psg-2026-12-04",
+   "league": "Ligue 1",
+   "marketType": "moneyline",
+   "start": 1796413500,
+   "whale": {
+    "q": 0.71,
+    "usd": 1500,
+    "score": 49,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796411789,
+    "wallet": "0x0af15d8da2dea3f6dab30e591d3ed14a793b3e28"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796412465,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": 118980.77,
+    "at": 1796412466,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796412466,
+    "minsBefore": 17,
+    "source": "polymarket book"
    }
   }
  ],
@@ -65887,7 +65941,8 @@
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 94¢ is over 90¢": 1796407200,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 99¢ is over 90¢": 1796407200,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price is over 30 min old": 1796407200,
-  "Polymarket|0x31449a00899510b772a409658ba36dd1c7c5404bcedcf04787f6db56fad222c0|0|already tried this pick": 1796410800
+  "Polymarket|0x31449a00899510b772a409658ba36dd1c7c5404bcedcf04787f6db56fad222c0|0|already tried this pick": 1796410800,
+  "Polymarket|0x9ca22f7af33ec67d48965de02eadfe5d6523f712e973f4b3519139973c4bec29|0|starts in under 10 min": 1796412600
  },
  "firstAlert": {}
 }
