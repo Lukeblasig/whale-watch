@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796366237,
-    "minsBefore": 1943,
+    "at": 1796366827,
+    "minsBefore": 1933,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796366237,
-    "minsBefore": 1943,
+    "at": 1796366827,
+    "minsBefore": 1933,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796366237,
-    "minsBefore": 1943,
+    "at": 1796366827,
+    "minsBefore": 1933,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796366237,
-    "minsBefore": 2243,
+    "at": 1796366827,
+    "minsBefore": 2233,
     "source": "kalshi market"
    }
   },
@@ -63312,11 +63312,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.63,
-    "ask": 0.64,
-    "mid": 0.635,
-    "at": 1796366237,
-    "minsBefore": 83,
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796366827,
+    "minsBefore": 73,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796366826-1072",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac143-67f9-b961-8131-a4b6a41e60be|KXITFMATCH-26DEC04KAMSOD-KAM|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04KAMSOD-KAM|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04KAMSOD-KAM",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04KAMSOD-KAM",
+   "idx": 0,
+   "name": "Madhwin Kamath",
+   "title": "Madhwin Kamath wins",
+   "slug": "KXITFMATCH-26DEC04KAMSOD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796371200,
+   "whale": {
+    "q": 0.7,
+    "usd": 2349,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796365838,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796366826,
+   "quoteAtOrder": {
+    "ask": 0.66,
+    "bid": 0.64,
+    "mid": 0.65,
+    "depth": null,
+    "at": 1796366827,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.66,
+   "filledAt": 1796366826,
+   "taker": true,
+   "feeUnits": 0.0238,
+   "priceSource": "kalshi market",
+   "slippageCents": -4,
+   "close": {
+    "bid": 0.64,
+    "ask": 0.66,
+    "mid": 0.65,
+    "at": 1796366827,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   }
@@ -63390,7 +63444,8 @@
   "Kalshi|KXITFMATCH-26DEC03ANDRAK-AND|0|price 95¢ is over 90¢": 1796331600,
   "Polymarket|0x58d955d96d7009df4d7d5ba3dc26076392f93b0e30e8943224a8585fdc64a254|0|already tried this pick": 1796353200,
   "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 95¢ is over 90¢": 1796371200,
-  "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 94¢ is over 90¢": 1796371200
+  "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 94¢ is over 90¢": 1796371200,
+  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 98¢ is over 90¢": 1796373000
  },
  "firstAlert": {}
 }
