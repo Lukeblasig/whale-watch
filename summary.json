@@ -1,5 +1,5 @@
 {
- "updated": 1796344799,
+ "updated": 1796346102,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -20,13 +20,13 @@
   ],
   "whaleUnits": -18.1,
   "whaleRoi": -3.16,
-  "clvN": 576,
-  "clvAvgCents": 2.6,
-  "clvAvgPct": 13.74,
-  "clvBeatPct": 46.01,
+  "clvN": 579,
+  "clvAvgCents": 2.54,
+  "clvAvgPct": 13.76,
+  "clvBeatPct": 45.94,
   "clvCI": [
-   1.6,
-   3.6
+   1.51,
+   3.57
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -2.71,
@@ -707,13 +707,13 @@
    ],
    "whaleUnits": -11.64,
    "whaleRoi": -20.43,
-   "clvN": 57,
-   "clvAvgCents": 16.57,
-   "clvAvgPct": 102.14,
-   "clvBeatPct": 75.44,
+   "clvN": 59,
+   "clvAvgCents": 16.47,
+   "clvAvgPct": 101.08,
+   "clvBeatPct": 74.58,
    "clvCI": [
-    11.46,
-    21.68
+    11.13,
+    21.82
    ],
    "medianSlipCents": -11,
    "avgSlipCents": -13.85,
@@ -769,13 +769,13 @@
    ],
    "whaleUnits": -2.28,
    "whaleRoi": -2.78,
-   "clvN": 84,
-   "clvAvgCents": 8.24,
-   "clvAvgPct": 27.48,
-   "clvBeatPct": 71.43,
+   "clvN": 85,
+   "clvAvgCents": 7.51,
+   "clvAvgPct": 26.09,
+   "clvBeatPct": 70.59,
    "clvCI": [
-    3.49,
-    13
+    2.65,
+    12.36
    ],
    "medianSlipCents": -6,
    "avgSlipCents": -8.79,
@@ -1040,7 +1040,7 @@
    "label": "Beat the close after 500 bets",
    "status": "pass",
    "progress": 1,
-   "detail": "Average CLV +2.60¢ on 576 bets. Audit: stop if fills don't beat the close."
+   "detail": "Average CLV +2.54¢ on 579 bets. Audit: stop if fills don't beat the close."
   },
   {
    "id": "roi",
@@ -1060,7 +1060,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.5094349371693122,
+   "progress": 0.509973544973545,
    "detail": "2.0 weeks, 572 settled bets"
   }
  ],
@@ -1308,9 +1308,9 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796344799,
+  "at": 1796346102,
   "status": "ok",
-  "candidates": 13,
+  "candidates": 8,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
@@ -1318,8 +1318,8 @@
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
-  "closes": 8
+  "closes": 5
  },
- "dataUpdated": 1796344527,
+ "dataUpdated": 1796345731,
  "killSwitch": false
 }
