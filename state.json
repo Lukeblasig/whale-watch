@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796368022,
-    "minsBefore": 1913,
+    "at": 1796368398,
+    "minsBefore": 1907,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796368022,
-    "minsBefore": 1913,
+    "at": 1796368398,
+    "minsBefore": 1907,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796368022,
-    "minsBefore": 1913,
+    "at": 1796368398,
+    "minsBefore": 1907,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796368022,
-    "minsBefore": 2213,
+    "at": 1796368397,
+    "minsBefore": 2207,
     "source": "kalshi market"
    }
   },
@@ -62857,7 +62857,7 @@
     "at": 1796349431,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.67,
    "filledAt": 1796349429,
    "taker": true,
@@ -62871,7 +62871,12 @@
     "at": 1796353016,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.4925,
+   "units": 0.4826,
+   "whaleUnits": 0.27307447485677916,
+   "settledAt": 1796368395
   },
   {
    "id": "1796350007-1064",
@@ -63312,11 +63317,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.65,
-    "ask": 0.66,
-    "mid": 0.655,
-    "at": 1796368022,
-    "minsBefore": 53,
+    "bid": 0.67,
+    "ask": 0.7,
+    "mid": 0.685,
+    "at": 1796368398,
+    "minsBefore": 47,
     "source": "kalshi market"
    }
   },
@@ -63366,11 +63371,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.83,
-    "ask": 0.85,
-    "mid": 0.84,
-    "at": 1796368022,
-    "minsBefore": 53,
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796368398,
+    "minsBefore": 47,
     "source": "kalshi market"
    }
   },
@@ -63420,11 +63425,67 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.46,
-    "ask": 0.48,
-    "mid": 0.47,
-    "at": 1796368022,
-    "minsBefore": 83,
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796368398,
+    "minsBefore": 77,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796368395-1074",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ac0a0-51a9-9cc2-8baf-f8c6e2aaab76|KXITFWMATCH-26DEC04PANPAT-PAN|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC04PANPAT-PAN|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC04PANPAT-PAN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC04PANPAT-PAN",
+   "idx": 0,
+   "name": "Maria Pankratova",
+   "title": "Maria Pankratova wins",
+   "slug": "KXITFWMATCH-26DEC04PANPAT",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796373000,
+   "whale": {
+    "q": 0.51,
+    "usd": 1336,
+    "score": 53,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796367970,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1796368395,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.42,
+    "mid": 0.435,
+    "depth": null,
+    "at": 1796368398,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.45,
+   "filledAt": 1796368395,
+   "taker": true,
+   "feeUnits": 0.0385,
+   "priceSource": "kalshi market",
+   "slippageCents": -6,
+   "close": {
+    "bid": 0.42,
+    "ask": 0.45,
+    "mid": 0.435,
+    "at": 1796368398,
+    "minsBefore": 77,
     "source": "kalshi market"
    }
   }
