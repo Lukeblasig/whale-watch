@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796389036,
-    "minsBefore": 1563,
+    "at": 1796389668,
+    "minsBefore": 1552,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796389036,
-    "minsBefore": 1863,
+    "at": 1796389668,
+    "minsBefore": 1852,
     "source": "kalshi market"
    }
   },
@@ -63577,11 +63577,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.3,
    "close": {
-    "bid": 0.79,
-    "ask": 0.8,
-    "mid": 0.795,
-    "at": 1796389037,
-    "minsBefore": 138,
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796389668,
+    "minsBefore": 127,
     "source": "polymarket book"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796389036,
-    "minsBefore": 408,
+    "at": 1796389668,
+    "minsBefore": 397,
     "source": "polymarket book"
    }
   },
@@ -63847,7 +63847,7 @@
     "at": 1796377634,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.43,
    "filledAt": 1796377633,
    "taker": true,
@@ -63861,7 +63861,12 @@
     "at": 1796382654,
     "minsBefore": 49,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.3256,
+   "units": 1.2857,
+   "whaleUnits": 1.173913043478261,
+   "settledAt": 1796389666
   },
   {
    "id": "1796378840-1081",
@@ -64241,7 +64246,7 @@
     "at": 1796384246,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.67,
    "filledAt": 1796384243,
    "taker": true,
@@ -64255,6 +64260,65 @@
     "at": 1796384355,
     "minsBefore": 21,
     "source": "last fill in feed (not a live quote)"
+   },
+   "result": "W",
+   "grossUnits": 0.4925,
+   "units": 0.4694,
+   "whaleUnits": 0.3157894736842105,
+   "settledAt": 1796389666
+  },
+  {
+   "id": "1796389666-1088",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b45ba-2f31-bebe-3190-6d47b7204828|KXITFMATCH-26DEC04PARMUN-MUN|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04PARMUN-MUN|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04PARMUN-MUN",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04PARMUN-MUN",
+   "idx": 0,
+   "name": "Bernardo Munk Mesa",
+   "title": "Bernardo Munk Mesa wins",
+   "slug": "KXITFMATCH-26DEC04PARMUN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796394600,
+   "whale": {
+    "q": 0.82,
+    "usd": 4753,
+    "score": 61,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796389428,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.83,
+   "createdAt": 1796389666,
+   "quoteAtOrder": {
+    "ask": 0.9,
+    "bid": 0.89,
+    "mid": 0.895,
+    "depth": null,
+    "at": 1796389668,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796389668,
+    "minsBefore": 82,
+    "source": "kalshi market"
    }
   }
  ],
