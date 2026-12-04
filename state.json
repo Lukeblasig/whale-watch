@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796348839,
-    "minsBefore": 2233,
+    "at": 1796349430,
+    "minsBefore": 2223,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796348839,
-    "minsBefore": 2233,
+    "at": 1796349430,
+    "minsBefore": 2223,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796348839,
-    "minsBefore": 2233,
+    "at": 1796349430,
+    "minsBefore": 2223,
     "source": "polymarket book"
    }
   },
@@ -62745,8 +62745,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796348839,
-    "minsBefore": 2533,
+    "at": 1796349430,
+    "minsBefore": 2523,
     "source": "kalshi market"
    }
   },
@@ -62802,6 +62802,60 @@
     "at": 1796344799,
     "minsBefore": 5,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796349429-1063",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9|0xc8437b6cf652e17a7e128c17e223264ee2687b6262f448521885f6bd841421cb|1",
+   "pickKey": "Polymarket|0xc8437b6cf652e17a7e128c17e223264ee2687b6262f448521885f6bd841421cb|1",
+   "marketKey": "Polymarket|0xc8437b6cf652e17a7e128c17e223264ee2687b6262f448521885f6bd841421cb",
+   "venue": "Polymarket",
+   "conditionId": "0xc8437b6cf652e17a7e128c17e223264ee2687b6262f448521885f6bd841421cb",
+   "idx": 1,
+   "name": "No",
+   "title": "Will CF Monterrey win on 2026-12-03?",
+   "slug": "mex-mon1-gua-2026-12-03",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796353200,
+   "whale": {
+    "q": 0.66,
+    "usd": 1441,
+    "score": 44,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796348601,
+    "wallet": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.67,
+   "createdAt": 1796349429,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": 1859.07,
+    "at": 1796349431,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1796349429,
+   "taker": true,
+   "feeUnits": 0.0099,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796349431,
+    "minsBefore": 63,
+    "source": "polymarket book"
    }
   }
  ],
