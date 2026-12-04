@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796404046,
-    "minsBefore": 1313,
+    "at": 1796404648,
+    "minsBefore": 1303,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796404046,
-    "minsBefore": 1613,
+    "at": 1796404647,
+    "minsBefore": 1603,
     "source": "kalshi market"
    }
   },
@@ -63751,8 +63751,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796404046,
-    "minsBefore": 158,
+    "at": 1796404648,
+    "minsBefore": 148,
     "source": "polymarket book"
    }
   },
@@ -64382,8 +64382,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796404046,
-    "minsBefore": 1163,
+    "at": 1796404648,
+    "minsBefore": 1153,
     "source": "polymarket book"
    }
   },
@@ -64436,8 +64436,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796404046,
-    "minsBefore": 5933,
+    "at": 1796404648,
+    "minsBefore": 5923,
     "source": "polymarket book"
    }
   },
@@ -64881,11 +64881,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.5,
    "close": {
-    "bid": 0.47,
-    "ask": 0.48,
-    "mid": 0.475,
-    "at": 1796404046,
-    "minsBefore": 23,
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1796404648,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -64938,8 +64938,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796404046,
-    "minsBefore": 143,
+    "at": 1796404648,
+    "minsBefore": 133,
     "source": "polymarket book"
    }
   },
@@ -65046,8 +65046,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796404046,
-    "minsBefore": 1253,
+    "at": 1796404648,
+    "minsBefore": 1243,
     "source": "polymarket book"
    }
   },
@@ -65155,12 +65155,66 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796404046,
-    "minsBefore": 53,
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1796404648,
+    "minsBefore": 43,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796404647-1104",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x9ae968d9035cf6059c6063c0155dcb508a8f790f9da2f1b33a956266ef8dfc93|1",
+   "pickKey": "Polymarket|0x9ae968d9035cf6059c6063c0155dcb508a8f790f9da2f1b33a956266ef8dfc93|1",
+   "marketKey": "Polymarket|0x9ae968d9035cf6059c6063c0155dcb508a8f790f9da2f1b33a956266ef8dfc93",
+   "venue": "Polymarket",
+   "conditionId": "0x9ae968d9035cf6059c6063c0155dcb508a8f790f9da2f1b33a956266ef8dfc93",
+   "idx": 1,
+   "name": "No",
+   "title": "Will VfL Osnabrück win on 2026-12-04?",
+   "slug": "bl2-fce-vfl-2026-12-04",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796405400,
+   "whale": {
+    "q": 0.63,
+    "usd": 13519,
+    "score": 43,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1796403437,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1796404647,
+   "quoteAtOrder": {
+    "ask": 0.63,
+    "bid": 0.62,
+    "mid": 0.625,
+    "depth": 8757.41,
+    "at": 1796404648,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.63,
+   "filledAt": 1796404647,
+   "taker": true,
+   "feeUnits": 0.0111,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.62,
+    "ask": 0.63,
+    "mid": 0.625,
+    "at": 1796404648,
+    "minsBefore": 13,
+    "source": "polymarket book"
    }
   }
  ],
