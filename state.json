@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796388402,
-    "minsBefore": 1573,
+    "at": 1796389036,
+    "minsBefore": 1563,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796388402,
-    "minsBefore": 1873,
+    "at": 1796389036,
+    "minsBefore": 1863,
     "source": "kalshi market"
    }
   },
@@ -63153,7 +63153,7 @@
     "at": 1796362631,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.38,
    "filledAt": 1796362630,
    "taker": true,
@@ -63167,7 +63167,12 @@
     "at": 1796365620,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0186,
+   "whaleUnits": -1,
+   "settledAt": 1796389035
   },
   {
    "id": "1796363218-1069",
@@ -63575,8 +63580,8 @@
     "bid": 0.79,
     "ask": 0.8,
     "mid": 0.795,
-    "at": 1796388402,
-    "minsBefore": 148,
+    "at": 1796389037,
+    "minsBefore": 138,
     "source": "polymarket book"
    }
   },
@@ -63741,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796388402,
-    "minsBefore": 418,
+    "at": 1796389036,
+    "minsBefore": 408,
     "source": "polymarket book"
    }
   },
@@ -64016,7 +64021,7 @@
     "at": 1796380651,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -64030,7 +64035,9 @@
     "at": 1796387022,
     "minsBefore": 36,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796389035,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796381220-1084",
@@ -64070,7 +64077,7 @@
     "at": 1796381221,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -64084,7 +64091,9 @@
     "at": 1796383039,
     "minsBefore": 103,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "cancelledAt": 1796389035,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796381821-1085",
