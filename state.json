@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796424817,
-    "minsBefore": 966,
+    "at": 1796425232,
+    "minsBefore": 959,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796424817,
-    "minsBefore": 1266,
+    "at": 1796425232,
+    "minsBefore": 1259,
     "source": "kalshi market"
    }
   },
@@ -64619,8 +64619,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796424817,
-    "minsBefore": 816,
+    "at": 1796425233,
+    "minsBefore": 809,
     "source": "polymarket book"
    }
   },
@@ -64673,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796424817,
-    "minsBefore": 5586,
+    "at": 1796425232,
+    "minsBefore": 5579,
     "source": "polymarket book"
    }
   },
@@ -65321,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796424817,
-    "minsBefore": 906,
+    "at": 1796425232,
+    "minsBefore": 899,
     "source": "polymarket book"
    }
   },
@@ -65670,8 +65670,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796424817,
-    "minsBefore": 966,
+    "at": 1796425233,
+    "minsBefore": 959,
     "source": "polymarket book"
    }
   },
@@ -66010,16 +66010,68 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1796424817,
-    "minsBefore": 66,
+    "at": 1796425233,
+    "minsBefore": 59,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796425232-1114",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ufc5070",
+   "alsoMatched": [],
+   "sigKey": "0xf68a281980f8c13828e84e147e3822381d6e5b1b|0x0147652515bd332a760e8d6aaca6bf2bea000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x0147652515bd332a760e8d6aaca6bf2bea000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x0147652515bd332a760e8d6aaca6bf2bea000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x0147652515bd332a760e8d6aaca6bf2bea000000000000000000000000000000",
+   "idx": 0,
+   "name": "Israel Adesanya",
+   "title": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "slug": "ufc-isr-rom-2026-12-05",
+   "league": "UFC",
+   "marketType": "moneyline",
+   "start": 1796482800,
+   "whale": {
+    "q": 0.61,
+    "usd": 2299,
+    "score": 49,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796416537,
+    "wallet": "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.62,
+   "createdAt": 1796425232,
+   "quoteAtOrder": {
+    "ask": 0.62,
+    "bid": 0.61,
+    "mid": 0.615,
+    "depth": 22097.83,
+    "at": 1796425233,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.62,
+   "filledAt": 1796425232,
+   "taker": true,
+   "feeUnits": 0.0114,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.61,
+    "ask": 0.62,
+    "mid": 0.615,
+    "at": 1796425233,
+    "minsBefore": 959,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
-  "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|price 91¢ is over 90¢": 1796252400,
-  "Kalshi|KXITFMATCH-26DEC02SCHWAL-WAL|1|starts in under 10 min": 1796252400,
   "Kalshi|KXITFMATCH-26DEC02GON2PAL2-GON2|0|already tried this pick": 1796254200,
   "Polymarket|0x151f341e6f66f4aa7864e6bd8ac9c872c6ac6ded4abda903fe5c03cdbcc910f1|0|starts in under 10 min": 1796256000,
   "Polymarket|0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0|1|already tried this pick": 1796259600,
