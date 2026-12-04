@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796401666,
-    "minsBefore": 1352,
+    "at": 1796402251,
+    "minsBefore": 1342,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796401666,
-    "minsBefore": 1652,
+    "at": 1796402251,
+    "minsBefore": 1642,
     "source": "kalshi market"
    }
   },
@@ -63751,8 +63751,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796401666,
-    "minsBefore": 197,
+    "at": 1796402251,
+    "minsBefore": 187,
     "source": "polymarket book"
    }
   },
@@ -64382,8 +64382,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796401666,
-    "minsBefore": 1202,
+    "at": 1796402251,
+    "minsBefore": 1192,
     "source": "polymarket book"
    }
   },
@@ -64436,8 +64436,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796401666,
-    "minsBefore": 5972,
+    "at": 1796402251,
+    "minsBefore": 5962,
     "source": "polymarket book"
    }
   },
@@ -64884,8 +64884,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796401666,
-    "minsBefore": 62,
+    "at": 1796402252,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -64938,8 +64938,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796401666,
-    "minsBefore": 182,
+    "at": 1796402252,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -65046,8 +65046,64 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796401666,
-    "minsBefore": 1292,
+    "at": 1796402252,
+    "minsBefore": 1282,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796402251-1102",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0xc6fd646b15d976d7c3e9f410f3419f5c2452f43e|0x06eb090f0aec620e44f430970fdf870a41299168051e3065184711e62574bb17|0",
+   "pickKey": "Polymarket|0x06eb090f0aec620e44f430970fdf870a41299168051e3065184711e62574bb17|0",
+   "marketKey": "Polymarket|0x06eb090f0aec620e44f430970fdf870a41299168051e3065184711e62574bb17",
+   "venue": "Polymarket",
+   "conditionId": "0x06eb090f0aec620e44f430970fdf870a41299168051e3065184711e62574bb17",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Galatasaray SK win on 2026-12-04?",
+   "slug": "tur-gal-riz-2026-12-04",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796403600,
+   "whale": {
+    "q": 0.71,
+    "usd": 1700,
+    "score": 45,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796401401,
+    "wallet": "0xc6fd646b15d976d7c3e9f410f3419f5c2452f43e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796402251,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": 75.33,
+    "at": 1796402252,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1796402251,
+   "taker": true,
+   "feeUnits": 0.0087,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796402252,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   }
@@ -65127,7 +65183,8 @@
   "Kalshi|KXITFWMATCH-26DEC04STOPED-PED|0|starts in under 10 min": 1796396400,
   "Kalshi|KXITFWMATCH-26DEC04NEPMAR-NEP|0|starts in under 10 min": 1796396400,
   "Kalshi|KXITFMATCH-26DEC04GEOAHO-AHO|0|starts in under 10 min": 1796401800,
-  "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 93¢ is over 90¢": 1796407200
+  "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 93¢ is over 90¢": 1796407200,
+  "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 94¢ is over 90¢": 1796407200
  },
  "firstAlert": {}
 }
