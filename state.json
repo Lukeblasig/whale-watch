@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796399793,
-    "minsBefore": 1383,
+    "at": 1796400271,
+    "minsBefore": 1375,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796399792,
-    "minsBefore": 1683,
+    "at": 1796400271,
+    "minsBefore": 1675,
     "source": "kalshi market"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796399793,
-    "minsBefore": 228,
+    "at": 1796400272,
+    "minsBefore": 220,
     "source": "polymarket book"
    }
   },
@@ -64377,8 +64377,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796399793,
-    "minsBefore": 1233,
+    "at": 1796400271,
+    "minsBefore": 1225,
     "source": "polymarket book"
    }
   },
@@ -64431,8 +64431,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796399793,
-    "minsBefore": 6003,
+    "at": 1796400272,
+    "minsBefore": 5995,
     "source": "polymarket book"
    }
   },
@@ -64588,7 +64588,7 @@
     "at": 1796392046,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.61,
    "filledAt": 1796392045,
    "taker": true,
@@ -64602,7 +64602,12 @@
     "at": 1796396241,
     "minsBefore": 3,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0273,
+   "whaleUnits": -1,
+   "settledAt": 1796400270
   },
   {
    "id": "1796394423-1094",
@@ -64758,11 +64763,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.93,
-    "ask": 0.94,
-    "mid": 0.935,
-    "at": 1796399793,
-    "minsBefore": 63,
+    "bid": 0.97,
+    "ask": 0.98,
+    "mid": 0.975,
+    "at": 1796400272,
+    "minsBefore": 55,
     "source": "kalshi market"
    }
   },
@@ -64812,11 +64817,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.93,
-    "ask": 0.94,
-    "mid": 0.935,
-    "at": 1796399793,
-    "minsBefore": 63,
+    "bid": 0.97,
+    "ask": 0.98,
+    "mid": 0.975,
+    "at": 1796400272,
+    "minsBefore": 55,
     "source": "kalshi market"
    }
   },
@@ -64869,8 +64874,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796399793,
-    "minsBefore": 93,
+    "at": 1796400272,
+    "minsBefore": 85,
     "source": "polymarket book"
    }
   },
@@ -64923,16 +64928,69 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796399793,
-    "minsBefore": 213,
+    "at": 1796400272,
+    "minsBefore": 205,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796400270-1100",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b46da-4f59-86aa-72cd-441c3a802e7b|KXITFMATCH-26DEC04DLIFIG-FIG|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04DLIFIG-FIG|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04DLIFIG-FIG",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04DLIFIG-FIG",
+   "idx": 0,
+   "name": "Maximilian Figl",
+   "title": "Maximilian Figl wins",
+   "slug": "KXITFMATCH-26DEC04DLIFIG",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796401800,
+   "whale": {
+    "q": 0.77,
+    "usd": 1940,
+    "score": 66,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796399895,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796400270,
+   "quoteAtOrder": {
+    "ask": 0.63,
+    "bid": 0.62,
+    "mid": 0.625,
+    "depth": null,
+    "at": 1796400272,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.63,
+   "filledAt": 1796400270,
+   "taker": true,
+   "feeUnits": 0.0259,
+   "priceSource": "kalshi market",
+   "slippageCents": -14,
+   "close": {
+    "bid": 0.62,
+    "ask": 0.63,
+    "mid": 0.625,
+    "at": 1796400272,
+    "minsBefore": 25,
+    "source": "kalshi market"
    }
   }
  ],
  "logged": {
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
   "Kalshi|KXITFWMATCH-26DEC02MARBUL-BUL|0|price 91¢ is over 90¢": 1796230800,
-  "Kalshi|KXITFWMATCH-26DEC02PAWMAL-MAL|0|already tried this pick": 1796227200,
   "Polymarket|0x27dd38decc1b790c9f35fe6d8d1665be79c2a819bce929e47360ab00f78409f5|1|starts in under 10 min": 1796230800,
   "Kalshi|KXITFWMATCH-26DEC02FULPUL-FUL|1|price 91¢ is over 90¢": 1796236200,
   "Kalshi|KXITFWMATCH-26DEC02FULPUL-PUL|0|price 91¢ is over 90¢": 1796236200,
