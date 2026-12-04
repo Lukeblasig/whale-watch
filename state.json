@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796389668,
-    "minsBefore": 1552,
+    "at": 1796390231,
+    "minsBefore": 1543,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796389668,
-    "minsBefore": 1852,
+    "at": 1796390231,
+    "minsBefore": 1843,
     "source": "kalshi market"
    }
   },
@@ -63580,8 +63580,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796389668,
-    "minsBefore": 127,
+    "at": 1796390232,
+    "minsBefore": 118,
     "source": "polymarket book"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796389668,
-    "minsBefore": 397,
+    "at": 1796390231,
+    "minsBefore": 388,
     "source": "polymarket book"
    }
   },
@@ -64313,12 +64313,66 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.89,
-    "ask": 0.9,
-    "mid": 0.895,
-    "at": 1796389668,
-    "minsBefore": 82,
+    "bid": 0.94,
+    "ask": 0.95,
+    "mid": 0.945,
+    "at": 1796390231,
+    "minsBefore": 73,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796390231-1089",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0xba35fdc5cb617301fd4e77a1ef886d72e9c4e25f|0x9f870c911a1af4af0ee4f7413bffd0971a06fb0e566321baa62a406b864b44fc|0",
+   "pickKey": "Polymarket|0x9f870c911a1af4af0ee4f7413bffd0971a06fb0e566321baa62a406b864b44fc|0",
+   "marketKey": "Polymarket|0x9f870c911a1af4af0ee4f7413bffd0971a06fb0e566321baa62a406b864b44fc",
+   "venue": "Polymarket",
+   "conditionId": "0x9f870c911a1af4af0ee4f7413bffd0971a06fb0e566321baa62a406b864b44fc",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Liverpool FC win on 2026-12-05?",
+   "slug": "epl-che-liv-2026-12-05",
+   "league": "EPL",
+   "marketType": "moneyline",
+   "start": 1796473800,
+   "whale": {
+    "q": 0.48,
+    "usd": 2500,
+    "score": 40,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796389353,
+    "wallet": "0xba35fdc5cb617301fd4e77a1ef886d72e9c4e25f"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.49,
+   "createdAt": 1796390231,
+   "quoteAtOrder": {
+    "ask": 0.48,
+    "bid": 0.47,
+    "mid": 0.475,
+    "depth": 24030.83,
+    "at": 1796390232,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.48,
+   "filledAt": 1796390231,
+   "taker": true,
+   "feeUnits": 0.0156,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.47,
+    "ask": 0.48,
+    "mid": 0.475,
+    "at": 1796390232,
+    "minsBefore": 1393,
+    "source": "polymarket book"
    }
   }
  ],
