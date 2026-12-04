@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796362631,
-    "minsBefore": 2003,
+    "at": 1796363219,
+    "minsBefore": 1993,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796362631,
-    "minsBefore": 2003,
+    "at": 1796363219,
+    "minsBefore": 1993,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796362631,
-    "minsBefore": 2003,
+    "at": 1796363219,
+    "minsBefore": 1993,
     "source": "polymarket book"
    }
   },
@@ -62750,8 +62750,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796362631,
-    "minsBefore": 2303,
+    "at": 1796363219,
+    "minsBefore": 2293,
     "source": "kalshi market"
    }
   },
@@ -63023,11 +63023,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -31,
    "close": {
-    "bid": 0.24,
-    "ask": 0.25,
-    "mid": 0.245,
-    "at": 1796362631,
-    "minsBefore": 83,
+    "bid": 0.33,
+    "ask": 0.35,
+    "mid": 0.34,
+    "at": 1796363219,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -63077,11 +63077,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.75,
-    "ask": 0.76,
-    "mid": 0.755,
-    "at": 1796362631,
-    "minsBefore": 83,
+    "bid": 0.66,
+    "ask": 0.71,
+    "mid": 0.685,
+    "at": 1796363219,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -63134,9 +63134,121 @@
     "bid": 0.37,
     "ask": 0.38,
     "mid": 0.375,
-    "at": 1796362631,
-    "minsBefore": 53,
+    "at": 1796363220,
+    "minsBefore": 43,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796363218-1069",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ac1de-cca1-9bd7-5a10-86243defe683|KXITFWMATCH-26DEC03LARYOD-YOD|0",
+   "pickKey": "Kalshi|KXITFWMATCH-26DEC03LARYOD-YOD|0",
+   "marketKey": "Kalshi|KXITFWMATCH-26DEC03LARYOD-YOD",
+   "venue": "Kalshi",
+   "conditionId": "KXITFWMATCH-26DEC03LARYOD-YOD",
+   "idx": 0,
+   "name": "Kamonwan Yodpetch",
+   "title": "Kamonwan Yodpetch wins",
+   "slug": "KXITFWMATCH-26DEC03LARYOD",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796369400,
+   "whale": {
+    "q": 0.56,
+    "usd": 6186,
+    "score": 69,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796362931,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796363218,
+   "quoteAtOrder": {
+    "ask": 0.75,
+    "bid": 0.74,
+    "mid": 0.745,
+    "depth": null,
+    "at": 1796363219,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796363219,
+    "minsBefore": 103,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796363218-1070",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf4060s50",
+   "alsoMatched": [
+    "itf50"
+   ],
+   "sigKey": "anon:072ac1ae-2899-990e-4d42-a928476376ba|KXITFMATCH-26DEC04TAMSHO-SHO|1",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04TAMSHO-SHO|1",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04TAMSHO-SHO",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04TAMSHO-SHO",
+   "idx": 1,
+   "name": "Not Muhammad Shoaib",
+   "title": "Muhammad Shoaib wins",
+   "slug": "KXITFMATCH-26DEC04TAMSHO",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796371200,
+   "whale": {
+    "q": 0.55,
+    "usd": 2349,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796362333,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796363218,
+   "quoteAtOrder": {
+    "ask": 0.29,
+    "bid": 0.28,
+    "mid": 0.285,
+    "depth": null,
+    "at": 1796363219,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.29,
+   "filledAt": 1796363218,
+   "taker": true,
+   "feeUnits": 0.0497,
+   "priceSource": "kalshi market",
+   "slippageCents": -26,
+   "close": {
+    "bid": 0.28,
+    "ask": 0.29,
+    "mid": 0.285,
+    "at": 1796363219,
+    "minsBefore": 133,
+    "source": "kalshi market"
    }
   }
  ],
