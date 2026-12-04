@@ -55071,8 +55071,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796406265,
-    "minsBefore": 1276,
+    "at": 1796406675,
+    "minsBefore": 1269,
     "source": "polymarket book"
    }
   },
@@ -62948,8 +62948,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796406265,
-    "minsBefore": 1576,
+    "at": 1796406675,
+    "minsBefore": 1569,
     "source": "kalshi market"
    }
   },
@@ -63949,8 +63949,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796406265,
-    "minsBefore": 121,
+    "at": 1796406675,
+    "minsBefore": 114,
     "source": "polymarket book"
    }
   },
@@ -64589,8 +64589,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796406265,
-    "minsBefore": 1126,
+    "at": 1796406675,
+    "minsBefore": 1119,
     "source": "polymarket book"
    }
   },
@@ -64643,8 +64643,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796406265,
-    "minsBefore": 5896,
+    "at": 1796406675,
+    "minsBefore": 5889,
     "source": "polymarket book"
    }
   },
@@ -65152,8 +65152,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796406265,
-    "minsBefore": 106,
+    "at": 1796406675,
+    "minsBefore": 99,
     "source": "polymarket book"
    }
   },
@@ -65266,8 +65266,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796406265,
-    "minsBefore": 1216,
+    "at": 1796406676,
+    "minsBefore": 1209,
     "source": "polymarket book"
    }
   },
@@ -65367,7 +65367,7 @@
     "at": 1796403463,
     "source": "kalshi market"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -65375,14 +65375,16 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.82,
-    "ask": 0.83,
-    "mid": 0.825,
-    "at": 1796406265,
-    "minsBefore": 16,
+    "bid": 0.62,
+    "ask": 0.63,
+    "mid": 0.625,
+    "at": 1796406675,
+    "minsBefore": 9,
     "source": "kalshi market"
    },
-   "archived": "trial ended 2026-12-04"
+   "archived": "trial ended 2026-12-04",
+   "cancelledAt": 1796406674,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796404647-1104",
@@ -65487,8 +65489,8 @@
     "bid": 0.98,
     "ask": 0.99,
     "mid": 0.985,
-    "at": 1796406265,
-    "minsBefore": 16,
+    "at": 1796406676,
+    "minsBefore": 9,
     "source": "kalshi market"
    },
    "archived": "trial ended 2026-12-04"
