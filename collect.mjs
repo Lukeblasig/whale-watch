@@ -80,6 +80,7 @@ function tagsLeague(tags) {
 }
 const evLeagueBySlug = new Map(), startByCid = new Map();
 const parseStart = v => { const t = Date.parse(String(v || "").replace(" ", "T").replace(/\+00$/, "Z")); return isNaN(t) ? null : Math.floor(t / 1000); };
+const K_NO_START = /^KX(ITF|CS2|LOL|VALORANT|DOTA)/;
 const K_LEAGUES = [[/^KXNFL/, "NFL"], [/^KXNCAAF/, "CFB"], [/^KXWNBA/, "WNBA"], [/^KXNBA/, "NBA"], [/^KXNCAA(MB|B)/, "CBB"], [/^KXMLB/, "MLB"],
   [/^KXNHL/, "NHL"], [/^KXEPL/, "EPL"], [/^KXUCL/, "UCL"], [/^KXUEL/, "UEL"], [/^KXMLS/, "MLS"], [/^KXLALIGA/, "La Liga"], [/^KXSERIEA/, "Serie A"],
   [/^KXBUNDESLIGA/, "Bundesliga"], [/^KXLIGUE1/, "Ligue 1"], [/^KXUFC/, "UFC"], [/^KX(ATP|WTA)/, "Tennis"], [/^KXITF/, "ITF tennis"], [/^KXPGA/, "Golf"], [/^KXF1/, "F1"]];
@@ -268,7 +269,9 @@ async function kalshiLive() {
     m._league = ev._league && ev._league !== "Other" ? ev._league : (leagueFromTitle(m.title) || kLeague(m.ticker));
     kMarkets.set(m.ticker, m); names[m.ticker] = kNames(m); markets.push(m);
     const st = parseStart(m.occurrence_datetime || ev.occurrence_datetime || ev.strike_date);
-    if (st) startByCid.set(m.ticker, st - K_START_LAG);
+    // ITF tennis and esports times on Kalshi are rough schedule guesses (a quarter of ITF matches settled before the
+    // listed start), so those games get no start time: no countdown, and their bets never count as pre-game
+    if (st && !K_NO_START.test(m.ticker)) startByCid.set(m.ticker, st - K_START_LAG);
   }));
   kDiag.markets = markets.length;
 
@@ -401,7 +404,7 @@ function log(pm, source) {
       sharp: p.sharp, entryBuy: p.entryBuy, source: cur ? cur.source : source, result: null,
       // what went into the score, kept so the page can show which factors actually win
       f: { abs: p.parts.abs, rel: p.parts.rel, relKnown: p.parts.relKnown, flow: p.parts.flow, n: p.parts.n, price: p.parts.price, edge: p.parts.edge },
-      block: !!p.block, start: startByCid.get(p.conditionId) || (cur && cur.start) || null,
+      block: !!p.block, start: K_NO_START.test(p.conditionId) ? null : startByCid.get(p.conditionId) || (cur && cur.start) || null,
       // a0 = the alert: score, money flow and price the first time this bet was seen. Never updated, so filter
       // records only use what a bettor could have known then (later money, including in-game bets, keeps changing f)
       a0: cur ? cur.a0 : { score: p.score, flow: p.parts.flow, n: p.parts.n, q: r2(p.q), t: now() } };
@@ -438,7 +441,7 @@ const fresh = [...pm, ...k];
 const cutoff = now() - 86400, byId = new Map();
 [...(prevFeed.trades || []), ...fresh].forEach(t => { if (t.timestamp >= cutoff) byId.set(t.id, t); });
 const feedTrades = [...byId.values()].sort((a, b) => b.timestamp - a.timestamp).slice(0, 6000);
-feedTrades.forEach(t => { t.start = startByCid.get(t.conditionId) || t.start || null; });
+feedTrades.forEach(t => { t.start = K_NO_START.test(t.conditionId || "") ? null : startByCid.get(t.conditionId) || t.start || null; });
 log(buildPositions(feedTrades, S), "live");
 
 if (!meta.backfilledAt || meta.sv !== SCORE_VERSION || process.env.BACKFILL === "true") {

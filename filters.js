@@ -62,8 +62,8 @@
     { id: "soc7090s60", name: "Soccer · 70–90¢ · score 60+", t: b => SOCCER.has(b.league) && b.q >= .7 && b.q < .9 && b.score >= 60 },
     { id: "ten7090sharp3h", name: "Tennis · sharps · 70–90¢ · bet within 3h of start", t: b => b.league === "Tennis" && b.sharp && b.q >= .7 && b.q < .9 && b.lead != null && b.lead <= 3 * 3600 },
     // Nov 28: same method, and each was positive both before Nov 19 and in the 9 days after (out of sample for the Nov 19 set)
-    { id: "itf50", name: "ITF tennis · score 50+", venues: ["Kalshi"], t: b => b.league === "ITF tennis" && b.score >= 50 && b.q >= .1 && b.q < .9 },
-    { id: "itf4060s50", name: "ITF tennis · 40–60¢ · score 50+", venues: ["Kalshi"], t: b => b.league === "ITF tennis" && b.score >= 50 && b.q >= .4 && b.q < .6 },
+    // (Dec 4: the two ITF tennis filters were removed. Kalshi's ITF start times are guesses, a quarter of those matches
+    // settled before the listed start, and the "edge" came from bets placed while the match was already being played.)
     { id: "liga7090s50", name: "La Liga · 70–90¢ · score 50+", venues: ["Polymarket", "Kalshi"], t: b => b.league === "La Liga" && b.q >= .7 && b.q < .9 && b.score >= 50 },
     { id: "ten7090s50", name: "Tennis · 70–90¢ · score 50+", venues: ["Polymarket", "Kalshi"], t: b => b.league === "Tennis" && b.q >= .7 && b.q < .9 && b.score >= 50 },
     { id: "osoc6090ml40", name: "Other soccer moneylines · 60–90¢ · score 40+ · big money not against", t: b => b.league === "Other soccer" && b.mt === "moneyline" && b.q >= .6 && b.q < .9 && b.score >= 40 && (b.flow === "agree" || b.flow === "none") },
@@ -80,7 +80,7 @@
   // so testing on it let filters use information nobody had when the alert went out.
   const normL = e => { const a = e.a0;
     return { q: e.q, score: a ? a.score : e.score, league: e.league || "Other", venue: venueOf(e), sharp: !!e.sharp, usd: e.usd,
-      flow: a ? flowOf(a.flow, a.n) : e.f ? flowOf(e.f.flow, e.f.n) : null, timing: e.start ? (e.ts < e.start ? "pre" : "live") : null,
+      flow: a ? flowOf(a.flow, a.n) : e.f ? flowOf(e.f.flow, e.f.n) : null, timing: e.start && !(e.settledAt && e.settledAt < e.start + 1800) ? (e.ts < e.start ? "pre" : "live") : null,
       mt: marketType(e.title), lead: e.start ? e.start - e.ts : null }; };
   // A live position built in the browser (score parts in p.parts) -> the same shape; live means it is the alert right now
   const normP = p => ({ q: p.q, score: p.score, league: p.league || "Other", venue: p.venue, sharp: !!p.sharp, usd: p.usd,
