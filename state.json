@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796390231,
-    "minsBefore": 1543,
+    "at": 1796390850,
+    "minsBefore": 1533,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796390231,
-    "minsBefore": 1843,
+    "at": 1796390850,
+    "minsBefore": 1833,
     "source": "kalshi market"
    }
   },
@@ -63580,8 +63580,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796390232,
-    "minsBefore": 118,
+    "at": 1796390850,
+    "minsBefore": 108,
     "source": "polymarket book"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796390231,
-    "minsBefore": 388,
+    "at": 1796390850,
+    "minsBefore": 378,
     "source": "polymarket book"
    }
   },
@@ -64313,12 +64313,12 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.94,
-    "ask": 0.95,
-    "mid": 0.945,
-    "at": 1796390231,
-    "minsBefore": 73,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.96,
+    "mid": 0.96,
+    "at": 1796390595,
+    "minsBefore": 67,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -64370,8 +64370,62 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796390232,
-    "minsBefore": 1393,
+    "at": 1796390850,
+    "minsBefore": 1383,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796390849-1090",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e|0",
+   "pickKey": "Polymarket|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e|0",
+   "marketKey": "Polymarket|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
+   "venue": "Polymarket",
+   "conditionId": "0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will FC Barcelona win on 2026-12-08?",
+   "slug": "ucl-fcb-mnc-2026-12-08",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796760000,
+   "whale": {
+    "q": 0.5141,
+    "usd": 3203,
+    "score": 49,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796390096,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1796390849,
+   "quoteAtOrder": {
+    "ask": 0.53,
+    "bid": 0.52,
+    "mid": 0.525,
+    "depth": 3918.42,
+    "at": 1796390850,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
+    "at": 1796390850,
+    "minsBefore": 6153,
     "source": "polymarket book"
    }
   }
@@ -64445,7 +64499,8 @@
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 96¢ is over 90¢": 1796382000,
   "Kalshi|KXITFWMATCH-26DEC04TERPER-PER|0|price 97¢ is over 90¢": 1796382000,
   "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price 99¢ is over 90¢": 1796382000,
-  "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price is over 30 min old": 1796382000
+  "Kalshi|KXITFWMATCH-26DEC04MAXALH-MAX|0|price is over 30 min old": 1796382000,
+  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 92¢ is over 90¢": 1796392800
  },
  "firstAlert": {}
 }
