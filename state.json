@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796409445,
-    "minsBefore": 1223,
+    "at": 1796410043,
+    "minsBefore": 1213,
     "source": "polymarket book"
    }
   },
@@ -62948,8 +62948,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796409445,
-    "minsBefore": 1523,
+    "at": 1796410042,
+    "minsBefore": 1513,
     "source": "kalshi market"
    }
   },
@@ -63946,11 +63946,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.6,
    "close": {
-    "bid": 0.45,
-    "ask": 0.46,
-    "mid": 0.455,
-    "at": 1796409445,
-    "minsBefore": 68,
+    "bid": 0.47,
+    "ask": 0.48,
+    "mid": 0.475,
+    "at": 1796410043,
+    "minsBefore": 58,
     "source": "polymarket book"
    }
   },
@@ -64594,8 +64594,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796409445,
-    "minsBefore": 1073,
+    "at": 1796410043,
+    "minsBefore": 1063,
     "source": "polymarket book"
    }
   },
@@ -64648,8 +64648,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796409445,
-    "minsBefore": 5843,
+    "at": 1796410043,
+    "minsBefore": 5833,
     "source": "polymarket book"
    }
   },
@@ -65169,11 +65169,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1796409445,
-    "minsBefore": 53,
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796410043,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   },
@@ -65286,8 +65286,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796409445,
-    "minsBefore": 1163,
+    "at": 1796410043,
+    "minsBefore": 1153,
     "source": "polymarket book"
    }
   },
@@ -65564,8 +65564,8 @@
     "bid": 0.65,
     "ask": 0.66,
     "mid": 0.655,
-    "at": 1796409445,
-    "minsBefore": 23,
+    "at": 1796410043,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -65618,8 +65618,62 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796409445,
-    "minsBefore": 1223,
+    "at": 1796410043,
+    "minsBefore": 1213,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796410042-1108",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x2da61300a599a8d74b37692a6e872e772d965ad3dc34192b7a125e1d1e550bd7|1",
+   "pickKey": "Polymarket|0x2da61300a599a8d74b37692a6e872e772d965ad3dc34192b7a125e1d1e550bd7|1",
+   "marketKey": "Polymarket|0x2da61300a599a8d74b37692a6e872e772d965ad3dc34192b7a125e1d1e550bd7",
+   "venue": "Polymarket",
+   "conditionId": "0x2da61300a599a8d74b37692a6e872e772d965ad3dc34192b7a125e1d1e550bd7",
+   "idx": 1,
+   "name": "Bologna FC 1909",
+   "title": "Spread: AS Roma (-1.5)",
+   "slug": "sea-bol-rom-2026-12-04-more-markets",
+   "league": "Serie A",
+   "marketType": "spread",
+   "start": 1796413500,
+   "whale": {
+    "q": 0.71,
+    "usd": 1350,
+    "score": 51,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796409658,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796410042,
+   "quoteAtOrder": {
+    "ask": 0.73,
+    "bid": 0.72,
+    "mid": 0.725,
+    "depth": 10526.18,
+    "at": 1796410043,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.72,
+    "ask": 0.73,
+    "mid": 0.725,
+    "at": 1796410043,
+    "minsBefore": 58,
     "source": "polymarket book"
    }
   }
