@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796400615,
-    "minsBefore": 1370,
+    "at": 1796401020,
+    "minsBefore": 1363,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796400615,
-    "minsBefore": 1670,
+    "at": 1796401020,
+    "minsBefore": 1663,
     "source": "kalshi market"
    }
   },
@@ -63679,7 +63679,7 @@
     "at": 1796370431,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.38,
    "filledAt": 1796370430,
    "taker": true,
@@ -63693,7 +63693,12 @@
     "at": 1796374614,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.6316,
+   "units": 1.613,
+   "whaleUnits": 1.631578947368421,
+   "settledAt": 1796401017
   },
   {
    "id": "1796371045-1078",
@@ -63746,8 +63751,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796400615,
-    "minsBefore": 215,
+    "at": 1796401020,
+    "minsBefore": 208,
     "source": "polymarket book"
    }
   },
@@ -64377,8 +64382,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796400615,
-    "minsBefore": 1220,
+    "at": 1796401020,
+    "minsBefore": 1213,
     "source": "polymarket book"
    }
   },
@@ -64431,8 +64436,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796400615,
-    "minsBefore": 5990,
+    "at": 1796401020,
+    "minsBefore": 5983,
     "source": "polymarket book"
    }
   },
@@ -64768,12 +64773,12 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": null,
-    "ask": 0.96,
-    "mid": 0.96,
-    "at": 1796400145,
-    "minsBefore": 58,
-    "source": "last fill in feed (not a live quote)"
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796401020,
+    "minsBefore": 43,
+    "source": "kalshi market"
    }
   },
   {
@@ -64822,12 +64827,12 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": null,
-    "ask": 0.96,
-    "mid": 0.96,
-    "at": 1796399991,
-    "minsBefore": 60,
-    "source": "last fill in feed (not a live quote)"
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796401020,
+    "minsBefore": 43,
+    "source": "kalshi market"
    }
   },
   {
@@ -64879,8 +64884,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796400615,
-    "minsBefore": 80,
+    "at": 1796401020,
+    "minsBefore": 73,
     "source": "polymarket book"
    }
   },
@@ -64933,8 +64938,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796400615,
-    "minsBefore": 200,
+    "at": 1796401020,
+    "minsBefore": 193,
     "source": "polymarket book"
    }
   },
@@ -64984,12 +64989,66 @@
    "priceSource": "kalshi market",
    "slippageCents": -14,
    "close": {
-    "bid": 0.48,
-    "ask": 0.49,
-    "mid": 0.485,
-    "at": 1796400615,
-    "minsBefore": 20,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796401020,
+    "minsBefore": 13,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796401017-1101",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0xbd49ee275304eb78bf6ebe9f9d259e4e86a2f58634bf945d4f4bb54cafcc9da9|1",
+   "pickKey": "Polymarket|0xbd49ee275304eb78bf6ebe9f9d259e4e86a2f58634bf945d4f4bb54cafcc9da9|1",
+   "marketKey": "Polymarket|0xbd49ee275304eb78bf6ebe9f9d259e4e86a2f58634bf945d4f4bb54cafcc9da9",
+   "venue": "Polymarket",
+   "conditionId": "0xbd49ee275304eb78bf6ebe9f9d259e4e86a2f58634bf945d4f4bb54cafcc9da9",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Como 1907 win on 2026-12-05?",
+   "slug": "sea-mon-com-2026-12-05",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1796479200,
+   "whale": {
+    "q": 0.3161,
+    "usd": 9797,
+    "score": 52,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796399636,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.32,
+   "createdAt": 1796401017,
+   "quoteAtOrder": {
+    "ask": 0.33,
+    "bid": 0.32,
+    "mid": 0.325,
+    "depth": 4264.38,
+    "at": 1796401020,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.32,
+    "ask": 0.33,
+    "mid": 0.325,
+    "at": 1796401020,
+    "minsBefore": 1303,
+    "source": "polymarket book"
    }
   }
  ],
