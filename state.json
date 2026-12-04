@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796404648,
-    "minsBefore": 1303,
+    "at": 1796405240,
+    "minsBefore": 1293,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796404647,
-    "minsBefore": 1603,
+    "at": 1796405240,
+    "minsBefore": 1593,
     "source": "kalshi market"
    }
   },
@@ -63751,8 +63751,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796404648,
-    "minsBefore": 148,
+    "at": 1796405240,
+    "minsBefore": 138,
     "source": "polymarket book"
    }
   },
@@ -64382,8 +64382,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796404648,
-    "minsBefore": 1153,
+    "at": 1796405240,
+    "minsBefore": 1143,
     "source": "polymarket book"
    }
   },
@@ -64436,8 +64436,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796404648,
-    "minsBefore": 5923,
+    "at": 1796405240,
+    "minsBefore": 5913,
     "source": "polymarket book"
    }
   },
@@ -64881,11 +64881,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -0.5,
    "close": {
-    "bid": 0.46,
-    "ask": 0.47,
-    "mid": 0.465,
-    "at": 1796404648,
-    "minsBefore": 13,
+    "bid": 0.45,
+    "ask": 0.46,
+    "mid": 0.455,
+    "at": 1796405240,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   },
@@ -64938,8 +64938,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796404648,
-    "minsBefore": 133,
+    "at": 1796405240,
+    "minsBefore": 123,
     "source": "polymarket book"
    }
   },
@@ -65046,8 +65046,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796404648,
-    "minsBefore": 1243,
+    "at": 1796405240,
+    "minsBefore": 1233,
     "source": "polymarket book"
    }
   },
@@ -65155,11 +65155,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.81,
-    "ask": 0.82,
-    "mid": 0.815,
-    "at": 1796404648,
-    "minsBefore": 43,
+    "bid": 0.76,
+    "ask": 0.77,
+    "mid": 0.765,
+    "at": 1796405240,
+    "minsBefore": 33,
     "source": "kalshi market"
    }
   },
@@ -65212,9 +65212,63 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796404648,
-    "minsBefore": 13,
+    "at": 1796405240,
+    "minsBefore": 3,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796405239-1105",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4a3b-4e99-8ef8-9705-09610a0805ea|KXITFMATCH-26DEC04DEDBIN-DED|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04DEDBIN-DED|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04DEDBIN-DED",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04DEDBIN-DED",
+   "idx": 0,
+   "name": "Felipe De Dios",
+   "title": "Felipe De Dios wins",
+   "slug": "KXITFMATCH-26DEC04DEDBIN",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796407200,
+   "whale": {
+    "q": 0.7,
+    "usd": 3781,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796404524,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796405239,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796405240,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796405240,
+    "minsBefore": 33,
+    "source": "kalshi market"
    }
   }
  ],
