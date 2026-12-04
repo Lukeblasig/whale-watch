@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796398037,
-    "minsBefore": 1413,
+    "at": 1796398614,
+    "minsBefore": 1403,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796398037,
-    "minsBefore": 1713,
+    "at": 1796398614,
+    "minsBefore": 1703,
     "source": "kalshi market"
    }
   },
@@ -63746,8 +63746,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796398037,
-    "minsBefore": 258,
+    "at": 1796398614,
+    "minsBefore": 248,
     "source": "polymarket book"
    }
   },
@@ -64377,8 +64377,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796398038,
-    "minsBefore": 1263,
+    "at": 1796398614,
+    "minsBefore": 1253,
     "source": "polymarket book"
    }
   },
@@ -64431,8 +64431,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796398038,
-    "minsBefore": 6033,
+    "at": 1796398614,
+    "minsBefore": 6023,
     "source": "polymarket book"
    }
   },
@@ -64704,11 +64704,65 @@
    "priceSource": "kalshi market",
    "slippageCents": -2,
    "close": {
-    "bid": 0.94,
-    "ask": 0.95,
-    "mid": 0.945,
-    "at": 1796398037,
-    "minsBefore": 93,
+    "bid": 0.98,
+    "ask": 0.99,
+    "mid": 0.985,
+    "at": 1796398614,
+    "minsBefore": 83,
+    "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796398613-1096",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b4713-6d81-8fce-0467-b0250f968bef|KXITFMATCH-26DEC04LIMTOS-TOS|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04LIMTOS-TOS|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04LIMTOS-TOS",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04LIMTOS-TOS",
+   "idx": 0,
+   "name": "Rafael Tosetto",
+   "title": "Rafael Tosetto wins",
+   "slug": "KXITFMATCH-26DEC04LIMTOS",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796403600,
+   "whale": {
+    "q": 0.76,
+    "usd": 1520,
+    "score": 68,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796398334,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796398613,
+   "quoteAtOrder": {
+    "ask": 0.77,
+    "bid": 0.76,
+    "mid": 0.765,
+    "depth": null,
+    "at": 1796398614,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.77,
+   "filledAt": 1796398613,
+   "taker": true,
+   "feeUnits": 0.0161,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.76,
+    "ask": 0.77,
+    "mid": 0.765,
+    "at": 1796398614,
+    "minsBefore": 83,
     "source": "kalshi market"
    }
   }
