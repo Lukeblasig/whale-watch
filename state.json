@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796365009,
-    "minsBefore": 1963,
+    "at": 1796365620,
+    "minsBefore": 1953,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796365009,
-    "minsBefore": 1963,
+    "at": 1796365620,
+    "minsBefore": 1953,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796365009,
-    "minsBefore": 1963,
+    "at": 1796365620,
+    "minsBefore": 1953,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796365009,
-    "minsBefore": 2263,
+    "at": 1796365620,
+    "minsBefore": 2253,
     "source": "kalshi market"
    }
   },
@@ -63149,8 +63149,8 @@
     "bid": 0.37,
     "ask": 0.38,
     "mid": 0.375,
-    "at": 1796365010,
-    "minsBefore": 13,
+    "at": 1796365620,
+    "minsBefore": 3,
     "source": "polymarket book"
    }
   },
@@ -63202,12 +63202,12 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.76,
-    "ask": 0.78,
-    "mid": 0.77,
-    "at": 1796365010,
-    "minsBefore": 73,
-    "source": "kalshi market"
+    "bid": null,
+    "ask": 0.76,
+    "mid": 0.76,
+    "at": 1796364752,
+    "minsBefore": 77,
+    "source": "last fill in feed (not a live quote)"
    }
   },
   {
@@ -63264,6 +63264,60 @@
     "at": 1796362333,
     "minsBefore": 148,
     "source": "last fill in feed (not a live quote)"
+   }
+  },
+  {
+   "id": "1796365620-1071",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "itf50",
+   "alsoMatched": [],
+   "sigKey": "anon:072ac16a-5661-a0eb-082c-14c690c5ba52|KXITFMATCH-26DEC04ALKPAL-ALK|0",
+   "pickKey": "Kalshi|KXITFMATCH-26DEC04ALKPAL-ALK|0",
+   "marketKey": "Kalshi|KXITFMATCH-26DEC04ALKPAL-ALK",
+   "venue": "Kalshi",
+   "conditionId": "KXITFMATCH-26DEC04ALKPAL-ALK",
+   "idx": 0,
+   "name": "Mohammad Alkotop",
+   "title": "Mohammad Alkotop wins",
+   "slug": "KXITFMATCH-26DEC04ALKPAL",
+   "league": "ITF tennis",
+   "marketType": "moneyline",
+   "start": 1796371200,
+   "whale": {
+    "q": 0.76,
+    "usd": 9622,
+    "score": 72,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796365297,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.77,
+   "createdAt": 1796365620,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.69,
+    "mid": 0.695,
+    "depth": null,
+    "at": 1796365620,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.7,
+   "filledAt": 1796365620,
+   "taker": true,
+   "feeUnits": 0.021,
+   "priceSource": "kalshi market",
+   "slippageCents": -6,
+   "close": {
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796365620,
+    "minsBefore": 93,
+    "source": "kalshi market"
    }
   }
  ],
