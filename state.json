@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796369808,
-    "minsBefore": 1883,
+    "at": 1796370430,
+    "minsBefore": 1873,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796369808,
-    "minsBefore": 1883,
+    "at": 1796370430,
+    "minsBefore": 1873,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796369808,
-    "minsBefore": 1883,
+    "at": 1796370430,
+    "minsBefore": 1873,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796369808,
-    "minsBefore": 2183,
+    "at": 1796370430,
+    "minsBefore": 2173,
     "source": "kalshi market"
    }
   },
@@ -63319,11 +63319,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.67,
-    "ask": 0.68,
+    "bid": 0.66,
+    "ask": 0.69,
     "mid": 0.675,
-    "at": 1796369808,
-    "minsBefore": 23,
+    "at": 1796370430,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -63373,11 +63373,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.8,
-    "ask": 0.81,
-    "mid": 0.805,
-    "at": 1796369808,
-    "minsBefore": 23,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796370430,
+    "minsBefore": 13,
     "source": "kalshi market"
    }
   },
@@ -63427,11 +63427,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.69,
-    "ask": 0.7,
-    "mid": 0.695,
-    "at": 1796369808,
-    "minsBefore": 53,
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1796370430,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -63483,11 +63483,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.3,
-    "ask": 0.33,
-    "mid": 0.315,
-    "at": 1796369808,
-    "minsBefore": 53,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796370430,
+    "minsBefore": 43,
     "source": "kalshi market"
    }
   },
@@ -63540,8 +63540,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796369808,
-    "minsBefore": 458,
+    "at": 1796370431,
+    "minsBefore": 448,
     "source": "polymarket book"
    }
   },
@@ -63591,12 +63591,66 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.8,
-    "ask": 0.82,
-    "mid": 0.81,
-    "at": 1796369808,
-    "minsBefore": 23,
+    "bid": 0.79,
+    "ask": 0.81,
+    "mid": 0.8,
+    "at": 1796370430,
+    "minsBefore": 13,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796370430-1077",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000",
+   "idx": 0,
+   "name": "FUT Esports",
+   "title": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+   "slug": "cs2-fut-ts7-2026-12-03",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1796374800,
+   "whale": {
+    "q": 0.38,
+    "usd": 11400,
+    "score": 71,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796369530,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.39,
+   "createdAt": 1796370430,
+   "quoteAtOrder": {
+    "ask": 0.38,
+    "bid": 0.37,
+    "mid": 0.375,
+    "depth": 548995.2,
+    "at": 1796370431,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.38,
+   "filledAt": 1796370430,
+   "taker": true,
+   "feeUnits": 0.0186,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.37,
+    "ask": 0.38,
+    "mid": 0.375,
+    "at": 1796370431,
+    "minsBefore": 73,
+    "source": "polymarket book"
    }
   }
  ],
