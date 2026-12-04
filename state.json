@@ -54970,8 +54970,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796368398,
-    "minsBefore": 1907,
+    "at": 1796368797,
+    "minsBefore": 1900,
     "source": "polymarket book"
    }
   },
@@ -58364,8 +58364,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796368398,
-    "minsBefore": 1907,
+    "at": 1796368797,
+    "minsBefore": 1900,
     "source": "polymarket book"
    }
   },
@@ -58535,8 +58535,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796368398,
-    "minsBefore": 1907,
+    "at": 1796368797,
+    "minsBefore": 1900,
     "source": "polymarket book"
    }
   },
@@ -62760,8 +62760,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796368397,
-    "minsBefore": 2207,
+    "at": 1796368797,
+    "minsBefore": 2200,
     "source": "kalshi market"
    }
   },
@@ -63317,11 +63317,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.67,
-    "ask": 0.7,
-    "mid": 0.685,
-    "at": 1796368398,
-    "minsBefore": 47,
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796368798,
+    "minsBefore": 40,
     "source": "kalshi market"
    }
   },
@@ -63371,11 +63371,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.81,
-    "ask": 0.82,
-    "mid": 0.815,
-    "at": 1796368398,
-    "minsBefore": 47,
+    "bid": 0.79,
+    "ask": 0.81,
+    "mid": 0.8,
+    "at": 1796368798,
+    "minsBefore": 40,
     "source": "kalshi market"
    }
   },
@@ -63425,11 +63425,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -4,
    "close": {
-    "bid": 0.58,
-    "ask": 0.59,
-    "mid": 0.585,
-    "at": 1796368398,
-    "minsBefore": 77,
+    "bid": 0.63,
+    "ask": 0.65,
+    "mid": 0.64,
+    "at": 1796368798,
+    "minsBefore": 70,
     "source": "kalshi market"
    }
   },
@@ -63481,12 +63481,66 @@
    "priceSource": "kalshi market",
    "slippageCents": -6,
    "close": {
-    "bid": 0.42,
-    "ask": 0.45,
-    "mid": 0.435,
-    "at": 1796368398,
-    "minsBefore": 77,
+    "bid": 0.38,
+    "ask": 0.41,
+    "mid": 0.395,
+    "at": 1796368798,
+    "minsBefore": 70,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796368797-1075",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2117ae94a97d69b78cbc81b6680a62deb1955c26|0x0c65575700f06802a026b0a2f35e6c6e7051669cc9c73e9fbff63d432999ff39|0",
+   "pickKey": "Polymarket|0x0c65575700f06802a026b0a2f35e6c6e7051669cc9c73e9fbff63d432999ff39|0",
+   "marketKey": "Polymarket|0x0c65575700f06802a026b0a2f35e6c6e7051669cc9c73e9fbff63d432999ff39",
+   "venue": "Polymarket",
+   "conditionId": "0x0c65575700f06802a026b0a2f35e6c6e7051669cc9c73e9fbff63d432999ff39",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Al Ahli Saudi Club win on 2026-12-04?",
+   "slug": "spl-ahl-fai-2026-12-04",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796397300,
+   "whale": {
+    "q": 0.7935,
+    "usd": 1839,
+    "score": 47,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796363844,
+    "wallet": "0x2117ae94a97d69b78cbc81b6680a62deb1955c26"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796368797,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 1068.8,
+    "at": 1796368798,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796368797,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.3,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796368798,
+    "minsBefore": 475,
+    "source": "polymarket book"
    }
   }
  ],
@@ -63561,7 +63615,8 @@
   "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 95¢ is over 90¢": 1796371200,
   "Kalshi|KXITFMATCH-26DEC04CHELUT-LUT|1|price 94¢ is over 90¢": 1796371200,
   "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 98¢ is over 90¢": 1796373000,
-  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 97¢ is over 90¢": 1796373000
+  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price 97¢ is over 90¢": 1796373000,
+  "Kalshi|KXITFWMATCH-26DEC04DIPYAS-DIP|0|price is over 30 min old": 1796373000
  },
  "firstAlert": {}
 }
