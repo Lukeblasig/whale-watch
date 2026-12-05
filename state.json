@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796448456,
-    "minsBefore": 572,
+    "at": 1796449038,
+    "minsBefore": 563,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796448456,
-    "minsBefore": 872,
+    "at": 1796449037,
+    "minsBefore": 863,
     "source": "kalshi market"
    }
   },
@@ -64619,8 +64619,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796448456,
-    "minsBefore": 422,
+    "at": 1796449038,
+    "minsBefore": 413,
     "source": "polymarket book"
    }
   },
@@ -64673,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796448456,
-    "minsBefore": 5192,
+    "at": 1796449038,
+    "minsBefore": 5183,
     "source": "polymarket book"
    }
   },
@@ -65321,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796448456,
-    "minsBefore": 512,
+    "at": 1796449038,
+    "minsBefore": 503,
     "source": "polymarket book"
    }
   },
@@ -65670,8 +65670,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796448456,
-    "minsBefore": 572,
+    "at": 1796449038,
+    "minsBefore": 563,
     "source": "polymarket book"
    }
   },
@@ -66069,8 +66069,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796448456,
-    "minsBefore": 572,
+    "at": 1796449038,
+    "minsBefore": 563,
     "source": "polymarket book"
    }
   },
@@ -66123,8 +66123,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796448456,
-    "minsBefore": 572,
+    "at": 1796449038,
+    "minsBefore": 563,
     "source": "polymarket book"
    }
   },
@@ -66177,8 +66177,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1796448456,
-    "minsBefore": 572,
+    "at": 1796449038,
+    "minsBefore": 563,
     "source": "polymarket book"
    }
   },
@@ -66233,8 +66233,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796448456,
-    "minsBefore": 872,
+    "at": 1796449038,
+    "minsBefore": 863,
     "source": "polymarket book"
    }
   },
@@ -66287,8 +66287,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796448456,
-    "minsBefore": 452,
+    "at": 1796449038,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -66338,11 +66338,67 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.67,
-    "ask": 0.68,
-    "mid": 0.675,
-    "at": 1796448457,
-    "minsBefore": 857,
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796449038,
+    "minsBefore": 848,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796449036-1120",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0xf201b2b97b74b118dca3b28f0facc2b20611fa9020ce33a55b568d09eabd55db|0",
+   "pickKey": "Polymarket|0xf201b2b97b74b118dca3b28f0facc2b20611fa9020ce33a55b568d09eabd55db|0",
+   "marketKey": "Polymarket|0xf201b2b97b74b118dca3b28f0facc2b20611fa9020ce33a55b568d09eabd55db",
+   "venue": "Polymarket",
+   "conditionId": "0xf201b2b97b74b118dca3b28f0facc2b20611fa9020ce33a55b568d09eabd55db",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Eintracht Frankfurt win on 2026-12-05?",
+   "slug": "bun-ein-wer-2026-12-05",
+   "league": "Bundesliga",
+   "marketType": "moneyline",
+   "start": 1796491800,
+   "whale": {
+    "q": 0.47,
+    "usd": 3290,
+    "score": 44,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796447072,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1796449036,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 1510.42,
+    "at": 1796449038,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1796449036,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1796449038,
+    "minsBefore": 713,
     "source": "polymarket book"
    }
   }
