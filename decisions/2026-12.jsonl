@@ -1403,3 +1403,6 @@
 {"t":1796499429,"type":"run","status":"ok","candidates":31,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":1,"closes":14,"openUnits":25,"unitsToday":29}
 {"t":1796500047,"type":"settle","id":"1796449036-1120","rule":"soc4050ml40","shadow":false,"result":"W","units":1.1118,"fee":0.0159,"whaleUnits":1.1088148460565164,"fill":0.47,"whaleQ":0.47,"closeMid":0.475}
 {"t":1796500048,"type":"run","status":"ok","candidates":18,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":1,"cancelled":0,"closes":8,"openUnits":24,"unitsToday":29}
+{"t":1796500634,"type":"cancel","id":"1796494669-1148","rule":"sharp4060ml70","shadow":false,"reason":"unfilled at the start-time cutoff"}
+{"t":1796500634,"type":"skip","reason":"already tried this pick","rule":"sharp4060ml70","pick":{"venue":"Polymarket","league":"NHL","title":"Devils vs. Penguins","side":"Penguins","start":1796500800,"whaleKey":"0xe4a57385a34b0b32fd86be72efd25cda41003cad|0x350370d143ce42ffa1464122486529f116aa29eb679d613b38f405c2ae12ab84|1","q":0.4593,"score":72,"sharp":true,"marketType":"moneyline"},"quote":{"ask":0.48,"source":"polymarket book"}}
+{"t":1796500634,"type":"run","status":"ok","candidates":18,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":1,"closes":8,"openUnits":23,"unitsToday":28}
