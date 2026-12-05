@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796446020,
-    "minsBefore": 613,
+    "at": 1796446625,
+    "minsBefore": 603,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796446020,
-    "minsBefore": 913,
+    "at": 1796446625,
+    "minsBefore": 903,
     "source": "kalshi market"
    }
   },
@@ -64619,8 +64619,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796446021,
-    "minsBefore": 463,
+    "at": 1796446625,
+    "minsBefore": 453,
     "source": "polymarket book"
    }
   },
@@ -64673,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796446020,
-    "minsBefore": 5233,
+    "at": 1796446625,
+    "minsBefore": 5223,
     "source": "polymarket book"
    }
   },
@@ -65321,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796446021,
-    "minsBefore": 553,
+    "at": 1796446625,
+    "minsBefore": 543,
     "source": "polymarket book"
    }
   },
@@ -65670,8 +65670,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796446021,
-    "minsBefore": 613,
+    "at": 1796446625,
+    "minsBefore": 603,
     "source": "polymarket book"
    }
   },
@@ -66069,8 +66069,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796446021,
-    "minsBefore": 613,
+    "at": 1796446625,
+    "minsBefore": 603,
     "source": "polymarket book"
    }
   },
@@ -66123,8 +66123,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796446021,
-    "minsBefore": 613,
+    "at": 1796446625,
+    "minsBefore": 603,
     "source": "polymarket book"
    }
   },
@@ -66177,8 +66177,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1796446021,
-    "minsBefore": 613,
+    "at": 1796446625,
+    "minsBefore": 603,
     "source": "polymarket book"
    }
   },
@@ -66233,8 +66233,62 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796446021,
-    "minsBefore": 913,
+    "at": 1796446626,
+    "minsBefore": 903,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796446624-1118",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a|1",
+   "pickKey": "Polymarket|0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a|1",
+   "marketKey": "Polymarket|0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a",
+   "venue": "Polymarket",
+   "conditionId": "0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Real Racing Club win on 2026-12-05?",
+   "slug": "lal-rrc-dep-2026-12-05",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796475600,
+   "whale": {
+    "q": 0.5983,
+    "usd": 52649,
+    "score": 66,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796441128,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1796446624,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": 13160.75,
+    "at": 1796446626,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1796446624,
+   "taker": true,
+   "feeUnits": 0.0123,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.8,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796446626,
+    "minsBefore": 483,
     "source": "polymarket book"
    }
   }
