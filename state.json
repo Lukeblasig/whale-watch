@@ -62965,11 +62965,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.83,
-    "ask": 0.84,
-    "mid": 0.835,
-    "at": 1796495828,
-    "minsBefore": 83,
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796496441,
+    "minsBefore": 73,
     "source": "kalshi market"
    }
   },
@@ -64688,8 +64688,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796495828,
-    "minsBefore": 4403,
+    "at": 1796496441,
+    "minsBefore": 4393,
     "source": "polymarket book"
    }
   },
@@ -66247,11 +66247,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.83,
-    "ask": 0.84,
-    "mid": 0.835,
-    "at": 1796495828,
-    "minsBefore": 83,
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796496441,
+    "minsBefore": 73,
     "source": "polymarket book"
    }
   },
@@ -66352,19 +66352,19 @@
     "at": 1796447243,
     "source": "polymarket book"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.65,
+   "filledAt": 1796496437,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.4,
    "close": {
-    "bid": 0.65,
-    "ask": 0.66,
-    "mid": 0.655,
-    "at": 1796495828,
-    "minsBefore": 68,
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796496441,
+    "minsBefore": 58,
     "source": "polymarket book"
    }
   },
@@ -66523,7 +66523,7 @@
     "at": 1796451448,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.7,
    "filledAt": 1796451446,
    "taker": true,
@@ -66537,7 +66537,12 @@
     "at": 1796481441,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.009,
+   "whaleUnits": -1,
+   "settledAt": 1796496437
   },
   {
    "id": "1796451446-1123",
@@ -66588,8 +66593,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796495828,
-    "minsBefore": 68,
+    "at": 1796496441,
+    "minsBefore": 58,
     "source": "polymarket book"
    }
   },
@@ -66750,7 +66755,7 @@
     "at": 1796456856,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.58,
    "filledAt": 1796456854,
    "taker": true,
@@ -66764,7 +66769,12 @@
     "at": 1796481441,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.7241,
+   "units": 0.7115,
+   "whaleUnits": 0.7543859649122808,
+   "settledAt": 1796496437
   },
   {
    "id": "1796456854-1127",
@@ -67507,8 +67517,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796495829,
-    "minsBefore": 83,
+    "at": 1796496441,
+    "minsBefore": 73,
     "source": "polymarket book"
    }
   },
@@ -67673,8 +67683,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796495828,
-    "minsBefore": 383,
+    "at": 1796496441,
+    "minsBefore": 373,
     "source": "polymarket book"
    }
   },
@@ -67783,8 +67793,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796495829,
-    "minsBefore": 323,
+    "at": 1796496441,
+    "minsBefore": 313,
     "source": "polymarket book"
    }
   },
@@ -67893,8 +67903,8 @@
     "bid": 0.65,
     "ask": 0.66,
     "mid": 0.655,
-    "at": 1796495828,
-    "minsBefore": 23,
+    "at": 1796496441,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   },
@@ -67949,8 +67959,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796495829,
-    "minsBefore": 83,
+    "at": 1796496441,
+    "minsBefore": 73,
     "source": "polymarket book"
    }
   },
@@ -68005,8 +68015,116 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796495829,
-    "minsBefore": 83,
+    "at": 1796496441,
+    "minsBefore": 73,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796496437-1149",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x5dc656fedf900dfb2c5bdbacb3c384ff14cd84e8e6e542c67e07a00471d05f1c|1",
+   "pickKey": "Polymarket|0x5dc656fedf900dfb2c5bdbacb3c384ff14cd84e8e6e542c67e07a00471d05f1c|1",
+   "marketKey": "Polymarket|0x5dc656fedf900dfb2c5bdbacb3c384ff14cd84e8e6e542c67e07a00471d05f1c",
+   "venue": "Polymarket",
+   "conditionId": "0x5dc656fedf900dfb2c5bdbacb3c384ff14cd84e8e6e542c67e07a00471d05f1c",
+   "idx": 1,
+   "name": "No",
+   "title": "Will PSV win on 2026-12-05?",
+   "slug": "ere-az-psv-2026-12-05",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796497200,
+   "whale": {
+    "q": 0.56,
+    "usd": 3652,
+    "score": 48,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796493430,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1796496437,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 713.65,
+    "at": 1796496441,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796496437,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796496441,
+    "minsBefore": 13,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796496437-1150",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x0b0e1eb890038cc0f98d26d34842bbe4d1434826|0x07a71765f7d647fbc833a5b7b72f082865b70e4fee1c578bf9aad3e9c238a8ac|1",
+   "pickKey": "Polymarket|0x07a71765f7d647fbc833a5b7b72f082865b70e4fee1c578bf9aad3e9c238a8ac|1",
+   "marketKey": "Polymarket|0x07a71765f7d647fbc833a5b7b72f082865b70e4fee1c578bf9aad3e9c238a8ac",
+   "venue": "Polymarket",
+   "conditionId": "0x07a71765f7d647fbc833a5b7b72f082865b70e4fee1c578bf9aad3e9c238a8ac",
+   "idx": 1,
+   "name": "No",
+   "title": "Will AZ win on 2026-12-05?",
+   "slug": "ere-az-psv-2026-12-05",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796497200,
+   "whale": {
+    "q": 0.6957,
+    "usd": 44179,
+    "score": 47,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1796495329,
+    "wallet": "0x0b0e1eb890038cc0f98d26d34842bbe4d1434826"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.7,
+   "createdAt": 1796496437,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.69,
+    "mid": 0.695,
+    "depth": 6686.16,
+    "at": 1796496441,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.7,
+   "filledAt": 1796496437,
+   "taker": true,
+   "feeUnits": 0.009,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.4,
+   "close": {
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796496441,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   }
