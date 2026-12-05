@@ -62968,8 +62968,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796489815,
-    "minsBefore": 183,
+    "at": 1796490452,
+    "minsBefore": 172,
     "source": "kalshi market"
    }
   },
@@ -64688,8 +64688,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796489816,
-    "minsBefore": 4503,
+    "at": 1796490452,
+    "minsBefore": 4492,
     "source": "polymarket book"
    }
   },
@@ -66250,8 +66250,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796489816,
-    "minsBefore": 183,
+    "at": 1796490452,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -66363,8 +66363,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796489816,
-    "minsBefore": 168,
+    "at": 1796490452,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   },
@@ -66419,8 +66419,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796489816,
-    "minsBefore": 33,
+    "at": 1796490452,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -66585,11 +66585,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.54,
-    "ask": 0.55,
-    "mid": 0.545,
-    "at": 1796489816,
-    "minsBefore": 168,
+    "bid": 0.55,
+    "ask": 0.56,
+    "mid": 0.555,
+    "at": 1796490452,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   },
@@ -66704,11 +66704,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.45,
-    "ask": 0.46,
-    "mid": 0.455,
-    "at": 1796489816,
-    "minsBefore": 48,
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796490452,
+    "minsBefore": 37,
     "source": "polymarket book"
    }
   },
@@ -67502,8 +67502,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796489816,
-    "minsBefore": 183,
+    "at": 1796490452,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -67610,8 +67610,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796489816,
-    "minsBefore": 33,
+    "at": 1796490452,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -67666,8 +67666,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796489816,
-    "minsBefore": 483,
+    "at": 1796490452,
+    "minsBefore": 472,
     "source": "polymarket book"
    }
   },
@@ -67717,11 +67717,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -4.9,
    "close": {
-    "bid": 0.62,
-    "ask": 0.63,
-    "mid": 0.625,
-    "at": 1796489816,
-    "minsBefore": 63,
+    "bid": 0.65,
+    "ask": 0.66,
+    "mid": 0.655,
+    "at": 1796490453,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -67776,8 +67776,62 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796489816,
-    "minsBefore": 423,
+    "at": 1796490453,
+    "minsBefore": 412,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796490452-1145",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc60agree",
+   "alsoMatched": [],
+   "sigKey": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98|0x46395f9be2b12b80e8d25b28bae4dcbf5bbe19b4ec4f3d7bf8cec271d855d95d|1",
+   "pickKey": "Polymarket|0x46395f9be2b12b80e8d25b28bae4dcbf5bbe19b4ec4f3d7bf8cec271d855d95d|1",
+   "marketKey": "Polymarket|0x46395f9be2b12b80e8d25b28bae4dcbf5bbe19b4ec4f3d7bf8cec271d855d95d",
+   "venue": "Polymarket",
+   "conditionId": "0x46395f9be2b12b80e8d25b28bae4dcbf5bbe19b4ec4f3d7bf8cec271d855d95d",
+   "idx": 1,
+   "name": "CD Santa Clara",
+   "title": "Spread: FC Porto (-1.5)",
+   "slug": "por-cds-por-2026-12-05-more-markets",
+   "league": "Other soccer",
+   "marketType": "spread",
+   "start": 1796493600,
+   "whale": {
+    "q": 0.6,
+    "usd": 1093,
+    "score": 62,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796489660,
+    "wallet": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.61,
+   "createdAt": 1796490452,
+   "quoteAtOrder": {
+    "ask": 0.65,
+    "bid": 0.64,
+    "mid": 0.645,
+    "depth": 1697,
+    "at": 1796490453,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796490453,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   }
@@ -67841,7 +67895,8 @@
   "Polymarket|0x288b6cce271651a283ef7cd2a393014a19d2df004f0806fd1d20ac61221b0c72|0|already bet the other side of this market": 1796482800,
   "Polymarket|0x92f88014ece1f05fcbed96fa9aee3b7d9c2f9bcb17e5ae779dc29e2c1ff51805|1|starts in under 10 min": 1796482800,
   "Polymarket|0xc1e5abbfc145fd4b1d5fdda8b8ef6870c84ca097c679c4cffeb337b42dd91fee|1|starts in under 10 min": 1796490000,
-  "Polymarket|0x173c240a1de99ba56a3d596412a97d736497d53d8d85a9410aaf412c236f25e8|1|starts in under 10 min": 1796490000
+  "Polymarket|0x173c240a1de99ba56a3d596412a97d736497d53d8d85a9410aaf412c236f25e8|1|starts in under 10 min": 1796490000,
+  "Polymarket|0x014375f1cab1f5e5e98c9014fff1de38c1000000000000000000000000000000|0|starts in under 10 min": 1796490600
  },
  "firstAlert": {}
 }
