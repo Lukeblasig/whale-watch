@@ -62968,8 +62968,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796488029,
-    "minsBefore": 213,
+    "at": 1796488629,
+    "minsBefore": 203,
     "source": "kalshi market"
    }
   },
@@ -64688,8 +64688,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796488029,
-    "minsBefore": 4533,
+    "at": 1796488629,
+    "minsBefore": 4523,
     "source": "polymarket book"
    }
   },
@@ -66250,8 +66250,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796488029,
-    "minsBefore": 213,
+    "at": 1796488629,
+    "minsBefore": 203,
     "source": "polymarket book"
    }
   },
@@ -66363,8 +66363,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796488029,
-    "minsBefore": 198,
+    "at": 1796488629,
+    "minsBefore": 188,
     "source": "polymarket book"
    }
   },
@@ -66419,8 +66419,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796488029,
-    "minsBefore": 63,
+    "at": 1796488629,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -66583,8 +66583,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796488030,
-    "minsBefore": 198,
+    "at": 1796488629,
+    "minsBefore": 188,
     "source": "polymarket book"
    }
   },
@@ -66702,8 +66702,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796488030,
-    "minsBefore": 78,
+    "at": 1796488629,
+    "minsBefore": 68,
     "source": "polymarket book"
    }
   },
@@ -67487,8 +67487,62 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1796488030,
-    "minsBefore": 213,
+    "at": 1796488629,
+    "minsBefore": 203,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796488628-1140",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x5fcb9f176796f8001e1e1c51b8da97d6e2d8dfab0d6272e1af1ca9c909443020|1",
+   "pickKey": "Polymarket|0x5fcb9f176796f8001e1e1c51b8da97d6e2d8dfab0d6272e1af1ca9c909443020|1",
+   "marketKey": "Polymarket|0x5fcb9f176796f8001e1e1c51b8da97d6e2d8dfab0d6272e1af1ca9c909443020",
+   "venue": "Polymarket",
+   "conditionId": "0x5fcb9f176796f8001e1e1c51b8da97d6e2d8dfab0d6272e1af1ca9c909443020",
+   "idx": 1,
+   "name": "Under",
+   "title": "Frosinone Calcio vs. FC Internazionale Milano: O/U 10.5 Total Corners",
+   "slug": "sea-fro-int-2026-12-05-total-corners",
+   "league": "Serie A",
+   "marketType": "total",
+   "start": 1796490000,
+   "whale": {
+    "q": 0.47,
+    "usd": 2340,
+    "score": 56,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796487131,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1796488628,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.45,
+    "mid": 0.46,
+    "depth": 183,
+    "at": 1796488629,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1796488628,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.45,
+    "ask": 0.47,
+    "mid": 0.46,
+    "at": 1796488629,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
