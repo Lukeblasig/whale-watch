@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796509651,
-    "minsBefore": 4172,
+    "at": 1796510267,
+    "minsBefore": 4162,
     "source": "polymarket book"
    }
   },
@@ -67773,8 +67773,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796509651,
-    "minsBefore": 152,
+    "at": 1796510267,
+    "minsBefore": 142,
     "source": "polymarket book"
    }
   },
@@ -67888,8 +67888,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796509651,
-    "minsBefore": 92,
+    "at": 1796510267,
+    "minsBefore": 82,
     "source": "polymarket book"
    }
   },
@@ -68529,6 +68529,60 @@
    "units": 0.8895,
    "whaleUnits": 0.36986301369863017,
    "settledAt": 1796508460
+  },
+  {
+   "id": "1796510267-1156",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl4060agree",
+   "alsoMatched": [],
+   "sigKey": "0x47611122f4d47ff6c961ac6980b572ac35fd4211|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e|0",
+   "pickKey": "Polymarket|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e|0",
+   "marketKey": "Polymarket|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
+   "venue": "Polymarket",
+   "conditionId": "0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Paris Saint-Germain FC win on 2026-12-08?",
+   "slug": "ucl-ast-psg-2026-12-08",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796760000,
+   "whale": {
+    "q": 0.5269,
+    "usd": 2919,
+    "score": 48,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796509767,
+    "wallet": "0x47611122f4d47ff6c961ac6980b572ac35fd4211"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.53,
+   "createdAt": 1796510267,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 1160.2,
+    "at": 1796510267,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.52,
+   "filledAt": 1796510267,
+   "taker": true,
+   "feeUnits": 0.0144,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.7,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796510267,
+    "minsBefore": 4162,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
