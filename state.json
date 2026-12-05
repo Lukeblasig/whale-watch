@@ -62968,8 +62968,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796497051,
-    "minsBefore": 62,
+    "at": 1796497620,
+    "minsBefore": 53,
     "source": "kalshi market"
    }
   },
@@ -64688,8 +64688,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796497051,
-    "minsBefore": 4382,
+    "at": 1796497620,
+    "minsBefore": 4373,
     "source": "polymarket book"
    }
   },
@@ -66183,7 +66183,7 @@
     "at": 1796432846,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.64,
    "filledAt": 1796432844,
    "taker": true,
@@ -66197,7 +66197,12 @@
     "at": 1796482625,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.5625,
+   "units": 0.5517,
+   "whaleUnits": 0.5873015873015873,
+   "settledAt": 1796497615
   },
   {
    "id": "1796437040-1117",
@@ -66250,8 +66255,8 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796497051,
-    "minsBefore": 62,
+    "at": 1796497620,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -66363,8 +66368,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1796497051,
-    "minsBefore": 47,
+    "at": 1796497620,
+    "minsBefore": 38,
     "source": "polymarket book"
    }
   },
@@ -66593,8 +66598,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796497051,
-    "minsBefore": 47,
+    "at": 1796497620,
+    "minsBefore": 38,
     "source": "polymarket book"
    }
   },
@@ -67542,8 +67547,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796497052,
-    "minsBefore": 62,
+    "at": 1796497620,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -67708,8 +67713,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796497051,
-    "minsBefore": 362,
+    "at": 1796497620,
+    "minsBefore": 353,
     "source": "polymarket book"
    }
   },
@@ -67818,8 +67823,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796497052,
-    "minsBefore": 302,
+    "at": 1796497620,
+    "minsBefore": 293,
     "source": "polymarket book"
    }
   },
@@ -67984,8 +67989,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796497052,
-    "minsBefore": 62,
+    "at": 1796497620,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -68040,8 +68045,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796497052,
-    "minsBefore": 62,
+    "at": 1796497620,
+    "minsBefore": 53,
     "source": "polymarket book"
    }
   },
@@ -68150,6 +68155,119 @@
     "mid": 0.695,
     "at": 1796497052,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796497615-1151",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0xce81e3c66a532c95b4d3e190aed398518eee9820|0xdd7bae232c85642a92b0bb21438ceee0bb097b407b328bfe0360183c75b32d64|1",
+   "pickKey": "Polymarket|0xdd7bae232c85642a92b0bb21438ceee0bb097b407b328bfe0360183c75b32d64|1",
+   "marketKey": "Polymarket|0xdd7bae232c85642a92b0bb21438ceee0bb097b407b328bfe0360183c75b32d64",
+   "venue": "Polymarket",
+   "conditionId": "0xdd7bae232c85642a92b0bb21438ceee0bb097b407b328bfe0360183c75b32d64",
+   "idx": 1,
+   "name": "No",
+   "title": "Will FC Lorient win on 2026-12-05?",
+   "slug": "fl1-str-lor-2026-12-05",
+   "league": "Ligue 1",
+   "marketType": "moneyline",
+   "start": 1796499900,
+   "whale": {
+    "q": 0.7378,
+    "usd": 42848,
+    "score": 64,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796496766,
+    "wallet": "0xce81e3c66a532c95b4d3e190aed398518eee9820"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796497615,
+   "quoteAtOrder": {
+    "ask": 0.76,
+    "bid": 0.75,
+    "mid": 0.755,
+    "depth": 23988.7,
+    "at": 1796497620,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.75,
+    "ask": 0.76,
+    "mid": 0.755,
+    "at": 1796497620,
+    "minsBefore": 38,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796497615-1152",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [
+    "soc7090agree40",
+    "sera6090agree"
+   ],
+   "sigKey": "0x31706006a0ef88b2b8f6d093efbc83b359fbc6a0|0xd3bd6361c9f4eab4acc2226c22b262334eb66b58c0aec96f890988172697e990|0",
+   "pickKey": "Polymarket|0xd3bd6361c9f4eab4acc2226c22b262334eb66b58c0aec96f890988172697e990|0",
+   "marketKey": "Polymarket|0xd3bd6361c9f4eab4acc2226c22b262334eb66b58c0aec96f890988172697e990",
+   "venue": "Polymarket",
+   "conditionId": "0xd3bd6361c9f4eab4acc2226c22b262334eb66b58c0aec96f890988172697e990",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will SSC Napoli win on 2026-12-05?",
+   "slug": "sea-nap-lec-2026-12-05",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1796499900,
+   "whale": {
+    "q": 0.73,
+    "usd": 16372,
+    "score": 61,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796496970,
+    "wallet": "0x31706006a0ef88b2b8f6d093efbc83b359fbc6a0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796497615,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": 29059.07,
+    "at": 1796497620,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.74,
+   "filledAt": 1796497615,
+   "taker": true,
+   "feeUnits": 0.0078,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796497620,
+    "minsBefore": 38,
     "source": "polymarket book"
    }
   }
