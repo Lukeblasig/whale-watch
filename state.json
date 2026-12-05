@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796450855,
-    "minsBefore": 532,
+    "at": 1796451447,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796450855,
-    "minsBefore": 832,
+    "at": 1796451447,
+    "minsBefore": 823,
     "source": "kalshi market"
    }
   },
@@ -64619,8 +64619,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796450855,
-    "minsBefore": 382,
+    "at": 1796451447,
+    "minsBefore": 373,
     "source": "polymarket book"
    }
   },
@@ -64673,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796450855,
-    "minsBefore": 5152,
+    "at": 1796451447,
+    "minsBefore": 5143,
     "source": "polymarket book"
    }
   },
@@ -65321,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796450855,
-    "minsBefore": 472,
+    "at": 1796451447,
+    "minsBefore": 463,
     "source": "polymarket book"
    }
   },
@@ -65670,8 +65670,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796450855,
-    "minsBefore": 532,
+    "at": 1796451447,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -66069,8 +66069,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796450855,
-    "minsBefore": 532,
+    "at": 1796451447,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -66123,8 +66123,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796450855,
-    "minsBefore": 532,
+    "at": 1796451447,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -66177,8 +66177,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1796450855,
-    "minsBefore": 532,
+    "at": 1796451447,
+    "minsBefore": 523,
     "source": "polymarket book"
    }
   },
@@ -66233,8 +66233,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796450855,
-    "minsBefore": 832,
+    "at": 1796451447,
+    "minsBefore": 823,
     "source": "polymarket book"
    }
   },
@@ -66287,8 +66287,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796450855,
-    "minsBefore": 412,
+    "at": 1796451447,
+    "minsBefore": 403,
     "source": "polymarket book"
    }
   },
@@ -66341,8 +66341,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1796450855,
-    "minsBefore": 817,
+    "at": 1796451447,
+    "minsBefore": 808,
     "source": "polymarket book"
    }
   },
@@ -66394,11 +66394,175 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.47,
-    "ask": 0.48,
-    "mid": 0.475,
-    "at": 1796450855,
-    "minsBefore": 682,
+    "bid": 0.48,
+    "ask": 0.49,
+    "mid": 0.485,
+    "at": 1796451447,
+    "minsBefore": 673,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796451446-1121",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0x024402ae2b1ccf77660fd0cfbf5a6f44d5c74153cdec0f395b9a499db5c51b98|0",
+   "pickKey": "Polymarket|0x024402ae2b1ccf77660fd0cfbf5a6f44d5c74153cdec0f395b9a499db5c51b98|0",
+   "marketKey": "Polymarket|0x024402ae2b1ccf77660fd0cfbf5a6f44d5c74153cdec0f395b9a499db5c51b98",
+   "venue": "Polymarket",
+   "conditionId": "0x024402ae2b1ccf77660fd0cfbf5a6f44d5c74153cdec0f395b9a499db5c51b98",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will FC Augsburg win on 2026-12-05?",
+   "slug": "bun-aug-koe-2026-12-05",
+   "league": "Bundesliga",
+   "marketType": "moneyline",
+   "start": 1796481000,
+   "whale": {
+    "q": 0.49,
+    "usd": 24339,
+    "score": 53,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796450528,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796451446,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.49,
+    "mid": 0.495,
+    "depth": 179449.59,
+    "at": 1796451447,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1796451446,
+   "taker": true,
+   "feeUnits": 0.015,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.49,
+    "ask": 0.5,
+    "mid": 0.495,
+    "at": 1796451447,
+    "minsBefore": 493,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796451446-1122",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0xba538635f23b467e8471b2b77e501dbed3da9389caff206c877a65cf04df114f|1",
+   "pickKey": "Polymarket|0xba538635f23b467e8471b2b77e501dbed3da9389caff206c877a65cf04df114f|1",
+   "marketKey": "Polymarket|0xba538635f23b467e8471b2b77e501dbed3da9389caff206c877a65cf04df114f",
+   "venue": "Polymarket",
+   "conditionId": "0xba538635f23b467e8471b2b77e501dbed3da9389caff206c877a65cf04df114f",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Al Hazem SC win on 2026-12-05?",
+   "slug": "spl-riy-haz-2026-12-05",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796481600,
+   "whale": {
+    "q": 0.7,
+    "usd": 2197,
+    "score": 57,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796450030,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796451446,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.69,
+    "mid": 0.695,
+    "depth": 2221.98,
+    "at": 1796451448,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.7,
+   "filledAt": 1796451446,
+   "taker": true,
+   "feeUnits": 0.009,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1796451448,
+    "minsBefore": 503,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796451446-1123",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x9bb8acc2c27a2281b861c9876ab44b42aeaa803b1036ce316e847371322ba914|1",
+   "pickKey": "Polymarket|0x9bb8acc2c27a2281b861c9876ab44b42aeaa803b1036ce316e847371322ba914|1",
+   "marketKey": "Polymarket|0x9bb8acc2c27a2281b861c9876ab44b42aeaa803b1036ce316e847371322ba914",
+   "venue": "Polymarket",
+   "conditionId": "0x9bb8acc2c27a2281b861c9876ab44b42aeaa803b1036ce316e847371322ba914",
+   "idx": 1,
+   "name": "No",
+   "title": "Will RC Strasbourg Alsace win on 2026-12-05?",
+   "slug": "fl1-str-lor-2026-12-05",
+   "league": "Ligue 1",
+   "marketType": "moneyline",
+   "start": 1796499900,
+   "whale": {
+    "q": 0.54,
+    "usd": 13001,
+    "score": 55,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796450000,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.55,
+   "createdAt": 1796451446,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 6491.83,
+    "at": 1796451448,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796451446,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796451448,
+    "minsBefore": 808,
     "source": "polymarket book"
    }
   }
