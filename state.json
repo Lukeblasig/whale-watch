@@ -64688,8 +64688,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796501831,
-    "minsBefore": 4303,
+    "at": 1796502484,
+    "minsBefore": 4292,
     "source": "polymarket book"
    }
   },
@@ -67728,8 +67728,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796501831,
-    "minsBefore": 283,
+    "at": 1796502484,
+    "minsBefore": 272,
     "source": "polymarket book"
    }
   },
@@ -67838,8 +67838,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796501831,
-    "minsBefore": 223,
+    "at": 1796502484,
+    "minsBefore": 212,
     "source": "polymarket book"
    }
   },
@@ -68399,6 +68399,60 @@
     "at": 1796499429,
     "minsBefore": 8,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796502483-1155",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b593c-ac89-a423-3747-30303e860504|KXLALIGATOTAL-26DEC05BARRCC-3|0",
+   "pickKey": "Kalshi|KXLALIGATOTAL-26DEC05BARRCC-3|0",
+   "marketKey": "Kalshi|KXLALIGATOTAL-26DEC05BARRCC-3",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGATOTAL-26DEC05BARRCC-3",
+   "idx": 0,
+   "name": "Over 2.5 goals scored",
+   "title": "Will over 2.5 goals be scored?",
+   "slug": "KXLALIGATOTAL-26DEC05BARRCC",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1796504400,
+   "whale": {
+    "q": 0.73,
+    "usd": 5746,
+    "score": 75,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796498765,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796502483,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": null,
+    "at": 1796502484,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.52,
+   "filledAt": 1796502483,
+   "taker": true,
+   "feeUnits": 0.0336,
+   "priceSource": "kalshi market",
+   "slippageCents": -21,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796502484,
+    "minsBefore": 32,
+    "source": "kalshi market"
    }
   }
  ],
