@@ -55071,8 +55071,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796446625,
-    "minsBefore": 603,
+    "at": 1796447243,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -62958,8 +62958,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796446625,
-    "minsBefore": 903,
+    "at": 1796447243,
+    "minsBefore": 893,
     "source": "kalshi market"
    }
   },
@@ -64619,8 +64619,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796446625,
-    "minsBefore": 453,
+    "at": 1796447243,
+    "minsBefore": 443,
     "source": "polymarket book"
    }
   },
@@ -64673,8 +64673,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796446625,
-    "minsBefore": 5223,
+    "at": 1796447243,
+    "minsBefore": 5213,
     "source": "polymarket book"
    }
   },
@@ -65321,8 +65321,8 @@
     "bid": 0.32,
     "ask": 0.33,
     "mid": 0.325,
-    "at": 1796446625,
-    "minsBefore": 543,
+    "at": 1796447243,
+    "minsBefore": 533,
     "source": "polymarket book"
    }
   },
@@ -65670,8 +65670,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796446625,
-    "minsBefore": 603,
+    "at": 1796447243,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -66069,8 +66069,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796446625,
-    "minsBefore": 603,
+    "at": 1796447243,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -66123,8 +66123,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796446625,
-    "minsBefore": 603,
+    "at": 1796447243,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -66177,8 +66177,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1796446625,
-    "minsBefore": 603,
+    "at": 1796447243,
+    "minsBefore": 593,
     "source": "polymarket book"
    }
   },
@@ -66233,8 +66233,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796446626,
-    "minsBefore": 903,
+    "at": 1796447243,
+    "minsBefore": 893,
     "source": "polymarket book"
    }
   },
@@ -66287,8 +66287,62 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796446626,
-    "minsBefore": 483,
+    "at": 1796447243,
+    "minsBefore": 473,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796447242-1119",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x7d693a4d4324e31e6f30b393c605f819c1a45e3a3b6690f79524ecfa9dee00cd|0",
+   "pickKey": "Polymarket|0x7d693a4d4324e31e6f30b393c605f819c1a45e3a3b6690f79524ecfa9dee00cd|0",
+   "marketKey": "Polymarket|0x7d693a4d4324e31e6f30b393c605f819c1a45e3a3b6690f79524ecfa9dee00cd",
+   "venue": "Polymarket",
+   "conditionId": "0x7d693a4d4324e31e6f30b393c605f819c1a45e3a3b6690f79524ecfa9dee00cd",
+   "idx": 0,
+   "name": "Over",
+   "title": "SSC Napoli vs. US Lecce: O/U 2.5",
+   "slug": "sea-nap-lec-2026-12-05-more-markets",
+   "league": "Serie A",
+   "marketType": "total",
+   "start": 1796499900,
+   "whale": {
+    "q": 0.6458,
+    "usd": 4380,
+    "score": 52,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796444045,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.65,
+   "createdAt": 1796447242,
+   "quoteAtOrder": {
+    "ask": 0.66,
+    "bid": 0.65,
+    "mid": 0.655,
+    "depth": 531.94,
+    "at": 1796447243,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.65,
+    "ask": 0.66,
+    "mid": 0.655,
+    "at": 1796447243,
+    "minsBefore": 878,
     "source": "polymarket book"
    }
   }
