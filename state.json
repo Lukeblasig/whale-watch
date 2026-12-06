@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796570856,
-    "minsBefore": 3152,
+    "at": 1796571457,
+    "minsBefore": 3142,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796570856,
-    "minsBefore": 3152,
+    "at": 1796571457,
+    "minsBefore": 3142,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796570856,
-    "minsBefore": 8762,
+    "at": 1796571457,
+    "minsBefore": 8752,
     "source": "kalshi market"
    }
   },
@@ -69281,11 +69281,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.8,
    "close": {
-    "bid": 0.5,
-    "ask": 0.51,
-    "mid": 0.505,
-    "at": 1796570856,
-    "minsBefore": 62,
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796571457,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -69335,11 +69335,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 1,
    "close": {
-    "bid": 0.83,
-    "ask": 0.84,
-    "mid": 0.835,
-    "at": 1796570856,
-    "minsBefore": 47,
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1796571457,
+    "minsBefore": 37,
     "source": "kalshi market"
    }
   },
@@ -69443,11 +69443,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.8,
-    "ask": 0.81,
-    "mid": 0.805,
-    "at": 1796570856,
-    "minsBefore": 47,
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796571457,
+    "minsBefore": 37,
     "source": "kalshi market"
    }
   },
@@ -69500,8 +69500,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796570856,
-    "minsBefore": 62,
+    "at": 1796571457,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -69554,8 +69554,66 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796570856,
-    "minsBefore": 152,
+    "at": 1796571457,
+    "minsBefore": 142,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796571456-1174",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [
+    "sharpMl7090s70_3h",
+    "sharpMl70",
+    "soc7090agree40"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9|1",
+   "pickKey": "Polymarket|0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9|1",
+   "marketKey": "Polymarket|0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9",
+   "venue": "Polymarket",
+   "conditionId": "0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Tottenham Hotspur FC win on 2026-12-06?",
+   "slug": "epl-tot-ars-2026-12-06",
+   "league": "EPL",
+   "marketType": "moneyline",
+   "start": 1796574600,
+   "whale": {
+    "q": 0.78,
+    "usd": 5246,
+    "score": 72,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796570556,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796571456,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 16999.66,
+    "at": 1796571457,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796571456,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796571457,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   }
@@ -69617,7 +69675,10 @@
   "Polymarket|0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42|0|already tried this pick": 1796565600,
   "Polymarket|0x4029a443a4943aba7f3142400f304a175bfb3fb500d1a89cf0dc1cb2663e22d4|1|starts in under 10 min": 1796565600,
   "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 96¢ is over 90¢": 1796571900,
-  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 99¢ is over 90¢": 1796571900
+  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 99¢ is over 90¢": 1796571900,
+  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|starts in under 10 min": 1796571900,
+  "Polymarket|0x1fd2f75d6081f59163fdeddaaa4097adc94ee1ac313c0f7cc684203a91755580|0|starts in under 10 min": 1796571900,
+  "Polymarket|0xd1f1121e54e5e6074df89317d8528940585cda0708f7145ca9edce9f32c09c82|1|starts in under 10 min": 1796571900
  },
  "firstAlert": {}
 }
