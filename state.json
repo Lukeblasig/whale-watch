@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796540875,
-    "minsBefore": 3652,
+    "at": 1796541462,
+    "minsBefore": 3642,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796540875,
-    "minsBefore": 3652,
+    "at": 1796541462,
+    "minsBefore": 3642,
     "source": "polymarket book"
    }
   },
@@ -68836,6 +68836,120 @@
    },
    "cancelledAt": 1796533040,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796541461-1161",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "soc4050ml40",
+    "socSharp4060ml40",
+    "sharpMl70",
+    "seraSharp50",
+    "socSharp4060agree60"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42|0",
+   "pickKey": "Polymarket|0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42|0",
+   "marketKey": "Polymarket|0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42",
+   "venue": "Polymarket",
+   "conditionId": "0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will SS Lazio win on 2026-12-06?",
+   "slug": "sea-laz-ata-2026-12-06",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1796565600,
+   "whale": {
+    "q": 0.49,
+    "usd": 1369,
+    "score": 74,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796540805,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796541461,
+   "quoteAtOrder": {
+    "ask": 0.51,
+    "bid": 0.5,
+    "mid": 0.505,
+    "depth": 21501.57,
+    "at": 1796541462,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796541462,
+    "minsBefore": 402,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796541461-1162",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b6ee0-7231-93ee-f05a-a401ed82ede2|KXLALIGAGAME-26DEC12MCFBAR-BAR|0",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC12MCFBAR-BAR|0",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC12MCFBAR-BAR",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC12MCFBAR-BAR",
+   "idx": 0,
+   "name": "Barcelona",
+   "title": "Barcelona wins",
+   "slug": "KXLALIGAGAME-26DEC12MCFBAR",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1797096600,
+   "whale": {
+    "q": 0.86,
+    "usd": 4914,
+    "score": 66,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796532531,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1796541461,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": null,
+    "at": 1796541461,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.85,
+   "filledAt": 1796541461,
+   "taker": true,
+   "feeUnits": 0.0105,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796541461,
+    "minsBefore": 9252,
+    "source": "kalshi market"
+   }
   }
  ],
  "logged": {
