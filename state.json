@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796524864,
-    "minsBefore": 3919,
+    "at": 1796525280,
+    "minsBefore": 3912,
     "source": "polymarket book"
    }
   },
@@ -68596,8 +68596,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796524864,
-    "minsBefore": 3919,
+    "at": 1796525280,
+    "minsBefore": 3912,
     "source": "polymarket book"
    }
   },
@@ -68652,6 +68652,62 @@
     "mid": 0.365,
     "at": 1796516850,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796525279-1158",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x95c6c9a6727ed203e97230dda61ab19a020e1508|0xf26a6505dfc1bca7aa5365f16899ac0874cfa868b5d6dd7530b65e064232eeca|1",
+   "pickKey": "Polymarket|0xf26a6505dfc1bca7aa5365f16899ac0874cfa868b5d6dd7530b65e064232eeca|1",
+   "marketKey": "Polymarket|0xf26a6505dfc1bca7aa5365f16899ac0874cfa868b5d6dd7530b65e064232eeca",
+   "venue": "Polymarket",
+   "conditionId": "0xf26a6505dfc1bca7aa5365f16899ac0874cfa868b5d6dd7530b65e064232eeca",
+   "idx": 1,
+   "name": "No",
+   "title": "Will CF Cruz Azul win on 2026-12-05?",
+   "slug": "mex-caz-tol-2026-12-05",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796526000,
+   "whale": {
+    "q": 0.42,
+    "usd": 1240,
+    "score": 43,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796523852,
+    "wallet": "0x95c6c9a6727ed203e97230dda61ab19a020e1508"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796525279,
+   "quoteAtOrder": {
+    "ask": 0.45,
+    "bid": 0.44,
+    "mid": 0.445,
+    "depth": 262.44,
+    "at": 1796525280,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.44,
+    "ask": 0.45,
+    "mid": 0.445,
+    "at": 1796525280,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
