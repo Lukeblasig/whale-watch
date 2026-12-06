@@ -64698,8 +64698,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796565466,
-    "minsBefore": 3242,
+    "at": 1796566084,
+    "minsBefore": 3232,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796565466,
-    "minsBefore": 3242,
+    "at": 1796566084,
+    "minsBefore": 3232,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796565466,
-    "minsBefore": 8852,
+    "at": 1796566084,
+    "minsBefore": 8842,
     "source": "kalshi market"
    }
   },
@@ -69171,8 +69171,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796565466,
-    "minsBefore": 77,
+    "at": 1796566084,
+    "minsBefore": 67,
     "source": "kalshi market"
    }
   },
@@ -69279,20 +69279,69 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796565467,
-    "minsBefore": 152,
+    "at": 1796566084,
+    "minsBefore": 142,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796566082-1169",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b6501-5ab9-a6bc-d4e8-1118bff812e2|KXLALIGASPREAD-26DEC06ATHRMA-RMA3|1",
+   "pickKey": "Kalshi|KXLALIGASPREAD-26DEC06ATHRMA-RMA3|1",
+   "marketKey": "Kalshi|KXLALIGASPREAD-26DEC06ATHRMA-RMA3",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGASPREAD-26DEC06ATHRMA-RMA3",
+   "idx": 1,
+   "name": "Not Real Madrid wins by more than 2.5 goals",
+   "title": "Real Madrid wins by more than 2.5 goals?",
+   "slug": "KXLALIGASPREAD-26DEC06ATHRMA",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796573700,
+   "whale": {
+    "q": 0.8,
+    "usd": 1952,
+    "score": 63,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796565510,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.81,
+   "createdAt": 1796566082,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": null,
+    "at": 1796566084,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.81,
+   "filledAt": 1796566082,
+   "taker": true,
+   "feeUnits": 0.0133,
+   "priceSource": "kalshi market",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796566084,
+    "minsBefore": 127,
+    "source": "kalshi market"
    }
   }
  ],
  "logged": {
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
   "Polymarket|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35|1|already bet the other side of this market": 1796482800,
-  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 92¢ is over 90¢": 1796392800,
-  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 98¢ is over 90¢": 1796392800,
-  "Kalshi|KXITFWMATCH-26DEC04FONBLA-FON|0|price 97¢ is over 90¢": 1796392800,
-  "Kalshi|KXITFWMATCH-26DEC04MAKTIA-MAK|0|already tried this pick": 1796392800,
-  "Kalshi|KXITFWMATCH-26DEC04SERCVE-SER|0|already tried this pick": 1796392800,
   "Kalshi|KXITFWMATCH-26DEC04STOPED-PED|0|starts in under 10 min": 1796396400,
   "Kalshi|KXITFWMATCH-26DEC04NEPMAR-NEP|0|starts in under 10 min": 1796396400,
   "Kalshi|KXITFMATCH-26DEC04GEOAHO-AHO|0|starts in under 10 min": 1796401800,
@@ -69348,7 +69397,8 @@
   "Polymarket|0xd1f1121e54e5e6074df89317d8528940585cda0708f7145ca9edce9f32c09c82|1|price 100¢ is over 90¢": 1796571900,
   "Polymarket|0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42|0|already tried this pick": 1796565600,
   "Polymarket|0x4029a443a4943aba7f3142400f304a175bfb3fb500d1a89cf0dc1cb2663e22d4|1|starts in under 10 min": 1796565600,
-  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 96¢ is over 90¢": 1796571900
+  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 96¢ is over 90¢": 1796571900,
+  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 99¢ is over 90¢": 1796571900
  },
  "firstAlert": {}
 }
