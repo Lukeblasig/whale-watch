@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796515646,
-    "minsBefore": 4073,
+    "at": 1796516215,
+    "minsBefore": 4063,
     "source": "polymarket book"
    }
   },
@@ -67773,8 +67773,8 @@
     "bid": 0.83,
     "ask": 0.84,
     "mid": 0.835,
-    "at": 1796515646,
-    "minsBefore": 53,
+    "at": 1796516215,
+    "minsBefore": 43,
     "source": "polymarket book"
    }
   },
@@ -68596,8 +68596,62 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796515646,
-    "minsBefore": 4073,
+    "at": 1796516215,
+    "minsBefore": 4063,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796516215-1157",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x2476e198ad79d4f8b6ce9c1ff6556ee50eb865a55dbe50fd102d9e39cd5d45fa|1",
+   "pickKey": "Polymarket|0x2476e198ad79d4f8b6ce9c1ff6556ee50eb865a55dbe50fd102d9e39cd5d45fa|1",
+   "marketKey": "Polymarket|0x2476e198ad79d4f8b6ce9c1ff6556ee50eb865a55dbe50fd102d9e39cd5d45fa",
+   "venue": "Polymarket",
+   "conditionId": "0x2476e198ad79d4f8b6ce9c1ff6556ee50eb865a55dbe50fd102d9e39cd5d45fa",
+   "idx": 1,
+   "name": "Pistons",
+   "title": "Celtics vs. Pistons",
+   "slug": "nba-bos-det-2026-12-05",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796517000,
+   "whale": {
+    "q": 0.36,
+    "usd": 41292,
+    "score": 74,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796515725,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.37,
+   "createdAt": 1796516215,
+   "quoteAtOrder": {
+    "ask": 0.37,
+    "bid": 0.36,
+    "mid": 0.365,
+    "depth": 126571.64,
+    "at": 1796516215,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.37,
+   "filledAt": 1796516215,
+   "taker": true,
+   "feeUnits": 0.0189,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.36,
+    "ask": 0.37,
+    "mid": 0.365,
+    "at": 1796516215,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   }
