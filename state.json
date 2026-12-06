@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796549864,
-    "minsBefore": 3502,
+    "at": 1796550448,
+    "minsBefore": 3493,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796549864,
-    "minsBefore": 3502,
+    "at": 1796550448,
+    "minsBefore": 3493,
     "source": "polymarket book"
    }
   },
@@ -68897,8 +68897,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796549864,
-    "minsBefore": 262,
+    "at": 1796550448,
+    "minsBefore": 253,
     "source": "polymarket book"
    }
   },
@@ -68951,8 +68951,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796549864,
-    "minsBefore": 9112,
+    "at": 1796550448,
+    "minsBefore": 9103,
     "source": "kalshi market"
    }
   },
@@ -69005,8 +69005,62 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796549865,
-    "minsBefore": 172,
+    "at": 1796550448,
+    "minsBefore": 163,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796550447-1164",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0x0f6f76ced62a911bccef92f50faaff143854d977|0x1ca20efa1e859702cfb54a9101e10b1c9f908aa32aebc1873a42ff7d44becbf5|0",
+   "pickKey": "Polymarket|0x1ca20efa1e859702cfb54a9101e10b1c9f908aa32aebc1873a42ff7d44becbf5|0",
+   "marketKey": "Polymarket|0x1ca20efa1e859702cfb54a9101e10b1c9f908aa32aebc1873a42ff7d44becbf5",
+   "venue": "Polymarket",
+   "conditionId": "0x1ca20efa1e859702cfb54a9101e10b1c9f908aa32aebc1873a42ff7d44becbf5",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will CA Osasuna win on 2026-12-06?",
+   "slug": "lal-osa-elc-2026-12-06",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1796562000,
+   "whale": {
+    "q": 0.4997,
+    "usd": 9994,
+    "score": 40,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1796549061,
+    "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796550447,
+   "quoteAtOrder": {
+    "ask": 0.51,
+    "bid": 0.5,
+    "mid": 0.505,
+    "depth": 77473.28,
+    "at": 1796550448,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796550448,
+    "minsBefore": 193,
     "source": "polymarket book"
    }
   }
