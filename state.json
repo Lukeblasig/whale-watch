@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796574451,
-    "minsBefore": 3092,
+    "at": 1796575078,
+    "minsBefore": 3082,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796574451,
-    "minsBefore": 3092,
+    "at": 1796575078,
+    "minsBefore": 3082,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796574451,
-    "minsBefore": 8702,
+    "at": 1796575078,
+    "minsBefore": 8692,
     "source": "kalshi market"
    }
   },
@@ -68996,7 +68996,7 @@
     "at": 1796544452,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1796544451,
    "taker": true,
@@ -69010,7 +69010,12 @@
     "at": 1796560032,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0141,
+   "whaleUnits": -1,
+   "settledAt": 1796575076
   },
   {
    "id": "1796550447-1164",
@@ -69559,8 +69564,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796574451,
-    "minsBefore": 92,
+    "at": 1796575078,
+    "minsBefore": 82,
     "source": "polymarket book"
    }
   },
@@ -69673,8 +69678,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796574451,
-    "minsBefore": 32,
+    "at": 1796575078,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   }
@@ -69682,7 +69687,6 @@
  "logged": {
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
   "Polymarket|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35|1|already bet the other side of this market": 1796482800,
-  "Kalshi|KXITFMATCH-26DEC04GEOAHO-AHO|0|starts in under 10 min": 1796401800,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 93¢ is over 90¢": 1796407200,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 94¢ is over 90¢": 1796407200,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 99¢ is over 90¢": 1796407200,
