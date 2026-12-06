@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796530085,
-    "minsBefore": 3832,
+    "at": 1796530676,
+    "minsBefore": 3822,
     "source": "polymarket book"
    }
   },
@@ -68596,8 +68596,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796530085,
-    "minsBefore": 3832,
+    "at": 1796530676,
+    "minsBefore": 3822,
     "source": "polymarket book"
    }
   },
@@ -68717,6 +68717,118 @@
    },
    "cancelledAt": 1796525844,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796530676-1159",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x6f6dc5a3eb3814e007d070bf6bf93e943e5abeae43cf4b7b4c0c7d8205f477c0|0",
+   "pickKey": "Polymarket|0x6f6dc5a3eb3814e007d070bf6bf93e943e5abeae43cf4b7b4c0c7d8205f477c0|0",
+   "marketKey": "Polymarket|0x6f6dc5a3eb3814e007d070bf6bf93e943e5abeae43cf4b7b4c0c7d8205f477c0",
+   "venue": "Polymarket",
+   "conditionId": "0x6f6dc5a3eb3814e007d070bf6bf93e943e5abeae43cf4b7b4c0c7d8205f477c0",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Sanfrecce Hiroshima win on 2026-12-06?",
+   "slug": "jap-san-vis-2026-12-06",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796533200,
+   "whale": {
+    "q": 0.4989,
+    "usd": 9342,
+    "score": 53,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796529153,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.5,
+   "createdAt": 1796530676,
+   "quoteAtOrder": {
+    "ask": 0.51,
+    "bid": 0.5,
+    "mid": 0.505,
+    "depth": 3224.51,
+    "at": 1796530676,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796530676,
+    "minsBefore": 42,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796530676-1160",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0xb72be84fc9167ec4dc35ea469242100ceafe282250a4401ff26d977a00223443|0",
+   "pickKey": "Polymarket|0xb72be84fc9167ec4dc35ea469242100ceafe282250a4401ff26d977a00223443|0",
+   "marketKey": "Polymarket|0xb72be84fc9167ec4dc35ea469242100ceafe282250a4401ff26d977a00223443",
+   "venue": "Polymarket",
+   "conditionId": "0xb72be84fc9167ec4dc35ea469242100ceafe282250a4401ff26d977a00223443",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Gangwon FC win on 2026-12-06?",
+   "slug": "kor-gwo-seo-2026-12-06",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796533200,
+   "whale": {
+    "q": 0.4707,
+    "usd": 7791,
+    "score": 52,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796529303,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1796530676,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 5532.57,
+    "at": 1796530676,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796530676,
+    "minsBefore": 42,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
