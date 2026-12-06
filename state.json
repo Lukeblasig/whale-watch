@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796573270,
-    "minsBefore": 3112,
+    "at": 1796573890,
+    "minsBefore": 3102,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796573270,
-    "minsBefore": 3112,
+    "at": 1796573890,
+    "minsBefore": 3102,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796573270,
-    "minsBefore": 8722,
+    "at": 1796573890,
+    "minsBefore": 8712,
     "source": "kalshi market"
    }
   },
@@ -69219,7 +69219,7 @@
     "at": 1796563074,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.55,
    "filledAt": 1796563640,
    "taker": false,
@@ -69233,7 +69233,12 @@
     "at": 1796565467,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1,
+   "whaleUnits": -1,
+   "settledAt": 1796573888
   },
   {
    "id": "1796563640-1168",
@@ -69281,11 +69286,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0.8,
    "close": {
-    "bid": 0.51,
-    "ask": 0.52,
-    "mid": 0.515,
-    "at": 1796573270,
-    "minsBefore": 22,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796573890,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -69497,11 +69502,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1,
    "close": {
-    "bid": 0.51,
-    "ask": 0.52,
-    "mid": 0.515,
-    "at": 1796573270,
-    "minsBefore": 22,
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796573890,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -69554,8 +69559,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796573270,
-    "minsBefore": 112,
+    "at": 1796573890,
+    "minsBefore": 102,
     "source": "polymarket book"
    }
   },
@@ -69612,8 +69617,64 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796573270,
-    "minsBefore": 22,
+    "at": 1796573890,
+    "minsBefore": 12,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796573888-1175",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "seraSharp50",
+   "alsoMatched": [
+    "socSharp4060agree60"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x64616e258f648332c850e7e0197557773c01abfc7974f24a31cfd0dc6708348e|0",
+   "pickKey": "Polymarket|0x64616e258f648332c850e7e0197557773c01abfc7974f24a31cfd0dc6708348e|0",
+   "marketKey": "Polymarket|0x64616e258f648332c850e7e0197557773c01abfc7974f24a31cfd0dc6708348e",
+   "venue": "Polymarket",
+   "conditionId": "0x64616e258f648332c850e7e0197557773c01abfc7974f24a31cfd0dc6708348e",
+   "idx": 0,
+   "name": "Over",
+   "title": "Juventus FC vs. Udinese Calcio: O/U 2.5",
+   "slug": "sea-juv-udi-2026-12-06-more-markets",
+   "league": "Serie A",
+   "marketType": "total",
+   "start": 1796576400,
+   "whale": {
+    "q": 0.47,
+    "usd": 1267,
+    "score": 60,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796573082,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1796573888,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 16102.58,
+    "at": 1796573890,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1796573888,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1796573890,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   }
