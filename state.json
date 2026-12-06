@@ -64698,8 +64698,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796569050,
-    "minsBefore": 3183,
+    "at": 1796569677,
+    "minsBefore": 3172,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796569050,
-    "minsBefore": 3183,
+    "at": 1796569677,
+    "minsBefore": 3172,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796569050,
-    "minsBefore": 8793,
+    "at": 1796569677,
+    "minsBefore": 8782,
     "source": "kalshi market"
    }
   },
@@ -69176,8 +69176,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796569050,
-    "minsBefore": 18,
+    "at": 1796569677,
+    "minsBefore": 7,
     "source": "kalshi market"
    }
   },
@@ -69284,8 +69284,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796569050,
-    "minsBefore": 93,
+    "at": 1796569677,
+    "minsBefore": 82,
     "source": "polymarket book"
    }
   },
@@ -69338,8 +69338,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1796569050,
-    "minsBefore": 78,
+    "at": 1796569677,
+    "minsBefore": 67,
     "source": "kalshi market"
    }
   },
@@ -69392,17 +69392,69 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796569050,
-    "minsBefore": 18,
+    "at": 1796569677,
+    "minsBefore": 7,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796569676-1171",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072b64e0-1929-8ae5-df1a-3bad2b258684|KXLALIGATOTAL-26DEC06ATHRMA-2|0",
+   "pickKey": "Kalshi|KXLALIGATOTAL-26DEC06ATHRMA-2|0",
+   "marketKey": "Kalshi|KXLALIGATOTAL-26DEC06ATHRMA-2",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGATOTAL-26DEC06ATHRMA-2",
+   "idx": 0,
+   "name": "Over 1.5 goals scored",
+   "title": "Will over 1.5 goals be scored?",
+   "slug": "KXLALIGATOTAL-26DEC06ATHRMA",
+   "league": "La Liga",
+   "marketType": "total",
+   "start": 1796573700,
+   "whale": {
+    "q": 0.86,
+    "usd": 2580,
+    "score": 60,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796569017,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.87,
+   "createdAt": 1796569676,
+   "quoteAtOrder": {
+    "ask": 0.85,
+    "bid": 0.84,
+    "mid": 0.845,
+    "depth": null,
+    "at": 1796569677,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.85,
+   "filledAt": 1796569676,
+   "taker": true,
+   "feeUnits": 0.0105,
+   "priceSource": "kalshi market",
+   "slippageCents": -1,
+   "close": {
+    "bid": 0.84,
+    "ask": 0.85,
+    "mid": 0.845,
+    "at": 1796569677,
+    "minsBefore": 67,
+    "source": "kalshi market"
    }
   }
  ],
  "logged": {
   "Polymarket|0x85e6425a091ca31a8b95810c205ccc20913a1986806bd412febd94b77b9cdcb7|1|already bet the other side of this market": 1796482800,
   "Polymarket|0x8efb7133fc47a8b377696eb1a861b8cf84471d0f74c05fb1db370bcb91a67e35|1|already bet the other side of this market": 1796482800,
-  "Kalshi|KXITFWMATCH-26DEC04STOPED-PED|0|starts in under 10 min": 1796396400,
-  "Kalshi|KXITFWMATCH-26DEC04NEPMAR-NEP|0|starts in under 10 min": 1796396400,
   "Kalshi|KXITFMATCH-26DEC04GEOAHO-AHO|0|starts in under 10 min": 1796401800,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 93¢ is over 90¢": 1796407200,
   "Kalshi|KXITFMATCH-26DEC04BILMAL-MAL|0|price 94¢ is over 90¢": 1796407200,
