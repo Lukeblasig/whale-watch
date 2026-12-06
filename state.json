@@ -64698,8 +64698,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796551651,
-    "minsBefore": 3472,
+    "at": 1796552240,
+    "minsBefore": 3463,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796551651,
-    "minsBefore": 3472,
+    "at": 1796552240,
+    "minsBefore": 3463,
     "source": "polymarket book"
    }
   },
@@ -68897,8 +68897,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796551651,
-    "minsBefore": 232,
+    "at": 1796552240,
+    "minsBefore": 223,
     "source": "polymarket book"
    }
   },
@@ -68951,8 +68951,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796551651,
-    "minsBefore": 9082,
+    "at": 1796552240,
+    "minsBefore": 9073,
     "source": "kalshi market"
    }
   },
@@ -69005,8 +69005,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796551651,
-    "minsBefore": 142,
+    "at": 1796552240,
+    "minsBefore": 133,
     "source": "polymarket book"
    }
   },
@@ -69059,8 +69059,62 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796551651,
-    "minsBefore": 172,
+    "at": 1796552240,
+    "minsBefore": 163,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796552239-1165",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0xb349f762e58dff56d8e5ea01c5569f6f143c05939dc46dde26d852df49057328|1",
+   "pickKey": "Polymarket|0xb349f762e58dff56d8e5ea01c5569f6f143c05939dc46dde26d852df49057328|1",
+   "marketKey": "Polymarket|0xb349f762e58dff56d8e5ea01c5569f6f143c05939dc46dde26d852df49057328",
+   "venue": "Polymarket",
+   "conditionId": "0xb349f762e58dff56d8e5ea01c5569f6f143c05939dc46dde26d852df49057328",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Kocaelispor win on 2026-12-06?",
+   "slug": "tur-erz-koc-2026-12-06",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796553000,
+   "whale": {
+    "q": 0.65,
+    "usd": 2318,
+    "score": 50,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796551458,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1796552239,
+   "quoteAtOrder": {
+    "ask": 0.66,
+    "bid": 0.65,
+    "mid": 0.655,
+    "depth": 2117,
+    "at": 1796552240,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.66,
+   "filledAt": 1796552239,
+   "taker": true,
+   "feeUnits": 0.0102,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.65,
+    "ask": 0.66,
+    "mid": 0.655,
+    "at": 1796552240,
+    "minsBefore": 13,
     "source": "polymarket book"
    }
   }
