@@ -64698,8 +64698,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796598451,
-    "minsBefore": 2692,
+    "at": 1796599085,
+    "minsBefore": 2682,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796598451,
-    "minsBefore": 2692,
+    "at": 1796599085,
+    "minsBefore": 2682,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796598451,
-    "minsBefore": 8302,
+    "at": 1796599085,
+    "minsBefore": 8292,
     "source": "kalshi market"
    }
   },
@@ -69850,6 +69850,60 @@
    "units": 1.3636,
    "whaleUnits": 1.3809523809523812,
    "settledAt": 1796594283
+  },
+  {
+   "id": "1796599085-1178",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x599a080bfdb5412284220cfc82e8796d83f939334cb56b2d613e4f1b87ce7b8c|0",
+   "pickKey": "Polymarket|0x599a080bfdb5412284220cfc82e8796d83f939334cb56b2d613e4f1b87ce7b8c|0",
+   "marketKey": "Polymarket|0x599a080bfdb5412284220cfc82e8796d83f939334cb56b2d613e4f1b87ce7b8c",
+   "venue": "Polymarket",
+   "conditionId": "0x599a080bfdb5412284220cfc82e8796d83f939334cb56b2d613e4f1b87ce7b8c",
+   "idx": 0,
+   "name": "Oilers",
+   "title": "Oilers vs. Blackhawks",
+   "slug": "nhl-edm-chi-2026-12-06",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796601600,
+   "whale": {
+    "q": 0.67,
+    "usd": 23450,
+    "score": 73,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796598641,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.68,
+   "createdAt": 1796599085,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": 56363.27,
+    "at": 1796599085,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1796599085,
+   "taker": true,
+   "feeUnits": 0.0099,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796599085,
+    "minsBefore": 42,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
