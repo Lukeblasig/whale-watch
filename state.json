@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796583886,
-    "minsBefore": 2935,
+    "at": 1796584279,
+    "minsBefore": 2929,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796583886,
-    "minsBefore": 2935,
+    "at": 1796584279,
+    "minsBefore": 2929,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796583885,
-    "minsBefore": 8545,
+    "at": 1796584279,
+    "minsBefore": 8539,
     "source": "kalshi market"
    }
   },
@@ -69702,7 +69702,7 @@
     "at": 1796573890,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.47,
    "filledAt": 1796573888,
    "taker": true,
@@ -69716,7 +69716,12 @@
     "at": 1796576265,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.1277,
+   "units": 1.1118,
+   "whaleUnits": 0.8740629685157423,
+   "settledAt": 1796584277
   },
   {
    "id": "1796582887-1176",
@@ -69772,8 +69777,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796583886,
-    "minsBefore": 40,
+    "at": 1796584279,
+    "minsBefore": 34,
     "source": "polymarket book"
    }
   },
@@ -69826,8 +69831,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1796583886,
-    "minsBefore": 40,
+    "at": 1796584280,
+    "minsBefore": 34,
     "source": "polymarket book"
    }
   }
