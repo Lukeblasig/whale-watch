@@ -64698,8 +64698,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796561270,
-    "minsBefore": 3312,
+    "at": 1796561838,
+    "minsBefore": 3303,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796561270,
-    "minsBefore": 3312,
+    "at": 1796561838,
+    "minsBefore": 3303,
     "source": "polymarket book"
    }
   },
@@ -68897,8 +68897,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796561270,
-    "minsBefore": 72,
+    "at": 1796561838,
+    "minsBefore": 63,
     "source": "polymarket book"
    }
   },
@@ -68951,8 +68951,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796561270,
-    "minsBefore": 8922,
+    "at": 1796561838,
+    "minsBefore": 8913,
     "source": "kalshi market"
    }
   },
@@ -69048,7 +69048,7 @@
     "at": 1796550448,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -69056,13 +69056,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.53,
-    "ask": 0.54,
-    "mid": 0.535,
-    "at": 1796561270,
-    "minsBefore": 12,
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
+    "at": 1796561838,
+    "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1796561837,
+   "cancelReason": "unfilled at the start-time cutoff"
   },
   {
    "id": "1796552239-1165",
@@ -69167,8 +69169,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1796561270,
-    "minsBefore": 147,
+    "at": 1796561838,
+    "minsBefore": 138,
     "source": "kalshi market"
    }
   }
@@ -69230,7 +69232,9 @@
   "Polymarket|0xd1f1121e54e5e6074df89317d8528940585cda0708f7145ca9edce9f32c09c82|1|price 99¢ is over 90¢": 1796571900,
   "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 94¢ is over 90¢": 1796571900,
   "Polymarket|0x1fd2f75d6081f59163fdeddaaa4097adc94ee1ac313c0f7cc684203a91755580|0|price 99¢ is over 90¢": 1796571900,
-  "Polymarket|0x1fd2f75d6081f59163fdeddaaa4097adc94ee1ac313c0f7cc684203a91755580|0|price 97¢ is over 90¢": 1796571900
+  "Polymarket|0x1fd2f75d6081f59163fdeddaaa4097adc94ee1ac313c0f7cc684203a91755580|0|price 97¢ is over 90¢": 1796571900,
+  "Polymarket|0x1ca20efa1e859702cfb54a9101e10b1c9f908aa32aebc1873a42ff7d44becbf5|0|already tried this pick": 1796562000,
+  "Polymarket|0xa52e393aa3904f7544d6c852989a496773baf311f8e26feb547a2c5a0b84c20f|0|price 97¢ is over 90¢": 1796571900
  },
  "firstAlert": {}
 }
