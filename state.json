@@ -64698,8 +64698,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796670492,
-    "minsBefore": 1492,
+    "at": 1796673037,
+    "minsBefore": 1449,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796670492,
-    "minsBefore": 1492,
+    "at": 1796673037,
+    "minsBefore": 1449,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.85,
     "ask": 0.86,
     "mid": 0.855,
-    "at": 1796670492,
-    "minsBefore": 7102,
+    "at": 1796673036,
+    "minsBefore": 7059,
     "source": "kalshi market"
    }
   },
@@ -70077,10 +70077,10 @@
    "slippageCents": -1.1,
    "close": {
     "bid": 0.62,
-    "ask": 0.63,
-    "mid": 0.625,
-    "at": 1796670492,
-    "minsBefore": 7312,
+    "ask": 0.64,
+    "mid": 0.63,
+    "at": 1796673037,
+    "minsBefore": 7269,
     "source": "polymarket book"
    }
   },
@@ -70191,16 +70191,68 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796670492,
-    "minsBefore": 352,
+    "at": 1796673037,
+    "minsBefore": 309,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796673001-1184",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a|0xd99796f46bfcd55eed09d191cd421233aa28ecb9a184bb98173dbb19cd392a77|1",
+   "pickKey": "Polymarket|0xd99796f46bfcd55eed09d191cd421233aa28ecb9a184bb98173dbb19cd392a77|1",
+   "marketKey": "Polymarket|0xd99796f46bfcd55eed09d191cd421233aa28ecb9a184bb98173dbb19cd392a77",
+   "venue": "Polymarket",
+   "conditionId": "0xd99796f46bfcd55eed09d191cd421233aa28ecb9a184bb98173dbb19cd392a77",
+   "idx": 1,
+   "name": "No",
+   "title": "Will FC Alverca win on 2026-12-07?",
+   "slug": "por-alv-mor-2026-12-07",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796674500,
+   "whale": {
+    "q": 0.5027,
+    "usd": 17494,
+    "score": 43,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796670455,
+    "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796673001,
+   "quoteAtOrder": {
+    "ask": 0.54,
+    "bid": 0.53,
+    "mid": 0.535,
+    "depth": 3371,
+    "at": 1796673037,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1796673037,
+    "minsBefore": 24,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Polymarket|0x9bb8acc2c27a2281b861c9876ab44b42aeaa803b1036ce316e847371322ba914|0|already bet the other side of this market": 1796499900,
   "Polymarket|0x5c8415149fef705a2c884d7e40ab73a1933c8f554fa30fccb22719b76f538899|1|already bet the other side of this market": 1796500800,
-  "Polymarket|0xdd7bae232c85642a92b0bb21438ceee0bb097b407b328bfe0360183c75b32d64|1|already tried this pick": 1796499900,
   "Polymarket|0x350370d143ce42ffa1464122486529f116aa29eb679d613b38f405c2ae12ab84|1|already tried this pick": 1796500800,
   "Polymarket|0x7289afefbedc7404bc2eab458f3c74f1fa00624d9dfaaafb16127938180bc840|1|already tried this pick": 1796515200,
   "Polymarket|0xf26a6505dfc1bca7aa5365f16899ac0874cfa868b5d6dd7530b65e064232eeca|1|already tried this pick": 1796526000,
