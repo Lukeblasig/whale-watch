@@ -64704,8 +64704,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -68607,8 +68607,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -68959,8 +68959,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796737085,
-    "minsBefore": 5992,
+    "at": 1796737689,
+    "minsBefore": 5982,
     "source": "kalshi market"
    }
   },
@@ -70085,8 +70085,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796737085,
-    "minsBefore": 6202,
+    "at": 1796737689,
+    "minsBefore": 6192,
     "source": "polymarket book"
    }
   },
@@ -70545,8 +70545,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -70601,8 +70601,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -70655,8 +70655,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -70711,8 +70711,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796737085,
-    "minsBefore": 382,
+    "at": 1796737689,
+    "minsBefore": 372,
     "source": "polymarket book"
    }
   },
@@ -70765,8 +70765,62 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796737085,
-    "minsBefore": 247,
+    "at": 1796737689,
+    "minsBefore": 237,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796737688-1194",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x02d014aee78abfcccf870eb183e3c10479000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x02d014aee78abfcccf870eb183e3c10479000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x02d014aee78abfcccf870eb183e3c10479000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02d014aee78abfcccf870eb183e3c10479000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Mantova 1911 win on 2026-12-08?",
+   "slug": "itsb-vic-man-2026-12-08",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796738400,
+   "whale": {
+    "q": 0.5554,
+    "usd": 19919,
+    "score": 47,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796736023,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796737688,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 5,
+    "at": 1796737689,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1796737688,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.5,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796737689,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
