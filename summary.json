@@ -1,5 +1,5 @@
 {
- "updated": 1796762262,
+ "updated": 1796762725,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -456,39 +456,33 @@
    "resting": 0,
    "cancelled": 2
   },
-  "socSharp4060ml40": {
-   "orders": 52,
-   "fills": 45,
-   "settled": 44,
-   "w": 30,
-   "l": 14,
+  "sharpMl7090s70_3h": {
+   "orders": 7,
+   "fills": 7,
+   "settled": 7,
+   "w": 6,
+   "l": 1,
    "p": 0,
-   "netUnits": 10.51,
-   "grossUnits": 11.09,
-   "fees": 0.58,
-   "netRoi": 23.88,
-   "grossRoi": 25.2,
-   "netRoiCI": [
-    2.35,
-    45.41
-   ],
-   "whaleUnits": 11.24,
-   "whaleRoi": 25.54,
-   "clvN": 45,
-   "clvAvgCents": -0.51,
-   "clvAvgPct": -1,
-   "clvBeatPct": 33.33,
-   "clvCI": [
-    -1.1,
-    0.08
-   ],
-   "medianSlipCents": 0.37,
-   "avgSlipCents": 0.21,
-   "takerPct": 95.56,
+   "netUnits": 0.68,
+   "grossUnits": 0.73,
+   "fees": 0.04,
+   "netRoi": 9.72,
+   "grossRoi": 10.36,
+   "netRoiCI": null,
+   "whaleUnits": 0.78,
+   "whaleRoi": 11.16,
+   "clvN": 7,
+   "clvAvgCents": 0.5,
+   "clvAvgPct": 0.55,
+   "clvBeatPct": 28.57,
+   "clvCI": null,
+   "medianSlipCents": 1,
+   "avgSlipCents": 0.86,
+   "takerPct": 100,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 0,
    "resting": 0,
-   "cancelled": 7
+   "cancelled": 0
   },
   "soc7090s60": {
    "orders": 33,
@@ -524,33 +518,39 @@
    "resting": 0,
    "cancelled": 9
   },
-  "sharpMl7090s70_3h": {
-   "orders": 7,
-   "fills": 7,
-   "settled": 7,
-   "w": 6,
-   "l": 1,
+  "socSharp4060ml40": {
+   "orders": 52,
+   "fills": 45,
+   "settled": 44,
+   "w": 30,
+   "l": 14,
    "p": 0,
-   "netUnits": 0.68,
-   "grossUnits": 0.73,
-   "fees": 0.04,
-   "netRoi": 9.72,
-   "grossRoi": 10.36,
-   "netRoiCI": null,
-   "whaleUnits": 0.78,
-   "whaleRoi": 11.16,
-   "clvN": 7,
-   "clvAvgCents": 0.5,
-   "clvAvgPct": 0.55,
-   "clvBeatPct": 28.57,
-   "clvCI": null,
-   "medianSlipCents": 1,
-   "avgSlipCents": 0.86,
-   "takerPct": 100,
+   "netUnits": 10.51,
+   "grossUnits": 11.09,
+   "fees": 0.58,
+   "netRoi": 23.88,
+   "grossRoi": 25.2,
+   "netRoiCI": [
+    2.35,
+    45.41
+   ],
+   "whaleUnits": 11.24,
+   "whaleRoi": 25.54,
+   "clvN": 45,
+   "clvAvgCents": -0.51,
+   "clvAvgPct": -1,
+   "clvBeatPct": 33.33,
+   "clvCI": [
+    -1.1,
+    0.08
+   ],
+   "medianSlipCents": 0.37,
+   "avgSlipCents": 0.21,
+   "takerPct": 95.56,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
-   "cancelled": 0
+   "cancelled": 7
   },
   "sharpMl70": {
    "orders": 35,
@@ -806,34 +806,6 @@
    "resting": 0,
    "cancelled": 0
   },
-  "osoc4060s60agree": {
-   "orders": 0,
-   "fills": 0,
-   "settled": 0,
-   "w": 0,
-   "l": 0,
-   "p": 0,
-   "netUnits": 0,
-   "grossUnits": 0,
-   "fees": 0,
-   "netRoi": null,
-   "grossRoi": null,
-   "netRoiCI": null,
-   "whaleUnits": 0,
-   "whaleRoi": null,
-   "clvN": 0,
-   "clvAvgCents": null,
-   "clvAvgPct": null,
-   "clvBeatPct": null,
-   "clvCI": null,
-   "medianSlipCents": null,
-   "avgSlipCents": null,
-   "takerPct": null,
-   "liveQuotePct": null,
-   "open": 0,
-   "resting": 0,
-   "cancelled": 0
-  },
   "tenP50": {
    "orders": 6,
    "fills": 4,
@@ -861,6 +833,34 @@
    "open": 0,
    "resting": 0,
    "cancelled": 2
+  },
+  "osoc4060s60agree": {
+   "orders": 0,
+   "fills": 0,
+   "settled": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "netUnits": 0,
+   "grossUnits": 0,
+   "fees": 0,
+   "netRoi": null,
+   "grossRoi": null,
+   "netRoiCI": null,
+   "whaleUnits": 0,
+   "whaleRoi": null,
+   "clvN": 0,
+   "clvAvgCents": null,
+   "clvAvgPct": null,
+   "clvBeatPct": null,
+   "clvCI": null,
+   "medianSlipCents": null,
+   "avgSlipCents": null,
+   "takerPct": null,
+   "liveQuotePct": null,
+   "open": 0,
+   "resting": 0,
+   "cancelled": 0
   },
   "ten50": {
    "orders": 11,
@@ -960,7 +960,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.6819973544973545,
+   "progress": 0.682188740079365,
    "detail": "2.7 weeks, 516 settled bets"
   }
  ],
@@ -980,9 +980,9 @@
    "ten70",
    "osoc70",
    "osoc6090ml40",
-   "socSharp4060ml40",
-   "soc7090s60",
    "sharpMl7090s70_3h",
+   "soc7090s60",
+   "socSharp4060ml40",
    "sharpMl70",
    "osoc60agree",
    "tenK70",
@@ -991,8 +991,8 @@
    "seraSharp50",
    "soc7090agree40",
    "esp6090s70",
-   "osoc4060s60agree",
    "tenP50",
+   "osoc4060s60agree",
    "ten50",
    "socSharp4060agree60"
   ],
@@ -1003,18 +1003,18 @@
   "autoPicked": [
    {
     "id": "ucl7090s60",
-    "net": 26.34,
-    "n": 25
+    "net": 25.74,
+    "n": 26
    },
    {
     "id": "ten7090sharp3h",
-    "net": 20.59,
-    "n": 67
+    "net": 20.52,
+    "n": 68
    },
    {
     "id": "sharp4060ml70",
-    "net": 19.09,
-    "n": 209
+    "net": 19.71,
+    "n": 211
    },
    {
     "id": "tenP70",
@@ -1028,8 +1028,8 @@
    },
    {
     "id": "soc4050ml40",
-    "net": 14.54,
-    "n": 350
+    "net": 14.82,
+    "n": 351
    },
    {
     "id": "ufc5070",
@@ -1038,8 +1038,8 @@
    },
    {
     "id": "ten7090s50",
-    "net": 12.12,
-    "n": 127
+    "net": 12.5,
+    "n": 130
    },
    {
     "id": "uel7090s50",
@@ -1048,8 +1048,8 @@
    },
    {
     "id": "ucl4060agree",
-    "net": 11.38,
-    "n": 81
+    "net": 11.23,
+    "n": 83
    },
    {
     "id": "uel8090ok3h",
@@ -1068,28 +1068,28 @@
    },
    {
     "id": "osoc6090ml40",
-    "net": 10.97,
-    "n": 265
-   },
-   {
-    "id": "socSharp4060ml40",
-    "net": 10.51,
-    "n": 553
-   },
-   {
-    "id": "soc7090s60",
-    "net": 10.43,
-    "n": 150
+    "net": 10.98,
+    "n": 266
    },
    {
     "id": "sharpMl7090s70_3h",
-    "net": 10.34,
-    "n": 67
+    "net": 10.77,
+    "n": 68
+   },
+   {
+    "id": "soc7090s60",
+    "net": 10.54,
+    "n": 152
+   },
+   {
+    "id": "socSharp4060ml40",
+    "net": 10.31,
+    "n": 554
    },
    {
     "id": "sharpMl70",
-    "net": 9.29,
-    "n": 475
+    "net": 9.66,
+    "n": 479
    },
    {
     "id": "osoc60agree",
@@ -1108,8 +1108,8 @@
    },
    {
     "id": "sharp8090agree",
-    "net": 8.61,
-    "n": 137
+    "net": 8.68,
+    "n": 139
    },
    {
     "id": "seraSharp50",
@@ -1118,8 +1118,8 @@
    },
    {
     "id": "soc7090agree40",
-    "net": 5.08,
-    "n": 281
+    "net": 5.32,
+    "n": 285
    },
    {
     "id": "esp6090s70",
@@ -1127,19 +1127,19 @@
     "n": 48
    },
    {
+    "id": "tenP50",
+    "net": 4.7,
+    "n": 252
+   },
+   {
     "id": "osoc4060s60agree",
     "net": 4.7,
     "n": 72
    },
    {
-    "id": "tenP50",
-    "net": 4.44,
-    "n": 250
-   },
-   {
     "id": "ten50",
-    "net": 2.43,
-    "n": 424
+    "net": 2.59,
+    "n": 430
    },
    {
     "id": "socSharp4060agree60",
@@ -1184,7 +1184,7 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796762262,
+  "at": 1796762725,
   "status": "ok",
   "candidates": 4,
   "ordered": 0,
@@ -1196,6 +1196,6 @@
   "cancelled": 0,
   "closes": 3
  },
- "dataUpdated": 1796762126,
+ "dataUpdated": 1796762538,
  "killSwitch": false
 }
