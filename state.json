@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796773061,
-    "minsBefore": 5392,
+    "at": 1796773690,
+    "minsBefore": 5382,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796773061,
-    "minsBefore": 5602,
+    "at": 1796773690,
+    "minsBefore": 5592,
     "source": "polymarket book"
    }
   },
@@ -71224,8 +71224,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796773061,
-    "minsBefore": 22,
+    "at": 1796773690,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -71684,8 +71684,118 @@
     "bid": 0.64,
     "ask": 0.65,
     "mid": 0.645,
-    "at": 1796773061,
-    "minsBefore": 22,
+    "at": 1796773690,
+    "minsBefore": 12,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796773689-1209",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl7090s70_3h",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x156e5dc7dc454925e7020ded744492641dd271a93d82fb39bae886745c825f04|1",
+   "pickKey": "Polymarket|0x156e5dc7dc454925e7020ded744492641dd271a93d82fb39bae886745c825f04|1",
+   "marketKey": "Polymarket|0x156e5dc7dc454925e7020ded744492641dd271a93d82fb39bae886745c825f04",
+   "venue": "Polymarket",
+   "conditionId": "0x156e5dc7dc454925e7020ded744492641dd271a93d82fb39bae886745c825f04",
+   "idx": 1,
+   "name": "Hurricanes",
+   "title": "Rangers vs. Hurricanes",
+   "slug": "nhl-nyr-car-2026-12-08",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796774400,
+   "whale": {
+    "q": 0.79,
+    "usd": 20861,
+    "score": 81,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796773008,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796773689,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": 0.79,
+    "mid": 0.795,
+    "depth": 93092.72,
+    "at": 1796773690,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.8,
+   "filledAt": 1796773689,
+   "taker": true,
+   "feeUnits": 0.006,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796773690,
+    "minsBefore": 12,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796773689-1210",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x65018f9fc473f6e920b8929a375d39c26a461220|0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3|0",
+   "pickKey": "Polymarket|0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3|0",
+   "marketKey": "Polymarket|0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3",
+   "venue": "Polymarket",
+   "conditionId": "0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Club Atlético de Madrid win on 2026-12-09?",
+   "slug": "ucl-psv-atm-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.5272,
+    "usd": 38258,
+    "score": 50,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796772598,
+    "wallet": "0x65018f9fc473f6e920b8929a375d39c26a461220"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.53,
+   "createdAt": 1796773689,
+   "quoteAtOrder": {
+    "ask": 0.51,
+    "bid": 0.5,
+    "mid": 0.505,
+    "depth": 2604.09,
+    "at": 1796773690,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.51,
+   "filledAt": 1796773689,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "polymarket book",
+   "slippageCents": -1.7,
+   "close": {
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796773690,
+    "minsBefore": 1212,
     "source": "polymarket book"
    }
   }
