@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796723276,
-    "minsBefore": 612,
+    "at": 1796723890,
+    "minsBefore": 602,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796723276,
-    "minsBefore": 612,
+    "at": 1796723890,
+    "minsBefore": 602,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796723276,
-    "minsBefore": 6222,
+    "at": 1796723890,
+    "minsBefore": 6212,
     "source": "kalshi market"
    }
   },
@@ -70079,8 +70079,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796723276,
-    "minsBefore": 6432,
+    "at": 1796723890,
+    "minsBefore": 6422,
     "source": "polymarket book"
    }
   },
@@ -70372,8 +70372,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796723276,
-    "minsBefore": 22,
+    "at": 1796723890,
+    "minsBefore": 12,
     "source": "kalshi market"
    }
   },
@@ -70423,11 +70423,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.85,
+    "bid": 0.86,
     "ask": 0.87,
-    "mid": 0.86,
-    "at": 1796723276,
-    "minsBefore": 102,
+    "mid": 0.865,
+    "at": 1796723890,
+    "minsBefore": 92,
     "source": "polymarket book"
    }
   },
@@ -70480,8 +70480,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796723276,
-    "minsBefore": 102,
+    "at": 1796723890,
+    "minsBefore": 92,
     "source": "polymarket book"
    }
   },
@@ -70534,8 +70534,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796723276,
-    "minsBefore": 612,
+    "at": 1796723891,
+    "minsBefore": 602,
     "source": "polymarket book"
    }
   },
@@ -70590,8 +70590,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796723276,
-    "minsBefore": 612,
+    "at": 1796723891,
+    "minsBefore": 602,
     "source": "polymarket book"
    }
   },
@@ -70644,8 +70644,64 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796723276,
-    "minsBefore": 612,
+    "at": 1796723891,
+    "minsBefore": 602,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796723867-1192",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl4060agree",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9|0x2248cf0a75cd8101e470e1c3f74c084e73ee6d05c60d5960431b001c9478a1b9|1",
+   "pickKey": "Polymarket|0x2248cf0a75cd8101e470e1c3f74c084e73ee6d05c60d5960431b001c9478a1b9|1",
+   "marketKey": "Polymarket|0x2248cf0a75cd8101e470e1c3f74c084e73ee6d05c60d5960431b001c9478a1b9",
+   "venue": "Polymarket",
+   "conditionId": "0x2248cf0a75cd8101e470e1c3f74c084e73ee6d05c60d5960431b001c9478a1b9",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Manchester United FC win on 2026-12-08?",
+   "slug": "ucl-mnu-rbl-2026-12-08",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796760000,
+   "whale": {
+    "q": 0.51,
+    "usd": 1006,
+    "score": 51,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796723093,
+    "wallet": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1796723867,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 1505.38,
+    "at": 1796723891,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.52,
+   "filledAt": 1796723867,
+   "taker": true,
+   "feeUnits": 0.0144,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796723891,
+    "minsBefore": 602,
     "source": "polymarket book"
    }
   }
