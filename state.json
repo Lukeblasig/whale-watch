@@ -32191,7 +32191,7 @@
     "at": 1795441622,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "void",
    "fillPrice": 0.55,
    "filledAt": 1795441620,
    "taker": true,
@@ -32205,7 +32205,10 @@
     "at": 1795441036,
     "minsBefore": 93,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "units": 0,
+   "grossUnits": 0,
+   "settledAt": 1796737063
   },
   {
    "id": "1795441620-547",
@@ -64701,8 +64704,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -68604,8 +68607,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -68956,8 +68959,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796736482,
-    "minsBefore": 6002,
+    "at": 1796737085,
+    "minsBefore": 5992,
     "source": "kalshi market"
    }
   },
@@ -70082,8 +70085,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796736483,
-    "minsBefore": 6212,
+    "at": 1796737085,
+    "minsBefore": 6202,
     "source": "polymarket book"
    }
   },
@@ -70542,8 +70545,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -70598,8 +70601,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -70652,8 +70655,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -70708,8 +70711,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796736483,
-    "minsBefore": 392,
+    "at": 1796737085,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -70762,8 +70765,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1796736483,
-    "minsBefore": 257,
+    "at": 1796737085,
+    "minsBefore": 247,
     "source": "polymarket book"
    }
   }
