@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796771877,
-    "minsBefore": 5412,
+    "at": 1796772446,
+    "minsBefore": 5403,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796771878,
-    "minsBefore": 5622,
+    "at": 1796772446,
+    "minsBefore": 5613,
     "source": "polymarket book"
    }
   },
@@ -71224,8 +71224,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796771878,
-    "minsBefore": 42,
+    "at": 1796772446,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -71632,6 +71632,60 @@
     "mid": 0.415,
     "at": 1796770650,
     "minsBefore": 3,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796772445-1208",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x015f9b4e5f1418bd25d33aedd0768d878f000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x015f9b4e5f1418bd25d33aedd0768d878f000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x015f9b4e5f1418bd25d33aedd0768d878f000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x015f9b4e5f1418bd25d33aedd0768d878f000000000000000000000000000000",
+   "idx": 0,
+   "name": "Celtics",
+   "title": "Celtics vs. Hawks",
+   "slug": "nba-bos-atl-2026-12-08",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796774400,
+   "whale": {
+    "q": 0.65,
+    "usd": 35100,
+    "score": 75,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796771748,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1796772445,
+   "quoteAtOrder": {
+    "ask": 0.65,
+    "bid": 0.64,
+    "mid": 0.645,
+    "depth": 53039.81,
+    "at": 1796772446,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.65,
+   "filledAt": 1796772445,
+   "taker": true,
+   "feeUnits": 0.0105,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.64,
+    "ask": 0.65,
+    "mid": 0.645,
+    "at": 1796772446,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   }
