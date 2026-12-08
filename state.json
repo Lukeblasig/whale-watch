@@ -64704,8 +64704,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -68607,8 +68607,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -68959,8 +68959,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796741252,
-    "minsBefore": 5922,
+    "at": 1796741878,
+    "minsBefore": 5912,
     "source": "kalshi market"
    }
   },
@@ -70085,8 +70085,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796741252,
-    "minsBefore": 6132,
+    "at": 1796741878,
+    "minsBefore": 6122,
     "source": "polymarket book"
    }
   },
@@ -70555,8 +70555,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -70611,8 +70611,8 @@
     "bid": 0.57,
     "ask": 0.58,
     "mid": 0.575,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -70665,8 +70665,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -70721,8 +70721,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796741252,
-    "minsBefore": 312,
+    "at": 1796741878,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -70775,8 +70775,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796741253,
-    "minsBefore": 177,
+    "at": 1796741878,
+    "minsBefore": 167,
     "source": "polymarket book"
    }
   },
@@ -70833,6 +70833,64 @@
     "minsBefore": 3,
     "source": "polymarket book"
    }
+  },
+  {
+   "id": "1796741877-1195",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl7090s60",
+   "alsoMatched": [
+    "soc7090s60",
+    "sharp8090agree",
+    "soc7090agree40"
+   ],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x742abc90e77f6e13cf35d3a8ba87b660f4ddac852254fec6ea82790af3c30c4a|1",
+   "pickKey": "Polymarket|0x742abc90e77f6e13cf35d3a8ba87b660f4ddac852254fec6ea82790af3c30c4a|1",
+   "marketKey": "Polymarket|0x742abc90e77f6e13cf35d3a8ba87b660f4ddac852254fec6ea82790af3c30c4a",
+   "venue": "Polymarket",
+   "conditionId": "0x742abc90e77f6e13cf35d3a8ba87b660f4ddac852254fec6ea82790af3c30c4a",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Villarreal CF vs. Sabah FK end in a draw?",
+   "slug": "ucl-vil-sf-2026-12-08",
+   "league": "UCL",
+   "marketType": "draw",
+   "start": 1796751900,
+   "whale": {
+    "q": 0.89,
+    "usd": 16688,
+    "score": 68,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796741455,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.9,
+   "createdAt": 1796741877,
+   "quoteAtOrder": {
+    "ask": 0.9,
+    "bid": 0.89,
+    "mid": 0.895,
+    "depth": 59808.15,
+    "at": 1796741878,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.9,
+   "filledAt": 1796741877,
+   "taker": true,
+   "feeUnits": 0.003,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.89,
+    "ask": 0.9,
+    "mid": 0.895,
+    "at": 1796741878,
+    "minsBefore": 167,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
@@ -70864,7 +70922,8 @@
   "Polymarket|0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823|1|starts in under 10 min": 1796692500,
   "Polymarket|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e|1|already bet the other side of this market": 1796760000,
   "Polymarket|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e|1|already bet the other side of this market": 1796760000,
-  "Polymarket|0x30212da928af8459bfcc43c925802c42c6b65cff544072be79060655b6ae3f34|0|already bet the other side of this market": 1796760000
+  "Polymarket|0x30212da928af8459bfcc43c925802c42c6b65cff544072be79060655b6ae3f34|0|already bet the other side of this market": 1796760000,
+  "Polymarket|0x549f1c543266cb698b8729d9dba6b692694ddf1bbd61e5b26263c683ac8f20f0|1|whale's price 94¢ is over 90¢": 1796751900
  },
  "firstAlert": {}
 }
