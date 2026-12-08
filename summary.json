@@ -1,9 +1,9 @@
 {
- "updated": 1796756251,
+ "updated": 1796756862,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 649,
+  "orders": 651,
   "fills": 532,
   "settled": 512,
   "w": 309,
@@ -33,7 +33,7 @@
   "takerPct": 92.11,
   "liveQuotePct": 100,
   "open": 18,
-  "resting": 0,
+  "resting": 2,
   "cancelled": 117
  },
  "byRule": {
@@ -94,7 +94,7 @@
    "cancelled": 0
   },
   "sharp4060ml70": {
-   "orders": 36,
+   "orders": 37,
    "fills": 26,
    "settled": 25,
    "w": 16,
@@ -124,7 +124,7 @@
    "takerPct": 96.15,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 10
   },
   "tenP70": {
@@ -184,7 +184,7 @@
    "cancelled": 0
   },
   "soc4050ml40": {
-   "orders": 68,
+   "orders": 69,
    "fills": 50,
    "settled": 48,
    "w": 22,
@@ -214,7 +214,7 @@
    "takerPct": 88,
    "liveQuotePct": 100,
    "open": 2,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 18
   },
   "ufc5070": {
@@ -923,8 +923,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 18,
- "unitsToday": 12,
+ "openUnits": 20,
+ "unitsToday": 14,
  "drawdown": {
   "units": -7.27,
   "max": 27.23,
@@ -957,7 +957,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.6795126488095238,
+   "progress": 0.6797652116402116,
    "detail": "2.7 weeks, 512 settled bets"
   }
  ],
@@ -1181,18 +1181,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796756251,
+  "at": 1796756862,
   "status": "ok",
-  "candidates": 30,
-  "ordered": 0,
+  "candidates": 38,
+  "ordered": 2,
   "filled": 0,
-  "rested": 0,
+  "rested": 2,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
   "closes": 14
  },
- "dataUpdated": 1796756128,
+ "dataUpdated": 1796756731,
  "killSwitch": false
 }
