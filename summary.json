@@ -1,10 +1,10 @@
 {
- "updated": 1796701647,
+ "updated": 1796702267,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 631,
-  "fills": 514,
+  "orders": 632,
+  "fills": 515,
   "settled": 507,
   "w": 305,
   "l": 200,
@@ -30,9 +30,9 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.05,
-  "takerPct": 91.83,
+  "takerPct": 91.84,
   "liveQuotePct": 100,
-  "open": 7,
+  "open": 8,
   "resting": 0,
   "cancelled": 117
  },
@@ -860,8 +860,8 @@
    "cancelled": 2
   },
   "ten50": {
-   "orders": 10,
-   "fills": 10,
+   "orders": 11,
+   "fills": 11,
    "settled": 9,
    "w": 3,
    "l": 6,
@@ -883,10 +883,10 @@
     0.7
    ],
    "medianSlipCents": 0,
-   "avgSlipCents": -0.1,
+   "avgSlipCents": -0.09,
    "takerPct": 100,
    "liveQuotePct": 100,
-   "open": 1,
+   "open": 2,
    "resting": 0,
    "cancelled": 0
   },
@@ -920,8 +920,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 7,
- "unitsToday": 2,
+ "openUnits": 8,
+ "unitsToday": 3,
  "drawdown": {
   "units": -7.71,
   "max": 27.23,
@@ -948,13 +948,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 514 fills"
+   "detail": "Median 0.00¢ over 515 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.6569415509259259,
+   "progress": 0.657197833994709,
    "detail": "2.6 weeks, 507 settled bets"
   }
  ],
@@ -1178,11 +1178,11 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796701647,
+  "at": 1796702267,
   "status": "ok",
-  "candidates": 6,
-  "ordered": 0,
-  "filled": 0,
+  "candidates": 7,
+  "ordered": 1,
+  "filled": 1,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
@@ -1190,6 +1190,6 @@
   "cancelled": 0,
   "closes": 4
  },
- "dataUpdated": 1796701525,
+ "dataUpdated": 1796702137,
  "killSwitch": false
 }
