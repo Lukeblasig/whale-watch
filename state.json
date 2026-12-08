@@ -64698,8 +64698,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796704077,
-    "minsBefore": 932,
+    "at": 1796704648,
+    "minsBefore": 923,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796704077,
-    "minsBefore": 932,
+    "at": 1796704648,
+    "minsBefore": 923,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796704077,
-    "minsBefore": 6542,
+    "at": 1796704648,
+    "minsBefore": 6533,
     "source": "kalshi market"
    }
   },
@@ -70079,8 +70079,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796704077,
-    "minsBefore": 6752,
+    "at": 1796704648,
+    "minsBefore": 6743,
     "source": "polymarket book"
    }
   },
@@ -70367,9 +70367,117 @@
     "bid": 0.7,
     "ask": 0.72,
     "mid": 0.71,
-    "at": 1796704077,
-    "minsBefore": 342,
+    "at": 1796704648,
+    "minsBefore": 333,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1796704619-1187",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Calcio Padova win on 2026-12-08?",
+   "slug": "itsb-ben-pad-2026-12-08",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796729400,
+   "whale": {
+    "q": 0.85,
+    "usd": 1419,
+    "score": 46,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796703106,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.86,
+   "createdAt": 1796704619,
+   "quoteAtOrder": {
+    "ask": 0.86,
+    "bid": 0.85,
+    "mid": 0.855,
+    "depth": 642.77,
+    "at": 1796704648,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.86,
+   "filledAt": 1796704619,
+   "taker": true,
+   "feeUnits": 0.0042,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1796704648,
+    "minsBefore": 413,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796704619-1188",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000100|1",
+   "pickKey": "Polymarket|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000100|1",
+   "marketKey": "Polymarket|0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000100",
+   "venue": "Polymarket",
+   "conditionId": "0x02cfe86b57651e12e190a9b4e8ce1387ac000300000000000000000000000100",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Benevento Calcio vs. Calcio Padova end in a draw?",
+   "slug": "itsb-ben-pad-2026-12-08",
+   "league": "Other soccer",
+   "marketType": "draw",
+   "start": 1796729400,
+   "whale": {
+    "q": 0.77,
+    "usd": 3141,
+    "score": 61,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796703119,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1796704619,
+   "quoteAtOrder": {
+    "ask": 0.78,
+    "bid": 0.77,
+    "mid": 0.775,
+    "depth": 1522.79,
+    "at": 1796704648,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.78,
+   "filledAt": 1796704619,
+   "taker": true,
+   "feeUnits": 0.0066,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796704648,
+    "minsBefore": 413,
+    "source": "polymarket book"
    }
   }
  ],
