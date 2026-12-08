@@ -64704,8 +64704,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749665,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -68607,8 +68607,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749665,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -68959,8 +68959,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796749046,
-    "minsBefore": 5793,
+    "at": 1796749665,
+    "minsBefore": 5782,
     "source": "kalshi market"
    }
   },
@@ -70085,8 +70085,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796749046,
-    "minsBefore": 6003,
+    "at": 1796749665,
+    "minsBefore": 5992,
     "source": "polymarket book"
    }
   },
@@ -70555,8 +70555,8 @@
     "bid": 0.69,
     "ask": 0.7,
     "mid": 0.695,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749665,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -70611,8 +70611,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749666,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -70665,8 +70665,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749666,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -70721,8 +70721,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749665,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -70775,8 +70775,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796749046,
-    "minsBefore": 48,
+    "at": 1796749666,
+    "minsBefore": 37,
     "source": "polymarket book"
    }
   },
@@ -70887,8 +70887,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796749046,
-    "minsBefore": 48,
+    "at": 1796749666,
+    "minsBefore": 37,
     "source": "polymarket book"
    }
   },
@@ -70941,8 +70941,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796749046,
-    "minsBefore": 183,
+    "at": 1796749666,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -70995,8 +70995,8 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1796749047,
-    "minsBefore": 183,
+    "at": 1796749666,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -71049,14 +71049,67 @@
     "bid": 0.82,
     "ask": 0.83,
     "mid": 0.825,
-    "at": 1796749047,
-    "minsBefore": 183,
+    "at": 1796749666,
+    "minsBefore": 172,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796749665-1199",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090agree40",
+   "alsoMatched": [],
+   "sigKey": "0xf2f3e01cd3bb869ec8ced57027ebc818d66a0874|0xdbc533ee715f88b95b628ffcf0efa1da089b2725720a93f6530ecf93aeefdd24|0",
+   "pickKey": "Polymarket|0xdbc533ee715f88b95b628ffcf0efa1da089b2725720a93f6530ecf93aeefdd24|0",
+   "marketKey": "Polymarket|0xdbc533ee715f88b95b628ffcf0efa1da089b2725720a93f6530ecf93aeefdd24",
+   "venue": "Polymarket",
+   "conditionId": "0xdbc533ee715f88b95b628ffcf0efa1da089b2725720a93f6530ecf93aeefdd24",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Villarreal CF win on 2026-12-08?",
+   "slug": "ucl-vil-sf-2026-12-08",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796751900,
+   "whale": {
+    "q": 0.82,
+    "usd": 44677,
+    "score": 55,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796749060,
+    "wallet": "0xf2f3e01cd3bb869ec8ced57027ebc818d66a0874"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.83,
+   "createdAt": 1796749665,
+   "quoteAtOrder": {
+    "ask": 0.83,
+    "bid": 0.82,
+    "mid": 0.825,
+    "depth": 168714,
+    "at": 1796749666,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.83,
+   "filledAt": 1796749665,
+   "taker": true,
+   "feeUnits": 0.0051,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.82,
+    "ask": 0.83,
+    "mid": 0.825,
+    "at": 1796749666,
+    "minsBefore": 37,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Polymarket|0x64616e258f648332c850e7e0197557773c01abfc7974f24a31cfd0dc6708348e|1|already bet the other side of this market": 1796576400,
   "Polymarket|0xde3f1b205ec1e97150a18136d877595040b9917349d4411537c43ac1c3269ef0|0|starts in under 10 min": 1796580000,
   "Polymarket|0x08d1786f9bad1422d8ad87f02da298d3a0cddc13455b2aebcbd1e7c5d28d3a72|1|price 99¢ is over 90¢": 1796592300,
   "Polymarket|0x08d1786f9bad1422d8ad87f02da298d3a0cddc13455b2aebcbd1e7c5d28d3a72|1|price 94¢ is over 90¢": 1796592300,
