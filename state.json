@@ -64698,8 +64698,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796733513,
-    "minsBefore": 441,
+    "at": 1796734063,
+    "minsBefore": 432,
     "source": "polymarket book"
    }
   },
@@ -68601,8 +68601,8 @@
     "bid": 0.47,
     "ask": 0.48,
     "mid": 0.475,
-    "at": 1796733513,
-    "minsBefore": 441,
+    "at": 1796734063,
+    "minsBefore": 432,
     "source": "polymarket book"
    }
   },
@@ -68953,8 +68953,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1796733513,
-    "minsBefore": 6051,
+    "at": 1796734063,
+    "minsBefore": 6042,
     "source": "kalshi market"
    }
   },
@@ -70079,8 +70079,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796733513,
-    "minsBefore": 6261,
+    "at": 1796734063,
+    "minsBefore": 6252,
     "source": "polymarket book"
    }
   },
@@ -70539,8 +70539,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796733514,
-    "minsBefore": 441,
+    "at": 1796734064,
+    "minsBefore": 432,
     "source": "polymarket book"
    }
   },
@@ -70595,8 +70595,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796733514,
-    "minsBefore": 441,
+    "at": 1796734064,
+    "minsBefore": 432,
     "source": "polymarket book"
    }
   },
@@ -70649,8 +70649,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796733514,
-    "minsBefore": 441,
+    "at": 1796734064,
+    "minsBefore": 432,
     "source": "polymarket book"
    }
   },
@@ -70705,8 +70705,62 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796733514,
-    "minsBefore": 441,
+    "at": 1796734064,
+    "minsBefore": 432,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796734033-1193",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa6d188fb70c2e2e9ad411c42c02379ed3020286a|0x98b534724ffb5beb59eb3c031e50f91118f83cee74fe6617d1404ce6c4df6acc|0",
+   "pickKey": "Polymarket|0x98b534724ffb5beb59eb3c031e50f91118f83cee74fe6617d1404ce6c4df6acc|0",
+   "marketKey": "Polymarket|0x98b534724ffb5beb59eb3c031e50f91118f83cee74fe6617d1404ce6c4df6acc",
+   "venue": "Polymarket",
+   "conditionId": "0x98b534724ffb5beb59eb3c031e50f91118f83cee74fe6617d1404ce6c4df6acc",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Viking FK win on 2026-12-08?",
+   "slug": "ucl-vf-fey-2026-12-08",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796751900,
+   "whale": {
+    "q": 0.45,
+    "usd": 2360,
+    "score": 40,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796733277,
+    "wallet": "0xa6d188fb70c2e2e9ad411c42c02379ed3020286a"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.46,
+   "createdAt": 1796734033,
+   "quoteAtOrder": {
+    "ask": 0.46,
+    "bid": 0.45,
+    "mid": 0.455,
+    "depth": 40287.94,
+    "at": 1796734064,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.46,
+   "filledAt": 1796734033,
+   "taker": true,
+   "feeUnits": 0.0162,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.45,
+    "ask": 0.46,
+    "mid": 0.455,
+    "at": 1796734064,
+    "minsBefore": 297,
     "source": "polymarket book"
    }
   }
