@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796798857,
-    "minsBefore": 4962,
+    "at": 1796799438,
+    "minsBefore": 4953,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796798858,
-    "minsBefore": 5172,
+    "at": 1796799438,
+    "minsBefore": 5163,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796798858,
-    "minsBefore": 792,
+    "at": 1796799438,
+    "minsBefore": 783,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,62 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796798858,
-    "minsBefore": 792,
+    "at": 1796799438,
+    "minsBefore": 783,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796799437-1213",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0xbffd203c7078c43d01489d3a8643d135ba4b4d993e7fce9d41d66bac5e91703d|0",
+   "pickKey": "Polymarket|0xbffd203c7078c43d01489d3a8643d135ba4b4d993e7fce9d41d66bac5e91703d|0",
+   "marketKey": "Polymarket|0xbffd203c7078c43d01489d3a8643d135ba4b4d993e7fce9d41d66bac5e91703d",
+   "venue": "Polymarket",
+   "conditionId": "0xbffd203c7078c43d01489d3a8643d135ba4b4d993e7fce9d41d66bac5e91703d",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will FK Shakhtar Donetsk win on 2026-12-09?",
+   "slug": "ucl-sba-shd-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796838300,
+   "whale": {
+    "q": 0.59,
+    "usd": 22678,
+    "score": 59,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796798644,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1796799437,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": 42798.75,
+    "at": 1796799438,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1796799437,
+   "taker": true,
+   "feeUnits": 0.0123,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796799438,
+    "minsBefore": 648,
     "source": "polymarket book"
    }
   }
