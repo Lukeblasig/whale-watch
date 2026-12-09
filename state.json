@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796834286,
-    "minsBefore": 4372,
+    "at": 1796834951,
+    "minsBefore": 4361,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796834286,
-    "minsBefore": 4582,
+    "at": 1796834951,
+    "minsBefore": 4571,
     "source": "polymarket book"
    }
   },
@@ -71816,11 +71816,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1.7,
    "close": {
-    "bid": 0.53,
-    "ask": 0.54,
-    "mid": 0.535,
-    "at": 1796834286,
-    "minsBefore": 202,
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1796834951,
+    "minsBefore": 191,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796834286,
-    "minsBefore": 202,
+    "at": 1796834951,
+    "minsBefore": 191,
     "source": "polymarket book"
    }
   },
@@ -71988,8 +71988,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796834286,
-    "minsBefore": 67,
+    "at": 1796834951,
+    "minsBefore": 56,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796834286,
-    "minsBefore": 202,
+    "at": 1796834951,
+    "minsBefore": 191,
     "source": "polymarket book"
    }
   },
@@ -72098,8 +72098,62 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796834286,
-    "minsBefore": 202,
+    "at": 1796834951,
+    "minsBefore": 191,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796834950-1216",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl4060agree",
+   "alsoMatched": [],
+   "sigKey": "0x032eb1bc893940263ad0b01889f262fc232f2a9e|0xca334753b3647d440a2118052efb2a10e6627c36ad190460690e8c4057d56fc1|0",
+   "pickKey": "Polymarket|0xca334753b3647d440a2118052efb2a10e6627c36ad190460690e8c4057d56fc1|0",
+   "marketKey": "Polymarket|0xca334753b3647d440a2118052efb2a10e6627c36ad190460690e8c4057d56fc1",
+   "venue": "Polymarket",
+   "conditionId": "0xca334753b3647d440a2118052efb2a10e6627c36ad190460690e8c4057d56fc1",
+   "idx": 0,
+   "name": "Over",
+   "title": "Real Betis Balompié vs. Como 1907: O/U 3.5",
+   "slug": "ucl-bet-com-2026-12-09-more-markets",
+   "league": "UCL",
+   "marketType": "total",
+   "start": 1796838300,
+   "whale": {
+    "q": 0.4,
+    "usd": 3962,
+    "score": 51,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796834289,
+    "wallet": "0x032eb1bc893940263ad0b01889f262fc232f2a9e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.41,
+   "createdAt": 1796834950,
+   "quoteAtOrder": {
+    "ask": 0.4,
+    "bid": 0.39,
+    "mid": 0.395,
+    "depth": 16131.48,
+    "at": 1796834951,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.4,
+   "filledAt": 1796834950,
+   "taker": true,
+   "feeUnits": 0.018,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.39,
+    "ask": 0.4,
+    "mid": 0.395,
+    "at": 1796834951,
+    "minsBefore": 56,
     "source": "polymarket book"
    }
   }
