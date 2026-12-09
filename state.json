@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796846271,
-    "minsBefore": 4172,
+    "at": 1796846887,
+    "minsBefore": 4162,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796846271,
-    "minsBefore": 4382,
+    "at": 1796846887,
+    "minsBefore": 4372,
     "source": "polymarket book"
    }
   },
@@ -72148,7 +72148,7 @@
     "at": 1796834951,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.4,
    "filledAt": 1796834950,
    "taker": true,
@@ -72162,7 +72162,12 @@
     "at": 1796837866,
     "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.018,
+   "whaleUnits": -1,
+   "settledAt": 1796846885
   },
   {
    "id": "1796838489-1217",
@@ -72556,7 +72561,6 @@
   }
  ],
  "logged": {
-  "Polymarket|0x03cf2307051f1dce26a02e6e8d5f380a0b6eddda759f1de303d90c4a0a40725a|1|starts in under 10 min": 1796673600,
   "Polymarket|0xd99796f46bfcd55eed09d191cd421233aa28ecb9a184bb98173dbb19cd392a77|1|already tried this pick": 1796674500,
   "Kalshi|KXLALIGATOTAL-26DEC07SEVMCF-6|1|starts in under 10 min": 1796677200,
   "Polymarket|0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823|1|starts in under 10 min": 1796692500,
