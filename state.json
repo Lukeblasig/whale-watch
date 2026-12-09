@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796800647,
-    "minsBefore": 4933,
+    "at": 1796801290,
+    "minsBefore": 4922,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796800647,
-    "minsBefore": 5143,
+    "at": 1796801290,
+    "minsBefore": 5132,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796800647,
-    "minsBefore": 763,
+    "at": 1796801290,
+    "minsBefore": 752,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796800647,
-    "minsBefore": 763,
+    "at": 1796801290,
+    "minsBefore": 752,
     "source": "polymarket book"
    }
   },
@@ -71988,8 +71988,64 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796800647,
-    "minsBefore": 628,
+    "at": 1796801290,
+    "minsBefore": 617,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796801289-1214",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a|0",
+   "pickKey": "Polymarket|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a|0",
+   "marketKey": "Polymarket|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a",
+   "venue": "Polymarket",
+   "conditionId": "0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "slug": "ucl-ars-rma-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.43,
+    "usd": 95460,
+    "score": 55,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796800807,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1796801289,
+   "quoteAtOrder": {
+    "ask": 0.43,
+    "bid": 0.42,
+    "mid": 0.425,
+    "depth": 4340,
+    "at": 1796801290,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.43,
+   "filledAt": 1796801289,
+   "taker": true,
+   "feeUnits": 0.0171,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796801290,
+    "minsBefore": 752,
     "source": "polymarket book"
    }
   }
