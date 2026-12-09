@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796842954,
-    "minsBefore": 4227,
+    "at": 1796843391,
+    "minsBefore": 4220,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796842954,
-    "minsBefore": 4437,
+    "at": 1796843391,
+    "minsBefore": 4430,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   },
@@ -72095,11 +72095,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.4,
-    "ask": 0.41,
-    "mid": 0.405,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   },
@@ -72264,8 +72264,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   },
@@ -72317,11 +72317,65 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.78,
-    "ask": 0.79,
-    "mid": 0.785,
-    "at": 1796842954,
-    "minsBefore": 57,
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1796843391,
+    "minsBefore": 50,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796843390-1220",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl4060agree",
+   "alsoMatched": [],
+   "sigKey": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c|0x0b319586a728586337fc5aef55b21837517fb28f97f86bc1364ba2239a14e94c|1",
+   "pickKey": "Polymarket|0x0b319586a728586337fc5aef55b21837517fb28f97f86bc1364ba2239a14e94c|1",
+   "marketKey": "Polymarket|0x0b319586a728586337fc5aef55b21837517fb28f97f86bc1364ba2239a14e94c",
+   "venue": "Polymarket",
+   "conditionId": "0x0b319586a728586337fc5aef55b21837517fb28f97f86bc1364ba2239a14e94c",
+   "idx": 1,
+   "name": "Under",
+   "title": "VfB Stuttgart vs. Lille OSC: O/U 3.5",
+   "slug": "ucl-stu-lil-2026-12-09-more-markets",
+   "league": "UCL",
+   "marketType": "total",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.55,
+    "usd": 4013,
+    "score": 63,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796842565,
+    "wallet": "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1796843390,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": 14964.58,
+    "at": 1796843391,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1796843391,
+    "minsBefore": 50,
     "source": "polymarket book"
    }
   }
