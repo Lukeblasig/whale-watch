@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796797674,
-    "minsBefore": 4982,
+    "at": 1796798243,
+    "minsBefore": 4973,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796797674,
-    "minsBefore": 5192,
+    "at": 1796798243,
+    "minsBefore": 5183,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.52,
     "ask": 0.53,
     "mid": 0.525,
-    "at": 1796797674,
-    "minsBefore": 812,
+    "at": 1796798243,
+    "minsBefore": 803,
     "source": "polymarket book"
    }
   },
@@ -71884,6 +71884,60 @@
    "units": 0.7115,
    "whaleUnits": 0.7241379310344829,
    "settledAt": 1796796469
+  },
+  {
+   "id": "1796798243-1212",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624|0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc|1",
+   "pickKey": "Polymarket|0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc|1",
+   "marketKey": "Polymarket|0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc",
+   "venue": "Polymarket",
+   "conditionId": "0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc",
+   "idx": 1,
+   "name": "No",
+   "title": "Will VfB Stuttgart win on 2026-12-09?",
+   "slug": "ucl-stu-lil-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.509,
+    "usd": 20105,
+    "score": 56,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796796945,
+    "wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796798243,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 33653.81,
+    "at": 1796798243,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796798243,
+    "minsBefore": 803,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
