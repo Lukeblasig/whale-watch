@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796845085,
-    "minsBefore": 4192,
+    "at": 1796845687,
+    "minsBefore": 4182,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796845085,
-    "minsBefore": 4402,
+    "at": 1796845687,
+    "minsBefore": 4392,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -71931,11 +71931,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.52,
-    "ask": 0.53,
-    "mid": 0.525,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72098,8 +72098,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72253,19 +72253,19 @@
     "at": 1796842520,
     "source": "polymarket book"
    },
-   "status": "resting",
-   "fillPrice": null,
-   "filledAt": null,
-   "taker": null,
-   "feeUnits": null,
-   "priceSource": null,
-   "slippageCents": null,
+   "status": "filled",
+   "fillPrice": 0.42,
+   "filledAt": 1796845686,
+   "taker": false,
+   "feeUnits": 0,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.5,
    "close": {
-    "bid": 0.42,
-    "ask": 0.43,
-    "mid": 0.425,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "bid": 0.41,
+    "ask": 0.42,
+    "mid": 0.415,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72317,11 +72317,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.8,
-    "ask": 0.81,
-    "mid": 0.805,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796845687,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72374,8 +72374,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "at": 1796845688,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72430,8 +72430,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "at": 1796845688,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -72481,11 +72481,67 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.58,
-    "ask": 0.59,
-    "mid": 0.585,
-    "at": 1796845085,
-    "minsBefore": 22,
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1796845688,
+    "minsBefore": 12,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796845686-1223",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl7090s60",
+   "alsoMatched": [
+    "soc7090s60"
+   ],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x344c77f4c503f8b7e324e555b38e5b026d1b4e766704ce9c55670394ecea634e|1",
+   "pickKey": "Polymarket|0x344c77f4c503f8b7e324e555b38e5b026d1b4e766704ce9c55670394ecea634e|1",
+   "marketKey": "Polymarket|0x344c77f4c503f8b7e324e555b38e5b026d1b4e766704ce9c55670394ecea634e",
+   "venue": "Polymarket",
+   "conditionId": "0x344c77f4c503f8b7e324e555b38e5b026d1b4e766704ce9c55670394ecea634e",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Lille OSC win on 2026-12-09?",
+   "slug": "ucl-stu-lil-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.73,
+    "usd": 12800,
+    "score": 68,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796845211,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.74,
+   "createdAt": 1796845686,
+   "quoteAtOrder": {
+    "ask": 0.74,
+    "bid": 0.73,
+    "mid": 0.735,
+    "depth": 27364.77,
+    "at": 1796845688,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.74,
+   "filledAt": 1796845686,
+   "taker": true,
+   "feeUnits": 0.0078,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.73,
+    "ask": 0.74,
+    "mid": 0.735,
+    "at": 1796845688,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
@@ -72506,7 +72562,8 @@
   "Polymarket|0x9b292f89a26759d9fe0fdf68a37b95d0de0a47b752c867711d382995377de6cb|1|starts in under 10 min": 1796760000,
   "Polymarket|0x8c282279bd8b23b290d978af795760d18eb597fa1ebb6f3c6ca760da8ccbffd5|0|starts in under 10 min": 1796778000,
   "Polymarket|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000|1|already tried this pick": 1796839200,
-  "Polymarket|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a|1|already bet the other side of this market": 1796846400
+  "Polymarket|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a|1|already bet the other side of this market": 1796846400,
+  "Polymarket|0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc|0|already bet the other side of this market": 1796846400
  },
  "firstAlert": {}
 }
