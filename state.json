@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796838490,
-    "minsBefore": 4302,
+    "at": 1796839110,
+    "minsBefore": 4292,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796838490,
-    "minsBefore": 4512,
+    "at": 1796839110,
+    "minsBefore": 4502,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796838490,
-    "minsBefore": 132,
+    "at": 1796839110,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796838490,
-    "minsBefore": 132,
+    "at": 1796839110,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796838490,
-    "minsBefore": 132,
+    "at": 1796839110,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -72098,8 +72098,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796838490,
-    "minsBefore": 132,
+    "at": 1796839110,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -72195,7 +72195,7 @@
     "at": 1796838490,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -72203,13 +72203,15 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.66,
-    "ask": 0.67,
-    "mid": 0.665,
-    "at": 1796838490,
-    "minsBefore": 12,
+    "bid": 0.67,
+    "ask": 0.68,
+    "mid": 0.675,
+    "at": 1796839111,
+    "minsBefore": 1,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1796839109,
+   "cancelReason": "unfilled at the start-time cutoff"
   }
  ],
  "logged": {
@@ -72226,7 +72228,8 @@
   "Polymarket|0xe606c32369b433374e1732259a58429cc228a39175315cc823c3fffc6e4abc09|0|already tried this pick": 1796760000,
   "Polymarket|0x7b55ab72887b13ed9d3a818de23bad17d3859bcc3f9d125fc4efd28cd75e8874|1|starts in under 10 min": 1796760000,
   "Polymarket|0x9b292f89a26759d9fe0fdf68a37b95d0de0a47b752c867711d382995377de6cb|1|starts in under 10 min": 1796760000,
-  "Polymarket|0x8c282279bd8b23b290d978af795760d18eb597fa1ebb6f3c6ca760da8ccbffd5|0|starts in under 10 min": 1796778000
+  "Polymarket|0x8c282279bd8b23b290d978af795760d18eb597fa1ebb6f3c6ca760da8ccbffd5|0|starts in under 10 min": 1796778000,
+  "Polymarket|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000|1|already tried this pick": 1796839200
  },
  "firstAlert": {}
 }
