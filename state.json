@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796837866,
-    "minsBefore": 4312,
+    "at": 1796838490,
+    "minsBefore": 4302,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796837866,
-    "minsBefore": 4522,
+    "at": 1796838490,
+    "minsBefore": 4512,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796837866,
-    "minsBefore": 142,
+    "at": 1796838490,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796837866,
-    "minsBefore": 142,
+    "at": 1796838490,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796837866,
-    "minsBefore": 142,
+    "at": 1796838490,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -72098,8 +72098,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1796837866,
-    "minsBefore": 142,
+    "at": 1796838490,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -72154,6 +72154,60 @@
     "mid": 0.385,
     "at": 1796837866,
     "minsBefore": 7,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796838489-1217",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000|1",
+   "pickKey": "Polymarket|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000|1",
+   "marketKey": "Polymarket|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Zamalek SC win on 2026-12-09?",
+   "slug": "egy1-zas-ems-2026-12-09",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796839200,
+   "whale": {
+    "q": 0.5858,
+    "usd": 4000,
+    "score": 57,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796836527,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796838489,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": 2901.12,
+    "at": 1796838490,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1796838490,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
