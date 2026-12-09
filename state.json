@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796783259,
-    "minsBefore": 5222,
+    "at": 1796783844,
+    "minsBefore": 5213,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796783259,
-    "minsBefore": 5432,
+    "at": 1796783844,
+    "minsBefore": 5423,
     "source": "polymarket book"
    }
   },
@@ -71804,8 +71804,64 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796783259,
-    "minsBefore": 1052,
+    "at": 1796783844,
+    "minsBefore": 1043,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796783843-1211",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x0203c88987693843bb364a2c96a629ffc87e4077700415cd46424570843a0f58|1",
+   "pickKey": "Polymarket|0x0203c88987693843bb364a2c96a629ffc87e4077700415cd46424570843a0f58|1",
+   "marketKey": "Polymarket|0x0203c88987693843bb364a2c96a629ffc87e4077700415cd46424570843a0f58",
+   "venue": "Polymarket",
+   "conditionId": "0x0203c88987693843bb364a2c96a629ffc87e4077700415cd46424570843a0f58",
+   "idx": 1,
+   "name": "Sharks",
+   "title": "Kraken vs. Sharks",
+   "slug": "nhl-sea-sj-2026-12-08",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796785200,
+   "whale": {
+    "q": 0.58,
+    "usd": 21460,
+    "score": 73,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796783013,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1796783843,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": 117590.08,
+    "at": 1796783844,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.58,
+   "filledAt": 1796783843,
+   "taker": true,
+   "feeUnits": 0.0126,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1796783844,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
