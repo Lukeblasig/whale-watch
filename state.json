@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796843391,
-    "minsBefore": 4220,
+    "at": 1796843864,
+    "minsBefore": 4212,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796843391,
-    "minsBefore": 4430,
+    "at": 1796843865,
+    "minsBefore": 4422,
     "source": "polymarket book"
    }
   },
@@ -71819,8 +71819,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -72095,11 +72095,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.41,
-    "ask": 0.42,
-    "mid": 0.415,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -72261,11 +72261,11 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.43,
-    "ask": 0.44,
-    "mid": 0.435,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -72320,8 +72320,8 @@
     "bid": 0.8,
     "ask": 0.81,
     "mid": 0.805,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   },
@@ -72371,11 +72371,67 @@
    "priceSource": null,
    "slippageCents": null,
    "close": {
-    "bid": 0.57,
-    "ask": 0.58,
-    "mid": 0.575,
-    "at": 1796843391,
-    "minsBefore": 50,
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1796843865,
+    "minsBefore": 42,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796843864-1221",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x48b2388d57139e5dcb88cf02021ac2ed79b3e84f|0xcca91fb86085d5a1c5ffbe24b8d51a31b4898224680091dd6b1d9db5deda83ce|0",
+   "pickKey": "Polymarket|0xcca91fb86085d5a1c5ffbe24b8d51a31b4898224680091dd6b1d9db5deda83ce|0",
+   "marketKey": "Polymarket|0xcca91fb86085d5a1c5ffbe24b8d51a31b4898224680091dd6b1d9db5deda83ce",
+   "venue": "Polymarket",
+   "conditionId": "0xcca91fb86085d5a1c5ffbe24b8d51a31b4898224680091dd6b1d9db5deda83ce",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Fenerbahçe SK win on 2026-12-09?",
+   "slug": "ucl-lin2-fen-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.4327,
+    "usd": 37209,
+    "score": 57,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796843037,
+    "wallet": "0x48b2388d57139e5dcb88cf02021ac2ed79b3e84f"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1796843864,
+   "quoteAtOrder": {
+    "ask": 0.44,
+    "bid": 0.43,
+    "mid": 0.435,
+    "depth": 407.74,
+    "at": 1796843865,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.44,
+   "filledAt": 1796843864,
+   "taker": true,
+   "feeUnits": 0.0168,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.7,
+   "close": {
+    "bid": 0.43,
+    "ask": 0.44,
+    "mid": 0.435,
+    "at": 1796843865,
+    "minsBefore": 42,
     "source": "polymarket book"
    }
   }
