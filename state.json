@@ -68969,8 +68969,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796842075,
-    "minsBefore": 4242,
+    "at": 1796842520,
+    "minsBefore": 4235,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796842075,
-    "minsBefore": 4452,
+    "at": 1796842520,
+    "minsBefore": 4445,
     "source": "polymarket book"
    }
   },
@@ -71816,11 +71816,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1.7,
    "close": {
-    "bid": 0.53,
-    "ask": 0.54,
-    "mid": 0.535,
-    "at": 1796842075,
-    "minsBefore": 72,
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796842520,
+    "minsBefore": 65,
     "source": "polymarket book"
    }
   },
@@ -71934,8 +71934,8 @@
     "bid": 0.53,
     "ask": 0.54,
     "mid": 0.535,
-    "at": 1796842075,
-    "minsBefore": 72,
+    "at": 1796842520,
+    "minsBefore": 65,
     "source": "polymarket book"
    }
   },
@@ -72044,8 +72044,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796842075,
-    "minsBefore": 72,
+    "at": 1796842520,
+    "minsBefore": 65,
     "source": "polymarket book"
    }
   },
@@ -72095,11 +72095,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.39,
-    "ask": 0.4,
-    "mid": 0.395,
-    "at": 1796842075,
-    "minsBefore": 72,
+    "bid": 0.4,
+    "ask": 0.41,
+    "mid": 0.405,
+    "at": 1796842520,
+    "minsBefore": 65,
     "source": "polymarket book"
    }
   },
@@ -72212,6 +72212,118 @@
    },
    "cancelledAt": 1796839109,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796842519-1218",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a|0x95b3e4f51032b859da1042481ec9415deb3e5443b0bb55ba7e211c0baa70b7dd|1",
+   "pickKey": "Polymarket|0x95b3e4f51032b859da1042481ec9415deb3e5443b0bb55ba7e211c0baa70b7dd|1",
+   "marketKey": "Polymarket|0x95b3e4f51032b859da1042481ec9415deb3e5443b0bb55ba7e211c0baa70b7dd",
+   "venue": "Polymarket",
+   "conditionId": "0x95b3e4f51032b859da1042481ec9415deb3e5443b0bb55ba7e211c0baa70b7dd",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Liverpool FC win on 2026-12-09?",
+   "slug": "ucl-liv-por-2026-12-09",
+   "league": "UCL",
+   "marketType": "moneyline",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.4147,
+    "usd": 7881,
+    "score": 50,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796841857,
+    "wallet": "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.42,
+   "createdAt": 1796842519,
+   "quoteAtOrder": {
+    "ask": 0.44,
+    "bid": 0.43,
+    "mid": 0.435,
+    "depth": 171123.14,
+    "at": 1796842520,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.43,
+    "ask": 0.44,
+    "mid": 0.435,
+    "at": 1796842520,
+    "minsBefore": 65,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796842519-1219",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ucl7090s60",
+   "alsoMatched": [
+    "soc7090s60"
+   ],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0xecbc050b0fe236949eebcdbae7961dbed468d09ce2c33235be50a1e5471d1c97|1",
+   "pickKey": "Polymarket|0xecbc050b0fe236949eebcdbae7961dbed468d09ce2c33235be50a1e5471d1c97|1",
+   "marketKey": "Polymarket|0xecbc050b0fe236949eebcdbae7961dbed468d09ce2c33235be50a1e5471d1c97",
+   "venue": "Polymarket",
+   "conditionId": "0xecbc050b0fe236949eebcdbae7961dbed468d09ce2c33235be50a1e5471d1c97",
+   "idx": 1,
+   "name": "Under",
+   "title": "Liverpool FC vs. FC Porto: O/U 4.5",
+   "slug": "ucl-liv-por-2026-12-09-more-markets",
+   "league": "UCL",
+   "marketType": "total",
+   "start": 1796846400,
+   "whale": {
+    "q": 0.78,
+    "usd": 1277,
+    "score": 66,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1796842047,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796842519,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 10590.72,
+    "at": 1796842520,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796842519,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796842520,
+    "minsBefore": 65,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {

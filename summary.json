@@ -1,10 +1,10 @@
 {
- "updated": 1796842074,
+ "updated": 1796842519,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 664,
-  "fills": 543,
+  "orders": 666,
+  "fills": 544,
   "settled": 534,
   "w": 323,
   "l": 209,
@@ -30,10 +30,10 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.03,
-  "takerPct": 92.08,
+  "takerPct": 92.1,
   "liveQuotePct": 100,
-  "open": 7,
-  "resting": 1,
+  "open": 8,
+  "resting": 2,
   "cancelled": 120
  },
  "byRule": {
@@ -128,7 +128,7 @@
    "cancelled": 0
   },
   "soc4050ml40": {
-   "orders": 71,
+   "orders": 72,
    "fills": 53,
    "settled": 52,
    "w": 24,
@@ -158,7 +158,7 @@
    "takerPct": 86.79,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 0,
+   "resting": 1,
    "cancelled": 18
   },
   "ufc5070": {
@@ -196,8 +196,8 @@
    "cancelled": 0
   },
   "ucl7090s60": {
-   "orders": 5,
-   "fills": 5,
+   "orders": 6,
+   "fills": 6,
    "settled": 5,
    "w": 5,
    "l": 0,
@@ -216,10 +216,10 @@
    "clvBeatPct": 20,
    "clvCI": null,
    "medianSlipCents": 1,
-   "avgSlipCents": 0.8,
+   "avgSlipCents": 0.83,
    "takerPct": 100,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
    "cancelled": 0
   },
@@ -901,8 +901,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 8,
- "unitsToday": 5,
+ "openUnits": 10,
+ "unitsToday": 7,
  "drawdown": {
   "units": -6.48,
   "max": 27.23,
@@ -929,13 +929,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 543 fills"
+   "detail": "Median 0.00¢ over 544 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.7149884259259259,
+   "progress": 0.715172371031746,
    "detail": "2.9 weeks, 534 settled bets"
   }
  ],
@@ -1153,18 +1153,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796842074,
+  "at": 1796842519,
   "status": "ok",
-  "candidates": 11,
-  "ordered": 0,
-  "filled": 0,
-  "rested": 0,
+  "candidates": 15,
+  "ordered": 2,
+  "filled": 1,
+  "rested": 1,
   "skipped": 0,
   "shadowOrdered": 0,
   "settled": 0,
   "cancelled": 0,
   "closes": 6
  },
- "dataUpdated": 1796841945,
+ "dataUpdated": 1796842379,
  "killSwitch": false
 }
