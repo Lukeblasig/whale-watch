@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796914686,
-    "minsBefore": 3032,
+    "at": 1796915284,
+    "minsBefore": 3022,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796914686,
-    "minsBefore": 3242,
+    "at": 1796915284,
+    "minsBefore": 3232,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796914686,
-    "minsBefore": 3302,
+    "at": 1796915284,
+    "minsBefore": 3292,
     "source": "polymarket book"
    }
   },
@@ -72819,8 +72819,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1796914686,
-    "minsBefore": 167,
+    "at": 1796915284,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   },
@@ -72931,8 +72931,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796914686,
-    "minsBefore": 32,
+    "at": 1796915284,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -72984,11 +72984,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.43,
-    "ask": 0.44,
-    "mid": 0.435,
-    "at": 1796914686,
-    "minsBefore": 167,
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796915284,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   },
@@ -73041,8 +73041,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796914686,
-    "minsBefore": 302,
+    "at": 1796915284,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -73095,8 +73095,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796914686,
-    "minsBefore": 302,
+    "at": 1796915284,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -73149,8 +73149,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1796914686,
-    "minsBefore": 167,
+    "at": 1796915284,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   },
@@ -73205,8 +73205,62 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1796914686,
-    "minsBefore": 302,
+    "at": 1796915285,
+    "minsBefore": 292,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796915283-1235",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "uel8090ok3h",
+   "alsoMatched": [],
+   "sigKey": "0x6b8d9d0e392ed92bf65d6fd823f67f82581030f6|0xba189011512242e43d8246d958e84d4470c729ac4e699a0820d0088b869ed25c|1",
+   "pickKey": "Polymarket|0xba189011512242e43d8246d958e84d4470c729ac4e699a0820d0088b869ed25c|1",
+   "marketKey": "Polymarket|0xba189011512242e43d8246d958e84d4470c729ac4e699a0820d0088b869ed25c",
+   "venue": "Polymarket",
+   "conditionId": "0xba189011512242e43d8246d958e84d4470c729ac4e699a0820d0088b869ed25c",
+   "idx": 1,
+   "name": "Olympique de Marseille",
+   "title": "Spread: RC Celta de Vigo (-1.5)",
+   "slug": "uel-olm-cel1-2026-12-10-more-markets",
+   "league": "UEL",
+   "marketType": "spread",
+   "start": 1796924700,
+   "whale": {
+    "q": 0.88,
+    "usd": 1339,
+    "score": 25,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1796914181,
+    "wallet": "0x6b8d9d0e392ed92bf65d6fd823f67f82581030f6"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.89,
+   "createdAt": 1796915283,
+   "quoteAtOrder": {
+    "ask": 0.88,
+    "bid": 0.86,
+    "mid": 0.87,
+    "depth": 24629.36,
+    "at": 1796915285,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.88,
+   "filledAt": 1796915283,
+   "taker": true,
+   "feeUnits": 0.0036,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.86,
+    "ask": 0.88,
+    "mid": 0.87,
+    "at": 1796915285,
+    "minsBefore": 157,
     "source": "polymarket book"
    }
   }
