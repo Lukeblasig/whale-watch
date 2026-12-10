@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796907515,
-    "minsBefore": 3151,
+    "at": 1796908064,
+    "minsBefore": 3142,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796907516,
-    "minsBefore": 3361,
+    "at": 1796908064,
+    "minsBefore": 3352,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796907516,
-    "minsBefore": 3421,
+    "at": 1796908064,
+    "minsBefore": 3412,
     "source": "polymarket book"
    }
   },
@@ -72819,8 +72819,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796907516,
-    "minsBefore": 286,
+    "at": 1796908064,
+    "minsBefore": 277,
     "source": "polymarket book"
    }
   },
@@ -72931,8 +72931,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1796907516,
-    "minsBefore": 151,
+    "at": 1796908064,
+    "minsBefore": 142,
     "source": "polymarket book"
    }
   },
@@ -72987,8 +72987,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1796907516,
-    "minsBefore": 286,
+    "at": 1796908064,
+    "minsBefore": 277,
     "source": "polymarket book"
    }
   },
@@ -73041,8 +73041,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1796907516,
-    "minsBefore": 421,
+    "at": 1796908065,
+    "minsBefore": 412,
     "source": "polymarket book"
    }
   },
@@ -73095,8 +73095,118 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1796907516,
-    "minsBefore": 421,
+    "at": 1796908065,
+    "minsBefore": 412,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796908064-1233",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0xe1c429d595e7567ac46a5824e8c4ebf3301c1680eb42a7fc4169cd6cc8d80984|1",
+   "pickKey": "Polymarket|0xe1c429d595e7567ac46a5824e8c4ebf3301c1680eb42a7fc4169cd6cc8d80984|1",
+   "marketKey": "Polymarket|0xe1c429d595e7567ac46a5824e8c4ebf3301c1680eb42a7fc4169cd6cc8d80984",
+   "venue": "Polymarket",
+   "conditionId": "0xe1c429d595e7567ac46a5824e8c4ebf3301c1680eb42a7fc4169cd6cc8d80984",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Olympique de Marseille win on 2026-12-10?",
+   "slug": "uel-olm-cel1-2026-12-10",
+   "league": "UEL",
+   "marketType": "moneyline",
+   "start": 1796924700,
+   "whale": {
+    "q": 0.57,
+    "usd": 63173,
+    "score": 65,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1796907120,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.58,
+   "createdAt": 1796908064,
+   "quoteAtOrder": {
+    "ask": 0.57,
+    "bid": 0.56,
+    "mid": 0.565,
+    "depth": 1719.27,
+    "at": 1796908065,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.57,
+   "filledAt": 1796908064,
+   "taker": true,
+   "feeUnits": 0.0129,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1796908065,
+    "minsBefore": 277,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796908064-1234",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0|0x72466cbf2d7aa824596d3fa7af13441e910b0a0df0fae413297b62b8e2075fa2|0",
+   "pickKey": "Polymarket|0x72466cbf2d7aa824596d3fa7af13441e910b0a0df0fae413297b62b8e2075fa2|0",
+   "marketKey": "Polymarket|0x72466cbf2d7aa824596d3fa7af13441e910b0a0df0fae413297b62b8e2075fa2",
+   "venue": "Polymarket",
+   "conditionId": "0x72466cbf2d7aa824596d3fa7af13441e910b0a0df0fae413297b62b8e2075fa2",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Olympique Lyonnais win on 2026-12-10?",
+   "slug": "uel-lyo-usg-2026-12-10",
+   "league": "UEL",
+   "marketType": "moneyline",
+   "start": 1796932800,
+   "whale": {
+    "q": 0.42,
+    "usd": 3048,
+    "score": 43,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796906625,
+    "wallet": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796908064,
+   "quoteAtOrder": {
+    "ask": 0.43,
+    "bid": 0.42,
+    "mid": 0.425,
+    "depth": 28332.21,
+    "at": 1796908065,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.43,
+   "filledAt": 1796908064,
+   "taker": true,
+   "feeUnits": 0.0171,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796908065,
+    "minsBefore": 412,
     "source": "polymarket book"
    }
   }
