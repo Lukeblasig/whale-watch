@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796932644,
-    "minsBefore": 2733,
+    "at": 1796933262,
+    "minsBefore": 2722,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796932645,
-    "minsBefore": 2943,
+    "at": 1796933263,
+    "minsBefore": 2932,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796932645,
-    "minsBefore": 3003,
+    "at": 1796933263,
+    "minsBefore": 2992,
     "source": "polymarket book"
    }
   },
@@ -73314,7 +73314,7 @@
     "at": 1796921264,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1796921262,
    "taker": true,
@@ -73328,7 +73328,12 @@
     "at": 1796923693,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0141,
+   "whaleUnits": -1,
+   "settledAt": 1796933261
   },
   {
    "id": "1796921262-1237",
@@ -73833,13 +73838,6 @@
   }
  ],
  "logged": {
-  "Polymarket|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e|1|already bet the other side of this market": 1796760000,
-  "Polymarket|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e|1|already bet the other side of this market": 1796760000,
-  "Polymarket|0x30212da928af8459bfcc43c925802c42c6b65cff544072be79060655b6ae3f34|0|already bet the other side of this market": 1796760000,
-  "Polymarket|0x7ae40a422d72054b26ea70d3bcbb6cadb9f1c7dfc16c336d74812b313246397e|0|already tried this pick": 1796760000,
-  "Polymarket|0xe606c32369b433374e1732259a58429cc228a39175315cc823c3fffc6e4abc09|0|already tried this pick": 1796760000,
-  "Polymarket|0x7b55ab72887b13ed9d3a818de23bad17d3859bcc3f9d125fc4efd28cd75e8874|1|starts in under 10 min": 1796760000,
-  "Polymarket|0x9b292f89a26759d9fe0fdf68a37b95d0de0a47b752c867711d382995377de6cb|1|starts in under 10 min": 1796760000,
   "Polymarket|0x8c282279bd8b23b290d978af795760d18eb597fa1ebb6f3c6ca760da8ccbffd5|0|starts in under 10 min": 1796778000,
   "Polymarket|0x02e99cd981cbd0fddfdbc8cd0cb0ec7553000300000000000000000000000000|1|already tried this pick": 1796839200,
   "Polymarket|0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a|1|already bet the other side of this market": 1796846400,
