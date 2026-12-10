@@ -1,10 +1,10 @@
 {
- "updated": 1796900256,
+ "updated": 1796900859,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
   "orders": 679,
-  "fills": 554,
+  "fills": 555,
   "settled": 545,
   "w": 327,
   "l": 216,
@@ -30,10 +30,10 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.02,
-  "takerPct": 92.06,
+  "takerPct": 91.89,
   "liveQuotePct": 100,
-  "open": 7,
-  "resting": 2,
+  "open": 8,
+  "resting": 1,
   "cancelled": 123
  },
  "byRule": {
@@ -163,7 +163,7 @@
   },
   "ufc5070": {
    "orders": 14,
-   "fills": 13,
+   "fills": 14,
    "settled": 12,
    "w": 8,
    "l": 2,
@@ -188,11 +188,11 @@
     0.21
    ],
    "medianSlipCents": 0,
-   "avgSlipCents": 0.13,
-   "takerPct": 100,
+   "avgSlipCents": 0.19,
+   "takerPct": 92.86,
    "liveQuotePct": 100,
-   "open": 1,
-   "resting": 1,
+   "open": 2,
+   "resting": 0,
    "cancelled": 0
   },
   "ucl7090s60": {
@@ -929,13 +929,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 554 fills"
+   "detail": "Median 0.00¢ over 555 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.7390385251322751,
+   "progress": 0.7392877810846561,
    "detail": "3.0 weeks, 545 settled bets"
   }
  ],
@@ -1153,11 +1153,11 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796900256,
+  "at": 1796900859,
   "status": "ok",
   "candidates": 13,
   "ordered": 0,
-  "filled": 0,
+  "filled": 1,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
@@ -1165,6 +1165,6 @@
   "cancelled": 0,
   "closes": 9
  },
- "dataUpdated": 1796900123,
+ "dataUpdated": 1796900742,
  "killSwitch": false
 }
