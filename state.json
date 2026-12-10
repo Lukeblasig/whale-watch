@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796930274,
-    "minsBefore": 2772,
+    "at": 1796930872,
+    "minsBefore": 2762,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796930275,
-    "minsBefore": 2982,
+    "at": 1796930872,
+    "minsBefore": 2972,
     "source": "polymarket book"
    }
   },
@@ -72761,10 +72761,10 @@
    "slippageCents": 1,
    "close": {
     "bid": 0.67,
-    "ask": 0.68,
-    "mid": 0.675,
-    "at": 1796930275,
-    "minsBefore": 3042,
+    "ask": 0.69,
+    "mid": 0.68,
+    "at": 1796930872,
+    "minsBefore": 3032,
     "source": "polymarket book"
    }
   },
@@ -72925,7 +72925,7 @@
     "at": 1796889841,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.44,
    "filledAt": 1796912284,
    "taker": false,
@@ -72939,7 +72939,12 @@
     "at": 1796916462,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 1.2727,
+   "units": 1.2727,
+   "whaleUnits": 1.3201856148491877,
+   "settledAt": 1796930870
   },
   {
    "id": "1796893663-1230",
@@ -73046,8 +73051,8 @@
     "bid": 0.91,
     "ask": 0.92,
     "mid": 0.915,
-    "at": 1796930274,
-    "minsBefore": 42,
+    "at": 1796930872,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   },
@@ -73097,11 +73102,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.51,
-    "ask": 0.52,
-    "mid": 0.515,
-    "at": 1796930275,
-    "minsBefore": 42,
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1796930872,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   },
@@ -73210,8 +73215,8 @@
     "bid": 0.38,
     "ask": 0.39,
     "mid": 0.385,
-    "at": 1796930275,
-    "minsBefore": 42,
+    "at": 1796930872,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   },
@@ -73708,8 +73713,62 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796930275,
-    "minsBefore": 42,
+    "at": 1796930872,
+    "minsBefore": 32,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796930870-1244",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090agree40",
+   "alsoMatched": [],
+   "sigKey": "0x0346afae2603313d2bbee96b628536c8cbe352a5|0xe990bef89d492c13b0f2975d90e66e804fc178fe9a38c03b45361b2844f6cd0e|0",
+   "pickKey": "Polymarket|0xe990bef89d492c13b0f2975d90e66e804fc178fe9a38c03b45361b2844f6cd0e|0",
+   "marketKey": "Polymarket|0xe990bef89d492c13b0f2975d90e66e804fc178fe9a38c03b45361b2844f6cd0e",
+   "venue": "Polymarket",
+   "conditionId": "0xe990bef89d492c13b0f2975d90e66e804fc178fe9a38c03b45361b2844f6cd0e",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Bayer 04 Leverkusen win on 2026-12-10?",
+   "slug": "uel-lev-bes-2026-12-10",
+   "league": "UEL",
+   "marketType": "moneyline",
+   "start": 1796932800,
+   "whale": {
+    "q": 0.7,
+    "usd": 1444,
+    "score": 42,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796929980,
+    "wallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1796930870,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": 16929.85,
+    "at": 1796930872,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1796930870,
+   "taker": true,
+   "feeUnits": 0.0087,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1796930872,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   }
