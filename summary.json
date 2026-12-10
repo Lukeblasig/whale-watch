@@ -1,10 +1,10 @@
 {
- "updated": 1796899075,
+ "updated": 1796899657,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 677,
-  "fills": 552,
+  "orders": 679,
+  "fills": 554,
   "settled": 545,
   "w": 327,
   "l": 216,
@@ -30,9 +30,9 @@
   ],
   "medianSlipCents": 0,
   "avgSlipCents": -0.02,
-  "takerPct": 92.03,
+  "takerPct": 92.06,
   "liveQuotePct": 100,
-  "open": 5,
+  "open": 7,
   "resting": 2,
   "cancelled": 123
  },
@@ -460,8 +460,8 @@
    "cancelled": 2
   },
   "socSharp4060ml40": {
-   "orders": 57,
-   "fills": 47,
+   "orders": 58,
+   "fills": 48,
    "settled": 47,
    "w": 32,
    "l": 15,
@@ -487,9 +487,9 @@
    ],
    "medianSlipCents": 0,
    "avgSlipCents": 0.16,
-   "takerPct": 95.74,
+   "takerPct": 95.83,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
    "cancelled": 10
   },
@@ -832,8 +832,8 @@
    "cancelled": 2
   },
   "soc7090agree40": {
-   "orders": 25,
-   "fills": 23,
+   "orders": 26,
+   "fills": 24,
    "settled": 23,
    "w": 14,
    "l": 9,
@@ -858,10 +858,10 @@
     -0.52
    ],
    "medianSlipCents": 0,
-   "avgSlipCents": -1.99,
+   "avgSlipCents": -1.86,
    "takerPct": 100,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
    "cancelled": 2
   },
@@ -901,8 +901,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 7,
- "unitsToday": 3,
+ "openUnits": 9,
+ "unitsToday": 5,
  "drawdown": {
   "units": -10.59,
   "max": 27.23,
@@ -929,13 +929,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median 0.00¢ over 552 fills"
+   "detail": "Median 0.00¢ over 554 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.7385503472222222,
+   "progress": 0.7387909226190477,
    "detail": "3.0 weeks, 545 settled bets"
   }
  ],
@@ -1153,11 +1153,11 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1796899075,
+  "at": 1796899657,
   "status": "ok",
-  "candidates": 11,
-  "ordered": 0,
-  "filled": 0,
+  "candidates": 13,
+  "ordered": 2,
+  "filled": 2,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
@@ -1165,6 +1165,6 @@
   "cancelled": 0,
   "closes": 7
  },
- "dataUpdated": 1796898935,
+ "dataUpdated": 1796899526,
  "killSwitch": false
 }
