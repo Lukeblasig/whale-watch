@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796860640,
-    "minsBefore": 3933,
+    "at": 1796861240,
+    "minsBefore": 3923,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796860640,
-    "minsBefore": 4143,
+    "at": 1796861240,
+    "minsBefore": 4133,
     "source": "polymarket book"
    }
   },
@@ -72598,6 +72598,60 @@
    "units": -1.0078,
    "whaleUnits": -1,
    "settledAt": 1796854671
+  },
+  {
+   "id": "1796861239-1224",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x0270e0bf28a149e9785574add0e05f3a8e000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x0270e0bf28a149e9785574add0e05f3a8e000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x0270e0bf28a149e9785574add0e05f3a8e000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x0270e0bf28a149e9785574add0e05f3a8e000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Independiente Santa Fe win on 2026-12-09?",
+   "slug": "col1-isf-inm-2026-12-09",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796862600,
+   "whale": {
+    "q": 0.5059,
+    "usd": 3327,
+    "score": 46,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796859857,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1796861239,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 27.75,
+    "at": 1796861240,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1796861240,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
