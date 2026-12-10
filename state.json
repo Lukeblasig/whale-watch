@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796930872,
-    "minsBefore": 2762,
+    "at": 1796931445,
+    "minsBefore": 2753,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796930872,
-    "minsBefore": 2972,
+    "at": 1796931445,
+    "minsBefore": 2963,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.69,
     "mid": 0.68,
-    "at": 1796930872,
-    "minsBefore": 3032,
+    "at": 1796931445,
+    "minsBefore": 3023,
     "source": "polymarket book"
    }
   },
@@ -73051,8 +73051,8 @@
     "bid": 0.91,
     "ask": 0.92,
     "mid": 0.915,
-    "at": 1796930872,
-    "minsBefore": 32,
+    "at": 1796931445,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -73105,8 +73105,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796930872,
-    "minsBefore": 32,
+    "at": 1796931445,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -73215,8 +73215,8 @@
     "bid": 0.38,
     "ask": 0.39,
     "mid": 0.385,
-    "at": 1796930872,
-    "minsBefore": 32,
+    "at": 1796931445,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -73713,8 +73713,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796930872,
-    "minsBefore": 32,
+    "at": 1796931445,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -73767,8 +73767,62 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1796930872,
-    "minsBefore": 32,
+    "at": 1796931445,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796931444-1245",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0xa164b901678d14b57b89a8d4e928956fe46a8b02|0x6c1391cf23336853d6fb98deb4ccc283a2fd460df7a45921aba98eaed62d140b|0",
+   "pickKey": "Polymarket|0x6c1391cf23336853d6fb98deb4ccc283a2fd460df7a45921aba98eaed62d140b|0",
+   "marketKey": "Polymarket|0x6c1391cf23336853d6fb98deb4ccc283a2fd460df7a45921aba98eaed62d140b",
+   "venue": "Polymarket",
+   "conditionId": "0x6c1391cf23336853d6fb98deb4ccc283a2fd460df7a45921aba98eaed62d140b",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will AFC Ajax win on 2026-12-10?",
+   "slug": "col-kst-aja-2026-12-10",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796932800,
+   "whale": {
+    "q": 0.4292,
+    "usd": 4000,
+    "score": 41,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796929659,
+    "wallet": "0xa164b901678d14b57b89a8d4e928956fe46a8b02"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.43,
+   "createdAt": 1796931444,
+   "quoteAtOrder": {
+    "ask": 0.43,
+    "bid": 0.42,
+    "mid": 0.425,
+    "depth": 7106.6,
+    "at": 1796931445,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.43,
+   "filledAt": 1796931444,
+   "taker": true,
+   "feeUnits": 0.0171,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.1,
+   "close": {
+    "bid": 0.42,
+    "ask": 0.43,
+    "mid": 0.425,
+    "at": 1796931445,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   }
