@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796870862,
-    "minsBefore": 3762,
+    "at": 1796871477,
+    "minsBefore": 3752,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796870862,
-    "minsBefore": 3972,
+    "at": 1796871477,
+    "minsBefore": 3962,
     "source": "polymarket book"
    }
   },
@@ -72758,8 +72758,64 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796870862,
-    "minsBefore": 4032,
+    "at": 1796871477,
+    "minsBefore": 4022,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796871476-1227",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "uel7090s50",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd|0xc97ec28a20708c00261d7686840677b4e91cf29a49dac294cc60e6e7dd718864|0",
+   "pickKey": "Polymarket|0xc97ec28a20708c00261d7686840677b4e91cf29a49dac294cc60e6e7dd718864|0",
+   "marketKey": "Polymarket|0xc97ec28a20708c00261d7686840677b4e91cf29a49dac294cc60e6e7dd718864",
+   "venue": "Polymarket",
+   "conditionId": "0xc97ec28a20708c00261d7686840677b4e91cf29a49dac294cc60e6e7dd718864",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Juventus FC win on 2026-12-10?",
+   "slug": "uel-hbs-juv-2026-12-10",
+   "league": "UEL",
+   "marketType": "moneyline",
+   "start": 1796924700,
+   "whale": {
+    "q": 0.7874,
+    "usd": 4348,
+    "score": 51,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796870950,
+    "wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.79,
+   "createdAt": 1796871476,
+   "quoteAtOrder": {
+    "ask": 0.78,
+    "bid": 0.77,
+    "mid": 0.775,
+    "depth": 1272.52,
+    "at": 1796871477,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.78,
+   "filledAt": 1796871476,
+   "taker": true,
+   "feeUnits": 0.0066,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.7,
+   "close": {
+    "bid": 0.77,
+    "ask": 0.78,
+    "mid": 0.775,
+    "at": 1796871477,
+    "minsBefore": 887,
     "source": "polymarket book"
    }
   }
