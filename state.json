@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796924833,
-    "minsBefore": 2863,
+    "at": 1796925462,
+    "minsBefore": 2852,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796924834,
-    "minsBefore": 3073,
+    "at": 1796925462,
+    "minsBefore": 3062,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796924834,
-    "minsBefore": 3133,
+    "at": 1796925462,
+    "minsBefore": 3122,
     "source": "polymarket book"
    }
   },
@@ -73046,8 +73046,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796924833,
-    "minsBefore": 133,
+    "at": 1796925462,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -73100,8 +73100,8 @@
     "bid": 0.48,
     "ask": 0.49,
     "mid": 0.485,
-    "at": 1796924833,
-    "minsBefore": 133,
+    "at": 1796925462,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -73210,8 +73210,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1796924834,
-    "minsBefore": 133,
+    "at": 1796925463,
+    "minsBefore": 122,
     "source": "polymarket book"
    }
   },
@@ -73599,6 +73599,60 @@
     "at": 1796924271,
     "minsBefore": 7,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796925461-1242",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "uel8090ok3h",
+   "alsoMatched": [],
+   "sigKey": "anon:072be549-61b9-84dc-2324-6246c9e416ed|KXUELTOTAL-26DEC10HBSJUV-4|0",
+   "pickKey": "Kalshi|KXUELTOTAL-26DEC10HBSJUV-4|0",
+   "marketKey": "Kalshi|KXUELTOTAL-26DEC10HBSJUV-4",
+   "venue": "Kalshi",
+   "conditionId": "KXUELTOTAL-26DEC10HBSJUV-4",
+   "idx": 0,
+   "name": "Over 3.5 goals scored",
+   "title": "Will over 3.5 goals be scored?",
+   "slug": "KXUELTOTAL-26DEC10HBSJUV",
+   "league": "UEL",
+   "marketType": "total",
+   "start": 1796928300,
+   "whale": {
+    "q": 0.82,
+    "usd": 2598,
+    "score": 58,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796925276,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.83,
+   "createdAt": 1796925461,
+   "quoteAtOrder": {
+    "ask": 0.8,
+    "bid": 0.79,
+    "mid": 0.795,
+    "depth": null,
+    "at": 1796925462,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.8,
+   "filledAt": 1796925461,
+   "taker": true,
+   "feeUnits": 0.014,
+   "priceSource": "kalshi market",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.79,
+    "ask": 0.8,
+    "mid": 0.795,
+    "at": 1796925462,
+    "minsBefore": 47,
+    "source": "kalshi market"
    }
   }
  ],
