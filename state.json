@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796945248,
-    "minsBefore": 2523,
+    "at": 1796945874,
+    "minsBefore": 2512,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796945248,
-    "minsBefore": 2733,
+    "at": 1796945874,
+    "minsBefore": 2722,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796945248,
-    "minsBefore": 2793,
+    "at": 1796945874,
+    "minsBefore": 2782,
     "source": "polymarket book"
    }
   },
@@ -73939,6 +73939,60 @@
    "units": 0.2511,
    "whaleUnits": 0.23456790123456783,
    "settledAt": 1796940457
+  },
+  {
+   "id": "1796945873-1247",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x5268527977f700f9bf9b6d5cd843859e4e70135d|0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e|0",
+   "pickKey": "Polymarket|0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e|0",
+   "marketKey": "Polymarket|0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e",
+   "venue": "Polymarket",
+   "conditionId": "0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e",
+   "idx": 0,
+   "name": "Vikings",
+   "title": "Vikings vs. Patriots",
+   "slug": "nfl-min-ne-2026-12-11",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1796951700,
+   "whale": {
+    "q": 0.68,
+    "usd": 8855,
+    "score": 75,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796945176,
+    "wallet": "0x5268527977f700f9bf9b6d5cd843859e4e70135d"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.69,
+   "createdAt": 1796945873,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": 325660.6,
+    "at": 1796945874,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.69,
+   "filledAt": 1796945873,
+   "taker": true,
+   "feeUnits": 0.0093,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796945874,
+    "minsBefore": 97,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
