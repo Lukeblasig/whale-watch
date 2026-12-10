@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796935069,
-    "minsBefore": 2692,
+    "at": 1796935660,
+    "minsBefore": 2682,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796935069,
-    "minsBefore": 2902,
+    "at": 1796935660,
+    "minsBefore": 2892,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796935069,
-    "minsBefore": 2962,
+    "at": 1796935660,
+    "minsBefore": 2952,
     "source": "polymarket book"
    }
   },
@@ -73834,6 +73834,60 @@
     "at": 1796932645,
     "minsBefore": 3,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796935659-1246",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "uel8090ok3h",
+   "alsoMatched": [],
+   "sigKey": "anon:072be764-f3c1-b99d-8e47-61d6e387ee2a|KXUELTOTAL-26DEC10ACMSUN-6|1",
+   "pickKey": "Kalshi|KXUELTOTAL-26DEC10ACMSUN-6|1",
+   "marketKey": "Kalshi|KXUELTOTAL-26DEC10ACMSUN-6",
+   "venue": "Kalshi",
+   "conditionId": "KXUELTOTAL-26DEC10ACMSUN-6",
+   "idx": 1,
+   "name": "Not Over 5.5 goals scored",
+   "title": "Will over 5.5 goals be scored?",
+   "slug": "KXUELTOTAL-26DEC10ACMSUN",
+   "league": "UEL",
+   "marketType": "total",
+   "start": 1796936400,
+   "whale": {
+    "q": 0.81,
+    "usd": 2226,
+    "score": 59,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796935435,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.82,
+   "createdAt": 1796935659,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.77,
+    "mid": 0.78,
+    "depth": null,
+    "at": 1796935660,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796935659,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "kalshi market",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.77,
+    "ask": 0.79,
+    "mid": 0.78,
+    "at": 1796935660,
+    "minsBefore": 12,
+    "source": "kalshi market"
    }
   }
  ],
