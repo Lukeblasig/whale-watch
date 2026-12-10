@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796864844,
-    "minsBefore": 3863,
+    "at": 1796865480,
+    "minsBefore": 3852,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796864844,
-    "minsBefore": 4073,
+    "at": 1796865480,
+    "minsBefore": 4062,
     "source": "polymarket book"
    }
   },
@@ -72704,14 +72704,67 @@
     "bid": 0.37,
     "ask": 0.38,
     "mid": 0.375,
-    "at": 1796864844,
-    "minsBefore": 83,
+    "at": 1796865480,
+    "minsBefore": 72,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796865479-1226",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ufc5070",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x28ca0cba629ac1f4e08325c311bdbd0ebef4be38e8cd2998c0d06b453e1b4145|0",
+   "pickKey": "Polymarket|0x28ca0cba629ac1f4e08325c311bdbd0ebef4be38e8cd2998c0d06b453e1b4145|0",
+   "marketKey": "Polymarket|0x28ca0cba629ac1f4e08325c311bdbd0ebef4be38e8cd2998c0d06b453e1b4145",
+   "venue": "Polymarket",
+   "conditionId": "0x28ca0cba629ac1f4e08325c311bdbd0ebef4be38e8cd2998c0d06b453e1b4145",
+   "idx": 0,
+   "name": "Roque Conceição",
+   "title": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
+   "slug": "ufc-roq1-nilroj-2026-12-12",
+   "league": "UFC",
+   "marketType": "moneyline",
+   "start": 1797112800,
+   "whale": {
+    "q": 0.67,
+    "usd": 10792,
+    "score": 55,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796864200,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.68,
+   "createdAt": 1796865479,
+   "quoteAtOrder": {
+    "ask": 0.69,
+    "bid": 0.68,
+    "mid": 0.685,
+    "depth": 1529.93,
+    "at": 1796865480,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.68,
+    "ask": 0.69,
+    "mid": 0.685,
+    "at": 1796865480,
+    "minsBefore": 4122,
     "source": "polymarket book"
    }
   }
  ],
  "logged": {
-  "Polymarket|0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823|1|starts in under 10 min": 1796692500,
   "Polymarket|0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e|1|already bet the other side of this market": 1796760000,
   "Polymarket|0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e|1|already bet the other side of this market": 1796760000,
   "Polymarket|0x30212da928af8459bfcc43c925802c42c6b65cff544072be79060655b6ae3f34|0|already bet the other side of this market": 1796760000,
