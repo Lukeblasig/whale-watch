@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796889435,
-    "minsBefore": 3453,
+    "at": 1796889840,
+    "minsBefore": 3446,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796889435,
-    "minsBefore": 3663,
+    "at": 1796889841,
+    "minsBefore": 3656,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.68,
     "ask": 0.69,
     "mid": 0.685,
-    "at": 1796889435,
-    "minsBefore": 3723,
+    "at": 1796889841,
+    "minsBefore": 3716,
     "source": "polymarket book"
    }
   },
@@ -72819,8 +72819,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1796889435,
-    "minsBefore": 588,
+    "at": 1796889841,
+    "minsBefore": 581,
     "source": "polymarket book"
    }
   },
@@ -72875,8 +72875,64 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1796889435,
-    "minsBefore": 243,
+    "at": 1796889841,
+    "minsBefore": 236,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796889839-1229",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0|0xc8ff99d2fc09831d38c9625c9c6d7a7bf7b972b32e9289e747263a8743e62fef|0",
+   "pickKey": "Polymarket|0xc8ff99d2fc09831d38c9625c9c6d7a7bf7b972b32e9289e747263a8743e62fef|0",
+   "marketKey": "Polymarket|0xc8ff99d2fc09831d38c9625c9c6d7a7bf7b972b32e9289e747263a8743e62fef",
+   "venue": "Polymarket",
+   "conditionId": "0xc8ff99d2fc09831d38c9625c9c6d7a7bf7b972b32e9289e747263a8743e62fef",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Universitatea Craiova CS win on 2026-12-10?",
+   "slug": "col-kai-ucr-2026-12-10",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796916600,
+   "whale": {
+    "q": 0.431,
+    "usd": 3191,
+    "score": 41,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796888754,
+    "wallet": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.44,
+   "createdAt": 1796889839,
+   "quoteAtOrder": {
+    "ask": 0.46,
+    "bid": 0.45,
+    "mid": 0.455,
+    "depth": 722.42,
+    "at": 1796889841,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.45,
+    "ask": 0.46,
+    "mid": 0.455,
+    "at": 1796889841,
+    "minsBefore": 446,
     "source": "polymarket book"
    }
   }
