@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796862422,
-    "minsBefore": 3903,
+    "at": 1796863071,
+    "minsBefore": 3892,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1796862422,
-    "minsBefore": 4113,
+    "at": 1796863072,
+    "minsBefore": 4102,
     "source": "polymarket book"
    }
   },
@@ -72654,6 +72654,60 @@
    },
    "cancelledAt": 1796862421,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1796863071-1225",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98|0x01f8660a6eed901570b8a9615edcf5d7e2000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x01f8660a6eed901570b8a9615edcf5d7e2000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x01f8660a6eed901570b8a9615edcf5d7e2000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01f8660a6eed901570b8a9615edcf5d7e2000000000000000000000000000000",
+   "idx": 0,
+   "name": "Sharks",
+   "title": "Sharks vs. Kings",
+   "slug": "nhl-sj-lak-2026-12-09",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1796869800,
+   "whale": {
+    "q": 0.3777,
+    "usd": 28671,
+    "score": 85,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796862548,
+    "wallet": "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.38,
+   "createdAt": 1796863071,
+   "quoteAtOrder": {
+    "ask": 0.38,
+    "bid": 0.37,
+    "mid": 0.375,
+    "depth": 24334.41,
+    "at": 1796863072,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.38,
+   "filledAt": 1796863071,
+   "taker": true,
+   "feeUnits": 0.0186,
+   "priceSource": "polymarket book",
+   "slippageCents": 0.2,
+   "close": {
+    "bid": 0.37,
+    "ask": 0.38,
+    "mid": 0.375,
+    "at": 1796863072,
+    "minsBefore": 112,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
