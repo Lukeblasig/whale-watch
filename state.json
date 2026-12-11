@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796984849,
-    "minsBefore": 1863,
+    "at": 1796985477,
+    "minsBefore": 1852,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796984849,
-    "minsBefore": 2073,
+    "at": 1796985477,
+    "minsBefore": 2062,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796984849,
-    "minsBefore": 2133,
+    "at": 1796985477,
+    "minsBefore": 2122,
     "source": "polymarket book"
    }
   },
@@ -74312,11 +74312,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 0,
    "close": {
-    "bid": 0.54,
+    "bid": 0.55,
     "ask": 0.56,
-    "mid": 0.55,
-    "at": 1796984849,
-    "minsBefore": 423,
+    "mid": 0.555,
+    "at": 1796985477,
+    "minsBefore": 412,
     "source": "polymarket book"
    }
   },
@@ -74369,8 +74369,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796984849,
-    "minsBefore": 543,
+    "at": 1796985477,
+    "minsBefore": 532,
     "source": "polymarket book"
    }
   },
@@ -74423,8 +74423,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1796984849,
-    "minsBefore": 558,
+    "at": 1796985478,
+    "minsBefore": 547,
     "source": "polymarket book"
    }
   },
@@ -74477,8 +74477,8 @@
     "bid": 0.38,
     "ask": 0.39,
     "mid": 0.385,
-    "at": 1796984849,
-    "minsBefore": 558,
+    "at": 1796985478,
+    "minsBefore": 547,
     "source": "polymarket book"
    }
   },
@@ -74530,11 +74530,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.41,
-    "ask": 0.42,
-    "mid": 0.415,
-    "at": 1796984849,
-    "minsBefore": 843,
+    "bid": 0.42,
+    "ask": 0.44,
+    "mid": 0.43,
+    "at": 1796985478,
+    "minsBefore": 832,
     "source": "polymarket book"
    }
   },
@@ -74589,8 +74589,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796984849,
-    "minsBefore": 558,
+    "at": 1796985478,
+    "minsBefore": 547,
     "source": "polymarket book"
    }
   },
@@ -74649,8 +74649,8 @@
     "bid": 0.76,
     "ask": 0.77,
     "mid": 0.765,
-    "at": 1796984849,
-    "minsBefore": 543,
+    "at": 1796985478,
+    "minsBefore": 532,
     "source": "polymarket book"
    }
   },
@@ -74703,8 +74703,8 @@
     "bid": 0.75,
     "ask": 0.76,
     "mid": 0.755,
-    "at": 1796984850,
-    "minsBefore": 543,
+    "at": 1796985478,
+    "minsBefore": 532,
     "source": "polymarket book"
    }
   },
@@ -74757,8 +74757,64 @@
     "bid": 0.31,
     "ask": 0.32,
     "mid": 0.315,
-    "at": 1796984850,
-    "minsBefore": 558,
+    "at": 1796985478,
+    "minsBefore": 547,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796985476-1261",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0x5016c48436ab3efa2ab54b117d0c08fa1a4a1eeb|0x0209e0b74d45ac6bbdafb8c873cd5bc00b000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x0209e0b74d45ac6bbdafb8c873cd5bc00b000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x0209e0b74d45ac6bbdafb8c873cd5bc00b000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x0209e0b74d45ac6bbdafb8c873cd5bc00b000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Al Qadisiyah Saudi Club win on 2026-12-11?",
+   "slug": "spl-qad-fat-2026-12-11",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1796989200,
+   "whale": {
+    "q": 0.79,
+    "usd": 2000,
+    "score": 48,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1796985021,
+    "wallet": "0x5016c48436ab3efa2ab54b117d0c08fa1a4a1eeb"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796985476,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 10718.82,
+    "at": 1796985478,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796985476,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796985478,
+    "minsBefore": 62,
     "source": "polymarket book"
    }
   }
