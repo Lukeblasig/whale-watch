@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796958471,
-    "minsBefore": 2302,
+    "at": 1796959093,
+    "minsBefore": 2292,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796958471,
-    "minsBefore": 2512,
+    "at": 1796959093,
+    "minsBefore": 2502,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796958471,
-    "minsBefore": 2572,
+    "at": 1796959093,
+    "minsBefore": 2562,
     "source": "polymarket book"
    }
   },
@@ -74062,7 +74062,7 @@
     "at": 1796946452,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.65,
    "filledAt": 1796946452,
    "taker": true,
@@ -74076,7 +74076,12 @@
     "at": 1796947055,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0105,
+   "whaleUnits": -1,
+   "settledAt": 1796959090
   },
   {
    "id": "1796956690-1249",
@@ -74131,6 +74136,62 @@
     "mid": 0.545,
     "at": 1796957865,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796959090-1250",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl7090s70_3h",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x76addde3744d6376a1beb2ca1dd818ff641df0db3513375c522be489756f3892|0",
+   "pickKey": "Polymarket|0x76addde3744d6376a1beb2ca1dd818ff641df0db3513375c522be489756f3892|0",
+   "marketKey": "Polymarket|0x76addde3744d6376a1beb2ca1dd818ff641df0db3513375c522be489756f3892",
+   "venue": "Polymarket",
+   "conditionId": "0x76addde3744d6376a1beb2ca1dd818ff641df0db3513375c522be489756f3892",
+   "idx": 0,
+   "name": "Rockets",
+   "title": "Rockets vs. Clippers",
+   "slug": "nba-hou-lac-2026-12-10",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1796959800,
+   "whale": {
+    "q": 0.79,
+    "usd": 90109,
+    "score": 95,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796958631,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.8,
+   "createdAt": 1796959090,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 15352.88,
+    "at": 1796959093,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.79,
+   "filledAt": 1796959090,
+   "taker": true,
+   "feeUnits": 0.0063,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1796959093,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
