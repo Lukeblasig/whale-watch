@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1797024466,
-    "minsBefore": 1202,
+    "at": 1797025072,
+    "minsBefore": 1192,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797024466,
-    "minsBefore": 1412,
+    "at": 1797025073,
+    "minsBefore": 1402,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1797024466,
-    "minsBefore": 1472,
+    "at": 1797025073,
+    "minsBefore": 1462,
     "source": "polymarket book"
    }
   },
@@ -74538,8 +74538,8 @@
     "bid": 0.41,
     "ask": 0.43,
     "mid": 0.42,
-    "at": 1797024466,
-    "minsBefore": 182,
+    "at": 1797025073,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -74991,11 +74991,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.41,
-    "ask": 0.43,
-    "mid": 0.42,
-    "at": 1797024466,
-    "minsBefore": 62,
+    "bid": 0.42,
+    "ask": 0.44,
+    "mid": 0.43,
+    "at": 1797025073,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   },
@@ -75048,8 +75048,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797024466,
-    "minsBefore": 1472,
+    "at": 1797025073,
+    "minsBefore": 1462,
     "source": "polymarket book"
    }
   },
@@ -75219,8 +75219,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797024466,
-    "minsBefore": 1052,
+    "at": 1797025073,
+    "minsBefore": 1042,
     "source": "polymarket book"
    }
   },
@@ -75320,7 +75320,7 @@
     "at": 1797019661,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.84,
    "filledAt": 1797019661,
    "taker": true,
@@ -75334,7 +75334,12 @@
     "at": 1797019070,
     "minsBefore": 32,
     "source": "last fill in feed (not a live quote)"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.1905,
+   "units": 0.1793,
+   "whaleUnits": 0.12359550561797751,
+   "settledAt": 1797025071
   },
   {
    "id": "1797020859-1271",
