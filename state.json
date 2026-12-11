@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796972870,
-    "minsBefore": 2062,
+    "at": 1796973471,
+    "minsBefore": 2052,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796972870,
-    "minsBefore": 2272,
+    "at": 1796973471,
+    "minsBefore": 2262,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.68,
     "mid": 0.67,
-    "at": 1796972870,
-    "minsBefore": 2332,
+    "at": 1796973471,
+    "minsBefore": 2322,
     "source": "polymarket book"
    }
   },
@@ -74315,8 +74315,8 @@
     "bid": 0.54,
     "ask": 0.55,
     "mid": 0.545,
-    "at": 1796972870,
-    "minsBefore": 622,
+    "at": 1796973471,
+    "minsBefore": 612,
     "source": "polymarket book"
    }
   },
@@ -74369,8 +74369,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1796972870,
-    "minsBefore": 742,
+    "at": 1796973471,
+    "minsBefore": 732,
     "source": "polymarket book"
    }
   },
@@ -74423,8 +74423,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1796972870,
-    "minsBefore": 757,
+    "at": 1796973471,
+    "minsBefore": 747,
     "source": "polymarket book"
    }
   },
@@ -74474,11 +74474,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.37,
-    "ask": 0.38,
-    "mid": 0.375,
-    "at": 1796972870,
-    "minsBefore": 757,
+    "bid": 0.38,
+    "ask": 0.39,
+    "mid": 0.385,
+    "at": 1796973471,
+    "minsBefore": 747,
     "source": "polymarket book"
    }
   },
@@ -74533,8 +74533,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1796972870,
-    "minsBefore": 1042,
+    "at": 1796973471,
+    "minsBefore": 1032,
     "source": "polymarket book"
    }
   },
@@ -74589,8 +74589,122 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1796972870,
-    "minsBefore": 757,
+    "at": 1796973471,
+    "minsBefore": 747,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796973470-1258",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc70",
+   "alsoMatched": [
+    "osoc6090ml40",
+    "osoc60agree",
+    "soc7090s60",
+    "sharpMl70",
+    "soc7090agree40"
+   ],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Albacete Balompié win on 2026-12-11?",
+   "slug": "es2-alm-alb-2026-12-11",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797017400,
+   "whale": {
+    "q": 0.75,
+    "usd": 2320,
+    "score": 79,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1796972869,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.76,
+   "createdAt": 1796973470,
+   "quoteAtOrder": {
+    "ask": 0.77,
+    "bid": 0.76,
+    "mid": 0.765,
+    "depth": 3886.64,
+    "at": 1796973471,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.76,
+    "ask": 0.77,
+    "mid": 0.765,
+    "at": 1796973471,
+    "minsBefore": 732,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796973470-1259",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000100|1",
+   "pickKey": "Polymarket|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000100|1",
+   "marketKey": "Polymarket|0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000100",
+   "venue": "Polymarket",
+   "conditionId": "0x02e333d77627055241106ce3a4128b4fb2000300000000000000000000000100",
+   "idx": 1,
+   "name": "No",
+   "title": "Will UD Almería vs. Albacete Balompié end in a draw?",
+   "slug": "es2-alm-alb-2026-12-11",
+   "league": "Other soccer",
+   "marketType": "draw",
+   "start": 1797017400,
+   "whale": {
+    "q": 0.74,
+    "usd": 7095,
+    "score": 66,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1796972895,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.75,
+   "createdAt": 1796973470,
+   "quoteAtOrder": {
+    "ask": 0.75,
+    "bid": 0.74,
+    "mid": 0.745,
+    "depth": 135.34,
+    "at": 1796973471,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.75,
+   "filledAt": 1796973470,
+   "taker": true,
+   "feeUnits": 0.0075,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1796973471,
+    "minsBefore": 732,
     "source": "polymarket book"
    }
   }
