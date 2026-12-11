@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1797017283,
-    "minsBefore": 1322,
+    "at": 1797017865,
+    "minsBefore": 1312,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797017283,
-    "minsBefore": 1532,
+    "at": 1797017865,
+    "minsBefore": 1522,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1797017283,
-    "minsBefore": 1592,
+    "at": 1797017865,
+    "minsBefore": 1582,
     "source": "polymarket book"
    }
   },
@@ -74423,8 +74423,8 @@
     "bid": 0.61,
     "ask": 0.62,
     "mid": 0.615,
-    "at": 1797017283,
-    "minsBefore": 17,
+    "at": 1797017865,
+    "minsBefore": 7,
     "source": "polymarket book"
    }
   },
@@ -74477,8 +74477,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797017283,
-    "minsBefore": 17,
+    "at": 1797017865,
+    "minsBefore": 7,
     "source": "polymarket book"
    }
   },
@@ -74533,8 +74533,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1797017283,
-    "minsBefore": 302,
+    "at": 1797017865,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -74589,8 +74589,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797017283,
-    "minsBefore": 17,
+    "at": 1797017865,
+    "minsBefore": 7,
     "source": "polymarket book"
    }
   },
@@ -74757,8 +74757,8 @@
     "bid": 0.33,
     "ask": 0.34,
     "mid": 0.335,
-    "at": 1797017284,
-    "minsBefore": 17,
+    "at": 1797017865,
+    "minsBefore": 7,
     "source": "polymarket book"
    }
   },
@@ -74928,8 +74928,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1797017284,
-    "minsBefore": 32,
+    "at": 1797017865,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -74982,10 +74982,10 @@
    "slippageCents": 1,
    "close": {
     "bid": 0.39,
-    "ask": 0.42,
-    "mid": 0.405,
-    "at": 1797017284,
-    "minsBefore": 182,
+    "ask": 0.41,
+    "mid": 0.4,
+    "at": 1797017865,
+    "minsBefore": 172,
     "source": "polymarket book"
    }
   },
@@ -75038,8 +75038,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797017284,
-    "minsBefore": 1592,
+    "at": 1797017865,
+    "minsBefore": 1582,
     "source": "polymarket book"
    }
   },
@@ -75092,8 +75092,8 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1797017284,
-    "minsBefore": 32,
+    "at": 1797017865,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -75204,8 +75204,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1797017284,
-    "minsBefore": 1172,
+    "at": 1797017865,
+    "minsBefore": 1162,
     "source": "polymarket book"
    }
   },
@@ -75249,7 +75249,7 @@
     "at": 1797016672,
     "source": "polymarket book"
    },
-   "status": "resting",
+   "status": "cancelled",
    "fillPrice": null,
    "filledAt": null,
    "taker": null,
@@ -75260,10 +75260,12 @@
     "bid": 0.49,
     "ask": 0.5,
     "mid": 0.495,
-    "at": 1797017284,
-    "minsBefore": 17,
+    "at": 1797017865,
+    "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "cancelledAt": 1797017864,
+   "cancelReason": "unfilled at the start-time cutoff"
   }
  ],
  "logged": {
@@ -75274,7 +75276,8 @@
   "Polymarket|0x6e747d3c19327d82b55261192b01d0fea8f7360735801291fc7167e9199fc4fc|0|starts in under 10 min": 1796846400,
   "Polymarket|0x0270e0bf28a149e9785574add0e05f3a8e000300000000000000000000000000|0|already tried this pick": 1796862600,
   "Polymarket|0xa45a9cec5dfb2570fab4489c9dfd75ea4d7ed424357bbbfe808192cda7c84ce7|0|already bet the other side of this market": 1796932800,
-  "Kalshi|KXUELTOTAL-26DEC10ACMSUN-4|0|starts in under 10 min": 1796936400
+  "Kalshi|KXUELTOTAL-26DEC10ACMSUN-4|0|starts in under 10 min": 1796936400,
+  "Polymarket|0x0266e7fa427abb1b6d61fc10debc267cce000300000000000000000000000200|1|already tried this pick": 1797018300
  },
  "firstAlert": {}
 }
