@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1796963288,
-    "minsBefore": 2222,
+    "at": 1796963880,
+    "minsBefore": 2212,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1796963288,
-    "minsBefore": 2432,
+    "at": 1796963881,
+    "minsBefore": 2422,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1796963288,
-    "minsBefore": 2492,
+    "at": 1796963881,
+    "minsBefore": 2482,
     "source": "polymarket book"
    }
   },
@@ -74193,6 +74193,62 @@
     "at": 1796959699,
     "minsBefore": 2,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1796963879-1251",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ten7090s50",
+   "alsoMatched": [
+    "ten50"
+   ],
+   "sigKey": "anon:072bef96-3a91-aee3-724d-0677aae93677|KXATPCHALLENGERMATCH-26DEC11JONUCH-JON|0",
+   "pickKey": "Kalshi|KXATPCHALLENGERMATCH-26DEC11JONUCH-JON|0",
+   "marketKey": "Kalshi|KXATPCHALLENGERMATCH-26DEC11JONUCH-JON",
+   "venue": "Kalshi",
+   "conditionId": "KXATPCHALLENGERMATCH-26DEC11JONUCH-JON",
+   "idx": 0,
+   "name": "Maximus Jones",
+   "title": "Maximus Jones wins",
+   "slug": "KXATPCHALLENGERMATCH-26DEC11JONUCH",
+   "league": "Tennis",
+   "marketType": "moneyline",
+   "start": 1796965800,
+   "whale": {
+    "q": 0.71,
+    "usd": 1775,
+    "score": 50,
+    "sharp": false,
+    "flow": "mixed",
+    "ts": 1796963576,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1796963879,
+   "quoteAtOrder": {
+    "ask": 0.62,
+    "bid": 0.61,
+    "mid": 0.615,
+    "depth": null,
+    "at": 1796963880,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.62,
+   "filledAt": 1796963879,
+   "taker": true,
+   "feeUnits": 0.0266,
+   "priceSource": "kalshi market",
+   "slippageCents": -9,
+   "close": {
+    "bid": 0.61,
+    "ask": 0.62,
+    "mid": 0.615,
+    "at": 1796963880,
+    "minsBefore": 32,
+    "source": "kalshi market"
    }
   }
  ],
