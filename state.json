@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1797031049,
-    "minsBefore": 1093,
+    "at": 1797031655,
+    "minsBefore": 1082,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797031049,
-    "minsBefore": 1303,
+    "at": 1797031655,
+    "minsBefore": 1292,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1797031049,
-    "minsBefore": 1363,
+    "at": 1797031655,
+    "minsBefore": 1352,
     "source": "polymarket book"
    }
   },
@@ -74553,8 +74553,8 @@
     "bid": 0.41,
     "ask": 0.42,
     "mid": 0.415,
-    "at": 1797031049,
-    "minsBefore": 73,
+    "at": 1797031655,
+    "minsBefore": 62,
     "source": "polymarket book"
    }
   },
@@ -75078,8 +75078,8 @@
     "bid": 0.59,
     "ask": 0.61,
     "mid": 0.6,
-    "at": 1797031049,
-    "minsBefore": 1363,
+    "at": 1797031655,
+    "minsBefore": 1352,
     "source": "polymarket book"
    }
   },
@@ -75254,8 +75254,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797031049,
-    "minsBefore": 943,
+    "at": 1797031655,
+    "minsBefore": 932,
     "source": "polymarket book"
    }
   },
@@ -75486,8 +75486,62 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1797031049,
-    "minsBefore": 43,
+    "at": 1797031656,
+    "minsBefore": 32,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797031655-1273",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x492442eab586f242b53bda933fd5de859c8a3782|0x01ffa2b6f7c58876049b251f4194619f74000000000000000000000000000000|1",
+   "pickKey": "Polymarket|0x01ffa2b6f7c58876049b251f4194619f74000000000000000000000000000000|1",
+   "marketKey": "Polymarket|0x01ffa2b6f7c58876049b251f4194619f74000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01ffa2b6f7c58876049b251f4194619f74000000000000000000000000000000",
+   "idx": 1,
+   "name": "Flyers",
+   "title": "Flames vs. Flyers",
+   "slug": "nhl-cal-phi-2026-12-11",
+   "league": "NHL",
+   "marketType": "moneyline",
+   "start": 1797033600,
+   "whale": {
+    "q": 0.66,
+    "usd": 94756,
+    "score": 74,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797030817,
+    "wallet": "0x492442eab586f242b53bda933fd5de859c8a3782"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.67,
+   "createdAt": 1797031655,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": 88722.64,
+    "at": 1797031655,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.67,
+   "filledAt": 1797031655,
+   "taker": true,
+   "feeUnits": 0.0099,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1797031655,
+    "minsBefore": 32,
     "source": "polymarket book"
    }
   }
