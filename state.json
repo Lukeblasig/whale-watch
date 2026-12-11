@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1797026256,
-    "minsBefore": 1172,
+    "at": 1797026854,
+    "minsBefore": 1162,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797026256,
-    "minsBefore": 1382,
+    "at": 1797026855,
+    "minsBefore": 1372,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1797026256,
-    "minsBefore": 1442,
+    "at": 1797026854,
+    "minsBefore": 1432,
     "source": "polymarket book"
    }
   },
@@ -74538,8 +74538,8 @@
     "bid": 0.41,
     "ask": 0.43,
     "mid": 0.42,
-    "at": 1797026256,
-    "minsBefore": 152,
+    "at": 1797026854,
+    "minsBefore": 142,
     "source": "polymarket book"
    }
   },
@@ -74991,11 +74991,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.42,
-    "ask": 0.44,
-    "mid": 0.43,
-    "at": 1797026256,
-    "minsBefore": 32,
+    "bid": 0.43,
+    "ask": 0.45,
+    "mid": 0.44,
+    "at": 1797026855,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -75048,8 +75048,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797026256,
-    "minsBefore": 1442,
+    "at": 1797026855,
+    "minsBefore": 1432,
     "source": "polymarket book"
    }
   },
@@ -75219,8 +75219,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797026256,
-    "minsBefore": 1022,
+    "at": 1797026855,
+    "minsBefore": 1012,
     "source": "polymarket book"
    }
   },
@@ -75379,7 +75379,7 @@
     "at": 1797020860,
     "source": "kalshi market"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.64,
    "filledAt": 1797020859,
    "taker": true,
@@ -75393,7 +75393,12 @@
     "at": 1797022667,
     "minsBefore": 2,
     "source": "kalshi market"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0252,
+   "whaleUnits": -1,
+   "settledAt": 1797026853
   },
   {
    "id": "1797026255-1272",
@@ -75446,8 +75451,8 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1797026256,
-    "minsBefore": 122,
+    "at": 1797026855,
+    "minsBefore": 112,
     "source": "polymarket book"
    }
   }
