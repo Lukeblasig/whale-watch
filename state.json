@@ -68969,8 +68969,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1797058699,
-    "minsBefore": 632,
+    "at": 1797059252,
+    "minsBefore": 622,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797058699,
-    "minsBefore": 842,
+    "at": 1797059253,
+    "minsBefore": 832,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1797058699,
-    "minsBefore": 902,
+    "at": 1797059253,
+    "minsBefore": 892,
     "source": "polymarket book"
    }
   },
@@ -75098,8 +75098,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1797058699,
-    "minsBefore": 902,
+    "at": 1797059253,
+    "minsBefore": 892,
     "source": "polymarket book"
    }
   },
@@ -75274,8 +75274,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797058699,
-    "minsBefore": 482,
+    "at": 1797059253,
+    "minsBefore": 472,
     "source": "polymarket book"
    }
   },
@@ -75627,8 +75627,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1797058699,
-    "minsBefore": 302,
+    "at": 1797059253,
+    "minsBefore": 292,
     "source": "polymarket book"
    }
   },
@@ -75681,8 +75681,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1797058699,
-    "minsBefore": 902,
+    "at": 1797059253,
+    "minsBefore": 892,
     "source": "polymarket book"
    }
   },
@@ -75737,6 +75737,60 @@
     "mid": 0.495,
     "at": 1797058699,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797059252-1277",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02a715dc04540389fb167cc98d50bb4d6f000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x02a715dc04540389fb167cc98d50bb4d6f000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x02a715dc04540389fb167cc98d50bb4d6f000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02a715dc04540389fb167cc98d50bb4d6f000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Cercle Brugge win on 2026-12-12?",
+   "slug": "bel1-bev-cer-2026-12-12",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797104700,
+   "whale": {
+    "q": 0.65,
+    "usd": 5109,
+    "score": 62,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1797057722,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.66,
+   "createdAt": 1797059252,
+   "quoteAtOrder": {
+    "ask": 0.67,
+    "bid": 0.66,
+    "mid": 0.665,
+    "depth": 910.73,
+    "at": 1797059253,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
+    "at": 1797059253,
+    "minsBefore": 757,
     "source": "polymarket book"
    }
   }
