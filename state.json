@@ -68969,8 +68969,8 @@
     "bid": 0.84,
     "ask": 0.85,
     "mid": 0.845,
-    "at": 1797064081,
-    "minsBefore": 542,
+    "at": 1797064706,
+    "minsBefore": 532,
     "source": "kalshi market"
    }
   },
@@ -70092,11 +70092,11 @@
    "priceSource": "polymarket book",
    "slippageCents": -1.1,
    "close": {
-    "bid": 0.62,
-    "ask": 0.63,
-    "mid": 0.625,
-    "at": 1797064081,
-    "minsBefore": 752,
+    "bid": 0.61,
+    "ask": 0.62,
+    "mid": 0.615,
+    "at": 1797064706,
+    "minsBefore": 742,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1797064081,
-    "minsBefore": 812,
+    "at": 1797064706,
+    "minsBefore": 802,
     "source": "polymarket book"
    }
   },
@@ -75098,8 +75098,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1797064081,
-    "minsBefore": 812,
+    "at": 1797064706,
+    "minsBefore": 802,
     "source": "polymarket book"
    }
   },
@@ -75274,8 +75274,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797064081,
-    "minsBefore": 392,
+    "at": 1797064707,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -75627,8 +75627,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1797064081,
-    "minsBefore": 212,
+    "at": 1797064707,
+    "minsBefore": 202,
     "source": "polymarket book"
    }
   },
@@ -75681,8 +75681,8 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1797064081,
-    "minsBefore": 812,
+    "at": 1797064707,
+    "minsBefore": 802,
     "source": "polymarket book"
    }
   },
@@ -75789,8 +75789,8 @@
     "bid": 0.63,
     "ask": 0.64,
     "mid": 0.635,
-    "at": 1797064081,
-    "minsBefore": 677,
+    "at": 1797064707,
+    "minsBefore": 667,
     "source": "polymarket book"
    }
   },
@@ -75843,8 +75843,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797064081,
-    "minsBefore": 392,
+    "at": 1797064707,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   },
@@ -75897,8 +75897,8 @@
     "bid": 0.74,
     "ask": 0.75,
     "mid": 0.745,
-    "at": 1797064081,
-    "minsBefore": 357,
+    "at": 1797064707,
+    "minsBefore": 347,
     "source": "polymarket book"
    }
   },
@@ -75951,8 +75951,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797064081,
-    "minsBefore": 512,
+    "at": 1797064707,
+    "minsBefore": 502,
     "source": "polymarket book"
    }
   },
@@ -76007,8 +76007,120 @@
     "bid": 0.72,
     "ask": 0.73,
     "mid": 0.725,
-    "at": 1797064081,
-    "minsBefore": 542,
+    "at": 1797064707,
+    "minsBefore": 532,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797064706-1282",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [
+    "socSharp4060ml40"
+   ],
+   "sigKey": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0|0x027094897bf4c4008a7fe9a8d6da03c4ff000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x027094897bf4c4008a7fe9a8d6da03c4ff000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x027094897bf4c4008a7fe9a8d6da03c4ff000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x027094897bf4c4008a7fe9a8d6da03c4ff000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Al Ettifaq Saudi Club win on 2026-12-12?",
+   "slug": "spl-ett-haz-2026-12-12",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797085500,
+   "whale": {
+    "q": 0.46,
+    "usd": 1488,
+    "score": 48,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1797063788,
+    "wallet": "0x94e4c271a84d72f9efc8326606cee80b6e7c87e0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.47,
+   "createdAt": 1797064706,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 13790.12,
+    "at": 1797064707,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1797064706,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1797064707,
+    "minsBefore": 347,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797064706-1283",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090s60"
+   ],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x024b14e140fab7367386389d7ab32dd6d6000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x024b14e140fab7367386389d7ab32dd6d6000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x024b14e140fab7367386389d7ab32dd6d6000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x024b14e140fab7367386389d7ab32dd6d6000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Panaitolikos Agrinio win on 2026-12-12?",
+   "slug": "gre1-kal-pa-2026-12-12",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797087600,
+   "whale": {
+    "q": 0.77,
+    "usd": 5669,
+    "score": 63,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1797063028,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.78,
+   "createdAt": 1797064706,
+   "quoteAtOrder": {
+    "ask": 0.79,
+    "bid": 0.78,
+    "mid": 0.785,
+    "depth": 2055.37,
+    "at": 1797064707,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.78,
+    "ask": 0.79,
+    "mid": 0.785,
+    "at": 1797064707,
+    "minsBefore": 382,
     "source": "polymarket book"
    }
   }
