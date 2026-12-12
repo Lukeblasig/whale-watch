@@ -1,25 +1,25 @@
 {
- "updated": 1797107880,
+ "updated": 1797108507,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
   "orders": 747,
   "fills": 620,
-  "settled": 603,
-  "w": 359,
+  "settled": 604,
+  "w": 360,
   "l": 242,
   "p": 2,
-  "netUnits": -20.25,
-  "grossUnits": -13.26,
-  "fees": 6.99,
-  "netRoi": -3.36,
-  "grossRoi": -2.2,
+  "netUnits": -19.89,
+  "grossUnits": -12.89,
+  "fees": 7,
+  "netRoi": -3.29,
+  "grossRoi": -2.13,
   "netRoiCI": [
-   -9.2,
-   2.48
+   -9.13,
+   2.54
   ],
-  "whaleUnits": -16.5,
-  "whaleRoi": -2.74,
+  "whaleUnits": -16.13,
+  "whaleRoi": -2.67,
   "clvN": 613,
   "clvAvgCents": -0.29,
   "clvAvgPct": -0.45,
@@ -32,7 +32,7 @@
   "avgSlipCents": -0.03,
   "takerPct": 91.29,
   "liveQuotePct": 100,
-  "open": 15,
+  "open": 14,
   "resting": 0,
   "cancelled": 127
  },
@@ -372,21 +372,21 @@
   "osoc6090ml40": {
    "orders": 27,
    "fills": 25,
-   "settled": 21,
-   "w": 18,
+   "settled": 22,
+   "w": 19,
    "l": 3,
    "p": 0,
-   "netUnits": 3.17,
-   "grossUnits": 3.31,
-   "fees": 0.14,
-   "netRoi": 15.09,
-   "grossRoi": 15.77,
+   "netUnits": 3.53,
+   "grossUnits": 3.68,
+   "fees": 0.15,
+   "netRoi": 16.05,
+   "grossRoi": 16.73,
    "netRoiCI": [
-    -3.11,
-    33.29
+    -1.38,
+    33.47
    ],
-   "whaleUnits": 3.21,
-   "whaleRoi": 15.29,
+   "whaleUnits": 3.58,
+   "whaleRoi": 16.28,
    "clvN": 23,
    "clvAvgCents": 0.11,
    "clvAvgPct": 0.18,
@@ -399,7 +399,7 @@
    "avgSlipCents": 0.05,
    "takerPct": 84,
    "liveQuotePct": 100,
-   "open": 4,
+   "open": 3,
    "resting": 0,
    "cancelled": 2
   },
@@ -879,12 +879,12 @@
   }
  },
  "byShadow": {},
- "openUnits": 15,
+ "openUnits": 14,
  "unitsToday": 22,
  "drawdown": {
-  "units": -20.25,
+  "units": -19.89,
   "max": 27.23,
-  "current": 23.3
+  "current": 22.93
  },
  "lossStop": false,
  "gates": [
@@ -899,8 +899,8 @@
    "id": "roi",
    "label": "Net ROI above -2% after 1000 bets",
    "status": "pending",
-   "progress": 0.603,
-   "detail": "603 of 1000 settled; -3.36% so far"
+   "progress": 0.604,
+   "detail": "604 of 1000 settled; -3.29% so far"
   },
   {
    "id": "slip",
@@ -913,8 +913,8 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.8248619378306878,
-   "detail": "3.3 weeks, 603 settled bets"
+   "progress": 0.8251211144179894,
+   "detail": "3.3 weeks, 604 settled bets"
   }
  ],
  "config": {
@@ -1125,18 +1125,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1797107880,
+  "at": 1797108507,
   "status": "ok",
-  "candidates": 8,
+  "candidates": 10,
   "ordered": 0,
   "filled": 0,
   "rested": 0,
-  "skipped": 0,
+  "skipped": 1,
   "shadowOrdered": 0,
-  "settled": 2,
+  "settled": 1,
   "cancelled": 0,
   "closes": 7
  },
- "dataUpdated": 1797107739,
+ "dataUpdated": 1797108351,
  "killSwitch": false
 }
