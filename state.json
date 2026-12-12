@@ -76270,7 +76270,7 @@
     "at": 1797068294,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.85,
    "filledAt": 1797068292,
    "taker": true,
@@ -76284,7 +76284,12 @@
     "at": 1797096488,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.1765,
+   "units": 0.172,
+   "whaleUnits": 0.17647058823529416,
+   "settledAt": 1797113870
   },
   {
    "id": "1797070058-1286",
