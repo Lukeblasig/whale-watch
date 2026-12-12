@@ -77264,6 +77264,60 @@
     "minsBefore": 3,
     "source": "polymarket book"
    }
+  },
+  {
+   "id": "1797114466-1303",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000|0",
+   "pickKey": "Polymarket|0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000|0",
+   "marketKey": "Polymarket|0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000",
+   "idx": 0,
+   "name": "Natus Vincere",
+   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+   "slug": "cs2-navi-furia-2026-12-13",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1797156000,
+   "whale": {
+    "q": 0.38,
+    "usd": 66976,
+    "score": 90,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797113771,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.39,
+   "createdAt": 1797114466,
+   "quoteAtOrder": {
+    "ask": 0.4,
+    "bid": 0.39,
+    "mid": 0.395,
+    "depth": 42985,
+    "at": 1797114466,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.39,
+    "ask": 0.4,
+    "mid": 0.395,
+    "at": 1797114466,
+    "minsBefore": 692,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
