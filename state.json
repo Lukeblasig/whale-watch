@@ -72757,7 +72757,7 @@
     "at": 1796865480,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.68,
    "filledAt": 1796900859,
    "taker": false,
@@ -72771,7 +72771,12 @@
     "at": 1797112643,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.4706,
+   "units": 0.4706,
+   "whaleUnits": 0.49253731343283574,
+   "settledAt": 1797116898
   },
   {
    "id": "1796871476-1227",
@@ -77329,8 +77334,65 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797116296,
-    "minsBefore": 662,
+    "at": 1797116903,
+    "minsBefore": 652,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797116898-1304",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "mls50",
+   "alsoMatched": [
+    "sharp8090agree",
+    "soc7090agree40"
+   ],
+   "sigKey": "0x0346afae2603313d2bbee96b628536c8cbe352a5|0x01b619dd68303c7557668f451566f075dd000000000000000000000000000000|1",
+   "pickKey": "Polymarket|0x01b619dd68303c7557668f451566f075dd000000000000000000000000000000|1",
+   "marketKey": "Polymarket|0x01b619dd68303c7557668f451566f075dd000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01b619dd68303c7557668f451566f075dd000000000000000000000000000000",
+   "idx": 1,
+   "name": "Under",
+   "title": "New England Revolution vs. Charlotte FC: O/U 4.5",
+   "slug": "mls-ner-clt-2026-12-12-more-markets",
+   "league": "MLS",
+   "marketType": "total",
+   "start": 1797118200,
+   "whale": {
+    "q": 0.81,
+    "usd": 1522,
+    "score": 50,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797115247,
+    "wallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.82,
+   "createdAt": 1797116898,
+   "quoteAtOrder": {
+    "ask": 0.82,
+    "bid": 0.81,
+    "mid": 0.815,
+    "depth": 5595.39,
+    "at": 1797116903,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.82,
+   "filledAt": 1797116898,
+   "taker": true,
+   "feeUnits": 0.0054,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.81,
+    "ask": 0.82,
+    "mid": 0.815,
+    "at": 1797116903,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   }
