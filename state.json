@@ -68969,8 +68969,8 @@
     "bid": 0.88,
     "ask": 0.89,
     "mid": 0.885,
-    "at": 1797033471,
-    "minsBefore": 1052,
+    "at": 1797034045,
+    "minsBefore": 1043,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797033472,
-    "minsBefore": 1262,
+    "at": 1797034046,
+    "minsBefore": 1253,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.66,
     "ask": 0.67,
     "mid": 0.665,
-    "at": 1797033472,
-    "minsBefore": 1322,
+    "at": 1797034046,
+    "minsBefore": 1313,
     "source": "polymarket book"
    }
   },
@@ -74550,11 +74550,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.39,
+    "bid": 0.4,
     "ask": 0.41,
-    "mid": 0.4,
-    "at": 1797033472,
-    "minsBefore": 32,
+    "mid": 0.405,
+    "at": 1797034046,
+    "minsBefore": 23,
     "source": "polymarket book"
    }
   },
@@ -75081,10 +75081,10 @@
    "slippageCents": 1,
    "close": {
     "bid": 0.59,
-    "ask": 0.61,
-    "mid": 0.6,
-    "at": 1797033472,
-    "minsBefore": 1322,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1797034046,
+    "minsBefore": 1313,
     "source": "polymarket book"
    }
   },
@@ -75259,8 +75259,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797033472,
-    "minsBefore": 902,
+    "at": 1797034046,
+    "minsBefore": 893,
     "source": "polymarket book"
    }
   },
@@ -75547,6 +75547,117 @@
     "mid": 0.675,
     "at": 1797033472,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797034045-1274",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [
+    "sharp8090agree",
+    "esp6090s70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0x01c64201ec107f832f06a44eb4d4610b01000000000000000000000000000000|1",
+   "pickKey": "Polymarket|0x01c64201ec107f832f06a44eb4d4610b01000000000000000000000000000000|1",
+   "marketKey": "Polymarket|0x01c64201ec107f832f06a44eb4d4610b01000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01c64201ec107f832f06a44eb4d4610b01000000000000000000000000000000",
+   "idx": 1,
+   "name": "FURIA",
+   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+   "slug": "cs2-one6-furia-2026-12-12",
+   "league": "Esports",
+   "marketType": "moneyline",
+   "start": 1797076800,
+   "whale": {
+    "q": 0.8,
+    "usd": 147330,
+    "score": 79,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797033631,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.81,
+   "createdAt": 1797034045,
+   "quoteAtOrder": {
+    "ask": 0.81,
+    "bid": 0.8,
+    "mid": 0.805,
+    "depth": 392998.59,
+    "at": 1797034046,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.81,
+   "filledAt": 1797034045,
+   "taker": true,
+   "feeUnits": 0.0057,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.8,
+    "ask": 0.81,
+    "mid": 0.805,
+    "at": 1797034046,
+    "minsBefore": 713,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797034045-1275",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "ufc5070",
+   "alsoMatched": [],
+   "sigKey": "0x0f3433d8b7596000bf1046aa822308d93cf67684|0x3385f80180682acb9b8c41a71f20c3a890255241970a71ec997170acd3e2d55c|0",
+   "pickKey": "Polymarket|0x3385f80180682acb9b8c41a71f20c3a890255241970a71ec997170acd3e2d55c|0",
+   "marketKey": "Polymarket|0x3385f80180682acb9b8c41a71f20c3a890255241970a71ec997170acd3e2d55c",
+   "venue": "Polymarket",
+   "conditionId": "0x3385f80180682acb9b8c41a71f20c3a890255241970a71ec997170acd3e2d55c",
+   "idx": 0,
+   "name": "Charles Oliveira",
+   "title": "UFC 335: Charles Oliveira vs. Diego Lopes (Lightweight, Main Card)",
+   "slug": "ufc-cha1-die4-2026-12-12",
+   "league": "UFC",
+   "marketType": "moneyline",
+   "start": 1797112800,
+   "whale": {
+    "q": 0.6,
+    "usd": 4715,
+    "score": 36,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1797032153,
+    "wallet": "0x0f3433d8b7596000bf1046aa822308d93cf67684"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.61,
+   "createdAt": 1797034045,
+   "quoteAtOrder": {
+    "ask": 0.6,
+    "bid": 0.59,
+    "mid": 0.595,
+    "depth": 28530.56,
+    "at": 1797034046,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.6,
+   "filledAt": 1797034045,
+   "taker": true,
+   "feeUnits": 0.012,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.59,
+    "ask": 0.6,
+    "mid": 0.595,
+    "at": 1797034046,
+    "minsBefore": 1313,
     "source": "polymarket book"
    }
   }
