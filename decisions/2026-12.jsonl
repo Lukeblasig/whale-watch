@@ -2744,3 +2744,6 @@
 {"t":1797086281,"type":"cancel","id":"1797083278-1292","rule":"soc7090s60","shadow":false,"reason":"unfilled at the start-time cutoff"}
 {"t":1797086281,"type":"run","status":"ok","candidates":30,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":0,"cancelled":1,"closes":18,"openUnits":23,"unitsToday":16}
 {"t":1797086891,"type":"run","status":"ok","candidates":30,"ordered":0,"filled":0,"rested":0,"skipped":0,"shadowOrdered":0,"settled":0,"cancelled":0,"closes":18,"openUnits":23,"unitsToday":16}
+{"t":1797087463,"type":"cancel","id":"1797082113-1291","rule":"socSharp4060ml40","shadow":false,"reason":"unfilled at the start-time cutoff"}
+{"t":1797087463,"type":"skip","reason":"already tried this pick","rule":"socSharp4060ml40","pick":{"venue":"Polymarket","league":"EPL","title":"Will Brentford FC win on 2026-12-12?","side":"No","start":1797087600,"whaleKey":"0x051adea0d16c85df8a8a9c7e400e0655905d1db9|0x0265332909313b4ea1535457cbdad420c0000300000000000000000000000200|1","q":0.57,"score":54,"sharp":true,"marketType":"moneyline"},"quote":{"ask":0.59,"source":"polymarket book"}}
+{"t":1797087463,"type":"run","status":"ok","candidates":30,"ordered":0,"filled":0,"rested":0,"skipped":1,"shadowOrdered":0,"settled":0,"cancelled":1,"closes":18,"openUnits":22,"unitsToday":15}
