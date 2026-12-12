@@ -76562,7 +76562,7 @@
     "at": 1797077871,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.38,
    "filledAt": 1797077869,
    "taker": true,
@@ -76576,7 +76576,12 @@
     "at": 1797104305,
     "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0186,
+   "whaleUnits": -1,
+   "settledAt": 1797115685
   },
   {
    "id": "1797082113-1291",
@@ -77314,8 +77319,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797115078,
-    "minsBefore": 682,
+    "at": 1797115687,
+    "minsBefore": 672,
     "source": "polymarket book"
    }
   }
