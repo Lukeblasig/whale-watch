@@ -68966,11 +68966,11 @@
    "priceSource": "kalshi market",
    "slippageCents": -1,
    "close": {
-    "bid": 0.86,
-    "ask": 0.87,
-    "mid": 0.865,
-    "at": 1797055091,
-    "minsBefore": 692,
+    "bid": 0.85,
+    "ask": 0.86,
+    "mid": 0.855,
+    "at": 1797055656,
+    "minsBefore": 682,
     "source": "kalshi market"
    }
   },
@@ -70095,8 +70095,8 @@
     "bid": 0.62,
     "ask": 0.63,
     "mid": 0.625,
-    "at": 1797055091,
-    "minsBefore": 902,
+    "at": 1797055656,
+    "minsBefore": 892,
     "source": "polymarket book"
    }
   },
@@ -72763,8 +72763,8 @@
     "bid": 0.67,
     "ask": 0.68,
     "mid": 0.675,
-    "at": 1797055091,
-    "minsBefore": 962,
+    "at": 1797055656,
+    "minsBefore": 952,
     "source": "polymarket book"
    }
   },
@@ -75098,8 +75098,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1797055091,
-    "minsBefore": 962,
+    "at": 1797055656,
+    "minsBefore": 952,
     "source": "polymarket book"
    }
   },
@@ -75274,8 +75274,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797055092,
-    "minsBefore": 542,
+    "at": 1797055656,
+    "minsBefore": 532,
     "source": "polymarket book"
    }
   },
@@ -75627,8 +75627,8 @@
     "bid": 0.81,
     "ask": 0.82,
     "mid": 0.815,
-    "at": 1797055091,
-    "minsBefore": 362,
+    "at": 1797055656,
+    "minsBefore": 352,
     "source": "polymarket book"
    }
   },
@@ -75681,8 +75681,62 @@
     "bid": 0.58,
     "ask": 0.59,
     "mid": 0.585,
-    "at": 1797055092,
-    "minsBefore": 962,
+    "at": 1797055657,
+    "minsBefore": 952,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797055656-1276",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x023c2a17f362dac92c1131a82609f3be1c000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x023c2a17f362dac92c1131a82609f3be1c000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x023c2a17f362dac92c1131a82609f3be1c000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x023c2a17f362dac92c1131a82609f3be1c000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Gamba Ōsaka win on 2026-12-12?",
+   "slug": "jap-gam-fct1-2026-12-12",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797058800,
+   "whale": {
+    "q": 0.5,
+    "usd": 8873,
+    "score": 54,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1797055262,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1797055656,
+   "quoteAtOrder": {
+    "ask": 0.51,
+    "bid": 0.5,
+    "mid": 0.505,
+    "depth": 15918.48,
+    "at": 1797055657,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.51,
+   "filledAt": 1797055656,
+   "taker": true,
+   "feeUnits": 0.0147,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.5,
+    "ask": 0.51,
+    "mid": 0.505,
+    "at": 1797055657,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   }
