@@ -70089,7 +70089,7 @@
     "at": 1796618213,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.65,
    "filledAt": 1796618212,
    "taker": true,
@@ -70103,7 +70103,12 @@
     "at": 1797109090,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0105,
+   "whaleUnits": -1,
+   "settledAt": 1797137878
   },
   {
    "id": "1796658469-1182",
@@ -76875,7 +76880,7 @@
     "at": 1797088684,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.53,
    "filledAt": 1797088683,
    "taker": true,
@@ -76889,7 +76894,12 @@
     "at": 1797112643,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0141,
+   "whaleUnits": -1,
+   "settledAt": 1797137878
   },
   {
    "id": "1797092862-1296",
@@ -77359,8 +77369,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797137297,
-    "minsBefore": 312,
+    "at": 1797137884,
+    "minsBefore": 302,
     "source": "polymarket book"
    }
   },
@@ -77536,8 +77546,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797137297,
-    "minsBefore": 702,
+    "at": 1797137884,
+    "minsBefore": 692,
     "source": "polymarket book"
    }
   },
@@ -77581,7 +77591,7 @@
     "at": 1797125353,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.5,
    "filledAt": 1797125352,
    "taker": true,
@@ -77595,7 +77605,12 @@
     "at": 1797127078,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.015,
+   "whaleUnits": -1,
+   "settledAt": 1797137878
   },
   {
    "id": "1797136700-1308",
@@ -77646,9 +77661,63 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797137297,
-    "minsBefore": 627,
+    "at": 1797137884,
+    "minsBefore": 617,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797137878-1309",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072bdf17-5f79-bc2e-ea68-568527cdf47a|KXLALIGAGAME-26DEC19BARRSO-BAR|0",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC19BARRSO-BAR|0",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC19BARRSO-BAR",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC19BARRSO-BAR",
+   "idx": 0,
+   "name": "Barcelona",
+   "title": "Barcelona wins",
+   "slug": "KXLALIGAGAME-26DEC19BARRSO",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1797710400,
+   "whale": {
+    "q": 0.87,
+    "usd": 3521,
+    "score": 61,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1797129105,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.88,
+   "createdAt": 1797137878,
+   "quoteAtOrder": {
+    "ask": 0.87,
+    "bid": 0.86,
+    "mid": 0.865,
+    "depth": null,
+    "at": 1797137884,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.87,
+   "filledAt": 1797137878,
+   "taker": true,
+   "feeUnits": 0.0091,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1797137884,
+    "minsBefore": 9542,
+    "source": "kalshi market"
    }
   }
  ],
