@@ -77722,8 +77722,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797183450,
-    "minsBefore": 8783,
+    "at": 1797184058,
+    "minsBefore": 8772,
     "source": "kalshi market"
    }
   },
@@ -78013,8 +78013,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1797183450,
-    "minsBefore": 128,
+    "at": 1797184058,
+    "minsBefore": 117,
     "source": "polymarket book"
    }
   },
@@ -78067,8 +78067,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797183450,
-    "minsBefore": 143,
+    "at": 1797184058,
+    "minsBefore": 132,
     "source": "kalshi market"
    }
   },
@@ -78251,8 +78251,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797183450,
-    "minsBefore": 143,
+    "at": 1797184058,
+    "minsBefore": 132,
     "source": "polymarket book"
    }
   },
@@ -78305,8 +78305,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1797183450,
-    "minsBefore": 510,
+    "at": 1797184059,
+    "minsBefore": 499,
     "source": "polymarket book"
    }
   },
@@ -78883,8 +78883,8 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1797183450,
-    "minsBefore": 23,
+    "at": 1797184059,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   },
@@ -78937,8 +78937,62 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1797183450,
-    "minsBefore": 383,
+    "at": 1797184059,
+    "minsBefore": 372,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797184058-1331",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b|0xa9ba41ae22a1a4d56d832d8371ccec12b9becf2acf628077e016f19895c125d4|1",
+   "pickKey": "Polymarket|0xa9ba41ae22a1a4d56d832d8371ccec12b9becf2acf628077e016f19895c125d4|1",
+   "marketKey": "Polymarket|0xa9ba41ae22a1a4d56d832d8371ccec12b9becf2acf628077e016f19895c125d4",
+   "venue": "Polymarket",
+   "conditionId": "0xa9ba41ae22a1a4d56d832d8371ccec12b9becf2acf628077e016f19895c125d4",
+   "idx": 1,
+   "name": "Browns",
+   "title": "Falcons vs. Browns",
+   "slug": "nfl-atl-cle-2026-12-13",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1797184800,
+   "whale": {
+    "q": 0.63,
+    "usd": 72765,
+    "score": 75,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797183149,
+    "wallet": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.64,
+   "createdAt": 1797184058,
+   "quoteAtOrder": {
+    "ask": 0.64,
+    "bid": 0.63,
+    "mid": 0.635,
+    "depth": 177436.64,
+    "at": 1797184059,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.64,
+   "filledAt": 1797184058,
+   "taker": true,
+   "feeUnits": 0.0108,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.63,
+    "ask": 0.64,
+    "mid": 0.635,
+    "at": 1797184059,
+    "minsBefore": 12,
     "source": "polymarket book"
    }
   }
