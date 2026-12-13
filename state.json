@@ -77374,8 +77374,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797146256,
-    "minsBefore": 162,
+    "at": 1797146855,
+    "minsBefore": 152,
     "source": "polymarket book"
    }
   },
@@ -77551,8 +77551,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797146256,
-    "minsBefore": 552,
+    "at": 1797146855,
+    "minsBefore": 542,
     "source": "polymarket book"
    }
   },
@@ -77666,8 +77666,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797146256,
-    "minsBefore": 477,
+    "at": 1797146855,
+    "minsBefore": 467,
     "source": "polymarket book"
    }
   },
@@ -77720,8 +77720,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797146256,
-    "minsBefore": 9402,
+    "at": 1797146855,
+    "minsBefore": 9392,
     "source": "kalshi market"
    }
   },
@@ -77774,8 +77774,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797146256,
-    "minsBefore": 372,
+    "at": 1797146855,
+    "minsBefore": 362,
     "source": "polymarket book"
    }
   },
@@ -77828,9 +77828,63 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1797146256,
-    "minsBefore": 342,
+    "at": 1797146855,
+    "minsBefore": 332,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1797146854-1312",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc4050ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2df07dca14e2ec08ee724b1b1ad01b3709cca000|0x0239658cf3720c74fc146b19b7b271d7b8000300000000000000000000000200|0",
+   "pickKey": "Polymarket|0x0239658cf3720c74fc146b19b7b271d7b8000300000000000000000000000200|0",
+   "marketKey": "Polymarket|0x0239658cf3720c74fc146b19b7b271d7b8000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x0239658cf3720c74fc146b19b7b271d7b8000300000000000000000000000200",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will AS Roma win on 2026-12-13?",
+   "slug": "sea-laz-rom-2026-12-13",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1797161400,
+   "whale": {
+    "q": 0.47,
+    "usd": 24588,
+    "score": 45,
+    "sharp": false,
+    "flow": "none",
+    "ts": 1797145976,
+    "wallet": "0x2df07dca14e2ec08ee724b1b1ad01b3709cca000"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.48,
+   "createdAt": 1797146854,
+   "quoteAtOrder": {
+    "ask": 0.47,
+    "bid": 0.46,
+    "mid": 0.465,
+    "depth": 65317.02,
+    "at": 1797146855,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.47,
+   "filledAt": 1797146854,
+   "taker": true,
+   "feeUnits": 0.0159,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
+    "at": 1797146855,
+    "minsBefore": 242,
+    "source": "polymarket book"
    }
   }
  ],
