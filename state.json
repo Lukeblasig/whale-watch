@@ -77727,8 +77727,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797190075,
-    "minsBefore": 8672,
+    "at": 1797190680,
+    "minsBefore": 8662,
     "source": "kalshi market"
    }
   },
@@ -78018,8 +78018,8 @@
     "bid": 0.42,
     "ask": 0.43,
     "mid": 0.425,
-    "at": 1797190076,
-    "minsBefore": 17,
+    "at": 1797190680,
+    "minsBefore": 7,
     "source": "polymarket book"
    }
   },
@@ -78072,8 +78072,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797190075,
-    "minsBefore": 32,
+    "at": 1797190680,
+    "minsBefore": 22,
     "source": "kalshi market"
    }
   },
@@ -78256,8 +78256,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797190075,
-    "minsBefore": 32,
+    "at": 1797190680,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   },
@@ -78310,8 +78310,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797190076,
-    "minsBefore": 399,
+    "at": 1797190680,
+    "minsBefore": 389,
     "source": "polymarket book"
    }
   },
@@ -78947,8 +78947,8 @@
     "bid": 0.71,
     "ask": 0.72,
     "mid": 0.715,
-    "at": 1797190076,
-    "minsBefore": 272,
+    "at": 1797190680,
+    "minsBefore": 262,
     "source": "polymarket book"
    }
   },
@@ -79119,6 +79119,62 @@
    },
    "cancelledAt": 1797186476,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1797190679-1334",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86|0x7e2307085b82b5bb0d4050099d38b07440814c692519165ecdd1cd0b11f6b14c|0",
+   "pickKey": "Polymarket|0x7e2307085b82b5bb0d4050099d38b07440814c692519165ecdd1cd0b11f6b14c|0",
+   "marketKey": "Polymarket|0x7e2307085b82b5bb0d4050099d38b07440814c692519165ecdd1cd0b11f6b14c",
+   "venue": "Polymarket",
+   "conditionId": "0x7e2307085b82b5bb0d4050099d38b07440814c692519165ecdd1cd0b11f6b14c",
+   "idx": 0,
+   "name": "Chargers",
+   "title": "Chargers vs. Raiders",
+   "slug": "nfl-lac-lv-2026-12-13",
+   "league": "NFL",
+   "marketType": "moneyline",
+   "start": 1797195900,
+   "whale": {
+    "q": 0.4,
+    "usd": 9770,
+    "score": 81,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797189865,
+    "wallet": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.41,
+   "createdAt": 1797190679,
+   "quoteAtOrder": {
+    "ask": 0.4,
+    "bid": 0.39,
+    "mid": 0.395,
+    "depth": 518827.22,
+    "at": 1797190680,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.4,
+   "filledAt": 1797190679,
+   "taker": true,
+   "feeUnits": 0.018,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.39,
+    "ask": 0.4,
+    "mid": 0.395,
+    "at": 1797190680,
+    "minsBefore": 87,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
