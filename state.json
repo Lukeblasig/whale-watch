@@ -77553,8 +77553,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797172088,
-    "minsBefore": 122,
+    "at": 1797172682,
+    "minsBefore": 112,
     "source": "polymarket book"
    }
   },
@@ -77668,8 +77668,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1797172088,
-    "minsBefore": 47,
+    "at": 1797172682,
+    "minsBefore": 37,
     "source": "polymarket book"
    }
   },
@@ -77722,8 +77722,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797172088,
-    "minsBefore": 8972,
+    "at": 1797172682,
+    "minsBefore": 8962,
     "source": "kalshi market"
    }
   },
@@ -78003,8 +78003,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1797172088,
-    "minsBefore": 317,
+    "at": 1797172682,
+    "minsBefore": 307,
     "source": "polymarket book"
    }
   },
@@ -78057,8 +78057,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797172088,
-    "minsBefore": 332,
+    "at": 1797172682,
+    "minsBefore": 322,
     "source": "kalshi market"
    }
   },
@@ -78231,8 +78231,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797172088,
-    "minsBefore": 332,
+    "at": 1797172682,
+    "minsBefore": 322,
     "source": "polymarket book"
    }
   },
@@ -78285,8 +78285,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1797172089,
-    "minsBefore": 699,
+    "at": 1797172682,
+    "minsBefore": 689,
     "source": "polymarket book"
    }
   },
@@ -78341,8 +78341,8 @@
     "bid": 0.46,
     "ask": 0.47,
     "mid": 0.465,
-    "at": 1797172089,
-    "minsBefore": 92,
+    "at": 1797172682,
+    "minsBefore": 82,
     "source": "polymarket book"
    }
   },
@@ -78616,8 +78616,62 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797172089,
-    "minsBefore": 122,
+    "at": 1797172682,
+    "minsBefore": 112,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797172681-1326",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc60agree",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x01c4cfe6276265a6779086db6e17325ee7000000000000000000000000000000|1",
+   "pickKey": "Polymarket|0x01c4cfe6276265a6779086db6e17325ee7000000000000000000000000000000|1",
+   "marketKey": "Polymarket|0x01c4cfe6276265a6779086db6e17325ee7000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x01c4cfe6276265a6779086db6e17325ee7000000000000000000000000000000",
+   "idx": 1,
+   "name": "Under",
+   "title": "FC Sion vs. FC Basel 1893: O/U 3.5",
+   "slug": "sui-sio-fcb-2026-12-13-more-markets",
+   "league": "Other soccer",
+   "marketType": "total",
+   "start": 1797175800,
+   "whale": {
+    "q": 0.5501,
+    "usd": 7024,
+    "score": 66,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797171097,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1797172681,
+   "quoteAtOrder": {
+    "ask": 0.57,
+    "bid": 0.56,
+    "mid": 0.565,
+    "depth": 2726.6,
+    "at": 1797172682,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.56,
+    "ask": 0.57,
+    "mid": 0.565,
+    "at": 1797172682,
+    "minsBefore": 52,
     "source": "polymarket book"
    }
   }
