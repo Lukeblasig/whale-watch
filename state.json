@@ -77359,8 +77359,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797136051,
-    "minsBefore": 332,
+    "at": 1797136701,
+    "minsBefore": 322,
     "source": "polymarket book"
    }
   },
@@ -77536,8 +77536,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797136051,
-    "minsBefore": 722,
+    "at": 1797136701,
+    "minsBefore": 712,
     "source": "polymarket book"
    }
   },
@@ -77594,6 +77594,60 @@
     "mid": 0.495,
     "at": 1797127078,
     "minsBefore": 2,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797136700-1308",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x025f0efc65c7a1d724b97e84cefa7d2eb0000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x025f0efc65c7a1d724b97e84cefa7d2eb0000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x025f0efc65c7a1d724b97e84cefa7d2eb0000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x025f0efc65c7a1d724b97e84cefa7d2eb0000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will Girona FC win on 2026-12-13?",
+   "slug": "es2-gra-gir-2026-12-13",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797174900,
+   "whale": {
+    "q": 0.59,
+    "usd": 1266,
+    "score": 46,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1797135272,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.6,
+   "createdAt": 1797136700,
+   "quoteAtOrder": {
+    "ask": 0.61,
+    "bid": 0.6,
+    "mid": 0.605,
+    "depth": 961.5,
+    "at": 1797136701,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.6,
+    "ask": 0.61,
+    "mid": 0.605,
+    "at": 1797136701,
+    "minsBefore": 637,
     "source": "polymarket book"
    }
   }
