@@ -77354,8 +77354,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797124669,
-    "minsBefore": 522,
+    "at": 1797125353,
+    "minsBefore": 511,
     "source": "polymarket book"
    }
   },
@@ -77521,8 +77521,64 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797124669,
-    "minsBefore": 912,
+    "at": 1797125353,
+    "minsBefore": 901,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797125352-1307",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharp4060ml70",
+   "alsoMatched": [
+    "sharpMl70"
+   ],
+   "sigKey": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e|0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca|1",
+   "pickKey": "Polymarket|0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca|1",
+   "marketKey": "Polymarket|0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca",
+   "venue": "Polymarket",
+   "conditionId": "0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca",
+   "idx": 1,
+   "name": "Suns",
+   "title": "Timberwolves vs. Suns",
+   "slug": "nba-min-phx-2026-12-12",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1797127200,
+   "whale": {
+    "q": 0.5,
+    "usd": 38054,
+    "score": 79,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797124744,
+    "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.51,
+   "createdAt": 1797125352,
+   "quoteAtOrder": {
+    "ask": 0.5,
+    "bid": 0.49,
+    "mid": 0.495,
+    "depth": 20704.57,
+    "at": 1797125353,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.5,
+   "filledAt": 1797125352,
+   "taker": true,
+   "feeUnits": 0.015,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.49,
+    "ask": 0.5,
+    "mid": 0.495,
+    "at": 1797125353,
+    "minsBefore": 31,
     "source": "polymarket book"
    }
   }
