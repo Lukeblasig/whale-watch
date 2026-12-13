@@ -77374,8 +77374,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797139672,
-    "minsBefore": 272,
+    "at": 1797140261,
+    "minsBefore": 262,
     "source": "polymarket book"
    }
   },
@@ -77551,8 +77551,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797139672,
-    "minsBefore": 662,
+    "at": 1797140261,
+    "minsBefore": 652,
     "source": "polymarket book"
    }
   },
@@ -77666,8 +77666,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797139672,
-    "minsBefore": 587,
+    "at": 1797140261,
+    "minsBefore": 577,
     "source": "polymarket book"
    }
   },
@@ -77720,9 +77720,63 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797139672,
-    "minsBefore": 9512,
+    "at": 1797140261,
+    "minsBefore": 9502,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1797140261-1310",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563|0x02e869ecf212ee34839a75694da2eeefd4000300000000000000000000000200|1",
+   "pickKey": "Polymarket|0x02e869ecf212ee34839a75694da2eeefd4000300000000000000000000000200|1",
+   "marketKey": "Polymarket|0x02e869ecf212ee34839a75694da2eeefd4000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02e869ecf212ee34839a75694da2eeefd4000300000000000000000000000200",
+   "idx": 1,
+   "name": "No",
+   "title": "Will ADO Den Haag win on 2026-12-13?",
+   "slug": "ere-wii-ado-2026-12-13",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797168600,
+   "whale": {
+    "q": 0.58,
+    "usd": 2779,
+    "score": 50,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1797139172,
+    "wallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.59,
+   "createdAt": 1797140261,
+   "quoteAtOrder": {
+    "ask": 0.59,
+    "bid": 0.58,
+    "mid": 0.585,
+    "depth": 4212.8,
+    "at": 1797140261,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.59,
+   "filledAt": 1797140261,
+   "taker": true,
+   "feeUnits": 0.0123,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.58,
+    "ask": 0.59,
+    "mid": 0.585,
+    "at": 1797140261,
+    "minsBefore": 472,
+    "source": "polymarket book"
    }
   }
  ],
