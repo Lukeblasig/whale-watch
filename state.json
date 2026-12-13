@@ -77727,8 +77727,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797184678,
-    "minsBefore": 8762,
+    "at": 1797185258,
+    "minsBefore": 8752,
     "source": "kalshi market"
    }
   },
@@ -78018,8 +78018,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1797184678,
-    "minsBefore": 107,
+    "at": 1797185258,
+    "minsBefore": 97,
     "source": "polymarket book"
    }
   },
@@ -78072,8 +78072,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797184678,
-    "minsBefore": 122,
+    "at": 1797185258,
+    "minsBefore": 112,
     "source": "kalshi market"
    }
   },
@@ -78256,8 +78256,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797184678,
-    "minsBefore": 122,
+    "at": 1797185258,
+    "minsBefore": 112,
     "source": "polymarket book"
    }
   },
@@ -78310,8 +78310,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797184678,
-    "minsBefore": 489,
+    "at": 1797185258,
+    "minsBefore": 479,
     "source": "polymarket book"
    }
   },
@@ -78942,8 +78942,8 @@
     "bid": 0.7,
     "ask": 0.71,
     "mid": 0.705,
-    "at": 1797184678,
-    "minsBefore": 362,
+    "at": 1797185258,
+    "minsBefore": 352,
     "source": "polymarket book"
    }
   },
@@ -79052,8 +79052,62 @@
     "bid": 0.77,
     "ask": 0.78,
     "mid": 0.775,
-    "at": 1797184678,
-    "minsBefore": 62,
+    "at": 1797185258,
+    "minsBefore": 52,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797185257-1333",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x02ff48839eaedbb1b9e1aef083606e8afd000300000000000000000000000200|0",
+   "pickKey": "Polymarket|0x02ff48839eaedbb1b9e1aef083606e8afd000300000000000000000000000200|0",
+   "marketKey": "Polymarket|0x02ff48839eaedbb1b9e1aef083606e8afd000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02ff48839eaedbb1b9e1aef083606e8afd000300000000000000000000000200",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Bayer 04 Leverkusen win on 2026-12-13?",
+   "slug": "bun-wer-b04-2026-12-13",
+   "league": "Bundesliga",
+   "marketType": "moneyline",
+   "start": 1797186600,
+   "whale": {
+    "q": 0.51,
+    "usd": 4721,
+    "score": 57,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1797182297,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1797185257,
+   "quoteAtOrder": {
+    "ask": 0.54,
+    "bid": 0.53,
+    "mid": 0.535,
+    "depth": 67086.36,
+    "at": 1797185258,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.53,
+    "ask": 0.54,
+    "mid": 0.535,
+    "at": 1797185258,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   }
