@@ -77732,8 +77732,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797194269,
-    "minsBefore": 8602,
+    "at": 1797194858,
+    "minsBefore": 8592,
     "source": "kalshi market"
    }
   },
@@ -78315,8 +78315,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1797194269,
-    "minsBefore": 329,
+    "at": 1797194858,
+    "minsBefore": 319,
     "source": "polymarket book"
    }
   },
@@ -78952,8 +78952,8 @@
     "bid": 0.71,
     "ask": 0.72,
     "mid": 0.715,
-    "at": 1797194269,
-    "minsBefore": 202,
+    "at": 1797194858,
+    "minsBefore": 192,
     "source": "polymarket book"
    }
   },
@@ -79176,9 +79176,63 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797194269,
-    "minsBefore": 27,
+    "at": 1797194858,
+    "minsBefore": 17,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797194857-1335",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072bb303-9ee9-90a6-f7e6-926eb4a88b1f|KXLALIGASPREAD-26DEC13RMAOSA-RMA2|0",
+   "pickKey": "Kalshi|KXLALIGASPREAD-26DEC13RMAOSA-RMA2|0",
+   "marketKey": "Kalshi|KXLALIGASPREAD-26DEC13RMAOSA-RMA2",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGASPREAD-26DEC13RMAOSA-RMA2",
+   "idx": 0,
+   "name": "Real Madrid wins by more than 1.5 goals",
+   "title": "Real Madrid wins by more than 1.5 goals?",
+   "slug": "KXLALIGASPREAD-26DEC13RMAOSA",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1797195600,
+   "whale": {
+    "q": 0.7,
+    "usd": 1875,
+    "score": 65,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1797192018,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1797194857,
+   "quoteAtOrder": {
+    "ask": 0.75,
+    "bid": 0.74,
+    "mid": 0.745,
+    "depth": null,
+    "at": 1797194858,
+    "source": "kalshi market"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.74,
+    "ask": 0.75,
+    "mid": 0.745,
+    "at": 1797194858,
+    "minsBefore": 12,
+    "source": "kalshi market"
    }
   }
  ],
