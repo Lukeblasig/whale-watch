@@ -77542,7 +77542,7 @@
     "at": 1797118070,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.51,
    "filledAt": 1797118069,
    "taker": true,
@@ -77556,7 +77556,12 @@
     "at": 1797179242,
     "minsBefore": 3,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.9608,
+   "units": 0.9461,
+   "whaleUnits": 1,
+   "settledAt": 1797191875
   },
   {
    "id": "1797125352-1307",
@@ -77727,8 +77732,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797191307,
-    "minsBefore": 8652,
+    "at": 1797191878,
+    "minsBefore": 8642,
     "source": "kalshi market"
    }
   },
@@ -78072,8 +78077,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797191307,
-    "minsBefore": 12,
+    "at": 1797191878,
+    "minsBefore": 2,
     "source": "kalshi market"
    }
   },
@@ -78253,11 +78258,11 @@
    "priceSource": "polymarket book",
    "slippageCents": 1,
    "close": {
-    "bid": 0.87,
-    "ask": 0.88,
-    "mid": 0.875,
-    "at": 1797191307,
-    "minsBefore": 12,
+    "bid": 0.86,
+    "ask": 0.87,
+    "mid": 0.865,
+    "at": 1797191879,
+    "minsBefore": 2,
     "source": "polymarket book"
    }
   },
@@ -78310,8 +78315,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797191307,
-    "minsBefore": 379,
+    "at": 1797191879,
+    "minsBefore": 369,
     "source": "polymarket book"
    }
   },
@@ -78947,8 +78952,8 @@
     "bid": 0.71,
     "ask": 0.72,
     "mid": 0.715,
-    "at": 1797191307,
-    "minsBefore": 252,
+    "at": 1797191879,
+    "minsBefore": 242,
     "source": "polymarket book"
    }
   },
@@ -79171,8 +79176,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797191307,
-    "minsBefore": 77,
+    "at": 1797191879,
+    "minsBefore": 67,
     "source": "polymarket book"
    }
   }
