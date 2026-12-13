@@ -77722,8 +77722,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797179242,
-    "minsBefore": 8853,
+    "at": 1797179882,
+    "minsBefore": 8842,
     "source": "kalshi market"
    }
   },
@@ -78013,8 +78013,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1797179242,
-    "minsBefore": 198,
+    "at": 1797179882,
+    "minsBefore": 187,
     "source": "polymarket book"
    }
   },
@@ -78067,8 +78067,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797179242,
-    "minsBefore": 213,
+    "at": 1797179882,
+    "minsBefore": 202,
     "source": "kalshi market"
    }
   },
@@ -78251,8 +78251,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797179242,
-    "minsBefore": 213,
+    "at": 1797179882,
+    "minsBefore": 202,
     "source": "polymarket book"
    }
   },
@@ -78305,8 +78305,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1797179242,
-    "minsBefore": 580,
+    "at": 1797179883,
+    "minsBefore": 569,
     "source": "polymarket book"
    }
   },
@@ -78404,7 +78404,7 @@
     "at": 1797169070,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.55,
    "filledAt": 1797169069,
    "taker": true,
@@ -78418,7 +78418,12 @@
     "at": 1797170275,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.8182,
+   "units": 0.8047,
+   "whaleUnits": 0.8231540565177758,
+   "settledAt": 1797179879
   },
   {
    "id": "1797169708-1322",
@@ -78458,7 +78463,7 @@
     "at": 1797169709,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.52,
    "filledAt": 1797169708,
    "taker": true,
@@ -78472,7 +78477,12 @@
     "at": 1797170275,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0144,
+   "whaleUnits": -1,
+   "settledAt": 1797179879
   },
   {
    "id": "1797169708-1323",
@@ -78515,7 +78525,7 @@
     "at": 1797169709,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.77,
    "filledAt": 1797169708,
    "taker": true,
@@ -78529,7 +78539,12 @@
     "at": 1797170275,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0069,
+   "whaleUnits": -1,
+   "settledAt": 1797179879
   },
   {
    "id": "1797169708-1324",
@@ -78571,7 +78586,7 @@
     "at": 1797169709,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.48,
    "filledAt": 1797169708,
    "taker": true,
@@ -78585,7 +78600,12 @@
     "at": 1797170275,
     "minsBefore": 2,
     "source": "polymarket book"
-   }
+   },
+   "result": "L",
+   "grossUnits": -1,
+   "units": -1.0156,
+   "whaleUnits": -1,
+   "settledAt": 1797179879
   },
   {
    "id": "1797170274-1325",
@@ -78748,6 +78768,60 @@
     "mid": 0.735,
     "at": 1797174493,
     "minsBefore": 7,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797179879-1328",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c|0x023afab962ecc46eab815dbcd8eb8f1fb1000300000000000000000000000200|0",
+   "pickKey": "Polymarket|0x023afab962ecc46eab815dbcd8eb8f1fb1000300000000000000000000000200|0",
+   "marketKey": "Polymarket|0x023afab962ecc46eab815dbcd8eb8f1fb1000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x023afab962ecc46eab815dbcd8eb8f1fb1000300000000000000000000000200",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will ACF Fiorentina win on 2026-12-13?",
+   "slug": "sea-par-fio-2026-12-13",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1797181200,
+   "whale": {
+    "q": 0.56,
+    "usd": 5087,
+    "score": 49,
+    "sharp": true,
+    "flow": "none",
+    "ts": 1797178141,
+    "wallet": "0xb52e8b3afd9f0f0d502a5a76494b42816d67285c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.57,
+   "createdAt": 1797179879,
+   "quoteAtOrder": {
+    "ask": 0.58,
+    "bid": 0.57,
+    "mid": 0.575,
+    "depth": 25090.64,
+    "at": 1797179883,
+    "source": "polymarket book"
+   },
+   "status": "resting",
+   "fillPrice": null,
+   "filledAt": null,
+   "taker": null,
+   "feeUnits": null,
+   "priceSource": null,
+   "slippageCents": null,
+   "close": {
+    "bid": 0.57,
+    "ask": 0.58,
+    "mid": 0.575,
+    "at": 1797179883,
+    "minsBefore": 22,
     "source": "polymarket book"
    }
   }
