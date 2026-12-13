@@ -77553,8 +77553,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797162482,
-    "minsBefore": 282,
+    "at": 1797163099,
+    "minsBefore": 272,
     "source": "polymarket book"
    }
   },
@@ -77668,8 +77668,8 @@
     "bid": 0.59,
     "ask": 0.6,
     "mid": 0.595,
-    "at": 1797162482,
-    "minsBefore": 207,
+    "at": 1797163099,
+    "minsBefore": 197,
     "source": "polymarket book"
    }
   },
@@ -77722,8 +77722,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797162481,
-    "minsBefore": 9132,
+    "at": 1797163099,
+    "minsBefore": 9122,
     "source": "kalshi market"
    }
   },
@@ -77776,8 +77776,8 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797162482,
-    "minsBefore": 102,
+    "at": 1797163099,
+    "minsBefore": 92,
     "source": "polymarket book"
    }
   },
@@ -77827,11 +77827,11 @@
    "priceSource": "kalshi market",
    "slippageCents": 0,
    "close": {
-    "bid": 0.69,
-    "ask": 0.7,
-    "mid": 0.695,
-    "at": 1797162481,
-    "minsBefore": 72,
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1797163099,
+    "minsBefore": 62,
     "source": "kalshi market"
    }
   },
@@ -77998,8 +77998,8 @@
     "bid": 0.44,
     "ask": 0.45,
     "mid": 0.445,
-    "at": 1797162482,
-    "minsBefore": 477,
+    "at": 1797163099,
+    "minsBefore": 467,
     "source": "polymarket book"
    }
   },
@@ -78052,9 +78052,66 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797162482,
-    "minsBefore": 492,
+    "at": 1797163099,
+    "minsBefore": 482,
     "source": "kalshi market"
+   }
+  },
+  {
+   "id": "1797163098-1316",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "soc7090s60",
+   "alsoMatched": [
+    "liga7090s50",
+    "soc7090agree40"
+   ],
+   "sigKey": "0x0346afae2603313d2bbee96b628536c8cbe352a5|0x022ef67c84f2491f9f465965a183a1093b000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x022ef67c84f2491f9f465965a183a1093b000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x022ef67c84f2491f9f465965a183a1093b000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x022ef67c84f2491f9f465965a183a1093b000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Club Atlético de Madrid win on 2026-12-13?",
+   "slug": "lal-mad-val-2026-12-13",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1797166800,
+   "whale": {
+    "q": 0.7,
+    "usd": 2956,
+    "score": 61,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797162478,
+    "wallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.71,
+   "createdAt": 1797163098,
+   "quoteAtOrder": {
+    "ask": 0.7,
+    "bid": 0.69,
+    "mid": 0.695,
+    "depth": 14594.02,
+    "at": 1797163100,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.7,
+   "filledAt": 1797163098,
+   "taker": true,
+   "feeUnits": 0.009,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.69,
+    "ask": 0.7,
+    "mid": 0.695,
+    "at": 1797163100,
+    "minsBefore": 62,
+    "source": "polymarket book"
    }
   }
  ],
