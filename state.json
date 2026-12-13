@@ -77722,8 +77722,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797182893,
-    "minsBefore": 8792,
+    "at": 1797183450,
+    "minsBefore": 8783,
     "source": "kalshi market"
    }
   },
@@ -78013,8 +78013,8 @@
     "bid": 0.43,
     "ask": 0.44,
     "mid": 0.435,
-    "at": 1797182893,
-    "minsBefore": 137,
+    "at": 1797183450,
+    "minsBefore": 128,
     "source": "polymarket book"
    }
   },
@@ -78067,8 +78067,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797182893,
-    "minsBefore": 152,
+    "at": 1797183450,
+    "minsBefore": 143,
     "source": "kalshi market"
    }
   },
@@ -78251,8 +78251,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797182893,
-    "minsBefore": 152,
+    "at": 1797183450,
+    "minsBefore": 143,
     "source": "polymarket book"
    }
   },
@@ -78305,8 +78305,8 @@
     "bid": 0.55,
     "ask": 0.56,
     "mid": 0.555,
-    "at": 1797182893,
-    "minsBefore": 519,
+    "at": 1797183450,
+    "minsBefore": 510,
     "source": "polymarket book"
    }
   },
@@ -78755,7 +78755,7 @@
     "at": 1797173293,
     "source": "polymarket book"
    },
-   "status": "filled",
+   "status": "settled",
    "fillPrice": 0.73,
    "filledAt": 1797173291,
    "taker": true,
@@ -78769,7 +78769,12 @@
     "at": 1797174493,
     "minsBefore": 7,
     "source": "polymarket book"
-   }
+   },
+   "result": "W",
+   "grossUnits": 0.3699,
+   "units": 0.3618,
+   "whaleUnits": 0.36986301369863017,
+   "settledAt": 1797183447
   },
   {
    "id": "1797179879-1328",
@@ -78878,8 +78883,62 @@
     "bid": 0.45,
     "ask": 0.46,
     "mid": 0.455,
-    "at": 1797182893,
-    "minsBefore": 32,
+    "at": 1797183450,
+    "minsBefore": 23,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797183447-1330",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "sharpMl70",
+   "alsoMatched": [],
+   "sigKey": "0xf5592765133941c40c77e52bc56bbe7ec167f462|0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15|1",
+   "pickKey": "Polymarket|0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15|1",
+   "marketKey": "Polymarket|0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15",
+   "venue": "Polymarket",
+   "conditionId": "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15",
+   "idx": 1,
+   "name": "Spurs",
+   "title": "Clippers vs. Spurs",
+   "slug": "nba-lac-sas-2026-12-13",
+   "league": "NBA",
+   "marketType": "moneyline",
+   "start": 1797206400,
+   "whale": {
+    "q": 0.71,
+    "usd": 56724,
+    "score": 71,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797182653,
+    "wallet": "0xf5592765133941c40c77e52bc56bbe7ec167f462"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.72,
+   "createdAt": 1797183447,
+   "quoteAtOrder": {
+    "ask": 0.71,
+    "bid": 0.7,
+    "mid": 0.705,
+    "depth": 27.24,
+    "at": 1797183450,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.71,
+   "filledAt": 1797183447,
+   "taker": true,
+   "feeUnits": 0.0087,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.7,
+    "ask": 0.71,
+    "mid": 0.705,
+    "at": 1797183450,
+    "minsBefore": 383,
     "source": "polymarket book"
    }
   }
