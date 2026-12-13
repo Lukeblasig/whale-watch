@@ -77374,8 +77374,8 @@
     "bid": 0.39,
     "ask": 0.4,
     "mid": 0.395,
-    "at": 1797141499,
-    "minsBefore": 242,
+    "at": 1797142067,
+    "minsBefore": 232,
     "source": "polymarket book"
    }
   },
@@ -77551,8 +77551,8 @@
     "bid": 0.5,
     "ask": 0.51,
     "mid": 0.505,
-    "at": 1797141499,
-    "minsBefore": 632,
+    "at": 1797142066,
+    "minsBefore": 622,
     "source": "polymarket book"
    }
   },
@@ -77666,8 +77666,8 @@
     "bid": 0.6,
     "ask": 0.61,
     "mid": 0.605,
-    "at": 1797141499,
-    "minsBefore": 557,
+    "at": 1797142067,
+    "minsBefore": 547,
     "source": "polymarket book"
    }
   },
@@ -77720,8 +77720,8 @@
     "bid": 0.86,
     "ask": 0.87,
     "mid": 0.865,
-    "at": 1797141498,
-    "minsBefore": 9482,
+    "at": 1797142066,
+    "minsBefore": 9472,
     "source": "kalshi market"
    }
   },
@@ -77774,9 +77774,63 @@
     "bid": 0.56,
     "ask": 0.57,
     "mid": 0.565,
-    "at": 1797141499,
-    "minsBefore": 452,
+    "at": 1797142067,
+    "minsBefore": 442,
     "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797142066-1311",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "liga7090s50",
+   "alsoMatched": [],
+   "sigKey": "anon:072bdb80-8ad1-a30f-d80b-3706a9b04655|KXLALIGAGAME-26DEC13ATMVCF-ATM|0",
+   "pickKey": "Kalshi|KXLALIGAGAME-26DEC13ATMVCF-ATM|0",
+   "marketKey": "Kalshi|KXLALIGAGAME-26DEC13ATMVCF-ATM",
+   "venue": "Kalshi",
+   "conditionId": "KXLALIGAGAME-26DEC13ATMVCF-ATM",
+   "idx": 0,
+   "name": "Atletico",
+   "title": "Atletico wins",
+   "slug": "KXLALIGAGAME-26DEC13ATMVCF",
+   "league": "La Liga",
+   "marketType": "moneyline",
+   "start": 1797166800,
+   "whale": {
+    "q": 0.72,
+    "usd": 5247,
+    "score": 62,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1797141434,
+    "wallet": null
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.73,
+   "createdAt": 1797142066,
+   "quoteAtOrder": {
+    "ask": 0.72,
+    "bid": 0.71,
+    "mid": 0.715,
+    "depth": null,
+    "at": 1797142067,
+    "source": "kalshi market"
+   },
+   "status": "filled",
+   "fillPrice": 0.72,
+   "filledAt": 1797142066,
+   "taker": true,
+   "feeUnits": 0.0196,
+   "priceSource": "kalshi market",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.71,
+    "ask": 0.72,
+    "mid": 0.715,
+    "at": 1797142067,
+    "minsBefore": 412,
+    "source": "kalshi market"
    }
   }
  ],
