@@ -1,10 +1,10 @@
 {
- "updated": 1797275281,
+ "updated": 1797275867,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
-  "orders": 791,
-  "fills": 656,
+  "orders": 792,
+  "fills": 657,
   "settled": 645,
   "w": 380,
   "l": 263,
@@ -30,9 +30,9 @@
   ],
   "medianSlipCents": 0.02,
   "avgSlipCents": -0.01,
-  "takerPct": 91.31,
+  "takerPct": 91.32,
   "liveQuotePct": 100,
-  "open": 9,
+  "open": 10,
   "resting": 0,
   "cancelled": 135
  },
@@ -686,8 +686,8 @@
    "cancelled": 2
   },
   "soc7090agree40": {
-   "orders": 28,
-   "fills": 26,
+   "orders": 29,
+   "fills": 27,
    "settled": 26,
    "w": 17,
    "l": 9,
@@ -712,10 +712,10 @@
     -0.1
    ],
    "medianSlipCents": 0,
-   "avgSlipCents": -1.68,
+   "avgSlipCents": -1.62,
    "takerPct": 100,
    "liveQuotePct": 100,
-   "open": 0,
+   "open": 1,
    "resting": 0,
    "cancelled": 2
   },
@@ -811,8 +811,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 9,
- "unitsToday": 7,
+ "openUnits": 10,
+ "unitsToday": 8,
  "drawdown": {
   "units": -29.86,
   "max": 35.64,
@@ -839,13 +839,13 @@
    "label": "Median fill no more than 1¢ worse than the whale",
    "status": "pass",
    "progress": 1,
-   "detail": "Median +0.02¢ over 656 fills"
+   "detail": "Median +0.02¢ over 657 fills"
   },
   {
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.8940587797619047,
+   "progress": 0.8943010085978836,
    "detail": "3.6 weeks, 645 settled bets"
   }
  ],
@@ -1045,11 +1045,11 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1797275281,
+  "at": 1797275867,
   "status": "ok",
-  "candidates": 11,
-  "ordered": 0,
-  "filled": 0,
+  "candidates": 12,
+  "ordered": 1,
+  "filled": 1,
   "rested": 0,
   "skipped": 0,
   "shadowOrdered": 0,
@@ -1057,6 +1057,6 @@
   "cancelled": 0,
   "closes": 6
  },
- "dataUpdated": 1797275146,
+ "dataUpdated": 1797275736,
  "killSwitch": false
 }
