@@ -77732,8 +77732,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797266247,
-    "minsBefore": 7403,
+    "at": 1797266884,
+    "minsBefore": 7392,
     "source": "kalshi market"
    }
   },
@@ -79448,8 +79448,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1797266248,
-    "minsBefore": 203,
+    "at": 1797266884,
+    "minsBefore": 192,
     "source": "polymarket book"
    }
   },
@@ -79506,8 +79506,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1797266248,
-    "minsBefore": 203,
+    "at": 1797266884,
+    "minsBefore": 192,
     "source": "polymarket book"
    }
   },
@@ -79562,8 +79562,64 @@
     "bid": 0.34,
     "ask": 0.35,
     "mid": 0.345,
-    "at": 1797266248,
-    "minsBefore": 53,
+    "at": 1797266884,
+    "minsBefore": 42,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797266883-1341",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "osoc6090ml40",
+   "alsoMatched": [
+    "soc7090agree40"
+   ],
+   "sigKey": "0xabd8cf1ce189459c7ca4bb40a420c020e06c553c|0x02a4e78305e690c7a08a8e4f0fd0d053b8000300000000000000000000000200|0",
+   "pickKey": "Polymarket|0x02a4e78305e690c7a08a8e4f0fd0d053b8000300000000000000000000000200|0",
+   "marketKey": "Polymarket|0x02a4e78305e690c7a08a8e4f0fd0d053b8000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02a4e78305e690c7a08a8e4f0fd0d053b8000300000000000000000000000200",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will FC Barcelona win on 2026-12-15?",
+   "slug": "cdr-zar-fcb-2026-12-15",
+   "league": "Other soccer",
+   "marketType": "moneyline",
+   "start": 1797364800,
+   "whale": {
+    "q": 0.8851,
+    "usd": 1901,
+    "score": 44,
+    "sharp": false,
+    "flow": "agree",
+    "ts": 1797265998,
+    "wallet": "0xabd8cf1ce189459c7ca4bb40a420c020e06c553c"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.89,
+   "createdAt": 1797266883,
+   "quoteAtOrder": {
+    "ask": 0.88,
+    "bid": 0.87,
+    "mid": 0.875,
+    "depth": 562.24,
+    "at": 1797266884,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.88,
+   "filledAt": 1797266883,
+   "taker": true,
+   "feeUnits": 0.0036,
+   "priceSource": "polymarket book",
+   "slippageCents": -0.5,
+   "close": {
+    "bid": 0.87,
+    "ask": 0.88,
+    "mid": 0.875,
+    "at": 1797266884,
+    "minsBefore": 1632,
     "source": "polymarket book"
    }
   }
