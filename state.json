@@ -77732,8 +77732,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797263852,
-    "minsBefore": 7442,
+    "at": 1797264450,
+    "minsBefore": 7433,
     "source": "kalshi market"
    }
   },
@@ -79448,8 +79448,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1797263853,
-    "minsBefore": 242,
+    "at": 1797264450,
+    "minsBefore": 233,
     "source": "polymarket book"
    }
   },
@@ -79506,8 +79506,64 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1797263853,
-    "minsBefore": 242,
+    "at": 1797264450,
+    "minsBefore": 233,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797264449-1340",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "tenP50",
+   "alsoMatched": [
+    "ten50"
+   ],
+   "sigKey": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9|0x0164231947ba86033b78a622a0ea41984a000000000000000000000000000000|1",
+   "pickKey": "Polymarket|0x0164231947ba86033b78a622a0ea41984a000000000000000000000000000000|1",
+   "marketKey": "Polymarket|0x0164231947ba86033b78a622a0ea41984a000000000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x0164231947ba86033b78a622a0ea41984a000000000000000000000000000000",
+   "idx": 1,
+   "name": "Bruno Malacarne",
+   "title": "Blumenau: Enzo Camargo Lima vs Bruno Malacarne",
+   "slug": "atp-lima-malacar-2026-12-14",
+   "league": "Tennis",
+   "marketType": "moneyline",
+   "start": 1797269400,
+   "whale": {
+    "q": 0.38,
+    "usd": 2647,
+    "score": 55,
+    "sharp": true,
+    "flow": "mixed",
+    "ts": 1797257371,
+    "wallet": "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.39,
+   "createdAt": 1797264449,
+   "quoteAtOrder": {
+    "ask": 0.36,
+    "bid": 0.35,
+    "mid": 0.355,
+    "depth": 207.441111,
+    "at": 1797264450,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.36,
+   "filledAt": 1797264449,
+   "taker": true,
+   "feeUnits": 0.0192,
+   "priceSource": "polymarket book",
+   "slippageCents": -2,
+   "close": {
+    "bid": 0.35,
+    "ask": 0.36,
+    "mid": 0.355,
+    "at": 1797264450,
+    "minsBefore": 83,
     "source": "polymarket book"
    }
   }
