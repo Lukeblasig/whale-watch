@@ -77732,8 +77732,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797237487,
-    "minsBefore": 7882,
+    "at": 1797238117,
+    "minsBefore": 7871,
     "source": "kalshi market"
    }
   },
@@ -79398,6 +79398,60 @@
    },
    "cancelledAt": 1797204475,
    "cancelReason": "unfilled at the start-time cutoff"
+  },
+  {
+   "id": "1797238116-1338",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0x821dab0565ebf5b327f51db06223fdcfe01acf16|0x02daab52419e48a8806118f6f475d85420000300000000000000000000000200|0",
+   "pickKey": "Polymarket|0x02daab52419e48a8806118f6f475d85420000300000000000000000000000200|0",
+   "marketKey": "Polymarket|0x02daab52419e48a8806118f6f475d85420000300000000000000000000000200",
+   "venue": "Polymarket",
+   "conditionId": "0x02daab52419e48a8806118f6f475d85420000300000000000000000000000200",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Tottenham Hotspur FC win on 2026-12-14?",
+   "slug": "epl-hul-tot-2026-12-14",
+   "league": "EPL",
+   "marketType": "moneyline",
+   "start": 1797278400,
+   "whale": {
+    "q": 0.51,
+    "usd": 11298,
+    "score": 57,
+    "sharp": true,
+    "flow": "disagree",
+    "ts": 1797237514,
+    "wallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.52,
+   "createdAt": 1797238116,
+   "quoteAtOrder": {
+    "ask": 0.52,
+    "bid": 0.51,
+    "mid": 0.515,
+    "depth": 36190.21,
+    "at": 1797238117,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.52,
+   "filledAt": 1797238116,
+   "taker": true,
+   "feeUnits": 0.0144,
+   "priceSource": "polymarket book",
+   "slippageCents": 1,
+   "close": {
+    "bid": 0.51,
+    "ask": 0.52,
+    "mid": 0.515,
+    "at": 1797238117,
+    "minsBefore": 671,
+    "source": "polymarket book"
+   }
   }
  ],
  "logged": {
