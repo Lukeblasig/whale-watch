@@ -77732,8 +77732,8 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797266884,
-    "minsBefore": 7392,
+    "at": 1797267434,
+    "minsBefore": 7383,
     "source": "kalshi market"
    }
   },
@@ -79448,8 +79448,8 @@
     "bid": 0.51,
     "ask": 0.52,
     "mid": 0.515,
-    "at": 1797266884,
-    "minsBefore": 192,
+    "at": 1797267434,
+    "minsBefore": 183,
     "source": "polymarket book"
    }
   },
@@ -79506,8 +79506,8 @@
     "bid": 0.78,
     "ask": 0.79,
     "mid": 0.785,
-    "at": 1797266884,
-    "minsBefore": 192,
+    "at": 1797267434,
+    "minsBefore": 183,
     "source": "polymarket book"
    }
   },
@@ -79562,8 +79562,8 @@
     "bid": 0.34,
     "ask": 0.35,
     "mid": 0.345,
-    "at": 1797266884,
-    "minsBefore": 42,
+    "at": 1797267434,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   },
@@ -79618,8 +79618,62 @@
     "bid": 0.87,
     "ask": 0.88,
     "mid": 0.875,
-    "at": 1797266884,
-    "minsBefore": 1632,
+    "at": 1797267434,
+    "minsBefore": 1623,
+    "source": "polymarket book"
+   }
+  },
+  {
+   "id": "1797267433-1342",
+   "mode": "paper",
+   "shadow": false,
+   "rule": "socSharp4060ml40",
+   "alsoMatched": [],
+   "sigKey": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0|0x02c33282838d6af697820abbf8a86b8998000300000000000000000000000000|0",
+   "pickKey": "Polymarket|0x02c33282838d6af697820abbf8a86b8998000300000000000000000000000000|0",
+   "marketKey": "Polymarket|0x02c33282838d6af697820abbf8a86b8998000300000000000000000000000000",
+   "venue": "Polymarket",
+   "conditionId": "0x02c33282838d6af697820abbf8a86b8998000300000000000000000000000000",
+   "idx": 0,
+   "name": "Yes",
+   "title": "Will Atalanta BC win on 2026-12-14?",
+   "slug": "sea-ata-gen-2026-12-14",
+   "league": "Serie A",
+   "marketType": "moneyline",
+   "start": 1797269400,
+   "whale": {
+    "q": 0.55,
+    "usd": 6000,
+    "score": 62,
+    "sharp": true,
+    "flow": "agree",
+    "ts": 1797266604,
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0"
+   },
+   "stakeUnits": 1,
+   "limitPrice": 0.56,
+   "createdAt": 1797267433,
+   "quoteAtOrder": {
+    "ask": 0.55,
+    "bid": 0.54,
+    "mid": 0.545,
+    "depth": 28560.435437,
+    "at": 1797267434,
+    "source": "polymarket book"
+   },
+   "status": "filled",
+   "fillPrice": 0.55,
+   "filledAt": 1797267433,
+   "taker": true,
+   "feeUnits": 0.0135,
+   "priceSource": "polymarket book",
+   "slippageCents": 0,
+   "close": {
+    "bid": 0.54,
+    "ask": 0.55,
+    "mid": 0.545,
+    "at": 1797267434,
+    "minsBefore": 33,
     "source": "polymarket book"
    }
   }
