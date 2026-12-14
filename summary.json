@@ -1,5 +1,5 @@
 {
- "updated": 1797277656,
+ "updated": 1797278244,
  "mode": "paper",
  "startedAt": 1795112374,
  "real": {
@@ -33,8 +33,8 @@
   "takerPct": 91.35,
   "liveQuotePct": 100,
   "open": 12,
-  "resting": 1,
-  "cancelled": 135
+  "resting": 0,
+  "cancelled": 136
  },
  "byRule": {
   "ten7090sharp3h": {
@@ -400,8 +400,8 @@
    "takerPct": 89.47,
    "liveQuotePct": 100,
    "open": 1,
-   "resting": 1,
-   "cancelled": 8
+   "resting": 0,
+   "cancelled": 9
   },
   "ten70": {
    "orders": 7,
@@ -811,8 +811,8 @@
   }
  },
  "byShadow": {},
- "openUnits": 13,
- "unitsToday": 11,
+ "openUnits": 12,
+ "unitsToday": 10,
  "drawdown": {
   "units": -29.86,
   "max": 35.64,
@@ -845,7 +845,7 @@
    "id": "length",
    "label": "Trial length: 4 weeks or 1500 bets",
    "status": "pending",
-   "progress": 0.8950405092592593,
+   "progress": 0.8952835648148149,
    "detail": "3.6 weeks, 645 settled bets"
   }
  ],
@@ -1045,18 +1045,18 @@
  },
  "note": "units are net of taker fees at our own fill price; whaleUnits are the same bets at the whale's price before fees; CLV = closing mid minus our fill",
  "lastRun": {
-  "at": 1797277656,
+  "at": 1797278244,
   "status": "ok",
   "candidates": 15,
-  "ordered": 1,
+  "ordered": 0,
   "filled": 0,
-  "rested": 1,
-  "skipped": 0,
+  "rested": 0,
+  "skipped": 1,
   "shadowOrdered": 0,
   "settled": 0,
-  "cancelled": 0,
-  "closes": 7
+  "cancelled": 1,
+  "closes": 8
  },
- "dataUpdated": 1797277533,
+ "dataUpdated": 1797278130,
  "killSwitch": false
 }
