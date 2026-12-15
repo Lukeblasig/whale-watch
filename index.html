@@ -324,7 +324,8 @@ for (const k of ["league", "rLeague"]) if (!Array.isArray(state[k])) state[k] = 
 if (!state.v7){ state.hideStarted = true; state.preset = "soc6090agree"; state.v7 = true; }
 if (!state.v6){ state.v6 = true; }
 if (!state.v5){ Object.assign(state, RECOMMENDED); state.tab = "best"; state.v5 = true; }
-if (!state.v10){ state.rPre = true; state.v10 = true; }
+if (!state.v10){ state.v10 = true; }
+if (!state.v11){ if (["size", "timing"].includes(state.wwFactor)) state.wwFactor = "league"; state.rTiming = "pre"; delete state.rPre; state.v11 = true; }
 if (!state.v9){ state.venue = ""; state.rVenue = ""; if (state.sharpOnly === "k") state.sharpOnly = false; if (state.rWho === "sharpsK") state.rWho = "all"; if (state.wwFactor === "venue") state.wwFactor = "league"; state.v9 = true; }
 if (!state.v8){ state.preset = ""; state.tab = "best"; state.hideStarted = true; state.bestView = "all"; state.v8 = true; }
 if (state.wwMin === undefined) state.wwMin = state.ww50 ? 50 : 0;
@@ -558,6 +559,7 @@ function buildPositions(list){
     p.q = p.shares ? p.cost / p.shares : 0;
     p.entryBuy = p.buys >= p.sells;
     p.sharp = isSharp(p.wallet);
+    p.wn = feedWn && p.wallet ? (feedWn[p.wallet] || 0) : null;
   });
   scorePositions(m, { volOf, sharpM: w => sharpsBy.MONTH.get(w), sharpA: w => sharpsBy.ALL.get(w) });
   return m;
@@ -641,7 +643,7 @@ function applyTrades(list){
 }
 let storeBase = null, storeIndex = null, loadedMonths = [], wantAllMonths = false;
 // Every Best filter's record, worked out by the collector over all saved results (best.json)
-let bestData = null, ledgerLoaded = false;
+let bestData = null, ledgerLoaded = false, feedWn = null;
 function dataBases(){
   const b = [];
   if (location.hostname.endsWith(".github.io")){
@@ -700,6 +702,7 @@ async function loadHosted(){
     feed = f; if (best) bestData = best; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
     // Polymarket only: Kalshi bets never held up after fees
     feed.trades = (feed.trades || []).filter(t => t.venue !== "Kalshi");
+    feedWn = feed.wn || null;
     for (const k in L){ const e = L[k]; if (e.venue === "Kalshi"){ delete L[k]; continue; }
       if (e.result && e.gross === undefined){ e.gross = e.units || 0; e.units = WWFilters.netUnits(e); } }
     if (!needLedger && ledgerLoaded) L = ledger;
@@ -1133,19 +1136,22 @@ const SIZE_BUCKETS = [[0, 2500, "$1k–2.5k"], [2500, 5000, "$2.5k–5k"], [5000
 const FACTORS = {
   league: { label: "League", fn: e => e.league || "Other" },
   price: { label: "Price", fn: e => (PRICE_BUCKETS.find(([a, b]) => e.q >= a && e.q < b) || [0, 0, "?"])[2], order: PRICE_BUCKETS.map(b => b[2]) },
-  timing: { label: "Before vs during game", fn: e => !e.start ? "Not recorded (older bets)" : e.ts < e.start ? "Before the game" : "During the game" },
-  size: { label: "Bet size", fn: e => (SIZE_BUCKETS.find(([a, b]) => e.usd >= a && e.usd < b) || [0, 0, "$25k+"])[2], order: SIZE_BUCKETS.map(b => b[2]) },
   rel: { label: "Size vs market", fn: e => !e.f ? "Not recorded (older bets)" : !e.f.relKnown ? "Market volume unknown" : e.f.rel >= 13 ? "Big for its market" : e.f.rel >= 6 ? "Medium for its market" : "Small for its market" },
   flow: { label: "Money flow", fn: e => !e.f ? "Not recorded (older bets)" : e.f.n === 0 ? "No other big bets" : e.f.flow >= 10 ? "Other big bets agree" : e.f.flow <= -5 ? "Other big bets disagree" : "Mixed" },
   trader: { label: "Who bet it", fn: e => e.sharp ? "Sharp" : "Non-sharp" }
 };
 
 const R_MINS = [1000, 5000, 10000, 25000];
+const TIMING = [["pre", "Before the game"], ["live", "During the game"], ["all", "All bets"]];
+// Before / during the game, the same test the Best filters use (a bet that settled within 30 min of its start had no real start time)
+const isPre = e => !!e.start && e.ts < e.start && !(e.settledAt && e.settledAt < e.start + 1800);
+const timingOk = e => state.rTiming === "all" ? true : state.rTiming === "live" ? !isPre(e) : isPre(e);
 function renderResults(out){
+  const chips = (key, opts) => opts.map(([v, l]) => `<button class="chip" data-rk="${key}" data-rv="${v}" aria-pressed="${String(state[key]) === String(v)}">${l}</button>`).join("");
   const all = Object.values(ledger);
   const leagues = [...new Set(all.map(e => e.league))].filter(l => !tinyLeagues.has(l)).sort();
   const junkCount = all.filter(e => isJunk(e)).length;
-  let rows = all.filter(e => (!state.rPre || (e.start && e.ts < e.start && !(e.settledAt && e.settledAt < e.start + 1800))) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
+  let rows = all.filter(e => timingOk(e) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
     && (state.rWho === "all" || e.sharp || (state.rWho === "sharpsK" && venueOf(e) === "Kalshi")) && (state.incBackfill || e.source === "live") && (state.oldScores || e.sv === SCORE_VERSION));
   if (state.dedupe){
     const g = new Map();
@@ -1220,6 +1226,7 @@ function renderResults(out){
   const working = `<div class="card">
       <h3>What's working</h3>
       <p>Every settled bet in your filters above, split by one factor at a time, after fees.</p>
+      <div class="row" style="margin:8px 0">${chips("rTiming", TIMING)}</div>
       <div class="row" style="margin:8px 0">${Object.entries(FACTORS).map(([k, v]) => `<button class="chip" data-ww="${k}" aria-pressed="${state.wwFactor === k}">${v.label}</button>`).join("")}</div>
       <div class="row" style="margin-bottom:8px;gap:14px"><span>Only scores</span>${[50, 60, 70, 80].map(v => `<label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:14px"><input type="checkbox" data-wwmin="${v}" ${state.wwMin === v ? "checked" : ""} style="width:18px;height:18px;accent-color:var(--buy)">${v}+</label>`).join("")}</div>
       <div class="tblwrap"><table>
@@ -1229,7 +1236,6 @@ function renderResults(out){
       ${gOpen ? panel : ""}
       ${["timing", "rel", "flow"].includes(state.wwFactor) ? `<p>This factor is only recorded for bets logged after this update, so "Not recorded" will shrink as new results come in.</p>` : ""}
     </div>`;
-  const chips = (key, opts) => opts.map(([v, l]) => `<button class="chip" data-rk="${key}" data-rv="${v}" aria-pressed="${String(state[key]) === String(v)}">${l}</button>`).join("");
   setStatus(`Results have their own filters below.${window.__kErr || ""}`);
   out.innerHTML = `
     <div class="card">
@@ -1241,7 +1247,7 @@ function renderResults(out){
         <div class="stat"><b>${lastSettled ? ago(lastSettled) : "—"}</b><small>last result logged</small></div>
       </div>
       <div style="display:grid;gap:8px;margin-bottom:10px">
-        <div class="row"><span>Timing</span>${chips("rPre", [["true", "Before the game"], ["false", "All bets"]])}</div>
+        <div class="row"><span>Timing</span>${chips("rTiming", TIMING)}</div>
         <div class="row"><span>Bettors</span>${chips("rWho", [["all", "Everyone"], ["sharps", "Sharps only"]])}</div>
         <div class="row"><span>Min bet</span>${chips("rMin", R_MINS.map(v => [v, money(v) + "+"]))}</div>
         <div class="row"><span>League</span>${mselHTML("mselRes", "rLeague", leagues.map(n => ({ name: n })))}</div>
@@ -1292,7 +1298,7 @@ function renderResults(out){
   });
   out.querySelectorAll("[data-bf]").forEach(b => b.onclick = () => { betFilter = b.dataset.bf; showAllBets = false; render(); });
   out.querySelectorAll("[data-rk]").forEach(b => b.onclick = () => {
-    const k = b.dataset.rk; state[k] = k === "rMin" ? Number(b.dataset.rv) : k === "rPre" ? b.dataset.rv === "true" : b.dataset.rv; save(); render();
+    const k = b.dataset.rk; state[k] = k === "rMin" ? Number(b.dataset.rv) : b.dataset.rv; save(); render();
   });
   out.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
     const [tbl, k] = b.dataset.sort.split(":"), key = tbl === "m" ? "sortM" : "sortW", cur = state[key];

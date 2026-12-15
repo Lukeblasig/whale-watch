@@ -49,7 +49,21 @@
     // Dec 15: from Luke's What's working read, pre-game only
     { id: "nba80", name: "NBA · score 80+", t: b => b.league === "NBA" && b.score >= 80 },
     { id: "nhl70", name: "NHL · score 70+", t: b => b.league === "NHL" && b.score >= 70 },
-    { id: "nfl60", name: "NFL · score 60+", t: b => b.league === "NFL" && b.score >= 60 },
+    // Dec 15 slice scan: 100+ pre-game picks, +5% or better after fees, winning in both the older and newer half
+    { id: "p5060s80", name: "50–60¢ · score 80+", t: b => b.q >= .5 && b.q < .6 && b.score >= 80 },
+    { id: "osocNS50", name: "Other soccer · non-sharp · score 50+", t: b => b.league === "Other soccer" && !b.sharp && b.score >= 50 },
+    { id: "nhlSpr50", name: "NHL spreads · score 50+", t: b => b.league === "NHL" && b.mt === "spread" && b.score >= 50 },
+    { id: "nhlSharp", name: "NHL · sharps", t: b => b.league === "NHL" && b.sharp },
+    { id: "nflSolo50", name: "NFL · score 50+ · no other big bets", t: b => b.league === "NFL" && b.flow === "none" && b.score >= 50 },
+    { id: "tenSharp50", name: "Tennis · sharps · score 50+", t: b => b.league === "Tennis" && b.sharp && b.score >= 50 },
+    { id: "cfbSolo50", name: "CFB · score 50–59 · no other big bets", t: b => b.league === "CFB" && b.flow === "none" && b.score >= 50 && b.score < 60 },
+    { id: "bund", name: "Bundesliga · all bets", t: b => b.league === "Bundesliga" },
+    { id: "p3040solo50", name: "30–40¢ · score 50+ · no other big bets", t: b => b.q >= .3 && b.q < .4 && b.flow === "none" && b.score >= 50 },
+    // Dec 15 new angles: who the whale is to us, underdogs, how close to kickoff, day of week
+    { id: "newSharp", name: "Sharps new to the tracker (under 20 settled bets)", t: b => b.sharp && b.wn != null && b.wn < 20 },
+    { id: "bundDog", name: "Bundesliga underdogs (under 50¢)", t: b => b.league === "Bundesliga" && b.q < .5 },
+    { id: "bundLate", name: "Bundesliga · bet within 30 min of start", t: b => b.league === "Bundesliga" && b.lead != null && b.lead < 1800 },
+    { id: "ufcWknd", name: "UFC · weekends", t: b => b.league === "UFC" && [0, 6].includes(new Date((b.ts - 6 * 3600) * 1000).getUTCDay()) },
     { id: "mls50", name: "MLS · score 50+", t: b => b.league === "MLS" && b.score >= 50 },
     // brought back on request; these faded in the Oct 23–Nov 1 check, so watch their records
     { id: "soc60", name: "Other soccer · score 60+", t: b => b.league === "Other soccer" && b.score >= 60 },
@@ -85,11 +99,13 @@
   const normL = e => { const a = e.a0;
     return { q: e.q, score: a ? a.score : e.score, league: e.league || "Other", venue: venueOf(e), sharp: !!e.sharp, usd: e.usd,
       flow: a ? flowOf(a.flow, a.n) : e.f ? flowOf(e.f.flow, e.f.n) : null, timing: e.start && !(e.settledAt && e.settledAt < e.start + 1800) ? (e.ts < e.start ? "pre" : "live") : null,
-      mt: marketType(e.title), lead: e.start ? e.start - e.ts : null }; };
+      mt: marketType(e.title), lead: e.start ? e.start - e.ts : null, rel: e.f && e.f.relKnown ? e.f.rel : null,
+      wn: e.wn ?? null, ts: e.ts }; };
   // A live position built in the browser (score parts in p.parts) -> the same shape; live means it is the alert right now
   const normP = p => ({ q: p.q, score: p.score, league: p.league || "Other", venue: p.venue, sharp: !!p.sharp, usd: p.usd,
     flow: p.parts ? flowOf(p.parts.flow, p.parts.n) : null, timing: p.start ? (p.ts < p.start ? "pre" : "live") : null,
-    mt: marketType(p.title), lead: p.start ? p.start - p.ts : null });
+    mt: marketType(p.title), lead: p.start ? p.start - p.ts : null, rel: p.parts && p.parts.relKnown ? p.parts.rel : null,
+    wn: p.wn ?? null, ts: p.ts });
 
   // The tool tracks pre-game bets only: records use bets placed before the game, live bets are games not yet started
   const PRE_ONLY = true;
@@ -97,7 +113,7 @@
   const upcoming = (p, nowSec) => !!p.start && p.ts < p.start && p.start > (nowSec ?? Date.now() / 1000);
   // Filters use Polymarket only unless they list Kalshi too (only where Kalshi has its own track record)
   // The day each Best filter was added: bets after it are ones the filter never saw, the only honest test of it
-  const ADDED = {"agree7090":1792708579,"soc60":1792708579,"soc50":1792708579,"allsoc50":1792708579,"epl50":1792708579,"lal50":1792708579,"mls50":1792708579,"p7080s70":1792708579,"soc6080":1792708579,"agree7080":1792708579,"agree6090":1792708579,"agree7090any":1792708579,"p7080s50":1792708579,"p7090noNFL":1792708579,"ten7080":1792708579,"live7080":1792708579,"esp7090":1792708579,"sharp7080":1792708579,"pre8090":1792708579,"p8090s50":1792708579,"socSharp4050":1792785935,"socSharp4050s50":1792785935,"soc4050s40":1792785935,"soc2560s60":1792785935,"soc4560agree":1792785935,"sharp4050":1792785935,"cfb5060":1792785935,"ucl4060":1792785935,"nba4060":1792785935,"soc7090agree40":1793598150,"socSharp4060agree60":1793598150,"socSharpAgree60":1793598150,"socSharp6090agree50":1793598150,"soc6090agree":1793598150,"socAgree40":1793598150,"soc8090ok":1793598150,"p8090ok":1793598150,"soc7090ok":1793598150,"sharp6090agree":1793598150,"p7090ok":1793598150,"ten70":1793984316,"ucl7090s60":1793984316,"osoc60agree":1793984316,"osoc4060s60agree":1793984316,"osoc70":1793984316,"ucl50agree":1793984316,"ucl4060agree":1793984316,"esp6090s70":1793984316,"esp4060agree":1793984316,"seraSharp50":1793984316,"sera6090agree":1793984316,"nbaSharp7090s60":1793984316,"uel7090s50":1793984316,"ufc5070":1793984316,"ten60":1794326688,"ten50":1794326688,"tenP70":1794328140,"tenP50":1794328140,"tenK70":1794328140,"tenK60":1794328140,"pmSharp3h":1794950707,"pmSharp3hML":1794950707,"flowAgree2080s70":1794950707,"sharp8090agree":1795110808,"sharp4060ml70":1795110808,"sharpMl70":1795110808,"soc4050ml40":1795110808,"socSharp4060ml40":1795110808,"soc7090s60":1795110808,"ten7090sharp3h":1795110808,"itf50":1795892501,"itf4060s50":1795892501,"liga7090s50":1795892501,"ten7090s50":1795892501,"osoc6090ml40":1795892501,"sharpMl7090s70_3h":1795892501,"uel8090ok3h":1795892501,"nba80":1797369183,"nhl70":1797369183,"nfl60":1797369183};
+  const ADDED = {"agree7090":1792708579,"soc60":1792708579,"soc50":1792708579,"allsoc50":1792708579,"epl50":1792708579,"lal50":1792708579,"mls50":1792708579,"p7080s70":1792708579,"soc6080":1792708579,"agree7080":1792708579,"agree6090":1792708579,"agree7090any":1792708579,"p7080s50":1792708579,"p7090noNFL":1792708579,"ten7080":1792708579,"live7080":1792708579,"esp7090":1792708579,"sharp7080":1792708579,"pre8090":1792708579,"p8090s50":1792708579,"socSharp4050":1792785935,"socSharp4050s50":1792785935,"soc4050s40":1792785935,"soc2560s60":1792785935,"soc4560agree":1792785935,"sharp4050":1792785935,"cfb5060":1792785935,"ucl4060":1792785935,"nba4060":1792785935,"soc7090agree40":1793598150,"socSharp4060agree60":1793598150,"socSharpAgree60":1793598150,"socSharp6090agree50":1793598150,"soc6090agree":1793598150,"socAgree40":1793598150,"soc8090ok":1793598150,"p8090ok":1793598150,"soc7090ok":1793598150,"sharp6090agree":1793598150,"p7090ok":1793598150,"ten70":1793984316,"ucl7090s60":1793984316,"osoc60agree":1793984316,"osoc4060s60agree":1793984316,"osoc70":1793984316,"ucl50agree":1793984316,"ucl4060agree":1793984316,"esp6090s70":1793984316,"esp4060agree":1793984316,"seraSharp50":1793984316,"sera6090agree":1793984316,"nbaSharp7090s60":1793984316,"uel7090s50":1793984316,"ufc5070":1793984316,"ten60":1794326688,"ten50":1794326688,"tenP70":1794328140,"tenP50":1794328140,"tenK70":1794328140,"tenK60":1794328140,"pmSharp3h":1794950707,"pmSharp3hML":1794950707,"flowAgree2080s70":1794950707,"sharp8090agree":1795110808,"sharp4060ml70":1795110808,"sharpMl70":1795110808,"soc4050ml40":1795110808,"socSharp4060ml40":1795110808,"soc7090s60":1795110808,"ten7090sharp3h":1795110808,"itf50":1795892501,"itf4060s50":1795892501,"liga7090s50":1795892501,"ten7090s50":1795892501,"osoc6090ml40":1795892501,"sharpMl7090s70_3h":1795892501,"uel8090ok3h":1795892501,"nba80":1797369183,"nhl70":1797369183,"nfl60":1797369183,"p5060s80":1797369542,"osocNS50":1797369542,"nhlSpr50":1797369542,"nhlSharp":1797369542,"nflSolo50":1797369542,"tenSharp50":1797369542,"cfbSolo50":1797369542,"bund":1797369542,"p3040solo50":1797369542,"newSharp":1797369858,"bundDog":1797369858,"bundLate":1797369858,"ufcWknd":1797369858};
   // Polymarket only (Dec 15): Kalshi never held up after fees, so it is out of every filter and record
   const venueOk = (pr, v) => v === "Polymarket";
   const isJunk = e => e.junk || e.q < 0.03 || e.q > 0.97;

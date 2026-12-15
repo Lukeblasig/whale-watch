@@ -595,12 +595,20 @@ if (elapsed() > 640) skipped.push("Polymarket US links"); else try {
   });
   console.log(`Polymarket US: ${usEv.length} games listed, ${Object.keys(usLinks).length} of ${intl.size} polymarket.com games matched.`);
 } catch (e) { errors.push("Polymarket US links: " + e.message); }
-fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, trades: feedTrades }));
+// How many settled $1k+ bets each wallet has in the log, before any given time ("new to the tracker" filters)
+const wSettled = new Map();
+Object.values(ledger).forEach(e => { if (!e.result || e.usd < 1000 || e.venue === "Kalshi" || !e.wallet) return;
+  const s = e.settledAt || ((e.start || e.ts) + 4 * 3600); (wSettled.get(e.wallet) || wSettled.set(e.wallet, []).get(e.wallet)).push(s); });
+wSettled.forEach(v => v.sort((a, b) => a - b));
+const walletCountAt = (w, t) => { const v = wSettled.get(w); if (!v) return 0; let lo = 0, hi = v.length; while (lo < hi){ const m = (lo + hi) >> 1; if (v[m] < t) lo = m + 1; else hi = m; } return lo; };
+const feedWn = {}; feedTrades.forEach(t => { if (t.wallet && !(t.wallet in feedWn)) feedWn[t.wallet] = walletCountAt(t.wallet, now()); });
+fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, wn: feedWn, trades: feedTrades }));
 // best.json: every Best filter's record over ALL saved results, worked out here once so the page doesn't have to download
 // and crunch hundreds of thousands of bets. Same rules as filters.js: pre-game, first alert per pick, alert-time data.
 try {
   const FL = createRequire(import.meta.url)("./filters.js");
   const picks = FL.presetPicks(Object.values(ledger));
+  picks.forEach(e => { e.wn = walletCountAt(e.wallet, e.ts); });
   const tenDays = now() - 10 * 86400;
   const PB = [[0, .4, "Under 40¢"], [.4, .5, "40–49¢"], [.5, .6, "50–59¢"], [.6, .7, "60–69¢"], [.7, .8, "70–79¢"], [.8, .9, "80–89¢"], [.9, 1.01, "90¢+"]];
   const SB = [[0, 50, "Under 50"], [50, 60, "50–59"], [60, 70, "60–69"], [70, 80, "70–79"], [80, 101, "80+"]];
