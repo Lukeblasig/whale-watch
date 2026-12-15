@@ -722,12 +722,6 @@ async function loadHosted(){
   ledger = L;
   const staleMin = (Date.now() / 1000 - feed.updated) / 60;
   window.__kErr = ` Server log updated ${ago(feed.updated)}${staleMin > 45 ? " (later than usual; GitHub sometimes delays scheduled runs)" : ""}.`;
-  const kd = storeIndex && storeIndex.meta && storeIndex.meta.kalshi;
-  if (kd){
-    if (!kd.markets) window.__kErr += ` Kalshi: no sports markets found${kd.errors && kd.errors.length ? " (" + kd.errors[0] + ")" : ""}.`;
-    else if (!kd.bigFills) window.__kErr += ` Kalshi: ${kd.markets} sports markets, ${kd.tradesScanned} trades in 24h, none over $1k${kd.tradeErrors ? `, ${kd.tradeErrors} trade requests failed (${kd.errors[kd.errors.length - 1] || ""})` : ""}.`;
-    else window.__kErr += ` Kalshi: ${kd.bigFills} big fills from ${kd.markets} markets.`;
-  }
   trades = (feed.trades || []).sort((a, b) => b.timestamp - a.timestamp);
   posMap = buildPositions(trades);
   buildLeagues(); render();
