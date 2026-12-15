@@ -50,6 +50,7 @@ button,select,input{font:inherit;color:inherit}
 .btn:disabled{opacity:.5}
 .hbtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 @media (max-width:600px){header{flex-wrap:wrap}.hbtns{width:100%;justify-content:flex-start}h1{font-size:40px}}
+.controls[hidden]{display:none}
 .controls{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:10px;margin-bottom:14px}
 .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .row > span{color:var(--muted);font-size:13px;min-width:74px}
@@ -58,6 +59,8 @@ button,select,input{font:inherit;color:inherit}
 .chip.sharp[aria-pressed="true"]{background:var(--sharp);border-color:var(--sharp);color:var(--sharp-ink)}
 select{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:5px 8px;color:var(--ink)}
 :focus-visible{outline:2px solid var(--buy);outline-offset:2px}
+.tabbar{display:flex;gap:8px;align-items:center;margin:4px 0 10px}
+.tabbar .tabs{margin:0;flex:1}
 .tabs{display:flex;gap:4px;margin:4px 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px}
 .tab{flex:1;background:transparent;border:0;border-radius:999px;padding:8px;font-weight:600;cursor:pointer;color:var(--muted)}
 .tab[aria-selected="true"]{background:var(--buy);color:var(--chip-on-ink)}
@@ -206,6 +209,9 @@ td .caret{display:inline-block;width:14px;color:var(--muted);font:500 12px var(-
 .rp .hint{color:var(--muted);font-size:12px;margin-top:10px}
 .plist{display:grid;gap:8px;padding:2px 0 8px 14px;border-left:3px solid var(--win);margin-left:10px}
 .pnote{color:var(--muted);font-size:12.5px;margin:4px 2px}
+.match{font-size:12.5px;color:var(--muted);margin:10px 2px 4px}
+.match b{color:var(--ink);font-weight:600}
+.match .pos{color:var(--win);font-weight:700}
 .presetbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--win);border-radius:12px;padding:10px 12px}
 @media (max-width:520px){.preset{grid-template-columns:22px 1fr auto}.plive{grid-column:2 / -1;text-align:left;display:flex;gap:6px;align-items:baseline;font-size:18px}.plive small{display:inline}}
 .kick{font-weight:600;font-size:12px;border-radius:6px;padding:1px 7px}
@@ -227,13 +233,11 @@ footer{color:var(--muted);font-size:12px;margin-top:22px}
     </div>
     <div class="hbtns">
       <button class="btn icon" id="themeBtn" aria-label="Switch theme">☀</button>
-      <a class="btn ghost" href="tracker.html" style="text-decoration:none">Paper trader</a>
-      <button class="btn rec" id="recBtn">Recommended settings</button>
       <button class="btn" id="refresh">Refresh</button>
     </div>
   </header>
 
-  <div class="controls">
+  <div class="controls" id="controls" hidden>
     <div class="row" id="minRow"><span>Min bet</span></div>
     <div class="row" id="scoreRow"><span>Min score</span></div>
     <div class="row" id="venueRow"><span>Venue</span></div>
@@ -270,11 +274,14 @@ footer{color:var(--muted);font-size:12px;margin-top:22px}
     </div>
   </div>
 
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" data-tab="best">Best filters</button>
-    <button class="tab" role="tab" data-tab="tape">Bet tape</button>
-    <button class="tab" role="tab" data-tab="cons">Consensus</button>
-    <button class="tab" role="tab" data-tab="results">Results</button>
+  <div class="tabbar">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="best">Best filters</button>
+      <button class="tab" role="tab" data-tab="tape">Bet tape</button>
+      <button class="tab" role="tab" data-tab="cons">Consensus</button>
+      <button class="tab" role="tab" data-tab="results">Results history</button>
+    </div>
+    <button class="btn ghost" id="ctlBtn" aria-expanded="false" aria-controls="controls" hidden>Filters</button>
   </div>
   <div class="status" id="status">Loading…</div>
   <div class="list" id="out"></div>
@@ -315,6 +322,7 @@ for (const k of ["league", "rLeague"]) if (!Array.isArray(state[k])) state[k] = 
 if (!state.v7){ state.hideStarted = true; state.preset = "soc6090agree"; state.v7 = true; }
 if (!state.v6){ state.v6 = true; }
 if (!state.v5){ Object.assign(state, RECOMMENDED); state.tab = "best"; state.v5 = true; }
+if (!state.v8){ state.preset = ""; state.tab = "best"; state.hideStarted = true; state.bestView = "all"; state.v8 = true; }
 if (state.wwMin === undefined) state.wwMin = state.ww50 ? 50 : 0;
 if (!state.v2){ state.sort = "score"; state.v2 = true; }
 if (!state.proxy && !state.proxyCleared) state.proxy = "https://wandering-brook-9f12.luke-blasig.workers.dev";
@@ -628,6 +636,8 @@ function applyTrades(list){
   buildLeagues(); render();
 }
 let storeBase = null, storeIndex = null, loadedMonths = [], wantAllMonths = false;
+// Every Best filter's record, worked out by the collector over all saved results (best.json)
+let bestData = null, ledgerLoaded = false;
 function dataBases(){
   const b = [];
   if (location.hostname.endsWith(".github.io")){
@@ -674,14 +684,17 @@ async function loadHosted(){
   if (storeIndex){
     const months = storeIndex.months || [];
     loadedMonths = wantAllMonths ? months : months.slice(-2);
-    // nothing new since the last load: keep everything as it is
-    const loadKey = storeIndex.updated + "|" + loadedMonths.join(",");
-    if (loadKey === lastLoadKey && ledger && Object.keys(ledger).length) return true;
-    // busy months are saved as several part files (settled-2026-11.1.json, .2, ...)
-    const files = loadedMonths.flatMap(m => (storeIndex.parts || {})[m] || [m]);
-    const [f, pend, ...ms] = await Promise.all([fetchJ(storeBase + "feed.json"), fetchJ(storeBase + "pending.json").catch(() => ({})),
-      ...files.map(k => loadPart(k).catch(() => ({})))]);
-    feed = f; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
+    // Past results (hundreds of thousands of bets) only load when Results history is open; everything else is light
+    const needLedger = state.tab === "results";
+    const loadKey = storeIndex.updated + "|" + (needLedger ? loadedMonths.join(",") : "light");
+    if (loadKey === lastLoadKey) return true;
+    if (needLedger) setStatus("Loading past results…");
+    const files = needLedger ? loadedMonths.flatMap(m => (storeIndex.parts || {})[m] || [m]) : [];
+    const [f, best, pend, ...ms] = await Promise.all([fetchJ(storeBase + "feed.json"), fetchJ(storeBase + "best.json").catch(() => null),
+      needLedger ? fetchJ(storeBase + "pending.json").catch(() => ({})) : {}, ...files.map(k => loadPart(k).catch(() => ({})))]);
+    feed = f; if (best) bestData = best; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
+    if (!needLedger && ledgerLoaded) L = ledger;
+    if (needLedger) ledgerLoaded = true;
     lastLoadKey = loadKey;
   } else {
     let f;
@@ -805,7 +818,7 @@ function filtered(){
 }
 
 /* ---------- best filters (presets) ---------- */
-// The Best filter rules live in filters.js, shared with the auto-bettor (bot/) so the two can never disagree.
+// The Best filter rules live in filters.js, shared with the collector (which writes best.json) so the two can never disagree.
 const { SOCCER, PRESETS, flowOf, normL, normP, PRE_ONLY, upcoming, venueOk, gameKey, netUnits } = window.WWFilters;
 let pickCache = { src: null, n: -1, list: [] };
 // Every settled bet that can count, oldest first; each filter keeps the first alert per market side that matched it
@@ -827,16 +840,13 @@ function presetTrades(pr){
 }
 let openPreset = null;
 // Settled records only change when new results load; work them out once per load, not on every click
-let recCache = { src: null, recs: null };
 function presetStats(){
-  const picks = presetPicks();
-  if (recCache.src !== picks) recCache = { src: picks, recs: new Map(PRESETS.map(pr => [pr.id, WWFilters.presetRecord(pr, picks)])) };
+  const recs = new Map(((bestData && bestData.filters) || []).map(f => [f.id, f]));
   const livePos = [...posMap.values()].filter(p => p.usd >= 1000 && p.q >= 0.03 && p.q <= 0.97 && (!PRE_ONLY || upcoming(p))).map(p => normP(p));
-  return PRESETS.map(pr => ({ ...pr, ...recCache.recs.get(pr.id), name: pr.name,
-    live: livePos.filter(b => venueOk(pr, b.venue) && pr.t(b)).length })).sort((a, b) => (b.n >= 10) - (a.n >= 10) || b.roi - a.roi);
+  return PRESETS.filter(pr => recs.has(pr.id)).map(pr => ({ ...pr, ...recs.get(pr.id), name: pr.name, live: livePos.filter(b => venueOk(pr, b.venue) && pr.t(b)).length }))
+    // a filter that loses money after fees isn't a best filter, however small or big its sample
+    .filter(s => s.n > 0 && s.net > 0).sort((a, b) => b.net - a.net);
 }
-const ZONES = [["", "All prices"], ["lo", "Under 60¢"], ["hi", "60¢ and up"]];
-const presetZone = s => { const qs = s.list.map(e => e.q); if (!qs.length) return ""; const avg = qs.reduce((a, b) => a + b, 0) / qs.length; return avg < .6 ? "lo" : "hi"; };
 let panelPreset = null, bestShown = [];
 const wideScreen = () => matchMedia("(min-width:1240px)").matches;
 function setResPanel(id){
@@ -861,78 +871,75 @@ function openResSheet(id){
   bg.querySelector(".x").focus();
 }
 function resultsHTML(s){
-  const list = [...s.list].sort((a, b) => a.ts - b.ts);
-  const n = list.length, sumU = l => l.reduce((a, e) => a + (e.units || 0), 0);
-  const w = list.filter(e => e.result === "W").length, l = list.filter(e => e.result === "L").length, pu = n - w - l;
-  const u = sumU(list), roi = n ? u / n * 100 : 0, avgQ = n ? list.reduce((a, e) => a + e.q, 0) / n : 0;
   const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
   const sg = v => (v > 0 ? "+" : "") + v.toFixed(1);
   const tag = (s.venues || ["Polymarket"]).join(" + ");
-  // cumulative units chart
   let chart = "";
-  if (n >= 2){
-    let c = 0; const pts = [0, ...list.map(e => c += (e.units || 0))];
+  const pts = s.curve || [];
+  if (pts.length >= 2){
     const lo = Math.min(0, ...pts), hi = Math.max(0, ...pts), span = hi - lo || 1, W = 360, H = 96, pad = 8;
     const x = i => pad + i / (pts.length - 1) * (W - 2 * pad), y = v => pad + (hi - v) / span * (H - 2 * pad);
-    chart = `<h4>Profit over time (units)</h4><svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Running profit, ending at ${sg(u)} units">
+    chart = `<h4>Profit over time (units)</h4><svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Running profit, ending at ${sg(s.u)} units">
       <line x1="${pad}" x2="${W - pad}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <polyline fill="none" stroke="${u >= 0 ? "var(--win)" : "var(--sell)"}" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="${pts.map((v, i) => x(i).toFixed(1) + "," + y(v).toFixed(1)).join(" ")}"/></svg>`;
+      <polyline fill="none" stroke="${s.u >= 0 ? "var(--win)" : "var(--sell)"}" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="${pts.map((v, i) => x(i).toFixed(1) + "," + y(v).toFixed(1)).join(" ")}"/></svg>`;
   }
-  const table = (title, keyFn, order) => {
-    const g = new Map(); list.forEach(e => { const k = keyFn(e); if (!g.has(k)) g.set(k, []); g.get(k).push(e); });
-    if (g.size < 2) return "";
-    const keys = order ? order.filter(k => g.has(k)) : [...g.keys()].sort((a, b) => g.get(b).length - g.get(a).length);
-    const maxAbs = Math.max(...keys.map(k => Math.abs(sumU(g.get(k)) / g.get(k).length * 100)), 1);
-    return `<h4>${title}</h4><table>${keys.map(k => { const L = g.get(k), uu = sumU(L), r = uu / L.length * 100;
-      return `<tr><td>${esc(k)}</td><td class="n">${L.filter(e => e.result === "W").length}-${L.filter(e => e.result === "L").length}</td><td class="n ${cls(uu)}">${sg(uu)}u</td><td class="n ${cls(r)}">${sg(r)}%<span class="barbox"><span class="bar" style="width:${Math.max(3, Math.round(Math.abs(r) / maxAbs * 36))}px;background:${r >= 0 ? "var(--win)" : "var(--sell)"}"></span></span></td></tr>`; }).join("")}</table>`;
+  const table = (title, rows, monthLabels) => {
+    if (!rows || rows.length < 2) return "";
+    const maxAbs = Math.max(...rows.map(r => Math.abs(r[4] / r[1] * 100)), 1);
+    return `<h4>${title}</h4><table>${rows.map(([k, n, w, l, u]) => { const r = u / n * 100;
+      const label = monthLabels ? new Date(k + "-15").toLocaleDateString([], { month: "short", year: "numeric" }) : k;
+      return `<tr><td>${esc(label)}</td><td class="n">${w}-${l}</td><td class="n ${cls(u)}">${sg(u)}u</td><td class="n ${cls(r)}">${sg(r)}%<span class="barbox"><span class="bar" style="width:${Math.max(3, Math.round(Math.abs(r) / maxAbs * 36))}px;background:${r >= 0 ? "var(--win)" : "var(--sell)"}"></span></span></td></tr>`; }).join("")}</table>`;
   };
-  const PB = [[0, .4, "Under 40¢"], [.4, .5, "40–49¢"], [.5, .6, "50–59¢"], [.6, .7, "60–69¢"], [.7, .8, "70–79¢"], [.8, .9, "80–89¢"], [.9, 1.01, "90¢+"]];
-  const SB = [[0, 50, "Under 50"], [50, 60, "50–59"], [60, 70, "60–69"], [70, 80, "70–79"], [80, 101, "80+"]];
-  const band = (B, v) => (B.find(([a, b]) => v >= a && v < b) || B[B.length - 1])[2];
-  const mon = e => new Date(e.ts * 1000).toLocaleDateString([], { month: "short", year: "numeric" });
-  const months = [...new Set(list.map(mon))];
-  const recent = list.slice(-12).reverse();
-  const net = n ? list.reduce((a, e) => a + netUnits(e), 0) / n * 100 : 0;
-  return `<h3>${esc(s.name)}</h3><div class="rpsub">${esc(tag)} · pre-game · first alert per pick, judged on what was known at the alert</div>
+  const pu = s.n - s.w - s.l;
+  return `<h3>${esc(s.name)}</h3><div class="rpsub">${esc(tag)}, pre-game bets, first alert per pick, judged on what was known at the alert</div>
     <div class="rpstats">
-      <div>${w}-${l}${pu ? "-" + pu : ""}<small>${n} settled bets</small></div>
-      <div class="${cls(u)}">${sg(u)}u<small>profit, 1u each</small></div>
-      <div class="${cls(roi)}">${sg(roi)}%<small>ROI at whale's price</small></div>
-      <div class="${cls(net)}">${sg(net)}%<small>ROI after fees, 1¢ worse</small></div>
-      <div>${n ? american(avgQ) : "—"}<small>avg odds</small></div>
+      <div>${s.w}-${s.l}${pu ? "-" + pu : ""}<small>${s.n} settled bets</small></div>
+      <div class="${cls(s.net)}">${sg(s.net)}%<small>ROI after fees, 1¢ worse</small></div>
+      <div class="${cls(s.roi)}">${sg(s.roi)}%<small>ROI at whale's price</small></div>
+      <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
+      <div>${s.avgQ != null ? american(s.avgQ) : "—"}<small>avg odds</small></div>
       <div>${s.live}<small>live now</small></div>
     </div>
-    <div>${n ? signal(list) : ""}</div>
-    ${n ? chart : `<p class="hint">No settled bets yet.</p>`}
-    ${table("By price", e => band(PB, e.q), PB.map(b => b[2]).reverse())}
-    ${table("By score", e => band(SB, normL(e).score), SB.map(b => b[2]))}
-    ${table("By venue", e => venueOf(e))}
-    ${table("By league", e => e.league || "Other")}
-    ${table("By month", mon, [...months].reverse())}
-    ${recent.length ? `<h4>Latest results</h4>${recent.map(e => `<div class="rl"><span class="res ${e.result}">${e.result}</span>
-      <span>@ ${Math.round(e.q * 100)}¢ (${american(e.q)}) · score ${normL(e).score}</span><span class="${cls(e.units || 0)}">${sg(e.units || 0)}u</span>
-      <span class="t" title="${esc(e.title || "")}">${esc(e.title || "")}</span><span class="t">${new Date(e.ts * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</span></div>`).join("")}` : ""}`;
+    <div>${sigHTML(s.signal)}${s.recent && s.recent.n ? ` <span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
+    ${chart}
+    ${table("By price", s.byPrice)}
+    ${table("By score", s.byScore)}
+    ${table("By venue", s.byVenue)}
+    ${table("By league", s.byLeague)}
+    ${table("By month", s.byMonth, true)}
+    ${s.latest && s.latest.length ? `<h4>Latest results</h4>${s.latest.map(e => `<div class="rl"><span class="res ${e.r}">${e.r}</span>
+      <span>@ ${Math.round(e.q * 100)}¢ (${american(e.q)}), score ${e.s}</span><span class="${cls(e.u)}">${sg(e.u)}u</span>
+      <span class="t" title="${esc(e.t)}">${esc(e.t)}</span><span class="t">${new Date(e.ts * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</span></div>`).join("")}` : ""}`;
 }
+const sigHTML = g => !g ? "" : `<span class="sig ${g.key === "up" ? "up" : g.key === "down" ? "down" : g.key === "maybe" ? "maybe" : "few"}">${esc(g.label)}</span>`;
 // A filter whose last 10 days lost money (20+ bets, after fees) says so next to its overall signal
-function recentTag(list){
-  const since = Date.now() / 1000 - 10 * 86400, r = list.filter(e => e.ts >= since);
-  if (r.length < 20) return "";
-  const net = r.reduce((a, e) => a + netUnits(e), 0) / r.length * 100;
-  return net < 0 ? ` <span class="sig down" title="${r.length} bets in the last 10 days, after fees">Down ${Math.round(-net)}% last 10 days</span>` : "";
-}
+const recentTag = s => s.recent && s.recent.n >= 20 && s.recent.net < 0 ? ` <span class="sig down" title="${s.recent.n} bets in the last 10 days, after fees">Down ${Math.round(-s.recent.net)}% last 10 days</span>` : "";
 function renderBest(out){
-  const st = presetStats().filter(s => !state.bestZone || presetZone(s) === state.bestZone);
-  setStatus(`Best pre-game filters, ranked by ROI on settled bets placed before the game. Tap one to drop down bets on games that haven't started yet, or hit Results for its full breakdown.${window.__kErr || ""}`);
-  const bs = badgeSharps(), crowd = crowdIndex();
+  if (!bestData){ out.innerHTML = `<div class="empty">Loading filter records…</div>`; return; }
+  const st = presetStats(), bs = badgeSharps(), crowd = crowdIndex();
+  const view = state.bestView === "live" ? "live" : "all";
   const sortS = l => l.sort((a, b) => (posMap.get(b.pos)?.score || 0) - (posMap.get(a.pos)?.score || 0) || b.timestamp - a.timestamp);
-  out.innerHTML = `<div class="row" style="margin-bottom:4px">${ZONES.map(([v, l]) => `<button class="chip" data-zone="${v}" aria-pressed="${(state.bestZone || "") === v}">${l}</button>`).join("")}</div>` + st.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
+  // every bet on a game that hasn't started that matches at least one best filter, shown once, under its best filter
+  const liveRows = () => { const by = new Map();
+    st.forEach(s => presetTrades(s).forEach(t => { const r = by.get(t.pos); if (r) r.also.push(s); else by.set(t.pos, { t, best: s, also: [] }); }));
+    return [...by.values()].sort((a, b) => b.best.net - a.best.net || (posMap.get(b.t.pos)?.score || 0) - (posMap.get(a.t.pos)?.score || 0)); };
+  const live = liveRows();
+  setStatus(`${st.length} filters that made money after fees, best first. Records cover all ${(bestData.settled || 0).toLocaleString()} saved bets.${window.__kErr || ""}`);
+  const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All best filters</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${live.length})</button></div>`;
+  if (view === "live"){
+    out.innerHTML = chips + (live.length ? live.map(({ t, best, also }) => `<div class="match">Matches <b>${esc(best.name)}</b> <span class="pos">+${best.net.toFixed(1)}%</span>${also.length ? ` and ${also.length} more` : ""}</div>${betCard(t, bs, crowd)}`).join("")
+      : `<div class="empty">No bets from the best filters on games that haven't started. New ones show up as whales bet; check back in a bit.</div>`);
+  } else {
+    out.innerHTML = chips + st.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
       <span class="prank">${i + 1}</span>
-      <span class="pmain"><span class="pname">${esc(s.name)}${(s.venues || []).includes("Kalshi") ? ` <span class="badge rec">${s.venues.includes("Polymarket") ? "Poly + Kalshi" : "Kalshi only"}</span>` : ""}${s.id === RECOMMENDED.preset ? ` <span class="badge rec">Recommended</span>` : ""}</span>
-        <span class="psub">${s.w}-${s.l} on ${s.n} bets ${s.n >= 10 && s.n < 60 && s.roi >= 15 && s.signal.key !== "up" ? `<span class="badge hot">Hot · small sample</span>` : signal(s.list)}${recentTag(s.list)}</span></span>
-      <span class="proi ${s.roi > 0 ? "pos" : s.roi < 0 ? "neg" : ""}">${s.roi > 0 ? "+" : ""}${s.roi.toFixed(1)}%<small>ROI</small></span>
+      <span class="pmain"><span class="pname">${esc(s.name)}${(s.venues || []).includes("Kalshi") ? ` <span class="badge rec">${s.venues.includes("Polymarket") ? "Poly + Kalshi" : "Kalshi only"}</span>` : ""}</span>
+        <span class="psub">${s.w}-${s.l} on ${s.n} bets ${s.n >= 10 && s.n < 60 && s.net >= 15 && s.signal.key !== "up" ? `<span class="badge hot">Hot, small sample</span>` : sigHTML(s.signal)}${recentTag(s)}</span></span>
+      <span class="proi pos">+${s.net.toFixed(1)}%<small>ROI after fees</small></span>
       <span class="plive ${s.live ? "has" : ""}">${s.live}<small>live now ${s.id === openPreset ? "▴" : "▾"}</small></span>
     </button><button class="pres ${s.id === panelPreset ? "on" : ""}" data-res="${s.id}" aria-label="Show results for ${esc(s.name)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results</button></div>${s.id === openPreset ? (() => { const l = sortS(presetTrades(s));
-      return `<div class="plist">${l.length ? l.slice(0, 60).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">No bets match this filter${PRE_ONLY ? " on games that haven't started yet" : " in the last 24 hours"}. Check back in a couple of hours.</div>`}</div>`; })() : ""}</div>`).join("") + `<p class="pnote">ROI is what risking 1 unit on every past bet in the filter would have made at the whale's price, one bet per pick. Best filters use Polymarket bets unless tagged "Poly + Kalshi" or "Kalshi only"; Kalshi is only included where it has built its own record. "Live now" counts matching bets from the last 24 hours${PRE_ONLY ? " on games that haven't started" : ""}. Pre-game records only cover bets logged since early October, when start times began being saved. Filters with under 10 settled bets sink to the bottom; "Hot · small sample" marks filters under 60 bets with +15% ROI or better.</p>`;
+      return `<div class="plist">${l.length ? l.slice(0, 60).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">No bets match this filter on games that haven't started yet. Check back in a couple of hours.</div>`}</div>`; })() : ""}</div>`).join("")
+      + `<p class="pnote">Only filters that made money after fees are listed, ranked by ROI after Polymarket's or Kalshi's fee and a fill 1¢ worse than the whale's. Records count each pick once (the first alert that matched), only bets placed before the game, across every saved result. Small samples stay in; "Hot, small sample" marks ones under 60 bets at +15% or better. "Live now" counts matching bets on games that haven't started.</p>`;
+  }
   bestShown = st;
   if (!st.some(s => s.id === panelPreset)) panelPreset = (st.find(s => s.id === openPreset) || st[0] || {}).id || null;
   showResPanel();
@@ -941,7 +948,7 @@ function renderBest(out){
     b.onfocus = () => { if (wideScreen()) setResPanel(b.dataset.res); };
     b.onclick = () => { if (wideScreen()) setResPanel(b.dataset.res); else openResSheet(b.dataset.res); };
   });
-  out.querySelectorAll("[data-zone]").forEach(b => b.onclick = () => { state.bestZone = b.dataset.zone; save(); render(); });
+  out.querySelectorAll("[data-bview]").forEach(b => b.onclick = () => { state.bestView = b.dataset.bview; save(); render(); });
   out.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => { openPreset = openPreset === b.dataset.preset ? null : b.dataset.preset; render(); });
 }
 
@@ -986,7 +993,11 @@ function render(){
   document.body.classList.toggle("on-best", state.tab === "best");
   const out = $("#out");
   const pr = state.preset && PRESETS.find(x => x.id === state.preset);
-  $(".controls").hidden = state.tab === "results" || state.tab === "best" || (state.tab === "tape" && !!pr);
+  const ctlTab = state.tab === "tape" || state.tab === "cons";
+  $("#ctlBtn").hidden = !ctlTab;
+  $("#controls").hidden = !ctlTab || !state.showControls;
+  $("#ctlBtn").setAttribute("aria-expanded", String(ctlTab && !!state.showControls));
+  if (state.tab === "results" && !ledgerLoaded && hosted){ out.innerHTML = `<div class="empty">Loading past results…</div>`; refresh(); return; }
   if (state.tab === "results") return renderResults(out);
   if (state.tab === "best") return renderBest(out);
   const list = filtered();
@@ -1315,9 +1326,6 @@ function syncControls(){
   document.querySelectorAll("#sortRow .chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === state.sort)));
   document.querySelectorAll("#gameRow .chip").forEach(b => b.setAttribute("aria-pressed", String((b.dataset.v === "1") === !!state.hideStarted)));
   document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === state.tab)));
-  const isRec = Object.keys(RECOMMENDED).every(k => JSON.stringify(state[k]) === JSON.stringify(RECOMMENDED[k]));
-  $("#recBtn").classList.toggle("on", isRec);
-  $("#recBtn").textContent = isRec ? "✓ Recommended settings" : "Recommended settings";
 }
 $("#minRow").insertAdjacentHTML("beforeend", MINS.map(v => `<button class="chip" data-v="${v}">${money(v)}+</button>`).join(""));
 $("#scoreRow").insertAdjacentHTML("beforeend", SCORE_MINS.map(v => `<button class="chip" data-v="${v}">${v ? v + "+" : "Any"}</button>`).join(""));
@@ -1356,10 +1364,7 @@ function setAuto(on){
   clearInterval(timer); if (on) timer = setInterval(refresh, 60000);
 }
 $("#auto").onclick = () => { setAuto(!state.auto); syncControls(); };
-$("#recBtn").onclick = () => {
-  Object.assign(state, RECOMMENDED); state.tab = "tape"; save();
-  setAuto(true); syncControls(); render();
-};
+$("#ctlBtn").onclick = () => { state.showControls = !state.showControls; save(); render(); };
 function applyTheme(){
   document.documentElement.dataset.theme = state.theme === "light" ? "light" : "dark";
   $("#themeBtn").textContent = state.theme === "light" ? "☾" : "☀";

@@ -3,6 +3,7 @@
 // and writes data/feed.json (recent bets) and data/ledger.json (every logged bet + result).
 import fs from "node:fs";
 import { execSync } from "node:child_process";
+import { createRequire } from "node:module";
 
 const DATA = "https://data-api.polymarket.com";
 const GAMMA = "https://gamma-api.polymarket.com";
@@ -490,7 +491,7 @@ feedTrades.forEach(t => {
 
 // write: pending.json + settled-YYYY-MM.json per month + feed.json + index.json
 // Bets saved before a0 existed: rebuild the money flow as it stood about 15 minutes after the bet (about when an
-// alert went out), counting only other big bets placed by then and before the start. Checked against the paper bot's
+// alert went out), counting only other big bets placed by then and before the start. Checked against the earlier test bot's
 // real alert-time snapshots: this matched the alert's flow label 80% of the time, the saved label 59%.
 {
   const ALERT_LAG = 15 * 60, byMkt = new Map(); let rebuilt = 0;
@@ -593,6 +594,37 @@ if (elapsed() > 640) skipped.push("Polymarket US links"); else try {
   console.log(`Polymarket US: ${usEv.length} games listed, ${Object.keys(usLinks).length} of ${intl.size} polymarket.com games matched.`);
 } catch (e) { errors.push("Polymarket US links: " + e.message); }
 fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, trades: feedTrades }));
+// best.json: every Best filter's record over ALL saved results, worked out here once so the page doesn't have to download
+// and crunch hundreds of thousands of bets. Same rules as filters.js: pre-game, first alert per pick, alert-time data.
+try {
+  const FL = createRequire(import.meta.url)("./filters.js");
+  const picks = FL.presetPicks(Object.values(ledger));
+  const tenDays = now() - 10 * 86400;
+  const PB = [[0, .4, "Under 40¢"], [.4, .5, "40–49¢"], [.5, .6, "50–59¢"], [.6, .7, "60–69¢"], [.7, .8, "70–79¢"], [.8, .9, "80–89¢"], [.9, 1.01, "90¢+"]];
+  const SB = [[0, 50, "Under 50"], [50, 60, "50–59"], [60, 70, "60–69"], [70, 80, "70–79"], [80, 101, "80+"]];
+  const band = (B, v) => (B.find(([a, b]) => v >= a && v < b) || B[B.length - 1])[2];
+  const r2 = x => Math.round(x * 100) / 100;
+  const groupRows = (list, keyFn, order) => {
+    const g = new Map(); list.forEach(e => { const k = keyFn(e); const c = g.get(k) || { n: 0, w: 0, l: 0, u: 0 }; c.n++; if (e.result === "W") c.w++; else if (e.result === "L") c.l++; c.u += e.units || 0; g.set(k, c); });
+    const keys = order ? order.filter(k => g.has(k)) : [...g.keys()].sort((a, b) => g.get(b).n - g.get(a).n);
+    return keys.map(k => { const c = g.get(k); return [k, c.n, c.w, c.l, r2(c.u)]; });
+  };
+  const mon = e => new Date(e.ts * 1000).toISOString().slice(0, 7);
+  const filters = FL.PRESETS.map(pr => {
+    const r = FL.presetRecord(pr, picks), list = [...r.list].sort((a, b) => a.ts - b.ts);
+    const recent = list.filter(e => e.ts >= tenDays), rn = recent.length;
+    let c = 0; const pts = [0, ...list.map(e => c += (e.units || 0))];
+    const step = Math.max(1, Math.ceil(pts.length / 150)), curve = pts.filter((_, i) => i % step === 0 || i === pts.length - 1).map(r2);
+    return { id: pr.id, name: pr.name, venues: pr.venues || ["Polymarket"], n: r.n, w: r.w, l: r.l, u: r2(r.u), roi: r2(r.roi), net: r2(r.net),
+      avgQ: r.n ? r2(list.reduce((a, e) => a + e.q, 0) / r.n) : null, signal: { key: r.signal.key, label: r.signal.label, z: r.signal.z == null ? null : r2(r.signal.z) },
+      recent: { n: rn, net: rn ? r2(recent.reduce((a, e) => a + FL.netUnits(e), 0) / rn * 100) : null },
+      curve, byPrice: groupRows(list, e => band(PB, e.q), PB.map(b => b[2]).reverse()), byScore: groupRows(list, e => band(SB, FL.normL(e).score), SB.map(b => b[2])),
+      byVenue: groupRows(list, e => FL.venueOf(e)), byLeague: groupRows(list, e => e.league || "Other"), byMonth: groupRows(list, mon).sort((a, b) => b[0] < a[0] ? -1 : 1),
+      latest: list.slice(-12).reverse().map(e => ({ r: e.result, q: e.q, s: FL.normL(e).score, u: r2(e.units || 0), t: e.title || "", ts: e.ts })) };
+  });
+  fs.writeFileSync(`${STORE}/best.json`, JSON.stringify({ updated: meta.updated, settled: picks.length, filters }));
+  console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
+} catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));
 fs.writeFileSync(`${STORE}/index.json`, JSON.stringify({ updated: meta.updated, months: Object.keys(months).sort(), parts, lite, counts, pending: Object.keys(pending).length, meta }));
 console.log('Kalshi check:', JSON.stringify(kDiag));

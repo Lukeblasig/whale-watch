@@ -1,5 +1,5 @@
-/* Whale Watch filter rules, shared by the site (index.html) and the auto-bettor (bot/).
-   Edit the Best filters HERE ONLY, so the site and the bot can never disagree about what fired.
+/* Whale Watch filter rules, used by the site (index.html) and by the collector (collect.mjs), which works out every filter's record into best.json.
+   Edit the Best filters HERE ONLY, so the site and the collector can never disagree about what fired.
    Loads as a plain <script> in the browser (sets window.WWFilters) and via require() in Node. */
 (function (root) {
 "use strict";
