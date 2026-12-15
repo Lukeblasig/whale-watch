@@ -114,6 +114,11 @@
   // Filters use Polymarket only unless they list Kalshi too (only where Kalshi has its own track record)
   // The day each Best filter was added: bets after it are ones the filter never saw, the only honest test of it
   const ADDED = {"agree7090":1792708579,"soc60":1792708579,"soc50":1792708579,"allsoc50":1792708579,"epl50":1792708579,"lal50":1792708579,"mls50":1792708579,"p7080s70":1792708579,"soc6080":1792708579,"agree7080":1792708579,"agree6090":1792708579,"agree7090any":1792708579,"p7080s50":1792708579,"p7090noNFL":1792708579,"ten7080":1792708579,"live7080":1792708579,"esp7090":1792708579,"sharp7080":1792708579,"pre8090":1792708579,"p8090s50":1792708579,"socSharp4050":1792785935,"socSharp4050s50":1792785935,"soc4050s40":1792785935,"soc2560s60":1792785935,"soc4560agree":1792785935,"sharp4050":1792785935,"cfb5060":1792785935,"ucl4060":1792785935,"nba4060":1792785935,"soc7090agree40":1793598150,"socSharp4060agree60":1793598150,"socSharpAgree60":1793598150,"socSharp6090agree50":1793598150,"soc6090agree":1793598150,"socAgree40":1793598150,"soc8090ok":1793598150,"p8090ok":1793598150,"soc7090ok":1793598150,"sharp6090agree":1793598150,"p7090ok":1793598150,"ten70":1793984316,"ucl7090s60":1793984316,"osoc60agree":1793984316,"osoc4060s60agree":1793984316,"osoc70":1793984316,"ucl50agree":1793984316,"ucl4060agree":1793984316,"esp6090s70":1793984316,"esp4060agree":1793984316,"seraSharp50":1793984316,"sera6090agree":1793984316,"nbaSharp7090s60":1793984316,"uel7090s50":1793984316,"ufc5070":1793984316,"ten60":1794326688,"ten50":1794326688,"tenP70":1794328140,"tenP50":1794328140,"tenK70":1794328140,"tenK60":1794328140,"pmSharp3h":1794950707,"pmSharp3hML":1794950707,"flowAgree2080s70":1794950707,"sharp8090agree":1795110808,"sharp4060ml70":1795110808,"sharpMl70":1795110808,"soc4050ml40":1795110808,"socSharp4060ml40":1795110808,"soc7090s60":1795110808,"ten7090sharp3h":1795110808,"itf50":1795892501,"itf4060s50":1795892501,"liga7090s50":1795892501,"ten7090s50":1795892501,"osoc6090ml40":1795892501,"sharpMl7090s70_3h":1795892501,"uel8090ok3h":1795892501,"nba80":1797369183,"nhl70":1797369183,"nfl60":1797369183,"p5060s80":1797369542,"osocNS50":1797369542,"nhlSpr50":1797369542,"nhlSharp":1797369542,"nflSolo50":1797369542,"tenSharp50":1797369542,"cfbSolo50":1797369542,"bund":1797369542,"p3040solo50":1797369542,"newSharp":1797369858,"bundDog":1797369858,"bundLate":1797369858,"ufcWknd":1797369858};
+  // Which Best filters show: Proven = winning after fees on 20+ bets placed after it was added;
+  // Watching = 50+ bets at +3% or better all time, not down more than 5% since added
+  const TIERS = { PROVEN_MIN: 20, WATCH_MIN: 50, WATCH_ROI: 3 };
+  const tierOf = f => f.net > 0 && f.since && f.since.n >= TIERS.PROVEN_MIN && f.since.net > 0 ? "proven"
+    : f.n >= TIERS.WATCH_MIN && f.net >= TIERS.WATCH_ROI && !(f.since && f.since.n >= TIERS.PROVEN_MIN && f.since.net < -5) ? "watching" : null;
   // Polymarket only (Dec 15): Kalshi never held up after fees, so it is out of every filter and record
   const venueOk = (pr, v) => v === "Polymarket";
   const isJunk = e => e.junk || e.q < 0.03 || e.q > 0.97;
@@ -181,7 +186,7 @@
     ...PRESETS.map(pr => [pr.id, { id: pr.id, name: pr.name, firstPerMarket: false, t: e => { const b = normL(e); return venueOk(pr, b.venue) && pr.t(b); } }])
   ]);
 
-  const api = { SOCCER, PRESETS, flowOf, venueOf, normL, normP, PRE_ONLY, upcoming, venueOk, isJunk, presetPicks, pickKey, gameKey, netUnits, FEE_RATE, edgeSignal, presetRecord, liveEligible, ADDED, SLIP,
+  const api = { SOCCER, PRESETS, flowOf, venueOf, normL, normP, PRE_ONLY, upcoming, venueOk, isJunk, presetPicks, pickKey, gameKey, netUnits, FEE_RATE, edgeSignal, presetRecord, liveEligible, ADDED, SLIP, TIERS, tierOf,
     marketType, TRIAL_RULES, RULES };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.WWFilters = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

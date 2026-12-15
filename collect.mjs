@@ -636,7 +636,14 @@ try {
       latest: list.slice(-12).reverse().map(e => ({ r: e.result, q: e.q, s: FL.normL(e).score, u: r2(FL.netUnits(e)), t: e.title || "", ts: e.ts })) };
   });
   const sig = new Set(), uniq = filters.filter(f => { const k = f.n + "|" + f.w + "|" + f.u; if (sig.has(k)) return false; sig.add(k); return true; });
+  uniq.forEach(f => { f.tier = FL.tierOf(f); });
   fs.writeFileSync(`${STORE}/best.json`, JSON.stringify({ updated: meta.updated, settled: picks.filter(e => FL.venueOf(e) === "Polymarket").length, filters: uniq }));
+  // Every bet the shown Best filters counted, each pick once (its first alert), for Results history's "In Best filters" view
+  const inBest = {};
+  uniq.filter(f => f.tier).forEach(f => { const pr = FL.PRESETS.find(x => x.id === f.id);
+    FL.presetRecord(pr, picks).list.forEach(e => { const pk = FL.pickKey(e), cur = inBest[pk];
+      if (!cur) inBest[pk] = { k: e.key, ts: e.ts, f: [f.id] }; else { cur.f.push(f.id); if (e.ts < cur.ts) { cur.k = e.key; cur.ts = e.ts; } } }); });
+  fs.writeFileSync(`${STORE}/best-picks.json`, JSON.stringify({ updated: meta.updated, picks: Object.values(inBest).map(x => [x.k, x.f]) }));
   console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
 } catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));

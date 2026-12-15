@@ -325,6 +325,7 @@ if (!state.v7){ state.hideStarted = true; state.preset = "soc6090agree"; state.v
 if (!state.v6){ state.v6 = true; }
 if (!state.v5){ Object.assign(state, RECOMMENDED); state.tab = "best"; state.v5 = true; }
 if (!state.v10){ state.v10 = true; }
+if (!state.v12){ state.rBest = false; state.rBestV = "all"; state.v12 = true; }
 if (!state.v11){ if (["size", "timing"].includes(state.wwFactor)) state.wwFactor = "league"; state.rTiming = "pre"; delete state.rPre; state.v11 = true; }
 if (!state.v9){ state.venue = ""; state.rVenue = ""; if (state.sharpOnly === "k") state.sharpOnly = false; if (state.rWho === "sharpsK") state.rWho = "all"; if (state.wwFactor === "venue") state.wwFactor = "league"; state.v9 = true; }
 if (!state.v8){ state.preset = ""; state.tab = "best"; state.hideStarted = true; state.bestView = "all"; state.v8 = true; }
@@ -643,7 +644,7 @@ function applyTrades(list){
 }
 let storeBase = null, storeIndex = null, loadedMonths = [], wantAllMonths = false;
 // Every Best filter's record, worked out by the collector over all saved results (best.json)
-let bestData = null, ledgerLoaded = false, feedWn = null;
+let bestData = null, ledgerLoaded = false, feedWn = null, bestPicks = null;
 function dataBases(){
   const b = [];
   if (location.hostname.endsWith(".github.io")){
@@ -693,12 +694,14 @@ async function loadHosted(){
     loadedMonths = wantAllMonths ? months : months.slice(-2);
     // Past results (hundreds of thousands of bets) only load when Results history is open; everything else is light
     const needLedger = state.tab === "results";
+    if (needLedger && state.rBest) wantAllMonths = true;
     const loadKey = storeIndex.updated + "|" + (needLedger ? loadedMonths.join(",") : "light");
     if (loadKey === lastLoadKey) return true;
     if (needLedger) setStatus("Loading past results…");
     const files = needLedger ? loadedMonths.flatMap(m => (storeIndex.parts || {})[m] || [m]) : [];
     const [f, best, pend, ...ms] = await Promise.all([fetchJ(storeBase + "feed.json"), fetchJ(storeBase + "best.json").catch(() => null),
       needLedger ? fetchJ(storeBase + "pending.json").catch(() => ({})) : {}, ...files.map(k => loadPart(k).catch(() => ({})))]);
+    if (needLedger && !bestPicks) bestPicks = await fetchJ(storeBase + "best-picks.json").then(j => new Map(j.picks)).catch(() => null);
     feed = f; if (best) bestData = best; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
     // Polymarket only: Kalshi bets never held up after fees
     feed.trades = (feed.trades || []).filter(t => t.venue !== "Kalshi");
@@ -846,14 +849,14 @@ function presetTrades(pr){
 }
 let openPreset = null;
 // Settled records only change when new results load; work them out once per load, not on every click
-const PROVEN_MIN = 20, WATCH_MIN = 50, WATCH_ROI = 3;
+const { PROVEN_MIN, WATCH_MIN, WATCH_ROI } = WWFilters.TIERS;
 function presetStats(){
   const recs = new Map(((bestData && bestData.filters) || []).map(f => [f.id, f]));
   const livePos = [...posMap.values()].filter(p => p.usd >= 1000 && p.q >= 0.03 && p.q <= 0.97 && (!PRE_ONLY || upcoming(p))).map(p => normP(p));
   return PRESETS.filter(pr => recs.has(pr.id)).map(pr => ({ ...pr, ...recs.get(pr.id), name: pr.name, live: livePos.filter(b => venueOk(pr, b.venue) && pr.t(b)).length }))
     // Only filters still making money after fees on bets they never saw (placed after the filter was added), and overall
-    .map(s => ({ ...s, proven: !!(s.net > 0 && s.since && s.since.n >= PROVEN_MIN && s.since.net > 0) }))
-    .filter(s => s.proven || (s.n >= WATCH_MIN && s.net >= WATCH_ROI && !(s.since && s.since.n >= PROVEN_MIN && s.since.net < -5)))
+    .map(s => ({ ...s, proven: WWFilters.tierOf(s) === "proven" }))
+    .filter(s => WWFilters.tierOf(s))
     .sort((a, b) => b.proven - a.proven || (a.proven ? b.since.net - a.since.net : b.net - a.net));
 }
 let panelPreset = null, bestShown = [];
@@ -1151,7 +1154,7 @@ function renderResults(out){
   const all = Object.values(ledger);
   const leagues = [...new Set(all.map(e => e.league))].filter(l => !tinyLeagues.has(l)).sort();
   const junkCount = all.filter(e => isJunk(e)).length;
-  let rows = all.filter(e => timingOk(e) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
+  let rows = all.filter(e => (!state.rBest || (bestPicks && bestPicks.has(e.key))) && (state.rBest || timingOk(e)) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
     && (state.rWho === "all" || e.sharp || (state.rWho === "sharpsK" && venueOf(e) === "Kalshi")) && (state.incBackfill || e.source === "live") && (state.oldScores || e.sv === SCORE_VERSION));
   if (state.dedupe){
     const g = new Map();
@@ -1177,17 +1180,17 @@ function renderResults(out){
   const inB = id => {
     if (id === "pending") return pend;
     if (id.startsWith("g:")){ const fx = FACTORS[state.wwFactor]; const v = id.slice(2); return done.filter(e => e.score >= (state.wwMin || 0) && fx.fn(e) === v); }
-    if (id === "all") return done.filter(e => e.score >= 50);
+    if (id === "all") return state.rBest ? done : done.filter(e => e.score >= 50);
     const [lo, hi] = id.split("-").map(Number); return done.filter(e => e.score >= lo && e.score <= hi);
   };
   const tot = agg(inB("all"));
   const lastSettled = done.reduce((m, e) => Math.max(m, e.settledAt || 0), 0);
   const sortBy = (arr, s, get) => s ? arr.sort((x, y) => (get(y)[s.k] - get(x)[s.k]) * s.d) : arr;
-  const bks = sortBy(BUCKETS.map(([lo, hi]) => ({ id: lo + "-" + hi, label: `${lo}–${hi}`, a: agg(inB(lo + "-" + hi)) })), state.sortM, b => b.a);
+  const bks = sortBy((state.rBest ? [...BUCKETS, [40, 49], [0, 39]] : BUCKETS).map(([lo, hi]) => ({ id: lo + "-" + hi, label: `${lo}–${hi}`, a: agg(inB(lo + "-" + hi)) })), state.sortM, b => b.a);
   const thS = (tbl, label, k) => { const s = tbl === "m" ? state.sortM : state.sortW, on = s && s.k === k;
     return `<th><button class="thsort ${on ? "on" : ""}" data-sort="${tbl}:${k}" title="Sort by ${label}">${label}${on ? (s.d > 0 ? " ▼" : " ▲") : ""}</button></th>`; };
   const body = bks.map(b => line(b.label, b.a, "", b.id)).join("")
-    + line("All 50+", tot, "total", "all")
+    + line(state.rBest ? "All Best filter bets" : "All 50+", tot, "total", "all")
     + `<tr class="bkrow pend ${openBucket === "pending" ? "sel" : ""}" data-bk="pending"><td class="bk"><span class="caret">${openBucket === "pending" ? "▾" : "▸"}</span>Waiting</td><td>${pend.length}</td><td colspan="7" style="text-align:left">Games not finished yet. These move into the rows above once they settle.</td></tr>`;
   let panel = "";
   if (openBucket){
@@ -1242,12 +1245,13 @@ function renderResults(out){
       <div class="stats">
         <div class="stat"><b>${done.length.toLocaleString("en-US")}</b><small>settled bets</small></div>
         <div class="stat"><b>${pend.length.toLocaleString("en-US")}</b><small>waiting on games</small></div>
-        <div class="stat"><b>${tot.w}-${tot.l}</b><small>record at score 50+</small></div>
-        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit after fees, 1u each at 50+${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
+        <div class="stat"><b>${tot.w}-${tot.l}</b><small>record ${state.rBest ? "in Best filters" : "at score 50+"}</small></div>
+        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit after fees, 1u each${state.rBest ? "" : " at 50+"}${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
         <div class="stat"><b>${lastSettled ? ago(lastSettled) : "—"}</b><small>last result logged</small></div>
       </div>
       <div style="display:grid;gap:8px;margin-bottom:10px">
-        <div class="row"><span>Timing</span>${chips("rTiming", TIMING)}</div>
+        <div class="row"><span>Bets</span>${chips("rBestV", [["all", "All bets"], ["best", "In Best filters"]])}</div>
+        ${state.rBest ? "" : `<div class="row"><span>Timing</span>${chips("rTiming", TIMING)}</div>`}
         <div class="row"><span>Bettors</span>${chips("rWho", [["all", "Everyone"], ["sharps", "Sharps only"]])}</div>
         <div class="row"><span>Min bet</span>${chips("rMin", R_MINS.map(v => [v, money(v) + "+"]))}</div>
         <div class="row"><span>League</span>${mselHTML("mselRes", "rLeague", leagues.map(n => ({ name: n })))}</div>
@@ -1298,7 +1302,10 @@ function renderResults(out){
   });
   out.querySelectorAll("[data-bf]").forEach(b => b.onclick = () => { betFilter = b.dataset.bf; showAllBets = false; render(); });
   out.querySelectorAll("[data-rk]").forEach(b => b.onclick = () => {
-    const k = b.dataset.rk; state[k] = k === "rMin" ? Number(b.dataset.rv) : b.dataset.rv; save(); render();
+    const k = b.dataset.rk; if (k === "rBestV"){ state.rBest = b.dataset.rv === "best"; state.rBestV = b.dataset.rv; save();
+      if (state.rBest && (!wantAllMonths || !bestPicks)){ wantAllMonths = true; out.innerHTML = `<div class="empty">Loading every saved result…</div>`; lastLoadKey = ""; refresh(); return; }
+      render(); return; }
+    state[k] = k === "rMin" ? Number(b.dataset.rv) : b.dataset.rv; save(); render();
   });
   out.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
     const [tbl, k] = b.dataset.sort.split(":"), key = tbl === "m" ? "sortM" : "sortW", cur = state[key];
