@@ -857,7 +857,7 @@ function presetStats(){
     // Only filters still making money after fees on bets they never saw (placed after the filter was added), and overall
     .map(s => ({ ...s, proven: WWFilters.tierOf(s) === "proven" }))
     .filter(s => WWFilters.tierOf(s))
-    .sort((a, b) => b.proven - a.proven || (a.proven ? b.since.net - a.since.net : b.net - a.net));
+    .sort((a, b) => b.net - a.net);
 }
 let panelPreset = null, bestShown = [];
 const wideScreen = () => matchMedia("(min-width:1240px)").matches;
@@ -905,12 +905,12 @@ function resultsHTML(s){
   const pu = s.n - s.w - s.l;
   return `<h3>${esc(s.name)}</h3><div class="rpsub">Polymarket, pre-game, each pick once, after fees</div>
     <div class="rpstats">
-      <div class="${cls(s.since.net)}">${sg(s.since.net)}%<small>ROI since added</small></div>
-      <div>${s.since.w}-${s.since.l}<small>since ${new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</small></div>
-      <div>${s.live}<small>live now</small></div>
-      <div class="${cls(s.net)}">${sg(s.net)}%<small>ROI all time</small></div>
       <div>${s.w}-${s.l}${pu ? "-" + pu : ""}<small>all time</small></div>
+      <div class="${cls(s.net)}">${sg(s.net)}%<small>ROI after fees</small></div>
       <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
+      <div>${s.since && s.since.n ? `${s.since.w}-${s.since.l}` : "—"}<small>since added${s.added ? " " + new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" }) : ""}</small></div>
+      <div class="${s.since && s.since.n ? cls(s.since.net) : ""}">${s.since && s.since.n ? sg(s.since.net) + "%" : "—"}<small>ROI since added</small></div>
+      <div>${s.proven ? "Proven" : "Watching"}<small>${s.proven ? "winning on new bets" : "not proven on new bets yet"}</small></div>
     </div>
     <div>${s.recent && s.recent.n ? `<span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
     ${chart}
@@ -931,27 +931,18 @@ function renderBest(out){
   const st = presetStats(), bs = badgeSharps(), crowd = crowdIndex();
   const view = state.bestView === "live" ? "live" : "all";
   const sortS = l => l.sort((a, b) => (posMap.get(b.pos)?.score || 0) - (posMap.get(a.pos)?.score || 0) || b.timestamp - a.timestamp);
-  // every bet on a game that hasn't started that matches at least one best filter, shown once, under its best filter
-  const liveRows = () => { const by = new Map();
-    st.forEach(s => presetTrades(s).forEach(t => { const r = by.get(t.pos); if (r) r.also.push(s); else by.set(t.pos, { t, best: s, also: [] }); }));
-    return [...by.values()].sort((a, b) => b.best.net - a.best.net || (posMap.get(b.t.pos)?.score || 0) - (posMap.get(a.t.pos)?.score || 0)); };
-  const live = liveRows();
-  setStatus(`${st.filter(s => s.proven).length} proven, ${st.filter(s => !s.proven).length} watching. Pre-game, Polymarket, after fees.${window.__kErr || ""}`);
-  const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All best filters</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${live.length})</button></div>`;
-  if (view === "live"){
-    out.innerHTML = chips + (live.length ? live.map(({ t, best, also }) => `<div class="match">Matches <b>${esc(best.name)}</b> <span class="pos">+${best.net.toFixed(1)}%</span>${also.length ? ` and ${also.length} more` : ""}</div>${betCard(t, bs, crowd)}`).join("")
-      : `<div class="empty">No bets from the best filters on games that haven't started. New ones show up as whales bet; check back in a bit.</div>`);
-  } else {
-    out.innerHTML = chips + st.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
+  const liveN = st.filter(s => s.live).length;
+  const list = view === "live" ? st.filter(s => s.live) : st;
+  setStatus(`${st.length} filters, after fees.${window.__kErr || ""}`);
+  const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${liveN})</button></div>`;
+  out.innerHTML = chips + (list.length ? list.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
       <span class="prank">${i + 1}</span>
-      <span class="pmain"><span class="pname">${esc(s.name)}</span>
-        <span class="psub">${s.proven ? `<span class="badge up">Proven</span> ${s.since.w}-${s.since.l} since ${new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" })} · ${s.w}-${s.l} all time` : `<span class="badge maybe">Watching</span> ${s.w}-${s.l} all time${s.since && s.since.n ? ` · ${s.since.w}-${s.since.l} since added` : ""}`}${recentTag(s)}</span></span>
-      <span class="proi pos">+${(s.proven ? s.since.net : s.net).toFixed(1)}%<small>${s.proven ? "since added" : "all time"}</small></span>
-      <span class="plive ${s.live ? "has" : ""}">${s.live}<small>live now ${s.id === openPreset ? "▴" : "▾"}</small></span>
+      <span class="pmain"><span class="pname">${esc(s.name)}</span><span class="psub">${s.w}-${s.l}</span></span>
+      <span class="proi pos">+${s.net.toFixed(1)}%<small>ROI</small></span>
+      <span class="plive ${s.live ? "has" : ""}">${s.live}<small>live ${s.id === openPreset ? "▴" : "▾"}</small></span>
     </button><button class="pres ${s.id === panelPreset ? "on" : ""}" data-res="${s.id}" aria-label="Show results for ${esc(s.name)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results</button></div>${s.id === openPreset ? (() => { const l = sortS(presetTrades(s));
-      return `<div class="plist">${l.length ? l.slice(0, 60).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">No bets match this filter on games that haven't started yet. Check back in a couple of hours.</div>`}</div>`; })() : ""}</div>`).join("")
-      + `<p class="pnote">Proven: made money after fees on ${PROVEN_MIN}+ bets placed after it was added. Watching: ${WATCH_MIN}+ bets at +${WATCH_ROI}% or better all time, not yet proven on new bets. Pre-game only, each pick once.</p>`;
-  }
+      return `<div class="plist">${l.length ? l.slice(0, 60).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">No bets on games that haven't started.</div>`}</div>`; })() : ""}</div>`).join("")
+    : `<div class="empty">Nothing live right now.</div>`);
   bestShown = st;
   if (!st.some(s => s.id === panelPreset)) panelPreset = (st.find(s => s.id === openPreset) || st[0] || {}).id || null;
   showResPanel();
