@@ -1145,16 +1145,19 @@ function renderResults(out){
   const all = Object.values(ledger);
   const leagues = [...new Set(all.map(e => e.league))].filter(l => !tinyLeagues.has(l)).sort();
   const junkCount = all.filter(e => isJunk(e)).length;
-  let rows = all.filter(e => (!state.rBest || (bestPicks && bestPicks.has(e.key))) && (state.rBest || timingOk(e)) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
+  // "after added": only bets placed a day or more after a filter that counts them was added to the tool
+  const sinceOk = e => { const ids = bestPicks && bestPicks.get(e.key); return !!ids && ids.some(id => WWFilters.ADDED[id] && e.ts > WWFilters.ADDED[id] + 86400); };
+  let rows = all.filter(e => (!state.rBest || (bestPicks && bestPicks.has(e.key) && (state.rBestV !== "since" || sinceOk(e)))) && (state.rBest || timingOk(e)) && (state.showJunk || !isJunk(e)) && e.usd >= state.rMin && inLeagues(state.rLeague, e.league) && (!state.rVenue || venueOf(e) === state.rVenue)
     && (state.rWho === "all" || e.sharp || (state.rWho === "sharpsK" && venueOf(e) === "Kalshi")) && (state.incBackfill || e.source === "live") && (state.oldScores || e.sv === SCORE_VERSION));
   if (state.dedupe){
     const g = new Map();
     rows.forEach(e => {
       const k = venueOf(e) + "|" + e.conditionId + "|" + e.idx, c = g.get(k);
       if (!c){ g.set(k, { ...e, dup: 1, whale: e.whale || 0 }); return; }
-      c.dup++; c.usd += e.usd; c.whale += e.whale || 0; c.sharp = c.sharp || e.sharp; c.ts = Math.min(c.ts, e.ts);
-      if (!c.result && e.result) Object.assign(c, { result: e.result, units: e.units, settledAt: e.settledAt });
-      if (e.score > c.score) Object.assign(c, { score: e.score, q: e.q, units: e.result ? e.units : c.units });
+      c.dup++; c.usd += e.usd; c.whale += e.whale || 0;
+      if (!c.result && e.result) Object.assign(c, { result: e.result, settledAt: e.settledAt });
+      // keep the pick as it stood at its first alert (score, price, sharp), the way you'd have bet it
+      if (e.ts < c.ts) Object.assign(c, { ts: e.ts, score: e.score, q: e.q, sharp: e.sharp, units: e.result ? e.units : c.units });
     });
     rows = [...g.values()];
   }
@@ -1171,17 +1174,17 @@ function renderResults(out){
   const inB = id => {
     if (id === "pending") return pend;
     if (id.startsWith("g:")){ const fx = FACTORS[state.wwFactor]; const v = id.slice(2); return done.filter(e => e.score >= (state.wwMin || 0) && fx.fn(e) === v); }
-    if (id === "all") return state.rBest ? done : done.filter(e => e.score >= 50);
+    if (id === "all") return done;
     const [lo, hi] = id.split("-").map(Number); return done.filter(e => e.score >= lo && e.score <= hi);
   };
   const tot = agg(inB("all"));
   const lastSettled = done.reduce((m, e) => Math.max(m, e.settledAt || 0), 0);
   const sortBy = (arr, s, get) => s ? arr.sort((x, y) => (get(y)[s.k] - get(x)[s.k]) * s.d) : arr;
-  const bks = sortBy((state.rBest ? [...BUCKETS, [40, 49], [0, 39]] : BUCKETS).map(([lo, hi]) => ({ id: lo + "-" + hi, label: `${lo}–${hi}`, a: agg(inB(lo + "-" + hi)) })), state.sortM, b => b.a);
+  const bks = sortBy([...BUCKETS, [40, 49], [0, 39]].map(([lo, hi]) => ({ id: lo + "-" + hi, label: `${lo}–${hi}`, a: agg(inB(lo + "-" + hi)) })), state.sortM, b => b.a);
   const thS = (tbl, label, k) => { const s = tbl === "m" ? state.sortM : state.sortW, on = s && s.k === k;
     return `<th><button class="thsort ${on ? "on" : ""}" data-sort="${tbl}:${k}" title="Sort by ${label}">${label}${on ? (s.d > 0 ? " ▼" : " ▲") : ""}</button></th>`; };
   const body = bks.map(b => line(b.label, b.a, "", b.id)).join("")
-    + line(state.rBest ? "All Best filter bets" : "All 50+", tot, "total", "all")
+    + line(state.rBest ? "All Best filter bets" : "All bets", tot, "total", "all")
     + `<tr class="bkrow pend ${openBucket === "pending" ? "sel" : ""}" data-bk="pending"><td class="bk"><span class="caret">${openBucket === "pending" ? "▾" : "▸"}</span>Waiting</td><td>${pend.length}</td><td colspan="7" style="text-align:left">Games not finished yet. These move into the rows above once they settle.</td></tr>`;
   let panel = "";
   if (openBucket){
@@ -1236,12 +1239,12 @@ function renderResults(out){
       <div class="stats">
         <div class="stat"><b>${done.length.toLocaleString("en-US")}</b><small>settled bets</small></div>
         <div class="stat"><b>${pend.length.toLocaleString("en-US")}</b><small>waiting on games</small></div>
-        <div class="stat"><b>${tot.w}-${tot.l}</b><small>record ${state.rBest ? "in Best filters" : "at score 50+"}</small></div>
-        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit after fees, 1u each${state.rBest ? "" : " at 50+"}${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
+        <div class="stat"><b>${tot.w}-${tot.l}</b><small>record ${state.rBestV === "since" ? "since filters were added" : state.rBest ? "in Best filters" : ""}</small></div>
+        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit after fees, 1u each${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
         <div class="stat"><b>${lastSettled ? ago(lastSettled) : "—"}</b><small>last result logged</small></div>
       </div>
       <div style="display:grid;gap:8px;margin-bottom:10px">
-        <div class="row"><span>Bets</span>${chips("rBestV", [["all", "All bets"], ["best", "In Best filters"]])}</div>
+        <div class="row"><span>Bets</span>${chips("rBestV", [["all", "All bets"], ["best", "In Best filters"], ["since", "Best filters, after added"]])}</div>
         ${state.rBest ? "" : `<div class="row"><span>Timing</span>${chips("rTiming", TIMING)}</div>`}
         <div class="row"><span>Bettors</span>${chips("rWho", [["all", "Everyone"], ["sharps", "Sharps only"]])}</div>
         <div class="row"><span>Min bet</span>${chips("rMin", R_MINS.map(v => [v, money(v) + "+"]))}</div>
@@ -1293,7 +1296,7 @@ function renderResults(out){
   });
   out.querySelectorAll("[data-bf]").forEach(b => b.onclick = () => { betFilter = b.dataset.bf; showAllBets = false; render(); });
   out.querySelectorAll("[data-rk]").forEach(b => b.onclick = () => {
-    const k = b.dataset.rk; if (k === "rBestV"){ state.rBest = b.dataset.rv === "best"; state.rBestV = b.dataset.rv; save();
+    const k = b.dataset.rk; if (k === "rBestV"){ state.rBest = b.dataset.rv !== "all"; state.rBestV = b.dataset.rv; save();
       if (state.rBest && (!wantAllMonths || !bestPicks)){ wantAllMonths = true; out.innerHTML = `<div class="empty">Loading every saved result…</div>`; lastLoadKey = ""; refresh(); return; }
       render(); return; }
     state[k] = k === "rMin" ? Number(b.dataset.rv) : b.dataset.rv; save(); render();
