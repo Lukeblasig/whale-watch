@@ -432,9 +432,11 @@ async function settlePending() {
 }
 
 /* ---------- run ---------- */
+// Kalshi is off (Dec 15): its bets never made money after fees. Bets already logged still settle.
+const COLLECT_KALSHI = false;
 const [WEEK, MONTH, ALL] = await Promise.all(["WEEK", "MONTH", "ALL"].map(sharps));
 const S = { WEEK, MONTH, ALL };
-const [pm, k] = await Promise.all([pmLive().catch(e => { errors.push(e.message); return []; }), kalshiLive().catch(e => { errors.push(e.message); return []; })]);
+const [pm, k] = await Promise.all([pmLive().catch(e => { errors.push(e.message); return []; }), (COLLECT_KALSHI ? kalshiLive() : Promise.resolve([])).catch(e => { errors.push(e.message); return []; })]);
 const fresh = [...pm, ...k];
 
 // last 24h of fills, merged with the previous run; positions are built from this so a wallet's
@@ -605,7 +607,7 @@ try {
   const band = (B, v) => (B.find(([a, b]) => v >= a && v < b) || B[B.length - 1])[2];
   const r2 = x => Math.round(x * 100) / 100;
   const groupRows = (list, keyFn, order) => {
-    const g = new Map(); list.forEach(e => { const k = keyFn(e); const c = g.get(k) || { n: 0, w: 0, l: 0, u: 0 }; c.n++; if (e.result === "W") c.w++; else if (e.result === "L") c.l++; c.u += e.units || 0; g.set(k, c); });
+    const g = new Map(); list.forEach(e => { const k = keyFn(e); const c = g.get(k) || { n: 0, w: 0, l: 0, u: 0 }; c.n++; if (e.result === "W") c.w++; else if (e.result === "L") c.l++; c.u += FL.netUnits(e); g.set(k, c); });
     const keys = order ? order.filter(k => g.has(k)) : [...g.keys()].sort((a, b) => g.get(b).n - g.get(a).n);
     return keys.map(k => { const c = g.get(k); return [k, c.n, c.w, c.l, r2(c.u)]; });
   };
@@ -613,16 +615,20 @@ try {
   const filters = FL.PRESETS.map(pr => {
     const r = FL.presetRecord(pr, picks), list = [...r.list].sort((a, b) => a.ts - b.ts);
     const recent = list.filter(e => e.ts >= tenDays), rn = recent.length;
-    let c = 0; const pts = [0, ...list.map(e => c += (e.units || 0))];
+    let c = 0; const pts = [0, ...list.map(e => c += FL.netUnits(e))];
+    const t0 = FL.ADDED[pr.id], since = t0 ? list.filter(e => e.ts > t0 + 86400) : [], sn = since.length;
     const step = Math.max(1, Math.ceil(pts.length / 150)), curve = pts.filter((_, i) => i % step === 0 || i === pts.length - 1).map(r2);
-    return { id: pr.id, name: pr.name, venues: pr.venues || ["Polymarket"], n: r.n, w: r.w, l: r.l, u: r2(r.u), roi: r2(r.roi), net: r2(r.net),
+    return { id: pr.id, name: pr.name, venues: pr.venues || ["Polymarket"], n: r.n, w: r.w, l: r.l, u: r2(list.reduce((a, e) => a + FL.netUnits(e), 0)), roi: r2(r.roi), net: r2(r.net),
+      added: t0 || null, since: { n: sn, w: since.filter(e => e.result === "W").length, l: since.filter(e => e.result === "L").length,
+        net: sn ? r2(since.reduce((a, e) => a + FL.netUnits(e), 0) / sn * 100) : null },
       avgQ: r.n ? r2(list.reduce((a, e) => a + e.q, 0) / r.n) : null, signal: { key: r.signal.key, label: r.signal.label, z: r.signal.z == null ? null : r2(r.signal.z) },
       recent: { n: rn, net: rn ? r2(recent.reduce((a, e) => a + FL.netUnits(e), 0) / rn * 100) : null },
       curve, byPrice: groupRows(list, e => band(PB, e.q), PB.map(b => b[2]).reverse()), byScore: groupRows(list, e => band(SB, FL.normL(e).score), SB.map(b => b[2])),
       byVenue: groupRows(list, e => FL.venueOf(e)), byLeague: groupRows(list, e => e.league || "Other"), byMonth: groupRows(list, mon).sort((a, b) => b[0] < a[0] ? -1 : 1),
-      latest: list.slice(-12).reverse().map(e => ({ r: e.result, q: e.q, s: FL.normL(e).score, u: r2(e.units || 0), t: e.title || "", ts: e.ts })) };
+      latest: list.slice(-12).reverse().map(e => ({ r: e.result, q: e.q, s: FL.normL(e).score, u: r2(FL.netUnits(e)), t: e.title || "", ts: e.ts })) };
   });
-  fs.writeFileSync(`${STORE}/best.json`, JSON.stringify({ updated: meta.updated, settled: picks.length, filters }));
+  const sig = new Set(), uniq = filters.filter(f => { const k = f.n + "|" + f.w + "|" + f.u; if (sig.has(k)) return false; sig.add(k); return true; });
+  fs.writeFileSync(`${STORE}/best.json`, JSON.stringify({ updated: meta.updated, settled: picks.filter(e => FL.venueOf(e) === "Polymarket").length, filters: uniq }));
   console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
 } catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));

@@ -240,12 +240,12 @@ footer{color:var(--muted);font-size:12px;margin-top:22px}
   <div class="controls" id="controls" hidden>
     <div class="row" id="minRow"><span>Min bet</span></div>
     <div class="row" id="scoreRow"><span>Min score</span></div>
-    <div class="row" id="venueRow"><span>Venue</span></div>
+    <div class="row" id="venueRow" hidden><span>Venue</span></div>
     <div class="row">
       <span>Show</span>
       <button class="chip" id="fAll" aria-pressed="false">All whales</button>
       <button class="chip sharp" id="fSharp" aria-pressed="false">Sharps only</button>
-      <button class="chip sharp" id="fSharpK" aria-pressed="false">Sharps + Kalshi</button>
+      <button class="chip sharp" id="fSharpK" aria-pressed="false" hidden>Sharps + Kalshi</button>
       <button class="chip" id="fBuys" aria-pressed="false">Buys only</button>
     </div>
     <div class="row">
@@ -322,6 +322,7 @@ for (const k of ["league", "rLeague"]) if (!Array.isArray(state[k])) state[k] = 
 if (!state.v7){ state.hideStarted = true; state.preset = "soc6090agree"; state.v7 = true; }
 if (!state.v6){ state.v6 = true; }
 if (!state.v5){ Object.assign(state, RECOMMENDED); state.tab = "best"; state.v5 = true; }
+if (!state.v9){ state.venue = ""; state.rVenue = ""; if (state.sharpOnly === "k") state.sharpOnly = false; if (state.rWho === "sharpsK") state.rWho = "all"; if (state.wwFactor === "venue") state.wwFactor = "league"; state.v9 = true; }
 if (!state.v8){ state.preset = ""; state.tab = "best"; state.hideStarted = true; state.bestView = "all"; state.v8 = true; }
 if (state.wwMin === undefined) state.wwMin = state.ww50 ? 50 : 0;
 if (!state.v2){ state.sort = "score"; state.v2 = true; }
@@ -661,6 +662,7 @@ function fromLite(o){
     if (r[18] != null || r[19] != null) e.f = { rel: r[18], relKnown: !!r[17], flow: r[19], n: r[20] };
     if (r[24] != null) e.a0 = { score: r[24], flow: r[25], n: r[26] };
     if (result === "W") { e.units = (1 - q) / q; e.whale = shares * (1 - q); } else if (result === "L") { e.units = -1; e.whale = -shares * q; } else { e.units = 0; e.whale = 0; }
+    if (result) { e.gross = e.units; e.units = netUnits(e); }
     out[e.key] = e;
   }
   return out;
@@ -693,6 +695,10 @@ async function loadHosted(){
     const [f, best, pend, ...ms] = await Promise.all([fetchJ(storeBase + "feed.json"), fetchJ(storeBase + "best.json").catch(() => null),
       needLedger ? fetchJ(storeBase + "pending.json").catch(() => ({})) : {}, ...files.map(k => loadPart(k).catch(() => ({})))]);
     feed = f; if (best) bestData = best; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
+    // Polymarket only: Kalshi bets never held up after fees
+    feed.trades = (feed.trades || []).filter(t => t.venue !== "Kalshi");
+    for (const k in L){ const e = L[k]; if (e.venue === "Kalshi"){ delete L[k]; continue; }
+      if (e.result && e.gross === undefined){ e.gross = e.units || 0; e.units = WWFilters.netUnits(e); } }
     if (!needLedger && ledgerLoaded) L = ledger;
     if (needLedger) ledgerLoaded = true;
     lastLoadKey = loadKey;
@@ -840,12 +846,13 @@ function presetTrades(pr){
 }
 let openPreset = null;
 // Settled records only change when new results load; work them out once per load, not on every click
+const PROVEN_MIN = 20;
 function presetStats(){
   const recs = new Map(((bestData && bestData.filters) || []).map(f => [f.id, f]));
   const livePos = [...posMap.values()].filter(p => p.usd >= 1000 && p.q >= 0.03 && p.q <= 0.97 && (!PRE_ONLY || upcoming(p))).map(p => normP(p));
   return PRESETS.filter(pr => recs.has(pr.id)).map(pr => ({ ...pr, ...recs.get(pr.id), name: pr.name, live: livePos.filter(b => venueOk(pr, b.venue) && pr.t(b)).length }))
-    // a filter that loses money after fees isn't a best filter, however small or big its sample
-    .filter(s => s.n > 0 && s.net > 0).sort((a, b) => b.net - a.net);
+    // Only filters still making money after fees on bets they never saw (placed after the filter was added), and overall
+    .filter(s => s.n > 0 && s.net > 0 && s.since && s.since.n >= PROVEN_MIN && s.since.net > 0).sort((a, b) => b.since.net - a.since.net);
 }
 let panelPreset = null, bestShown = [];
 const wideScreen = () => matchMedia("(min-width:1240px)").matches;
@@ -891,16 +898,16 @@ function resultsHTML(s){
       return `<tr><td>${esc(label)}</td><td class="n">${w}-${l}</td><td class="n ${cls(u)}">${sg(u)}u</td><td class="n ${cls(r)}">${sg(r)}%<span class="barbox"><span class="bar" style="width:${Math.max(3, Math.round(Math.abs(r) / maxAbs * 36))}px;background:${r >= 0 ? "var(--win)" : "var(--sell)"}"></span></span></td></tr>`; }).join("")}</table>`;
   };
   const pu = s.n - s.w - s.l;
-  return `<h3>${esc(s.name)}</h3><div class="rpsub">${esc(tag)}, pre-game bets, first alert per pick, judged on what was known at the alert</div>
+  return `<h3>${esc(s.name)}</h3><div class="rpsub">Polymarket, pre-game, each pick once, after fees</div>
     <div class="rpstats">
-      <div>${s.w}-${s.l}${pu ? "-" + pu : ""}<small>${s.n} settled bets</small></div>
-      <div class="${cls(s.net)}">${sg(s.net)}%<small>ROI after fees, 1¢ worse</small></div>
-      <div class="${cls(s.roi)}">${sg(s.roi)}%<small>ROI at whale's price</small></div>
-      <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
-      <div>${s.avgQ != null ? american(s.avgQ) : "—"}<small>avg odds</small></div>
+      <div class="${cls(s.since.net)}">${sg(s.since.net)}%<small>ROI since added</small></div>
+      <div>${s.since.w}-${s.since.l}<small>since ${new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</small></div>
       <div>${s.live}<small>live now</small></div>
+      <div class="${cls(s.net)}">${sg(s.net)}%<small>ROI all time</small></div>
+      <div>${s.w}-${s.l}${pu ? "-" + pu : ""}<small>all time</small></div>
+      <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
     </div>
-    <div>${sigHTML(s.signal)}${s.recent && s.recent.n ? ` <span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
+    <div>${s.recent && s.recent.n ? `<span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
     ${chart}
     ${table("By price", s.byPrice)}
     ${table("By score", s.byScore)}
@@ -924,7 +931,7 @@ function renderBest(out){
     st.forEach(s => presetTrades(s).forEach(t => { const r = by.get(t.pos); if (r) r.also.push(s); else by.set(t.pos, { t, best: s, also: [] }); }));
     return [...by.values()].sort((a, b) => b.best.net - a.best.net || (posMap.get(b.t.pos)?.score || 0) - (posMap.get(a.t.pos)?.score || 0)); };
   const live = liveRows();
-  setStatus(`${st.length} filters that made money after fees, best first. Records cover all ${(bestData.settled || 0).toLocaleString()} saved bets.${window.__kErr || ""}`);
+  setStatus(`${st.length} filter${st.length === 1 ? "" : "s"} still winning after fees on bets placed after ${st.length === 1 ? "it was" : "they were"} added. Polymarket only.${window.__kErr || ""}`);
   const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All best filters</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${live.length})</button></div>`;
   if (view === "live"){
     out.innerHTML = chips + (live.length ? live.map(({ t, best, also }) => `<div class="match">Matches <b>${esc(best.name)}</b> <span class="pos">+${best.net.toFixed(1)}%</span>${also.length ? ` and ${also.length} more` : ""}</div>${betCard(t, bs, crowd)}`).join("")
@@ -932,13 +939,13 @@ function renderBest(out){
   } else {
     out.innerHTML = chips + st.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
       <span class="prank">${i + 1}</span>
-      <span class="pmain"><span class="pname">${esc(s.name)}${(s.venues || []).includes("Kalshi") ? ` <span class="badge rec">${s.venues.includes("Polymarket") ? "Poly + Kalshi" : "Kalshi only"}</span>` : ""}</span>
-        <span class="psub">${s.w}-${s.l} on ${s.n} bets ${s.n >= 10 && s.n < 60 && s.net >= 15 && s.signal.key !== "up" ? `<span class="badge hot">Hot, small sample</span>` : sigHTML(s.signal)}${recentTag(s)}</span></span>
-      <span class="proi pos">+${s.net.toFixed(1)}%<small>ROI after fees</small></span>
+      <span class="pmain"><span class="pname">${esc(s.name)}</span>
+        <span class="psub">${s.since.w}-${s.since.l} since added ${new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" })} · ${s.w}-${s.l} all time, +${s.net.toFixed(1)}%${recentTag(s)}</span></span>
+      <span class="proi pos">+${s.since.net.toFixed(1)}%<small>ROI since added</small></span>
       <span class="plive ${s.live ? "has" : ""}">${s.live}<small>live now ${s.id === openPreset ? "▴" : "▾"}</small></span>
     </button><button class="pres ${s.id === panelPreset ? "on" : ""}" data-res="${s.id}" aria-label="Show results for ${esc(s.name)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results</button></div>${s.id === openPreset ? (() => { const l = sortS(presetTrades(s));
       return `<div class="plist">${l.length ? l.slice(0, 60).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">No bets match this filter on games that haven't started yet. Check back in a couple of hours.</div>`}</div>`; })() : ""}</div>`).join("")
-      + `<p class="pnote">Only filters that made money after fees are listed, ranked by ROI after Polymarket's or Kalshi's fee and a fill 1¢ worse than the whale's. Records count each pick once (the first alert that matched), only bets placed before the game, across every saved result. Small samples stay in; "Hot, small sample" marks ones under 60 bets at +15% or better. "Live now" counts matching bets on games that haven't started.</p>`;
+      + `<p class="pnote">A filter is listed only if it made money after Polymarket's fee on at least ${PROVEN_MIN} bets placed after the day it was added, and overall. Ranked by that since-added ROI. Each pick counts once, pre-game only.</p>`;
   }
   bestShown = st;
   if (!st.some(s => s.id === panelPreset)) panelPreset = (st.find(s => s.id === openPreset) || st[0] || {}).id || null;
@@ -1130,8 +1137,7 @@ const FACTORS = {
   size: { label: "Bet size", fn: e => (SIZE_BUCKETS.find(([a, b]) => e.usd >= a && e.usd < b) || [0, 0, "$25k+"])[2], order: SIZE_BUCKETS.map(b => b[2]) },
   rel: { label: "Size vs market", fn: e => !e.f ? "Not recorded (older bets)" : !e.f.relKnown ? "Market volume unknown" : e.f.rel >= 13 ? "Big for its market" : e.f.rel >= 6 ? "Medium for its market" : "Small for its market" },
   flow: { label: "Money flow", fn: e => !e.f ? "Not recorded (older bets)" : e.f.n === 0 ? "No other big bets" : e.f.flow >= 10 ? "Other big bets agree" : e.f.flow <= -5 ? "Other big bets disagree" : "Mixed" },
-  trader: { label: "Who bet it", fn: e => venueOf(e) === "Kalshi" ? (e.f ? (e.block ? "Kalshi block trade" : "Kalshi regular fill") : "Kalshi (older bets)") : (e.sharp ? "Polymarket sharp" : "Polymarket non-sharp") },
-  venue: { label: "Venue", fn: e => venueOf(e) }
+  trader: { label: "Who bet it", fn: e => e.sharp ? "Sharp" : "Non-sharp" }
 };
 
 const R_MINS = [1000, 5000, 10000, 25000];
@@ -1213,11 +1219,11 @@ function renderResults(out){
   const gOpen = openBucket && openBucket.startsWith("g:");
   const working = `<div class="card">
       <h3>What's working</h3>
-      <p>Every settled bet in your filters above, split by one factor at a time. Look for groups marked "Likely real edge" with plenty of bets.</p>
+      <p>Every settled bet in your filters above, split by one factor at a time, after fees.</p>
       <div class="row" style="margin:8px 0">${Object.entries(FACTORS).map(([k, v]) => `<button class="chip" data-ww="${k}" aria-pressed="${state.wwFactor === k}">${v.label}</button>`).join("")}</div>
       <div class="row" style="margin-bottom:8px;gap:14px"><span>Only scores</span>${[50, 60, 70, 80].map(v => `<label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:14px"><input type="checkbox" data-wwmin="${v}" ${state.wwMin === v ? "checked" : ""} style="width:18px;height:18px;accent-color:var(--buy)">${v}+</label>`).join("")}</div>
       <div class="tblwrap"><table>
-        <thead><tr><th><button class="thsort" data-sort="w:" title="Default order">${fx.label}</button></th>${thS("w", "Bets", "n")}<th>W-L</th>${thS("w", "Win %", "wp")}${thS("w", "Avg odds", "avg")}${thS("w", "Tail 1u", "u")}${thS("w", "ROI", "roi")}<th>Signal</th></tr></thead>
+        <thead><tr><th><button class="thsort" data-sort="w:" title="Default order">${fx.label}</button></th>${thS("w", "Bets", "n")}<th>W-L</th>${thS("w", "Win %", "wp")}${thS("w", "Avg odds", "avg")}${thS("w", "Profit 1u", "u")}${thS("w", "ROI after fees", "roi")}<th>Signal</th></tr></thead>
         <tbody>${gKeys.length ? gKeys.map(gLine).join("") : `<tr><td colspan="8" style="text-align:left">No settled bets in these filters yet.</td></tr>`}</tbody>
       </table></div>
       ${gOpen ? panel : ""}
@@ -1231,12 +1237,11 @@ function renderResults(out){
         <div class="stat"><b>${done.length.toLocaleString("en-US")}</b><small>settled bets</small></div>
         <div class="stat"><b>${pend.length.toLocaleString("en-US")}</b><small>waiting on games</small></div>
         <div class="stat"><b>${tot.w}-${tot.l}</b><small>record at score 50+</small></div>
-        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit tailing 1u at 50+${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
+        <div class="stat ${tot.u > 0 ? "good" : tot.u < 0 ? "bad" : ""}"><b>${tot.u > 0 ? "+" : ""}${tot.u.toFixed(1)}u</b><small>profit after fees, 1u each at 50+${tot.n ? ` · ${tot.roi > 0 ? "+" : ""}${tot.roi.toFixed(1)}% ROI` : ""}</small></div>
         <div class="stat"><b>${lastSettled ? ago(lastSettled) : "—"}</b><small>last result logged</small></div>
       </div>
       <div style="display:grid;gap:8px;margin-bottom:10px">
-        <div class="row"><span>Venue</span>${chips("rVenue", [["", "All"], ["Polymarket", "Polymarket"], ["Kalshi", "Kalshi"]])}</div>
-        <div class="row"><span>Bettors</span>${chips("rWho", [["all", "Everyone"], ["sharps", "Sharps only"], ["sharpsK", "Sharps + Kalshi"]])}</div>
+        <div class="row"><span>Bettors</span>${chips("rWho", [["all", "Everyone"], ["sharps", "Sharps only"]])}</div>
         <div class="row"><span>Min bet</span>${chips("rMin", R_MINS.map(v => [v, money(v) + "+"]))}</div>
         <div class="row"><span>League</span>${mselHTML("mselRes", "rLeague", leagues.map(n => ({ name: n })))}</div>
         <div class="row"><span>Also</span>
@@ -1247,7 +1252,7 @@ function renderResults(out){
         </div>
       </div>
       <div class="tblwrap"><table>
-        <thead><tr><th><button class="thsort" data-sort="m:" title="Default order">Score</button></th>${thS("m", "Bets", "n")}<th>W-L</th>${thS("m", "Win %", "wp")}${thS("m", "Avg odds", "avg")}${thS("m", "Tail 1u", "u")}${thS("m", "ROI", "roi")}${thS("m", "Whale $", "wh")}<th>Signal</th></tr></thead>
+        <thead><tr><th><button class="thsort" data-sort="m:" title="Default order">Score</button></th>${thS("m", "Bets", "n")}<th>W-L</th>${thS("m", "Win %", "wp")}${thS("m", "Avg odds", "avg")}${thS("m", "Profit 1u", "u")}${thS("m", "ROI after fees", "roi")}${thS("m", "Whale $", "wh")}<th>Signal</th></tr></thead>
         <tbody>${body}</tbody>
       </table></div>
       <p>${(() => {
@@ -1270,7 +1275,7 @@ function renderResults(out){
     ${working}
     <div class="card">
       <h3>Reading the table</h3>
-      <p>Tail 1u is what you'd make risking 1 unit on every bet at the whale's price; following a whale in real life usually gets a slightly worse price. Whale $ is what the whales actually made. Signal checks whether a result is bigger than luck alone would usually produce, counting bets on the same game together. Under 30 bets it can't tell, and even "Likely real" can fade, so keep checking as bets add up. Each wallet's fills on one side of a game count as one bet; "One bet per pick" goes further and counts each pick once, at its highest score.</p>
+      <p>Profit and ROI are after Polymarket's sports fee (0.05 × (1 − price) per dollar) with a fill half a cent worse than the whale's. Whale $ is what the whales actually made. Signal checks whether a result is bigger than luck alone would usually produce, counting bets on the same game together: thousands of bets can still be "Could be luck" when they sit on a few hundred games, because bets on one game win or lose together. Under 30 bets it can't tell, and even "Likely real" can fade, so keep checking as bets add up. Each wallet's fills on one side of a game count as one bet; "One bet per pick" goes further and counts each pick once, at its highest score.</p>
       <h3 style="margin-top:12px">How the score works (0–100)</h3>
       <ul>
         <li>Size, up to 15: $1k is 0, $10k is 7.5, $100k+ is 15.</li>
