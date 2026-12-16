@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paper trader · Whale Watch</title>
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<style>
+:root{
+  --bg:#0A1430; --panel:#122150; --panel2:#18295E; --ink:#EEF3FF; --muted:#97A6D1; --line:#26386F;
+  --win:#3BE38A; --loss:#FF6B5E; --accent:#2BD9FF;
+  --num:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
+main{max-width:860px;margin:0 auto;padding:18px 14px 60px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;font:700 26px/1.1 var(--body);letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px}
+a{color:inherit}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 10px}
+.stat{background:var(--panel);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font:600 28px/1 var(--num)}
+.stat small{color:var(--muted);font-size:12px}
+.pos{color:var(--win)} .neg{color:var(--loss)}
+svg.chart{display:block;width:100%;height:110px;background:var(--panel);border-radius:12px;margin-bottom:12px}
+.tabs{display:flex;gap:6px;margin:6px 0 10px}
+.tab{border:0;background:var(--panel2);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px var(--body);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--accent);color:#05213A}
+.row{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--panel);border-radius:10px;padding:9px 12px;margin-bottom:6px}
+.row .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .m{color:var(--muted);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .r{text-align:right;font:600 18px/1.1 var(--num);white-space:nowrap}
+.row .r small{display:block;font:12px var(--body);color:var(--muted)}
+.badge{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font:700 13px var(--body);background:var(--panel2);color:var(--muted)}
+.badge.W{background:var(--win);color:#04261A} .badge.L{background:var(--loss);color:#2a0703} .badge.P{background:var(--panel2);color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);font-size:14px}
+th{color:var(--muted);font-weight:600;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+.empty{color:var(--muted);text-align:center;padding:30px 10px;background:var(--panel);border-radius:12px}
+@media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Paper trader</h1>
+    <span class="sub" id="since"></span>
+  </header>
+  <div class="stats" id="stats"></div>
+  <svg class="chart" id="chart" viewBox="0 0 800 110" preserveAspectRatio="none" aria-label="Profit over time"></svg>
+  <div class="tabs" role="tablist">
+    <button class="tab" data-v="open">Open</button>
+    <button class="tab" data-v="settled">Settled</button>
+    <button class="tab" data-v="filters">By filter</button>
+  </div>
+  <div id="list"></div>
+  <p class="sub" id="foot"></p>
+</main>
+<script>
+const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/paper.json";
+let data = null, view = (() => { try { return localStorage.getItem("paperView") || "open"; } catch { return "open"; } })();
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const odds = q => q >= .5 ? "-" + Math.round(q / (1 - q) * 100) : "+" + Math.round((1 - q) / q * 100);
+const sg = (v, d = 1) => (v > 0 ? "+" : "") + v.toFixed(d);
+const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
+const when = t => new Date(t * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+const until = t => { const m = Math.round((t * 1000 - Date.now()) / 60000); if (m < 0) return "started"; if (m < 60) return m + "m"; if (m < 1440) return Math.floor(m / 60) + "h " + (m % 60) + "m"; return Math.floor(m / 1440) + "d"; };
+const link = b => b.slug ? `https://polymarket.com/event/${encodeURIComponent(b.slug)}` : null;
+const pick = b => esc(b.outcome ? `${b.outcome} · ${b.title}` : b.title);
+
+async function load(){
+  try {
+    const r = await fetch(SRC + "?m=" + Math.floor(Date.now() / 60000), { cache: "no-store" });
+    data = await r.json(); render();
+  } catch (e) { $("#list").innerHTML = `<div class="empty">Couldn't load the paper log. It refreshes every minute.</div>`; }
+}
+
+function render(){
+  const bets = data.bets || [], done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
+  const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
+  const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
+  $("#since").textContent = data.start ? `Since ${when(data.start)}${data.stop ? " · stopped " + when(data.stop) : ""}` : "Not started";
+  $("#stats").innerHTML = `
+    <div class="stat"><b>${w}-${l}</b><small>record</small></div>
+    <div class="stat"><b class="${cls(u)}">${sg(u, 2)}u</b><small>profit, 1u each</small></div>
+    <div class="stat"><b class="${cls(roi)}">${sg(roi)}%</b><small>ROI after fees</small></div>
+    <div class="stat"><b>${open.length}</b><small>open</small></div>`;
+  // profit curve over settled bets, in settle order
+  const s = [...done].sort((a, b) => a.settledAt - b.settledAt); let c = 0; const pts = [0, ...s.map(b => c += b.u || 0)];
+  const lo = Math.min(0, ...pts), hi = Math.max(0, ...pts), span = hi - lo || 1, x = i => 8 + i / Math.max(1, pts.length - 1) * 784, y = v => 8 + (hi - v) / span * 94;
+  $("#chart").innerHTML = `<line x1="8" x2="792" y1="${y(0)}" y2="${y(0)}" stroke="#26386F" stroke-dasharray="4 4"/>` +
+    (pts.length > 1 ? `<polyline fill="none" stroke="${c >= 0 ? "#3BE38A" : "#FF6B5E"}" stroke-width="2.5" vector-effect="non-scaling-stroke" points="${pts.map((v, i) => x(i).toFixed(1) + "," + y(v).toFixed(1)).join(" ")}"/>` : "");
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.v === view)));
+  const L = $("#list");
+  if (view === "open"){
+    const o = [...open].sort((a, b) => a.start - b.start);
+    L.innerHTML = o.length ? o.map(b => `<div class="row"><span class="badge">•</span>
+      <div><div class="t">${link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b)}</div>
+      <div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}</div></div>
+      <div class="r">${Math.round(b.q * 100)}¢ <small>${odds(b.q)} · ${until(b.start)}</small></div></div>`).join("")
+      : `<div class="empty">No open bets. New ones get logged as whales bet on games that haven't started.</div>`;
+  } else if (view === "settled"){
+    const d = [...done].sort((a, b) => b.settledAt - a.settledAt);
+    L.innerHTML = d.length ? d.map(b => `<div class="row"><span class="badge ${b.result}">${b.result}</span>
+      <div><div class="t">${pick(b)}</div><div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)} · ${when(b.start)}</div></div>
+      <div class="r ${cls(b.u)}">${sg(b.u, 2)}u <small>${Math.round(b.q * 100)}¢ ${odds(b.q)}</small></div></div>`).join("")
+      : `<div class="empty">Nothing settled yet.</div>`;
+  } else {
+    const g = new Map();
+    bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0 }; if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
+    const rows = [...g.entries()].sort((a, b) => b[1].u - a[1].u);
+    L.innerHTML = rows.length ? `<table><thead><tr><th>Filter</th><th>W-L</th><th>Units</th><th>ROI</th><th>Open</th></tr></thead><tbody>${rows.map(([id, r]) =>
+      `<tr><td>${esc((data.names || {})[id] || id)}</td><td>${r.w}-${r.l}</td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
+      <p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`
+      : `<div class="empty">No bets yet.</div>`;
+  }
+  $("#foot").textContent = `Pre-game bets only, logged before the game starts at the whale's alert price. 1 unit each after Polymarket's fee and a half-cent worse fill. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
+}
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
+load(); setInterval(load, 60000);
+</script>
+</body>
+</html>

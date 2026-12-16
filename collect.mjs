@@ -644,6 +644,39 @@ try {
     FL.presetRecord(pr, picks).list.forEach(e => { const pk = FL.pickKey(e), cur = inBest[pk];
       if (!cur) inBest[pk] = { k: e.key, ts: e.ts, f: [f.id] }; else { cur.f.push(f.id); if (e.ts < cur.ts) { cur.k = e.key; cur.ts = e.ts; } } }); });
   fs.writeFileSync(`${STORE}/best-picks.json`, JSON.stringify({ updated: meta.updated, picks: Object.values(inBest).map(x => [x.k, x.f]) }));
+
+  // ---------- Paper trader: every pre-game bet a shown Best filter flags, from paper-config.json's start until its stop ----------
+  // Logged the first run it is seen, only if its game hasn't started yet (what you could actually have bet), at the
+  // whale's alert price; 1 unit each, after Polymarket's fee and a fill half a cent worse (netUnits). Each pick once.
+  const cfg = readJSON("paper-config.json", {}), nowS = now();
+  const paper = readJSON(`${STORE}/paper.json`, { bets: [] });
+  paper.start = cfg.start || null; paper.stop = cfg.stop || null;
+  if (cfg.start && (!cfg.stop || nowS < cfg.stop)) {
+    const shown = uniq.filter(f => f.tier).map(f => ({ f, pr: FL.PRESETS.find(x => x.id === f.id) })).filter(x => x.pr);
+    const have = new Set(paper.bets.map(b => b.pk)), mkts = new Set(paper.bets.map(b => b.pk.split("|")[1]));
+    Object.values(ledger).filter(e => !e.result && FL.venueOf(e) === "Polymarket" && e.ts >= cfg.start && e.usd >= 1000 && e.source !== "backfill"
+        && !e.junk && e.start && e.ts < e.start && nowS < e.start).sort((a, b) => a.ts - b.ts).forEach(e => {
+      const q = e.a0 && e.a0.q ? e.a0.q : e.q, pk = FL.pickKey(e);
+      // one side per market: never hold both sides of the same game line (a sure loss to fees)
+      if (have.has(pk) || mkts.has(e.conditionId) || q < 0.03 || q > 0.97) return;
+      e.wn = walletCountAt(e.wallet, e.ts);
+      const b = FL.normL({ ...e, q }), hits = shown.filter(({ pr }) => b.timing === "pre" && pr.t(b));
+      if (!hits.length) return;
+      have.add(pk); mkts.add(e.conditionId);
+      const best = hits.reduce((a, x) => x.f.net > a.f.net ? x : a);
+      paper.bets.push({ k: e.key, pk, ts: e.ts, seen: nowS, start: e.start, q, usd: Math.round(e.usd), score: b.score, sharp: !!e.sharp,
+        title: e.title || "", outcome: ((typeof names !== "undefined" && names[e.conditionId]) || [])[e.idx] || null, league: e.league || "Other", slug: e.slug || e.eventSlug || null,
+        filters: hits.map(x => x.f.id), top: best.f.name, result: null, settledAt: null, u: null });
+    });
+  }
+  // settle from the ledger (keeps settling after a stop)
+  paper.bets.forEach(b => { if (!b.outcome){ const cid = b.pk.split("|")[1], i = +b.pk.split("|")[2]; const n = typeof names !== "undefined" && names[cid]; if (n && n[i]) b.outcome = n[i]; } });
+  paper.bets.forEach(b => { if (b.result) return; const e = ledger[b.k]; if (e && e.result){ b.result = e.result; b.settledAt = e.settledAt || nowS;
+    b.u = r2(FL.netUnits({ q: b.q, result: e.result, venue: "Polymarket" }) * 1000) / 1000; } });
+  paper.names = Object.fromEntries(FL.PRESETS.map(p => [p.id, p.name]));
+  paper.updated = meta.updated;
+  fs.writeFileSync(`${STORE}/paper.json`, JSON.stringify(paper));
+  console.log(`Paper: ${paper.bets.length} bets, ${paper.bets.filter(b => b.result).length} settled.`);
   console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
 } catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));
