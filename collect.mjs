@@ -687,17 +687,19 @@ try {
   const taken = b => Math.min(0.99, b.q + FL.SLIP);
   const setClv = b => { if (b.close == null) return; const e = taken(b); b.clv = r2((b.close - e) * 100 * 100) / 100; b.clvPct = r2((b.close - e) / e * 100); };
   if (typeof elapsed !== "function" || elapsed() < 600) {
-    if (paper.clvV !== 2){ paper.bets.forEach(b => { if (b.close == null) b.closeTries = 0; }); paper.clvV = 2; }
+    if (paper.clvV !== 3){ paper.bets.forEach(b => { b.close = null; b.clv = null; b.clvPct = null; b.closeTries = 0; }); paper.clvV = 3; }
     const needClose = paper.bets.filter(b => b.close == null && nowS >= b.start + 120 && (b.closeTries || 0) < 12);
     await pool(needClose, 4, async b => {
       try {
         const tok = await tokOf(b); if (!tok) { b.closeTries = (b.closeTries || 0) + 1; return; }
         // Data API v2 price history (CLOB's was retired): 1-minute points kept 7 days, 5-minute 60 days
         const hist = async (from, bucket) => { const r = await getJSON(`https://data-api.polymarket.com/v2/prices-history?token_id=${tok}&start=${from}&end=${b.start + 60}&bucket_seconds=${bucket}`, 2);
-          return ((r && r.data) || []).filter(x => x.timestamp <= b.start && x.price > 0).sort((a, c) => a.timestamp - c.timestamp); };
+          // strictly before the start: Polymarket clears the book at kickoff and the start minute can print a junk price
+          return ((r && r.data) || []).filter(x => x.timestamp < b.start && x.price > 0 && x.price < 1).sort((a, c) => a.timestamp - c.timestamp); };
         let pts = await hist(b.start - 1800, 60);
         if (!pts.length) pts = await hist(b.start - 12 * 3600, 300);
-        if (pts.length){ const last = pts[pts.length - 1]; b.close = +(+last.price).toFixed(4); b.closeAt = last.timestamp; setClv(b); }
+        // median of the last three prices before the start, so one stray print can't set the close
+        if (pts.length){ const tail = pts.slice(-3).map(x => +x.price).sort((a, c) => a - c); b.close = +tail[Math.floor(tail.length / 2)].toFixed(4); b.closeAt = pts[pts.length - 1].timestamp; setClv(b); }
         else b.closeTries = (b.closeTries || 0) + 1;
       } catch { b.closeTries = (b.closeTries || 0) + 1; }
     });
