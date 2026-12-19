@@ -1,9 +1,0 @@
-name: debug clv
-on: workflow_dispatch
-jobs:
-  d:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          curl -s "https://data-api.polymarket.com/v2/prices-history?token_id=810282083687338366293553960287553805340006257484500550277705417060557783041&start=1797361200&end=1797382860&bucket_seconds=60" | head -c 700; echo
-          curl -s "https://data-api.polymarket.com/v2/prices-history?token_id=810282083687338366293553960287553805340006257484500550277705417060557783041&start=1797361200&end=1797382860" | head -c 500; echo

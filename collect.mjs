@@ -687,13 +687,17 @@ try {
   const taken = b => Math.min(0.99, b.q + FL.SLIP);
   const setClv = b => { if (b.close == null) return; const e = taken(b); b.clv = r2((b.close - e) * 100 * 100) / 100; b.clvPct = r2((b.close - e) / e * 100); };
   if (typeof elapsed !== "function" || elapsed() < 600) {
+    if (paper.clvV !== 2){ paper.bets.forEach(b => { if (b.close == null) b.closeTries = 0; }); paper.clvV = 2; }
     const needClose = paper.bets.filter(b => b.close == null && nowS >= b.start + 120 && (b.closeTries || 0) < 12);
     await pool(needClose, 4, async b => {
       try {
         const tok = await tokOf(b); if (!tok) { b.closeTries = (b.closeTries || 0) + 1; return; }
-        const h = await getJSON(`${CLOB}/prices-history?market=${tok}&startTs=${b.start - 6 * 3600}&endTs=${b.start + 60}&fidelity=1`, 2);
-        const pts = ((h && h.history) || []).filter(x => x.t <= b.start).sort((a, c) => a.t - c.t);
-        if (pts.length){ const last = pts[pts.length - 1]; b.close = +(+last.p).toFixed(4); b.closeAt = last.t; setClv(b); }
+        // Data API v2 price history (CLOB's was retired): 1-minute points kept 7 days, 5-minute 60 days
+        const hist = async (from, bucket) => { const r = await getJSON(`https://data-api.polymarket.com/v2/prices-history?token_id=${tok}&start=${from}&end=${b.start + 60}&bucket_seconds=${bucket}`, 2);
+          return ((r && r.data) || []).filter(x => x.timestamp <= b.start && x.price > 0).sort((a, c) => a.timestamp - c.timestamp); };
+        let pts = await hist(b.start - 1800, 60);
+        if (!pts.length) pts = await hist(b.start - 12 * 3600, 300);
+        if (pts.length){ const last = pts[pts.length - 1]; b.close = +(+last.price).toFixed(4); b.closeAt = last.timestamp; setClv(b); }
         else b.closeTries = (b.closeTries || 0) + 1;
       } catch { b.closeTries = (b.closeTries || 0) + 1; }
     });

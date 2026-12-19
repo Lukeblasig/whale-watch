@@ -139,17 +139,17 @@ function render(){
       : `<div class="empty">Nothing settled yet.</div>`;
   } else {
     const g = new Map();
-    bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0, cn: 0, cs: 0 }; if (b.clv != null){ r.cn++; r.cs += b.clv; } if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
+    bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0, cn: 0, cs: 0, qs: 0 }; r.qs += b.q; if (b.clv != null){ r.cn++; r.cs += b.clv; } if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
     // sortable: click a header, click again to flip
     const name = id => (data.names || {})[id] || id;
     const val = {
       name: ([id]) => name(id).toLowerCase(), total: ([, r]) => r.n + r.open, wl: ([, r]) => r.w - r.l, u: ([, r]) => r.u,
-      roi: ([, r]) => r.n ? r.u / r.n : -Infinity, clv: ([, r]) => r.cn ? r.cs / r.cn : -Infinity, open: ([, r]) => r.open };
+      roi: ([, r]) => r.n ? r.u / r.n : -Infinity, avgq: ([, r]) => r.qs / (r.n + r.open), clv: ([, r]) => r.cn ? r.cs / r.cn : -Infinity, open: ([, r]) => r.open };
     const k = val[sortKey] ? sortKey : "roi";
     const rows = [...g.entries()].sort((a, b) => { const x = val[k](a), y = val[k](b); return (x < y ? -1 : x > y ? 1 : 0) * (sortDir === "asc" ? 1 : -1); });
     const th = (key, label) => `<th><button class="sort" data-sort="${key}" aria-sort="${k === key ? (sortDir === "asc" ? "ascending" : "descending") : "none"}">${label}${k === key ? (sortDir === "asc" ? " ▲" : " ▼") : ""}</button></th>`;
-    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
-      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
+    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
+      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
       <p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`
       : `<div class="empty">No bets yet.</div>`;
     L.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
