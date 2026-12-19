@@ -235,6 +235,7 @@ footer{color:var(--muted);font-size:12px;margin-top:22px}
     </div>
     <div class="hbtns">
       <button class="btn icon" id="themeBtn" aria-label="Switch theme">☀</button>
+      <button class="btn ghost" id="bell" aria-pressed="false" aria-label="Alerts for new Best filter bets" title="Alerts for new Best filter bets">🔔</button>
       <button class="btn" id="refresh">Refresh</button>
     </div>
   </header>
@@ -560,7 +561,8 @@ function buildPositions(list){
     p.q = p.shares ? p.cost / p.shares : 0;
     p.entryBuy = p.buys >= p.sells;
     p.sharp = isSharp(p.wallet);
-    p.wn = feedWn && p.wallet ? (feedWn[p.wallet] || 0) : null;
+    // settled-bet count for this wallet; unknown (null) for wallets the server log hasn't counted yet
+    p.wn = feedWn && p.wallet && p.wallet in feedWn ? feedWn[p.wallet] : null;
   });
   scorePositions(m, { volOf, sharpM: w => sharpsBy.MONTH.get(w), sharpA: w => sharpsBy.ALL.get(w) });
   return m;
@@ -731,11 +733,67 @@ async function loadHosted(){
   ledger = L;
   const staleMin = (Date.now() / 1000 - feed.updated) / 60;
   window.__kErr = ` Server log updated ${ago(feed.updated)}${staleMin > 45 ? " (later than usual; GitHub sometimes delays scheduled runs)" : ""}.`;
-  trades = (feed.trades || []).sort((a, b) => b.timestamp - a.timestamp);
-  posMap = buildPositions(trades);
-  buildLeagues(); render();
+  feedTrades = feed.trades || [];
+  feedIds = new Set(feedTrades.map(t => String(t.id).split("|")[0]));
+  feedTrades.forEach(t => { if (t.start){ startByCid.set(t.conditionId, t.start); if (t.eventSlug) startBySlug.set(t.eventSlug, t.start); }
+    if (t.eventSlug && t.league) leagueBySlug.set(t.eventSlug, t.league); });
+  for (const [id, t] of fastTrades) if (feedIds.has(id) || t.timestamp < feed.updated - 3600) fastTrades.delete(id);
+  rebuildTrades();
   return true;
 }
+
+/* ---------- fast lane: Polymarket's latest $1k+ trades straight from its API every 30s, so new whale bets show up
+   within about a minute instead of waiting for the server log (which runs every 10-15 min) ---------- */
+let feedTrades = [], feedIds = new Set(), fastTrades = new Map(), fastBusy = false, lastFast = 0;
+const startByCid = new Map(), startBySlug = new Map(), leagueBySlug = new Map(), slugTried = new Set();
+function rebuildTrades(){
+  trades = [...feedTrades, ...fastTrades.values()].sort((a, b) => b.timestamp - a.timestamp);
+  posMap = buildPositions(trades);
+  buildLeagues(); render(); checkAlerts();
+}
+async function startFor(slug){
+  if (!slug || slugTried.has(slug)) return; slugTried.add(slug);
+  try { const evs = await getJSON(`${GAMMA}/events?slug=${encodeURIComponent(slug)}`);
+    (Array.isArray(evs) ? evs : []).forEach(e => (e.markets || []).forEach(m => {
+      const t = Date.parse(String(m.gameStartTime || e.startTime || m.eventStartTime || "").replace(" ", "T").replace(/\+00$/, "Z"));
+      if (!isNaN(t)){ startByCid.set(m.conditionId, t / 1000); if (!startBySlug.has(slug)) startBySlug.set(slug, t / 1000); } })); } catch {}
+}
+async function fastLane(){
+  if (!hosted || fastBusy || document.hidden || !feedTrades.length) return;
+  fastBusy = true;
+  try {
+    const j = await getJSON(`${DATA}/v2/trades?filter_type=CASH&filter_amount=${FETCH_FLOOR}&limit=500&taker_only=true`);
+    const fresh = normalize(v2list(j).map(v2t)).filter(t => !feedIds.has(t.id) && !fastTrades.has(t.id) && t.timestamp > feed_updated() - 3600);
+    const slugs = [...new Set(fresh.filter(t => !startByCid.has(t.conditionId) && !startBySlug.has(t.eventSlug)).map(t => t.eventSlug))].slice(0, 15);
+    await Promise.all(slugs.map(startFor));
+    let added = 0;
+    fresh.forEach(t => {
+      const league = leagueBySlug.get(t.eventSlug) || t.league;
+      if (league === "Other") return;
+      fastTrades.set(t.id, { ...t, league, start: startByCid.get(t.conditionId) || startBySlug.get(t.eventSlug) || null, fast: true }); added++;
+    });
+    lastFast = Date.now();
+    if (added) rebuildTrades();
+  } catch {}
+  fastBusy = false;
+}
+const feed_updated = () => (feedTrades.length ? Math.max(...feedTrades.slice(0, 50).map(t => t.timestamp)) : 0);
+
+/* ---------- alerts: a browser notification + ding the first time a pre-game bet matches a shown Best filter ---------- */
+const alerted = new Set(); let alertsPrimed = false;
+function checkAlerts(){
+  if (!bestData) return;
+  const st = presetStats(), now = [];
+  st.forEach(s => presetTrades(s).forEach(t => { if (!alerted.has(t.pos)) now.push({ t, s }); alerted.add(t.pos); }));
+  if (!alertsPrimed){ alertsPrimed = true; return; } // everything already on screen at load isn't "new"
+  if (!state.alerts || !now.length) return;
+  const seen = new Set();
+  now.forEach(({ t, s }) => { if (seen.has(t.pos)) return; seen.add(t.pos); const p = posMap.get(t.pos) || t;
+    try { new Notification(`${s.name}`, { body: `${p.outcome || ""} · ${p.title} · ${Math.round((p.q || p.price) * 100)}¢ · $${Math.round(p.usd).toLocaleString()}`, tag: t.pos }); } catch {} });
+  ding();
+}
+function ding(){ try { const c = new (window.AudioContext || window.webkitAudioContext)(), o = c.createOscillator(), g = c.createGain();
+  o.frequency.value = 1318; o.connect(g); g.connect(c.destination); g.gain.setValueAtTime(.25, c.currentTime); g.gain.exponentialRampToValueAtTime(.001, c.currentTime + .6); o.start(); o.stop(c.currentTime + .6); } catch {} }
 async function refresh(){
   if (busy) return;
   if (hosted !== false){
@@ -1388,6 +1446,14 @@ applyTheme();
 const touch = document.querySelector('link[rel="apple-touch-icon"]');
 if (touch) $("#logo").src = touch.href; else $("#logo").remove();
 setAuto(!!state.auto);
+setInterval(fastLane, 30000); setTimeout(fastLane, 4000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - lastFast > 25000) fastLane(); });
+const syncBell = () => { $("#bell").setAttribute("aria-pressed", String(!!state.alerts)); $("#bell").style.opacity = state.alerts ? 1 : .45; };
+$("#bell").onclick = async () => {
+  if (!state.alerts && "Notification" in window && Notification.permission !== "granted") { try { await Notification.requestPermission(); } catch {} }
+  state.alerts = !state.alerts; save(); syncBell(); if (state.alerts) ding();
+};
+syncBell();
 syncControls();
 refresh();
 </script>
