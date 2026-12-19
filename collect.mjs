@@ -673,10 +673,42 @@ try {
   paper.bets.forEach(b => { if (!b.outcome){ const cid = b.pk.split("|")[1], i = +b.pk.split("|")[2]; const n = typeof names !== "undefined" && names[cid]; if (n && n[i]) b.outcome = n[i]; } });
   paper.bets.forEach(b => { if (b.result) return; const e = ledger[b.k]; if (e && e.result){ b.result = e.result; b.settledAt = e.settledAt || nowS;
     b.u = r2(FL.netUnits({ q: b.q, result: e.result, venue: "Polymarket" }) * 1000) / 1000; } });
+  // Closing line value: the outcome's last Polymarket price before its game started (CLOB price history), versus the
+  // price we took (whale's alert price + half a cent). Open bets also get the current price each run.
+  const CLOB = "https://clob.polymarket.com";
+  const tokOf = async b => {
+    if (b.tok) return b.tok;
+    const [, cid, si] = b.pk.split("|"), i = +si;
+    const m = clobMarkets.get(cid) || await getJSON(`${CLOB}/markets/${cid}`, 2).catch(() => null);
+    const toks = (m && m.tokens) || [], t = (b.outcome && toks.find(x => x.outcome === b.outcome)) || toks[i];
+    if (t && t.token_id){ b.tok = t.token_id; if (!b.outcome && t.outcome) b.outcome = t.outcome; }
+    return b.tok || null;
+  };
+  const taken = b => Math.min(0.99, b.q + FL.SLIP);
+  const setClv = b => { if (b.close == null) return; const e = taken(b); b.clv = r2((b.close - e) * 100 * 100) / 100; b.clvPct = r2((b.close - e) / e * 100); };
+  if (typeof elapsed !== "function" || elapsed() < 600) {
+    const needClose = paper.bets.filter(b => b.close == null && nowS >= b.start + 120 && (b.closeTries || 0) < 12);
+    await pool(needClose, 4, async b => {
+      try {
+        const tok = await tokOf(b); if (!tok) { b.closeTries = (b.closeTries || 0) + 1; return; }
+        const h = await getJSON(`${CLOB}/prices-history?market=${tok}&startTs=${b.start - 6 * 3600}&endTs=${b.start + 60}&fidelity=1`, 2);
+        const pts = ((h && h.history) || []).filter(x => x.t <= b.start).sort((a, c) => a.t - c.t);
+        if (pts.length){ const last = pts[pts.length - 1]; b.close = +(+last.p).toFixed(4); b.closeAt = last.t; setClv(b); }
+        else b.closeTries = (b.closeTries || 0) + 1;
+      } catch { b.closeTries = (b.closeTries || 0) + 1; }
+    });
+    const needNow = paper.bets.filter(b => !b.result && nowS < b.start);
+    await pool(needNow, 4, async b => {
+      try { const tok = await tokOf(b); if (!tok) return;
+        const m = await getJSON(`${CLOB}/midpoint?token_id=${tok}`, 2); const v = m && +m.mid;
+        if (v > 0 && v < 1){ b.now = +v.toFixed(4); b.nowAt = nowS; } } catch {}
+    });
+  }
+  paper.bets.forEach(setClv);
   paper.names = Object.fromEntries(FL.PRESETS.map(p => [p.id, p.name]));
   paper.updated = meta.updated;
   fs.writeFileSync(`${STORE}/paper.json`, JSON.stringify(paper));
-  console.log(`Paper: ${paper.bets.length} bets, ${paper.bets.filter(b => b.result).length} settled.`);
+  { const c = paper.bets.filter(b => b.clv != null); console.log(`Paper: ${paper.bets.length} bets, ${paper.bets.filter(b => b.result).length} settled, ${c.length} with a closing line, avg CLV ${c.length ? (c.reduce((a, b) => a + b.clv, 0) / c.length).toFixed(2) : "—"}¢.`); }
   console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
 } catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));

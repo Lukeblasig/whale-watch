@@ -19,7 +19,7 @@ header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
 h1{margin:0;font:700 26px/1.1 var(--body);letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:13px}
 a{color:inherit}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 10px}
 .stat{background:var(--panel);border-radius:12px;padding:10px 12px}
 .stat b{display:block;font:600 28px/1 var(--num)}
 .stat small{color:var(--muted);font-size:12px}
@@ -40,8 +40,12 @@ th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);font
 th{color:var(--muted);font-weight:600;font-size:12px}
 th:first-child,td:first-child{text-align:left}
 tr:last-child td{border-bottom:0}
+.sort{all:unset;cursor:pointer;color:var(--muted);font-weight:600;font-size:12px}
+.sort:hover,.sort[aria-sort$="ending"]{color:var(--ink)}
+.sort:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .empty{color:var(--muted);text-align:center;padding:30px 10px;background:var(--panel);border-radius:12px}
-@media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+.px{color:var(--muted);font-size:12.5px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -62,6 +66,7 @@ tr:last-child td{border-bottom:0}
 </main>
 <script>
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/paper.json";
+let [sortKey, sortDir] = (() => { try { return (localStorage.getItem("paperSort") || "roi|desc").split("|"); } catch { return ["roi", "desc"]; } })();
 let data = null, view = (() => { try { return localStorage.getItem("paperView") || "open"; } catch { return "open"; } })();
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -71,6 +76,12 @@ const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
 const when = t => new Date(t * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 const until = t => { const m = Math.round((t * 1000 - Date.now()) / 60000); if (m < 0) return "started"; if (m < 60) return m + "m"; if (m < 1440) return Math.floor(m / 60) + "h " + (m % 60) + "m"; return Math.floor(m / 1440) + "d"; };
 const link = b => b.slug ? `https://polymarket.com/event/${encodeURIComponent(b.slug)}` : null;
+const taken = b => Math.min(.99, b.q + .005);
+const c1 = v => (v > 0 ? "+" : "") + v.toFixed(1) + "¢";
+// taken → close (or now, before the game) with CLV in cents
+const priceLine = b => b.close != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.close * 100).toFixed(1)}¢ close · <b class="${cls(b.clv)}">CLV ${c1(b.clv)}</b></span>`
+  : b.now != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.now * 100).toFixed(1)}¢ now · <span class="${cls(b.now - taken(b))}">${c1((b.now - taken(b)) * 100)}</span></span>`
+  : `<span class="px">${(taken(b) * 100).toFixed(1)}¢ taken · close pending</span>`;
 const pick = b => esc(b.outcome ? `${b.outcome} · ${b.title}` : b.title);
 
 async function load(){
@@ -84,11 +95,13 @@ function render(){
   const bets = data.bets || [], done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
   const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
   const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
+  const cl = bets.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : 0, beat = cl.filter(b => b.clv > 0).length;
   $("#since").textContent = data.start ? `Since ${when(data.start)}${data.stop ? " · stopped " + when(data.stop) : ""}` : "Not started";
   $("#stats").innerHTML = `
     <div class="stat"><b>${w}-${l}</b><small>record</small></div>
     <div class="stat"><b class="${cls(u)}">${sg(u, 2)}u</b><small>profit, 1u each</small></div>
     <div class="stat"><b class="${cls(roi)}">${sg(roi)}%</b><small>ROI after fees</small></div>
+    <div class="stat"><b class="${cls(clv)}">${cl.length ? c1(clv) : "—"}</b><small>avg CLV${cl.length ? ` · beat close ${Math.round(beat / cl.length * 100)}%` : ""}</small></div>
     <div class="stat"><b>${open.length}</b><small>open</small></div>`;
   // profit curve over settled bets, in settle order
   const s = [...done].sort((a, b) => a.settledAt - b.settledAt); let c = 0; const pts = [0, ...s.map(b => c += b.u || 0)];
@@ -101,25 +114,35 @@ function render(){
     const o = [...open].sort((a, b) => a.start - b.start);
     L.innerHTML = o.length ? o.map(b => `<div class="row"><span class="badge">•</span>
       <div><div class="t">${link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b)}</div>
-      <div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}</div></div>
+      <div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}</div>${priceLine(b)}</div>
       <div class="r">${Math.round(b.q * 100)}¢ <small>${odds(b.q)} · ${until(b.start)}</small></div></div>`).join("")
       : `<div class="empty">No open bets. New ones get logged as whales bet on games that haven't started.</div>`;
   } else if (view === "settled"){
     const d = [...done].sort((a, b) => b.settledAt - a.settledAt);
     L.innerHTML = d.length ? d.map(b => `<div class="row"><span class="badge ${b.result}">${b.result}</span>
-      <div><div class="t">${pick(b)}</div><div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)} · ${when(b.start)}</div></div>
+      <div><div class="t">${pick(b)}</div><div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)} · ${when(b.start)}</div>${priceLine(b)}</div>
       <div class="r ${cls(b.u)}">${sg(b.u, 2)}u <small>${Math.round(b.q * 100)}¢ ${odds(b.q)}</small></div></div>`).join("")
       : `<div class="empty">Nothing settled yet.</div>`;
   } else {
     const g = new Map();
-    bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0 }; if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
-    const rows = [...g.entries()].sort((a, b) => b[1].u - a[1].u);
-    L.innerHTML = rows.length ? `<table><thead><tr><th>Filter</th><th>W-L</th><th>Units</th><th>ROI</th><th>Open</th></tr></thead><tbody>${rows.map(([id, r]) =>
-      `<tr><td>${esc((data.names || {})[id] || id)}</td><td>${r.w}-${r.l}</td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
+    bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0, cn: 0, cs: 0 }; if (b.clv != null){ r.cn++; r.cs += b.clv; } if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
+    // sortable: click a header, click again to flip
+    const name = id => (data.names || {})[id] || id;
+    const val = {
+      name: ([id]) => name(id).toLowerCase(), total: ([, r]) => r.n + r.open, wl: ([, r]) => r.w - r.l, u: ([, r]) => r.u,
+      roi: ([, r]) => r.n ? r.u / r.n : -Infinity, clv: ([, r]) => r.cn ? r.cs / r.cn : -Infinity, open: ([, r]) => r.open };
+    const k = val[sortKey] ? sortKey : "roi";
+    const rows = [...g.entries()].sort((a, b) => { const x = val[k](a), y = val[k](b); return (x < y ? -1 : x > y ? 1 : 0) * (sortDir === "asc" ? 1 : -1); });
+    const th = (key, label) => `<th><button class="sort" data-sort="${key}" aria-sort="${k === key ? (sortDir === "asc" ? "ascending" : "descending") : "none"}">${label}${k === key ? (sortDir === "asc" ? " ▲" : " ▼") : ""}</button></th>`;
+    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
+      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
       <p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`
       : `<div class="empty">No bets yet.</div>`;
+    L.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
+      if (sortKey === b.dataset.sort) sortDir = sortDir === "asc" ? "desc" : "asc"; else { sortKey = b.dataset.sort; sortDir = sortKey === "name" ? "asc" : "desc"; }
+      try { localStorage.setItem("paperSort", sortKey + "|" + sortDir); } catch {} render(); });
   }
-  $("#foot").textContent = `Pre-game bets only, logged before the game starts at the whale's alert price. 1 unit each after Polymarket's fee and a half-cent worse fill. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
+  $("#foot").textContent = `Pre-game bets only, logged before the game starts at the whale's alert price. 1 unit each after Polymarket's fee and a half-cent worse fill. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
 load(); setInterval(load, 60000);
