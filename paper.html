@@ -25,6 +25,10 @@ a{color:inherit}
 .stat small{color:var(--muted);font-size:12px}
 .pos{color:var(--win)} .neg{color:var(--loss)}
 .chartbox{position:relative;background:var(--panel);border-radius:12px;margin-bottom:10px;padding:6px 0 0}
+.ranges{display:flex;justify-content:flex-end;gap:4px;padding:4px 10px 2px}
+.range{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 12px;font:600 12.5px var(--body);cursor:pointer}
+.range[aria-pressed="true"]{background:var(--panel2);color:var(--ink)}
+.range:focus-visible{outline:2px solid var(--accent)}
 svg.chart{display:block;width:100%;height:220px;touch-action:pan-y}
 svg.chart text{fill:var(--muted);font:11px var(--body)}
 .tip{position:absolute;pointer-events:none;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.35);display:none;z-index:2}
@@ -72,7 +76,7 @@ tr:last-child td{border-bottom:0}
     <span class="sub" id="since"></span>
   </header>
   <div class="stats" id="stats"></div>
-  <div class="chartbox"><svg class="chart" id="chart" role="img" aria-label="Profit over time"></svg><div class="tip" id="tip"></div></div>
+  <div class="chartbox"><div class="ranges" role="group" aria-label="Graph range"><button class="range" data-r="1">1D</button><button class="range" data-r="7">1W</button><button class="range" data-r="30">1M</button><button class="range" data-r="0">All</button></div><svg class="chart" id="chart" role="img" aria-label="Profit over time"></svg><div class="tip" id="tip"></div></div>
   <div class="cal" id="cal"></div>
   <div class="tabs" role="tablist">
     <button class="tab" data-v="open">Open</button>
@@ -86,6 +90,7 @@ tr:last-child td{border-bottom:0}
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/paper.json";
 let [sortKey, sortDir] = (() => { try { return (localStorage.getItem("paperSort") || "roi|desc").split("|"); } catch { return ["roi", "desc"]; } })();
 let data = null, view = (() => { try { return localStorage.getItem("paperView") || "open"; } catch { return "open"; } })();
+let range = (() => { try { return +localStorage.getItem("paperRange") || 0; } catch { return 0; } })(); // days on the graph, 0 = all
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const odds = q => q >= .5 ? "-" + Math.round(q / (1 - q) * 100) : "+" + Math.round((1 - q) / q * 100);
@@ -161,20 +166,25 @@ function render(){
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
 function drawChart(done){
   const svg = $("#chart"), tip = $("#tip"), W = svg.clientWidth || 800, H = 220, L = 44, R = 12, T = 12, B = 26;
-  const s = [...done].sort((a, b) => a.settledAt - b.settledAt);
-  if (!s.length){ svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Nothing settled yet</text>`; return; }
-  let c = 0; const pts = [{ t: data.start || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
-  const t0 = pts[0].t, t1 = Math.max(pts[pts.length - 1].t, t0 + 3600);
+  document.querySelectorAll(".range").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === range)));
+  svg.onmousemove = svg.ontouchstart = svg.ontouchmove = null; tip.style.display = "none";
+  // a range starts from 0u, so the line shows profit made inside that range
+  const now = Date.now() / 1000, from = range ? Math.max(data.start || 0, now - range * 86400) : 0;
+  const s = done.filter(b => b.settledAt >= from).sort((a, b) => a.settledAt - b.settledAt);
+  if (!s.length){ svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">${done.length ? "Nothing settled in this range" : "Nothing settled yet"}</text>`; return; }
+  let c = 0; const pts = [{ t: from || data.start || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
+  const t0 = pts[0].t, t1 = Math.max(pts[pts.length - 1].t, t0 + 3600, range ? now : 0);
   const vlo = Math.min(0, ...pts.map(p => p.v)), vhi = Math.max(0, ...pts.map(p => p.v));
   const step = niceStep((vhi - vlo) / 4 || 1), lo = Math.floor(vlo / step) * step, hi = Math.ceil(vhi / step) * step || step;
   const x = t => L + (t - t0) / (t1 - t0) * (W - L - R), y = v => T + (hi - v) / (hi - lo) * (H - T - B);
   let g = "";
   for (let v = lo; v <= hi + 1e-9; v += step) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#26386F" ${Math.abs(v) < 1e-9 ? "" : 'stroke-dasharray="3 4"'}/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? "+" : ""}${+v.toFixed(2)}u</text>`;
-  // one tick per day (thinned to fit)
+  // one tick per day, or every few hours on 1D (thinned to fit)
+  const hourly = range === 1;
   const days = []; const d0 = new Date(t0 * 1000); d0.setHours(0, 0, 0, 0);
-  for (let d = new Date(d0); d.getTime() / 1000 <= t1; d.setDate(d.getDate() + 1)) days.push(d.getTime() / 1000);
+  for (let d = new Date(d0); d.getTime() / 1000 <= t1; hourly ? d.setHours(d.getHours() + 3) : d.setDate(d.getDate() + 1)) if (d.getTime() / 1000 >= t0) days.push(d.getTime() / 1000);
   const every = Math.max(1, Math.ceil(days.length / Math.max(2, Math.floor((W - L - R) / 70))));
-  days.forEach((t, i) => { if (t < t0 || i % every) return; g += `<line x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - B}" stroke="#26386F" stroke-opacity=".5"/><text x="${x(t)}" y="${H - 8}" text-anchor="middle">${new Date(t * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</text>`; });
+  days.forEach((t, i) => { if (i % every) return; g += `<line x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - B}" stroke="#26386F" stroke-opacity=".5"/><text x="${x(t)}" y="${H - 8}" text-anchor="middle">${new Date(t * 1000).toLocaleString([], hourly ? { hour: "numeric" } : { month: "short", day: "numeric" })}</text>`; });
   const end = pts[pts.length - 1].v, col = end >= 0 ? "#3BE38A" : "#FF6B5E";
   const path = pts.map((p, i) => (i ? "L" : "M") + x(p.t).toFixed(1) + "," + y(p.v).toFixed(1)).join("");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -189,7 +199,7 @@ function drawChart(done){
     hd.setAttribute("cx", px); hd.setAttribute("cy", py); hd.setAttribute("visibility", "visible");
     tip.innerHTML = `<b class="${cls(p.v)}">${sg(p.v, 2)}u</b> after ${best} bet${best > 1 ? "s" : ""}<br>${when(p.t)}<br><span class="${cls(p.b.u)}">${p.b.result} ${sg(p.b.u, 2)}u</span> · ${esc((p.b.outcome || p.b.title).slice(0, 34))}`;
     tip.style.display = "block"; const tw = tip.offsetWidth;
-    tip.style.left = Math.min(Math.max(px - tw / 2, 4), r.width - tw - 4) + "px"; tip.style.top = Math.max(py - tip.offsetHeight - 10, 2) + "px";
+    tip.style.left = Math.min(Math.max(px - tw / 2, 4), r.width - tw - 4) + "px"; tip.style.top = r.top - svg.parentNode.getBoundingClientRect().top + Math.max(py - tip.offsetHeight - 10, 2) + "px";
   };
   const hide = () => { tip.style.display = "none"; hx.setAttribute("visibility", "hidden"); hd.setAttribute("visibility", "hidden"); };
   svg.onmousemove = move; svg.ontouchstart = move; svg.ontouchmove = move; svg.onmouseleave = hide; svg.ontouchend = hide;
@@ -217,6 +227,7 @@ function drawCal(done){
 }
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => data && render(), 150); });
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
+document.querySelectorAll(".range").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) drawChart((data.bets || []).filter(x => x.result)); });
 load(); setInterval(load, 60000);
 </script>
 </body>
