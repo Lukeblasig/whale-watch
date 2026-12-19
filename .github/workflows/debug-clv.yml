@@ -1,0 +1,8 @@
+name: debug clv
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s "https://data-api.polymarket.com/v2/prices-history?token_id=810282083687338366293553960287553805340006257484500550277705417060557783041&start=1797379200&end=1797386400&bucket_seconds=60" | python3 -c "import json,sys;d=json.load(sys.stdin);print(json.dumps(d.get('pagination')));[print(x['timestamp']-1797382800,x['price']) for x in d['data']]"
