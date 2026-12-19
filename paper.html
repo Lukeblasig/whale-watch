@@ -19,12 +19,14 @@ header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
 h1{margin:0;font:700 26px/1.1 var(--body);letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:13px}
 a{color:inherit}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:16px 0 10px}
 .stat{background:var(--panel);border-radius:12px;padding:10px 12px}
 .stat b{display:block;font:600 28px/1 var(--num)}
 .stat small{color:var(--muted);font-size:12px}
 .pos{color:var(--win)} .neg{color:var(--loss)}
 .chartbox{position:relative;background:var(--panel);border-radius:12px;margin-bottom:10px;padding:6px 0 0}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.seg{display:flex;background:var(--panel);border-radius:999px;padding:3px}
 .ranges{display:flex;justify-content:flex-end;gap:4px;padding:4px 10px 2px}
 .range{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 12px;font:600 12.5px var(--body);cursor:pointer}
 .range[aria-pressed="true"]{background:var(--panel2);color:var(--ink)}
@@ -49,7 +51,7 @@ svg.chart text{fill:var(--muted);font:11px var(--body)}
 .tabs{display:flex;gap:6px;margin:6px 0 10px}
 .tab{border:0;background:var(--panel2);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px var(--body);cursor:pointer}
 .tab[aria-pressed="true"]{background:var(--accent);color:#05213A}
-.row{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--panel);border-radius:10px;padding:9px 12px;margin-bottom:6px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border-radius:10px;padding:9px 12px;margin-bottom:6px}
 .row .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .row .m{color:var(--muted);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .row .r{text-align:right;font:600 18px/1.1 var(--num);white-space:nowrap}
@@ -75,6 +77,10 @@ tr:last-child td{border-bottom:0}
     <h1>Paper trader</h1>
     <span class="sub" id="since"></span>
   </header>
+  <div class="toggles">
+    <div class="seg" role="group" aria-label="Fees"><button class="range" data-fee="app">App fees</button><button class="range" data-fee="api">API fees</button><button class="range" data-fee="api0">API, no rebate</button></div>
+    <div class="seg" role="group" aria-label="Prices"><button class="range" data-px="whale">Whale price</button><button class="range" data-px="us">Polymarket US price</button></div>
+  </div>
   <div class="stats" id="stats"></div>
   <div class="chartbox"><div class="ranges" role="group" aria-label="Graph range"><button class="range" data-r="1">1D</button><button class="range" data-r="7">1W</button><button class="range" data-r="30">1M</button><button class="range" data-r="0">All</button></div><svg class="chart" id="chart" role="img" aria-label="Profit over time"></svg><div class="tip" id="tip"></div></div>
   <div class="cal" id="cal"></div>
@@ -99,7 +105,19 @@ const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
 const when = t => new Date(t * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 const until = t => { const m = Math.round((t * 1000 - Date.now()) / 60000); if (m < 0) return "started"; if (m < 60) return m + "m"; if (m < 1440) return Math.floor(m / 60) + "h " + (m % 60) + "m"; return Math.floor(m / 1440) + "d"; };
 const link = b => b.slug ? `https://polymarket.com/event/${encodeURIComponent(b.slug)}` : null;
-const taken = b => Math.min(.99, b.q + .005);
+const taken = b => b.p;
+// Polymarket US taker fee = rate x shares x p x (1 - p), so rate x (1 - p) per unit staked. App: 0.11 (under $10k a month).
+// API: 0.0695, with 70% of it rebated on trades through Dec 31, 2026 (docs.polymarket.us/fees).
+const REBATE_END = Date.UTC(2027, 0, 1, 5) / 1000;
+const pref = (k, ok) => { try { const v = localStorage.getItem(k); return ok.includes(v) ? v : ok[0]; } catch { return ok[0]; } };
+let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale", "us"]);
+const rate = b => fee === "app" ? .11 : fee === "api" && b.seen < REBATE_END ? .0695 * .3 : .0695;
+// every bet at the chosen price and fee; the US price view only has bets that were priced there when logged
+const priced = () => (data.bets || []).filter(b => px === "whale" || b.us).map(b => {
+  const p = px === "us" ? b.us.px : Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
+  return { ...b, p, q: px === "us" ? p : b.q, clv: b.close != null ? (b.close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
+    u: b.result === "W" ? (1 - p) / p - f : b.result === "L" ? -1 - f : b.result ? 0 : null };
+});
 const c1 = v => (v > 0 ? "+" : "") + v.toFixed(1) + "¢";
 // taken → close (or now, before the game) with CLV in cents
 const priceLine = b => b.close != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.close * 100).toFixed(1)}¢ close · <b class="${cls(b.clv)}">CLV ${c1(b.clv)}</b></span>`
@@ -115,7 +133,7 @@ async function load(){
 }
 
 function render(){
-  const bets = data.bets || [], done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
+  const bets = priced(), done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
   const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
   const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
   const cl = bets.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : 0, beat = cl.filter(b => b.clv > 0).length;
@@ -123,9 +141,12 @@ function render(){
   $("#stats").innerHTML = `
     <div class="stat"><b>${w}-${l}</b><small>record</small></div>
     <div class="stat"><b class="${cls(u)}">${sg(u, 2)}u</b><small>profit, 1u each</small></div>
+    <div class="stat"><b>${done.reduce((a, b) => a + b.fee, 0).toFixed(2)}u</b><small>fees paid</small></div>
     <div class="stat"><b class="${cls(roi)}">${sg(roi)}%</b><small>ROI after fees</small></div>
     <div class="stat"><b class="${cls(clv)}">${cl.length ? c1(clv) : "—"}</b><small>avg CLV${cl.length ? ` · beat close ${Math.round(beat / cl.length * 100)}%` : ""}</small></div>
     <div class="stat"><b>${open.length}</b><small>open</small></div>`;
+  document.querySelectorAll("[data-fee]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.fee === fee)));
+  document.querySelectorAll("[data-px]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.px === px)));
   drawChart(done); drawCal(done);
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.v === view)));
   const L = $("#list");
@@ -135,7 +156,7 @@ function render(){
       <div><div class="t">${link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b)}</div>
       <div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}</div>${priceLine(b)}</div>
       <div class="r">${Math.round(b.q * 100)}¢ <small>${odds(b.q)} · ${until(b.start)}</small></div></div>`).join("")
-      : `<div class="empty">No open bets. New ones get logged as whales bet on games that haven't started.</div>`;
+      : `<div class="empty">${px === "us" ? "No open bets with a Polymarket US price yet. New ones get priced as they're logged." : "No open bets. New ones get logged as whales bet on games that haven't started."}</div>`;
   } else if (view === "settled"){
     const d = [...done].sort((a, b) => b.settledAt - a.settledAt);
     L.innerHTML = d.length ? d.map(b => `<div class="row"><span class="badge ${b.result}">${b.result}</span>
@@ -161,12 +182,12 @@ function render(){
       if (sortKey === b.dataset.sort) sortDir = sortDir === "asc" ? "desc" : "asc"; else { sortKey = b.dataset.sort; sortDir = sortKey === "name" ? "asc" : "desc"; }
       try { localStorage.setItem("paperSort", sortKey + "|" + sortDir); } catch {} render(); });
   }
-  $("#foot").textContent = `Pre-game bets only, logged before the game starts at the whale's alert price. 1 unit each after Polymarket's fee and a half-cent worse fill. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
+  $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
 function drawChart(done){
   const svg = $("#chart"), tip = $("#tip"), W = svg.clientWidth || 800, H = 220, L = 44, R = 12, T = 12, B = 26;
-  document.querySelectorAll(".range").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === range)));
+  document.querySelectorAll("[data-r]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === range)));
   svg.onmousemove = svg.ontouchstart = svg.ontouchmove = null; tip.style.display = "none";
   // a range starts from 0u, so the line shows profit made inside that range
   const now = Date.now() / 1000, from = range ? Math.max(data.start || 0, now - range * 86400) : 0;
@@ -227,7 +248,9 @@ function drawCal(done){
 }
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => data && render(), 150); });
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
-document.querySelectorAll(".range").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) drawChart((data.bets || []).filter(x => x.result)); });
+document.querySelectorAll("[data-fee]").forEach(t => t.onclick = () => { fee = t.dataset.fee; try { localStorage.setItem("paperFee", fee); } catch {} if (data) render(); });
+document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
+document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) drawChart(priced().filter(x => x.result)); });
 load(); setInterval(load, 60000);
 </script>
 </body>

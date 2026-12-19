@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 import { createRequire } from "node:module";
+import { usMarket, usPrice } from "./us.mjs";
 
 const DATA = "https://data-api.polymarket.com";
 const GAMMA = "https://gamma-api.polymarket.com";
@@ -711,6 +712,17 @@ try {
     });
   }
   paper.bets.forEach(setClv);
+  // Polymarket US: what this same bet cost there when it was logged (only within 30 minutes, so it's a price you could have had)
+  if (elapsed() < 660) {
+    const need = paper.bets.filter(b => !b.us && !b.result && nowS < b.start && nowS - b.seen < 1800 && usLinks[b.slug]), evs = new Map(), miss = [];
+    await pool([...new Set(need.map(b => usLinks[b.slug]))], 3, async s => { try { const j = await getJSON(`https://gateway.polymarket.us/v1/events/slug/${s}`, 2); evs.set(s, ((j && j.event) || j || {}).markets || []); } catch {} });
+    await pool(need, 4, async b => { try {
+      const m = usMarket(evs.get(usLinks[b.slug]), b.title, b.outcome); if (!m){ miss.push(`${b.title} / ${b.outcome}`); return; }
+      const px = usPrice(await getJSON(`https://gateway.polymarket.us/v1/markets/${m.slug}/bbo`, 2), m.long);
+      if (px) b.us = { slug: m.slug, px, at: now() }; else miss.push(`${m.slug} no price`);
+    } catch (e) { miss.push(`${b.title}: ${e.message}`); } });
+    console.log(`Paper on Polymarket US: ${need.filter(b => b.us).length} of ${need.length} new bets priced.`, need.filter(b => b.us).map(b => `${b.title} / ${b.outcome} ${b.q} -> ${b.us.slug} ${b.us.px}`).join("; "), miss.length ? "Missed: " + miss.slice(0, 8).join("; ") : "");
+  }
   paper.names = Object.fromEntries(FL.PRESETS.map(p => [p.id, p.name]));
   paper.updated = meta.updated;
   fs.writeFileSync(`${STORE}/paper.json`, JSON.stringify(paper));
