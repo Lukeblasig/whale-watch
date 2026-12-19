@@ -24,7 +24,24 @@ a{color:inherit}
 .stat b{display:block;font:600 28px/1 var(--num)}
 .stat small{color:var(--muted);font-size:12px}
 .pos{color:var(--win)} .neg{color:var(--loss)}
-svg.chart{display:block;width:100%;height:110px;background:var(--panel);border-radius:12px;margin-bottom:12px}
+.chartbox{position:relative;background:var(--panel);border-radius:12px;margin-bottom:10px;padding:6px 0 0}
+svg.chart{display:block;width:100%;height:220px;touch-action:pan-y}
+svg.chart text{fill:var(--muted);font:11px var(--body)}
+.tip{position:absolute;pointer-events:none;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.35);display:none;z-index:2}
+.tip b{font:600 16px/1.1 var(--num)}
+.cal{background:var(--panel);border-radius:12px;padding:10px 12px;margin-bottom:12px}
+.cal .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-size:13px;color:var(--muted)}
+.cal .head b{color:var(--ink)}
+.cal .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal .dow{font-size:11px;color:var(--muted);text-align:center}
+.day{border-radius:8px;padding:6px 6px 5px;min-height:54px;background:var(--panel2);font-size:11px;color:var(--muted)}
+.day .d{display:block}
+.day b{display:block;font:600 16px/1.1 var(--num);color:var(--ink)}
+.day.up{background:color-mix(in srgb,var(--win) var(--a),var(--panel2))}
+.day.down{background:color-mix(in srgb,var(--loss) var(--a),var(--panel2))}
+.day.up,.day.down{color:rgba(255,255,255,.85)}
+.day.up b,.day.down b{color:#fff}
+.day.blank{background:transparent}
 .tabs{display:flex;gap:6px;margin:6px 0 10px}
 .tab{border:0;background:var(--panel2);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px var(--body);cursor:pointer}
 .tab[aria-pressed="true"]{background:var(--accent);color:#05213A}
@@ -55,7 +72,8 @@ tr:last-child td{border-bottom:0}
     <span class="sub" id="since"></span>
   </header>
   <div class="stats" id="stats"></div>
-  <svg class="chart" id="chart" viewBox="0 0 800 110" preserveAspectRatio="none" aria-label="Profit over time"></svg>
+  <div class="chartbox"><svg class="chart" id="chart" role="img" aria-label="Profit over time"></svg><div class="tip" id="tip"></div></div>
+  <div class="cal" id="cal"></div>
   <div class="tabs" role="tablist">
     <button class="tab" data-v="open">Open</button>
     <button class="tab" data-v="settled">Settled</button>
@@ -103,11 +121,7 @@ function render(){
     <div class="stat"><b class="${cls(roi)}">${sg(roi)}%</b><small>ROI after fees</small></div>
     <div class="stat"><b class="${cls(clv)}">${cl.length ? c1(clv) : "—"}</b><small>avg CLV${cl.length ? ` · beat close ${Math.round(beat / cl.length * 100)}%` : ""}</small></div>
     <div class="stat"><b>${open.length}</b><small>open</small></div>`;
-  // profit curve over settled bets, in settle order
-  const s = [...done].sort((a, b) => a.settledAt - b.settledAt); let c = 0; const pts = [0, ...s.map(b => c += b.u || 0)];
-  const lo = Math.min(0, ...pts), hi = Math.max(0, ...pts), span = hi - lo || 1, x = i => 8 + i / Math.max(1, pts.length - 1) * 784, y = v => 8 + (hi - v) / span * 94;
-  $("#chart").innerHTML = `<line x1="8" x2="792" y1="${y(0)}" y2="${y(0)}" stroke="#26386F" stroke-dasharray="4 4"/>` +
-    (pts.length > 1 ? `<polyline fill="none" stroke="${c >= 0 ? "#3BE38A" : "#FF6B5E"}" stroke-width="2.5" vector-effect="non-scaling-stroke" points="${pts.map((v, i) => x(i).toFixed(1) + "," + y(v).toFixed(1)).join(" ")}"/>` : "");
+  drawChart(done); drawCal(done);
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.v === view)));
   const L = $("#list");
   if (view === "open"){
@@ -144,6 +158,64 @@ function render(){
   }
   $("#foot").textContent = `Pre-game bets only, logged before the game starts at the whale's alert price. 1 unit each after Polymarket's fee and a half-cent worse fill. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
+// ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
+function drawChart(done){
+  const svg = $("#chart"), tip = $("#tip"), W = svg.clientWidth || 800, H = 220, L = 44, R = 12, T = 12, B = 26;
+  const s = [...done].sort((a, b) => a.settledAt - b.settledAt);
+  if (!s.length){ svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Nothing settled yet</text>`; return; }
+  let c = 0; const pts = [{ t: data.start || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
+  const t0 = pts[0].t, t1 = Math.max(pts[pts.length - 1].t, t0 + 3600);
+  const vlo = Math.min(0, ...pts.map(p => p.v)), vhi = Math.max(0, ...pts.map(p => p.v));
+  const step = niceStep((vhi - vlo) / 4 || 1), lo = Math.floor(vlo / step) * step, hi = Math.ceil(vhi / step) * step || step;
+  const x = t => L + (t - t0) / (t1 - t0) * (W - L - R), y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+  let g = "";
+  for (let v = lo; v <= hi + 1e-9; v += step) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#26386F" ${Math.abs(v) < 1e-9 ? "" : 'stroke-dasharray="3 4"'}/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? "+" : ""}${+v.toFixed(2)}u</text>`;
+  // one tick per day (thinned to fit)
+  const days = []; const d0 = new Date(t0 * 1000); d0.setHours(0, 0, 0, 0);
+  for (let d = new Date(d0); d.getTime() / 1000 <= t1; d.setDate(d.getDate() + 1)) days.push(d.getTime() / 1000);
+  const every = Math.max(1, Math.ceil(days.length / Math.max(2, Math.floor((W - L - R) / 70))));
+  days.forEach((t, i) => { if (t < t0 || i % every) return; g += `<line x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - B}" stroke="#26386F" stroke-opacity=".5"/><text x="${x(t)}" y="${H - 8}" text-anchor="middle">${new Date(t * 1000).toLocaleDateString([], { month: "short", day: "numeric" })}</text>`; });
+  const end = pts[pts.length - 1].v, col = end >= 0 ? "#3BE38A" : "#FF6B5E";
+  const path = pts.map((p, i) => (i ? "L" : "M") + x(p.t).toFixed(1) + "," + y(p.v).toFixed(1)).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g + `<path d="${path}L${x(pts[pts.length - 1].t)},${y(0)}L${x(t0)},${y(0)}Z" fill="${col}" fill-opacity=".1"/><path d="${path}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linejoin="round"/>
+    <line id="hx" y1="${T}" y2="${H - B}" stroke="#97A6D1" stroke-dasharray="3 3" visibility="hidden"/><circle id="hd" r="4.5" fill="${col}" stroke="#0A1430" stroke-width="2" visibility="hidden"/>`;
+  const hx = svg.querySelector("#hx"), hd = svg.querySelector("#hd");
+  const move = ev => {
+    const r = svg.getBoundingClientRect(), mx = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    let best = 1, bd = Infinity; for (let i = 1; i < pts.length; i++){ const d = Math.abs(x(pts[i].t) - mx); if (d < bd){ bd = d; best = i; } }
+    const p = pts[best], px = x(p.t), py = y(p.v);
+    hx.setAttribute("x1", px); hx.setAttribute("x2", px); hx.setAttribute("visibility", "visible");
+    hd.setAttribute("cx", px); hd.setAttribute("cy", py); hd.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b class="${cls(p.v)}">${sg(p.v, 2)}u</b> after ${best} bet${best > 1 ? "s" : ""}<br>${when(p.t)}<br><span class="${cls(p.b.u)}">${p.b.result} ${sg(p.b.u, 2)}u</span> · ${esc((p.b.outcome || p.b.title).slice(0, 34))}`;
+    tip.style.display = "block"; const tw = tip.offsetWidth;
+    tip.style.left = Math.min(Math.max(px - tw / 2, 4), r.width - tw - 4) + "px"; tip.style.top = Math.max(py - tip.offsetHeight - 10, 2) + "px";
+  };
+  const hide = () => { tip.style.display = "none"; hx.setAttribute("visibility", "hidden"); hd.setAttribute("visibility", "hidden"); };
+  svg.onmousemove = move; svg.ontouchstart = move; svg.ontouchmove = move; svg.onmouseleave = hide; svg.ontouchend = hide;
+}
+function niceStep(raw){ const p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
+
+// ---------- calendar: units won or lost each day (by when the bet settled, your time) ----------
+function drawCal(done){
+  const byDay = new Map(), key = t => { const d = new Date(t * 1000); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+  done.forEach(b => { const k = key(b.settledAt), r = byDay.get(k) || { u: 0, w: 0, l: 0 }; r.u += b.u || 0; if (b.result === "W") r.w++; if (b.result === "L") r.l++; byDay.set(k, r); });
+  const start = new Date((data.start || Date.now() / 1000) * 1000); start.setHours(0, 0, 0, 0);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const first = new Date(start); first.setDate(first.getDate() - ((first.getDay() + 6) % 7)); // back to Monday
+  const vals = [...byDay.values()], max = Math.max(1, ...vals.map(r => Math.abs(r.u)));
+  const up = vals.filter(r => r.u > 0).length, down = vals.filter(r => r.u < 0).length;
+  let cells = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(d => `<div class="dow">${d}</div>`).join("");
+  for (let d = new Date(first); d <= today; d.setDate(d.getDate() + 1)){
+    const r = byDay.get(key(d.getTime() / 1000)), label = d.toLocaleDateString([], { month: "short", day: "numeric" });
+    if (d < start){ cells += `<div class="day blank"></div>`; continue; }
+    if (!r){ cells += `<div class="day"><span class="d">${label}</span><b>—</b></div>`; continue; }
+    const a = Math.round(25 + 55 * Math.min(1, Math.abs(r.u) / max));
+    cells += `<div class="day ${r.u >= 0 ? "up" : "down"}" style="--a:${a}%" title="${label}: ${r.w}-${r.l}, ${sg(r.u, 2)}u"><span class="d">${label}</span><b>${sg(r.u, 1)}u</b>${r.w}-${r.l}</div>`;
+  }
+  $("#cal").innerHTML = `<div class="head"><span>Daily results</span><span><b class="pos">${up}</b> up · <b class="neg">${down}</b> down</span></div><div class="grid">${cells}</div>`;
+}
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => data && render(), 150); });
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
 load(); setInterval(load, 60000);
 </script>
