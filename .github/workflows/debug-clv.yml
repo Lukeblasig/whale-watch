@@ -1,0 +1,11 @@
+name: debug clv
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s "https://clob.polymarket.com/prices-history?market=810282083687338366293553960287553805340006257484500550277705417060557783041&startTs=1797361200&endTs=1797382860&fidelity=1" | head -c 600; echo
+          curl -s "https://clob.polymarket.com/prices-history?market=810282083687338366293553960287553805340006257484500550277705417060557783041&interval=max&fidelity=60" | head -c 600; echo
+          curl -s "https://clob.polymarket.com/prices-history?market=810282083687338366293553960287553805340006257484500550277705417060557783041&startTs=1797361200&endTs=1797382860&fidelity=10" | head -c 600; echo
+          curl -s "https://clob.polymarket.com/prices-history?market=810282083687338366293553960287553805340006257484500550277705417060557783041&interval=1d&fidelity=5" | head -c 400; echo
