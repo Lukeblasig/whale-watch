@@ -1,0 +1,14 @@
+name: CLV backfill
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { s: [0,1,2,3,4,5] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node --max-old-space-size=6000 tools/clv-backfill.mjs ${{ matrix.s }} 6
+      - uses: actions/upload-artifact@v4
+        with: { name: "clv-${{ matrix.s }}", path: "clv-*.json" }
