@@ -17,13 +17,15 @@ await pool(chunks, 4, async c => { for (const closed of [true, false]) { const m
   (ms || []).forEach(m => { try { ids.set(m.conditionId, JSON.parse(m.clobTokenIds)); } catch {} }); } });
 console.log(`shard ${shard}: ${nb} bets, ${toks.size} outcomes, ${cids.length} markets, ${ids.size} with token ids`);
 const out = []; let miss = 0, done = 0;
-await pool([...toks.values()], 6, async t => { const tok = (ids.get(t.cid) || [])[t.i]; if (!tok) { miss++; return; }
+await pool([...toks.values()], 12, async t => { const tok = (ids.get(t.cid) || [])[t.i]; if (!tok) { miss++; return; }
   const from = Math.max(Math.min(...t.bets.map(b => b[1])) - 900, t.start - 5 * 86400);
   const j = await get(`https://data-api.polymarket.com/v2/prices-history?token_id=${tok}&start=${Math.floor(from)}&end=${t.start}&bucket_seconds=300`);
   const p = ((j && j.data) || []).filter(x => x.timestamp < t.start && x.price > 0 && x.price < 1).sort((a, b) => a.timestamp - b.timestamp);
   if (!p.length || t.start - p[p.length - 1].timestamp > 3 * 3600) { miss++; return; }
   const med = p.slice(-3).map(x => +x.price).sort((a, b) => a - b), close = med[med.length >> 1];
   for (const [w, ts, q] of t.bets) { const a = p.find(x => x.timestamp >= ts + 300); const b4 = p.filter(x => x.timestamp <= ts - 60).pop();
-    out.push([w, t.cid, t.i, ts, q, +close.toFixed(4), a ? +(+a.price).toFixed(4) : null, b4 ? +(+b4.price).toFixed(4) : null]); }
-  if (++done % 500 === 0) console.log(done, "done"); });
+    // limit-order test: lowest price seen from 7 min after the bet (when we'd have the order up) to 5 min before the start
+    const later = p.filter(x => x.timestamp >= ts + 420 && x.timestamp <= t.start - 300).map(x => +x.price), lo = later.length ? Math.min(...later) : null;
+    out.push([w, t.cid, t.i, ts, q, +close.toFixed(4), a ? +(+a.price).toFixed(4) : null, b4 ? +(+b4.price).toFixed(4) : null, lo]); }
+  if (++done % 250 === 0) console.log(done, "done", Math.round(process.uptime()), "s"); });
 fs.writeFileSync(`clv-${shard}.json`, JSON.stringify(out)); console.log(`shard ${shard}: ${out.length} bets priced, ${miss} outcomes missing`);
