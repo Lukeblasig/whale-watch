@@ -133,7 +133,8 @@ async function load(){
 }
 
 function render(){
-  const bets = priced(), done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
+  // 1D / 1W / 1M / All: every number, list and table counts only bets settled in that window (open bets always show)
+  const from = rangeFrom(), bets = priced().filter(b => !b.result || b.settledAt >= from), done = bets.filter(b => b.result), open = bets.filter(b => !b.result);
   const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
   const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
   const cl = bets.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : 0, beat = cl.filter(b => b.clv > 0).length;
@@ -185,12 +186,13 @@ function render(){
   $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
+function rangeFrom(){ return range ? Math.max(data.start || 0, Date.now() / 1000 - range * 86400) : 0; }
 function drawChart(done){
   const svg = $("#chart"), tip = $("#tip"), W = svg.clientWidth || 800, H = 220, L = 44, R = 12, T = 12, B = 26;
   document.querySelectorAll("[data-r]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === range)));
   svg.onmousemove = svg.ontouchstart = svg.ontouchmove = null; tip.style.display = "none";
   // a range starts from 0u, so the line shows profit made inside that range
-  const now = Date.now() / 1000, from = range ? Math.max(data.start || 0, now - range * 86400) : 0;
+  const now = Date.now() / 1000, from = rangeFrom();
   const s = done.filter(b => b.settledAt >= from).sort((a, b) => a.settledAt - b.settledAt);
   if (!s.length){ svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">${done.length ? "Nothing settled in this range" : "Nothing settled yet"}</text>`; return; }
   let c = 0; const pts = [{ t: from || data.start || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
@@ -231,7 +233,7 @@ function niceStep(raw){ const p = Math.pow(10, Math.floor(Math.log10(raw))), f =
 function drawCal(done){
   const byDay = new Map(), key = t => { const d = new Date(t * 1000); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
   done.forEach(b => { const k = key(b.settledAt), r = byDay.get(k) || { u: 0, w: 0, l: 0 }; r.u += b.u || 0; if (b.result === "W") r.w++; if (b.result === "L") r.l++; byDay.set(k, r); });
-  const start = new Date((data.start || Date.now() / 1000) * 1000); start.setHours(0, 0, 0, 0);
+  const start = new Date(Math.max(data.start || 0, rangeFrom()) * 1000 || Date.now()); start.setHours(0, 0, 0, 0);
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const first = new Date(start); first.setDate(first.getDate() - ((first.getDay() + 6) % 7)); // back to Monday
   const vals = [...byDay.values()], max = Math.max(1, ...vals.map(r => Math.abs(r.u)));
@@ -250,7 +252,7 @@ let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() 
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
 document.querySelectorAll("[data-fee]").forEach(t => t.onclick = () => { fee = t.dataset.fee; try { localStorage.setItem("paperFee", fee); } catch {} if (data) render(); });
 document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
-document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) drawChart(priced().filter(x => x.result)); });
+document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) render(); });
 load(); setInterval(load, 60000);
 </script>
 </body>
