@@ -58,6 +58,7 @@ svg.chart text{fill:var(--muted);font:11px var(--body)}
 .row .r small{display:block;font:12px var(--body);color:var(--muted)}
 .badge{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font:700 13px var(--body);background:var(--panel2);color:var(--muted)}
 .badge.W{background:var(--win);color:#04261A} .badge.L{background:var(--loss);color:#2a0703} .badge.P{background:var(--panel2);color:var(--ink)}
+.tw{overflow-x:auto;border-radius:12px}.tw td,.tw th{white-space:nowrap}.tw td:first-child{white-space:normal;min-width:130px}
 table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
 th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);font-size:14px}
 th{color:var(--muted);font-weight:600;font-size:12px}
@@ -179,9 +180,9 @@ function render(){
     const k = val[sortKey] ? sortKey : "roi";
     const rows = [...g.entries()].sort((a, b) => { const x = val[k](a), y = val[k](b); return (x < y ? -1 : x > y ? 1 : 0) * (sortDir === "asc" ? 1 : -1); });
     const th = (key, label) => `<th><button class="sort" data-sort="${key}" aria-sort="${k === key ? (sortDir === "asc" ? "ascending" : "descending") : "none"}">${label}${k === key ? (sortDir === "asc" ? " ▲" : " ▼") : ""}</button></th>`;
-    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", src === "skill" ? "Whale" : "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
-      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
-      <p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`
+    L.innerHTML = rows.length ? `<div class="tw"><table><thead><tr>${th("name", src === "skill" ? "Whale" : "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
+      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table></div>
+      ${src === "skill" ? "" : `<p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`}`
       : `<div class="empty">No bets yet.</div>`;
     L.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
       if (sortKey === b.dataset.sort) sortDir = sortDir === "asc" ? "desc" : "asc"; else { sortKey = b.dataset.sort; sortDir = sortKey === "name" ? "asc" : "desc"; }
