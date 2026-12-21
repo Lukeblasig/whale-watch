@@ -1,5 +1,6 @@
 name: CLV backfill
 on: workflow_dispatch
+permissions: { contents: write }
 jobs:
   d:
     runs-on: ubuntu-latest
@@ -12,3 +13,14 @@ jobs:
       - run: node --max-old-space-size=6000 tools/clv-backfill.mjs ${{ matrix.s }} 6
       - uses: actions/upload-artifact@v4
         with: { name: "clv-${{ matrix.s }}", path: "clv-*.json" }
+  save:
+    needs: d
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/clv, merge-multiple: true }
+      - run: |
+          git checkout -q --orphan clv && git rm -rfq . && cp /tmp/clv/clv-*.json . && ls -la
+          git config user.name "whale-watch bot" && git config user.email "actions@users.noreply.github.com"
+          git add clv-*.json && git commit -qm "closing lines" && git push -qf origin clv
