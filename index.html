@@ -646,7 +646,7 @@ function applyTrades(list){
 }
 let storeBase = null, storeIndex = null, loadedMonths = [], wantAllMonths = false;
 // Every Best filter's record, worked out by the collector over all saved results (best.json)
-let bestData = null, ledgerLoaded = false, feedWn = null, bestPicks = null;
+let bestData = null, ledgerLoaded = false, feedWn = null, bestPicks = null, skillMap = {};
 function dataBases(){
   const b = [];
   if (location.hostname.endsWith(".github.io")){
@@ -707,7 +707,7 @@ async function loadHosted(){
     feed = f; if (best) bestData = best; ms.forEach(o => Object.assign(L, o)); Object.assign(L, pend);
     // Polymarket only: Kalshi bets never held up after fees
     feed.trades = (feed.trades || []).filter(t => t.venue !== "Kalshi");
-    feedWn = feed.wn || null;
+    feedWn = feed.wn || null; skillMap = feed.skill || {};
     for (const k in L){ const e = L[k]; if (e.venue === "Kalshi"){ delete L[k]; continue; }
       if (e.result && e.gross === undefined){ e.gross = e.units || 0; e.units = WWFilters.netUnits(e); } }
     if (!needLedger && ledgerLoaded) L = ledger;
@@ -968,7 +968,7 @@ function resultsHTML(s){
       <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
       <div>${s.since && s.since.n ? `${s.since.w}-${s.since.l}` : "—"}<small>since added${s.added ? " " + new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" }) : ""}</small></div>
       <div class="${s.since && s.since.n ? cls(s.since.net) : ""}">${s.since && s.since.n ? sg(s.since.net) + "%" : "—"}<small>ROI since added</small></div>
-      <div>${s.proven ? "Proven" : "Watching"}<small>${s.proven ? "winning on new bets" : "not proven on new bets yet"}</small></div>
+      <div class="${s.clv ? cls(s.clv.avg) : ""}">${s.clv ? (s.clv.avg > 0 ? "+" : "") + s.clv.avg.toFixed(2) + "¢" : "—"}<small>vs the close${s.clv ? `, ±${(s.clv.se * 2).toFixed(1)}` : ""}</small></div>
     </div>
     <div>${s.recent && s.recent.n ? `<span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
     ${chart}
@@ -987,13 +987,13 @@ const recentTag = s => s.recent && s.recent.n >= 20 && s.recent.net < 0 ? ` <spa
 function renderBest(out){
   if (!bestData){ out.innerHTML = `<div class="empty">Loading filter records…</div>`; return; }
   const st = presetStats(), bs = badgeSharps(), crowd = crowdIndex();
-  const view = state.bestView === "live" ? "live" : "all";
+  const view = ["live", "skill"].includes(state.bestView) ? state.bestView : "all", sk = skilledTrades();
   const sortS = l => l.sort((a, b) => (posMap.get(b.pos)?.score || 0) - (posMap.get(a.pos)?.score || 0) || b.timestamp - a.timestamp);
   const liveN = st.filter(s => s.live).length;
   const list = view === "live" ? st.filter(s => s.live) : st;
   setStatus(`${st.length} filters, after fees.${window.__kErr || ""}`);
-  const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${liveN})</button></div>`;
-  out.innerHTML = chips + (list.length ? list.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
+  const chips = `<div class="row" style="margin-bottom:6px"><button class="chip" data-bview="all" aria-pressed="${view === "all"}">All</button><button class="chip" data-bview="live" aria-pressed="${view === "live"}">Live now (${liveN})</button><button class="chip" data-bview="skill" aria-pressed="${view === "skill"}">Skilled whales (${sk.length})</button></div>`;
+  out.innerHTML = chips + (view === "skill" ? (sk.length ? sk.slice(0, 80).map(t => betCard(t, bs, crowd)).join("") : `<div class="empty">Nothing from skilled whales on upcoming games.</div>`) : list.length ? list.map((s, i) => `<div class="pwrap"><div class="phead"><button class="preset ${s.id === openPreset ? "on" : ""}" data-preset="${s.id}" aria-expanded="${s.id === openPreset}">
       <span class="prank">${i + 1}</span>
       <span class="pmain"><span class="pname">${esc(s.name)}</span><span class="psub">${s.w}-${s.l}</span></span>
       <span class="proi pos">+${s.net.toFixed(1)}%<small>ROI</small></span>
@@ -1021,6 +1021,15 @@ function startLabel(s){
   const when = new Date(s * 1000).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
   return d > 0 ? `<span class="kick soon${d < 3600 ? " now" : ""}" title="Starts ${when}">${span}</span>` : `<span class="kick past" title="Started ${when}">Started ${span} ago</span>`;
 }
+const skilled = w => !!w && WWFilters.isSkilled(skillMap[w]);
+// Upcoming bets by whales who keep beating the closing line, one card per position, soonest game first
+function skilledTrades(){
+  const byPos = new Map();
+  trades.forEach(t => { const p = posMap.get(t.pos); if (!p || !skilled(t.wallet) || p.usd < 1000 || t.price < .03 || t.price > .97 || !upcoming(p)) return;
+    const c = byPos.get(t.pos); if (!c) byPos.set(t.pos, { t, n: 1 }); else { c.n++; if (t.timestamp > c.t.timestamp) c.t = t; } });
+  return [...byPos.values()].map(({ t, n }) => { const p = posMap.get(t.pos); return n === 1 ? t : { ...t, id: t.id + "|pos", usd: p.usd, price: p.q, fills: n }; })
+    .sort((a, b) => (startOf(a) || 9e12) - (startOf(b) || 9e12));
+}
 function betCard(t, bs, crowd){
     const s = bs.get(t.wallet), p = posMap.get(t.pos) || { score: 0, parts: {}, idx: t.idx }, pp = p.parts;
     const kal = t.venue === "Kalshi";
@@ -1032,6 +1041,7 @@ function betCard(t, bs, crowd){
       <button class="score" data-why="${esc(t.id)}" style="color:${scoreColor(p.score)}" aria-label="Score ${p.score}, show breakdown">${p.score}<small>score</small></button>
       <a class="mkt" href="${linkFor(t)}" target="_blank" rel="noopener">${esc(t.title)}</a>
       <div class="who">${startLabel(startOf(t))}<span class="venue ${kal ? "k" : "p"}">${t.venue}</span>${usA(t)}<span class="lg">${esc(t.league)}</span>
+        ${skilled(t.wallet) ? `<span class="badge up" title="Average closing-line value over ${skillMap[t.wallet][0]} pre-game bets">Beats close +${skillMap[t.wallet][1].toFixed(1)}¢</span>` : ""}
         ${s ? `<span class="badge">Sharp #${s.rank}, +${money(s.pnl)}</span>` : ""}
         ${t.block ? `<span class="badge">Block trade</span>` : ""}
         ${kal ? `<span>${name}</span>` : `<a href="https://polymarket.com/profile/${esc(t.wallet)}" target="_blank" rel="noopener">${esc(name)}</a>`}
@@ -1338,7 +1348,7 @@ function renderResults(out){
     ${working}
     <div class="card">
       <h3>Reading the table</h3>
-      <p>Profit and ROI are after Polymarket's sports fee (0.05 × (1 − price) per dollar) with a fill half a cent worse than the whale's. Whale $ is what the whales actually made. Signal checks whether a result is bigger than luck alone would usually produce, counting bets on the same game together: thousands of bets can still be "Could be luck" when they sit on a few hundred games, because bets on one game win or lose together. Under 30 bets it can't tell, and even "Likely real" can fade, so keep checking as bets add up. Each wallet's fills on one side of a game count as one bet; "One bet per pick" goes further and counts each pick once, at its highest score.</p>
+      <p>Profit and ROI are after the Polymarket US app fee (0.11 × (1 − price) per dollar) with a fill half a cent worse than the whale's. Whale $ is what the whales actually made. Signal checks whether a result is bigger than luck alone would usually produce, counting bets on the same game together: thousands of bets can still be "Could be luck" when they sit on a few hundred games, because bets on one game win or lose together. Under 30 bets it can't tell, and even "Likely real" can fade, so keep checking as bets add up. Each wallet's fills on one side of a game count as one bet; "One bet per pick" goes further and counts each pick once, at its highest score.</p>
       <h3 style="margin-top:12px">How the score works (0–100)</h3>
       <ul>
         <li>Size, up to 15: $1k is 0, $10k is 7.5, $100k+ is 15.</li>

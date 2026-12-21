@@ -602,8 +602,31 @@ Object.values(ledger).forEach(e => { if (!e.result || e.usd < 1000 || e.venue ==
   const s = e.settledAt || ((e.start || e.ts) + 4 * 3600); (wSettled.get(e.wallet) || wSettled.set(e.wallet, []).get(e.wallet)).push(s); });
 wSettled.forEach(v => v.sort((a, b) => a - b));
 const walletCountAt = (w, t) => { const v = wSettled.get(w); if (!v) return 0; let lo = 0, hi = v.length; while (lo < hi){ const m = (lo + hi) >> 1; if (v[m] < t) lo = m + 1; else hi = m; } return lo; };
+// Closing lines: the last price before the start for every outcome a whale bet pre-game (clv.json, "market|side" -> price).
+// The close is the best estimate of the true odds, so beating it measures a whale's skill with far less luck than wins do.
+const closes = readJSON(`${STORE}/clv.json`, {});
+if (!Object.keys(closes).length) for (let i = 0; i < 6; i++) (await getJSON(`https://raw.githubusercontent.com/lukeblasig/whale-watch/clv/clv-${i}.json`).catch(e => { errors.push("clv seed: " + e.message); return []; })).forEach(r => { closes[r[1] + "|" + r[2]] = r[5]; });
+const graded = Object.values(ledger).filter(e => e.venue === "Polymarket" && e.usd >= 1000 && e.start && e.ts < e.start && e.source !== "backfill" && !(e.settledAt && e.settledAt < e.start + 1800));
+if (elapsed() < 540) try {
+  const need = new Map(), t = now();
+  graded.forEach(e => { const k = e.conditionId + "|" + e.idx; if (closes[k] == null && e.start < t - 180 && e.start > t - 4 * 86400) need.set(k, { cid: e.conditionId, i: e.idx, start: e.start }); });
+  const list = [...need.values()].sort((a, b) => a.start - b.start).slice(0, 400), ids = new Map(), cids = [...new Set(list.map(x => x.cid))], ch = [];
+  for (let i = 0; i < cids.length; i += 40) ch.push(cids.slice(i, i + 40));
+  await pool(ch, 4, async c => { for (const closed of [true, false]) (await getJSON(`${GAMMA}/markets?limit=100&closed=${closed}&` + c.map(x => "condition_ids=" + x).join("&"), 2).catch(() => [])).forEach(m => { const a = parseArr(m.clobTokenIds); if (a.length) ids.set(m.conditionId, a); }); });
+  let got = 0;
+  await pool(list, 8, async x => { const tok = (ids.get(x.cid) || [])[x.i]; let p = [];
+    if (tok && elapsed() < 600) { const j = await getJSON(`https://data-api.polymarket.com/v2/prices-history?token_id=${tok}&start=${x.start - 3 * 3600}&end=${x.start}&bucket_seconds=300`, 2).catch(() => null);
+      p = ((j && j.data) || []).filter(z => z.timestamp < x.start && z.price > 0 && z.price < 1).sort((a, b) => a.timestamp - b.timestamp).slice(-3).map(z => +z.price).sort((a, b) => a - b); }
+    if (p.length) { closes[x.cid + "|" + x.i] = +p[p.length >> 1].toFixed(4); got++; } else if (elapsed() < 600 && x.start < t - 2 * 86400) closes[x.cid + "|" + x.i] = 0; }); // 0 = no price to be had
+  console.log(`Closing lines: ${got} of ${list.length} new, ${Object.keys(closes).length} saved.`);
+} catch (e) { errors.push("closing lines: " + e.message); }
+const clvOf = e => { const c = closes[e.conditionId + "|" + e.idx], v = c ? (c - e.q) * 100 : null; return v == null || Math.abs(v) >= 30 ? null : v; }; // 30¢+ is a wrong start time, not skill
+const skill = {};
+graded.forEach(e => { const v = clvOf(e); if (v == null) return; const s = skill[e.wallet] || (skill[e.wallet] = [0, 0]); s[0]++; s[1] += v; });
+for (const w in skill) skill[w][1] = Math.round(skill[w][1] / skill[w][0] * 100) / 100;
+fs.writeFileSync(`${STORE}/clv.json`, JSON.stringify(closes));
 const feedWn = {}; feedTrades.forEach(t => { if (t.wallet && !(t.wallet in feedWn)) feedWn[t.wallet] = walletCountAt(t.wallet, now()); });
-fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, wn: feedWn, trades: feedTrades }));
+fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, wn: feedWn, skill: Object.fromEntries(Object.entries(skill).filter(([, s]) => s[0] >= 20)), trades: feedTrades }));
 // best.json: every Best filter's record over ALL saved results, worked out here once so the page doesn't have to download
 // and crunch hundreds of thousands of bets. Same rules as filters.js: pre-game, first alert per pick, alert-time data.
 try {
@@ -628,6 +651,8 @@ try {
     const t0 = FL.ADDED[pr.id], since = t0 ? list.filter(e => e.ts > t0 + 86400) : [], sn = since.length;
     const step = Math.max(1, Math.ceil(pts.length / 150)), curve = pts.filter((_, i) => i % step === 0 || i === pts.length - 1).map(r2);
     return { id: pr.id, name: pr.name, venues: pr.venues || ["Polymarket"], n: r.n, w: r.w, l: r.l, u: r2(list.reduce((a, e) => a + FL.netUnits(e), 0)), roi: r2(r.roi), net: r2(r.net),
+      clv: (() => { const v = list.map(clvOf).filter(x => x != null); if (v.length < 10) return null; const m = v.reduce((a, b) => a + b, 0) / v.length;
+        return { n: v.length, avg: r2(m), se: r2(Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length / v.length)) }; })(),
       added: t0 || null, since: { n: sn, w: since.filter(e => e.result === "W").length, l: since.filter(e => e.result === "L").length,
         net: sn ? r2(since.reduce((a, e) => a + FL.netUnits(e), 0) / sn * 100) : null },
       avgQ: r.n ? r2(list.reduce((a, e) => a + e.q, 0) / r.n) : null, signal: { key: r.signal.key, label: r.signal.label, z: r.signal.z == null ? null : r2(r.signal.z) },
@@ -670,9 +695,22 @@ try {
         filters: hits.map(x => x.f.id), top: best.f.name, result: null, settledAt: null, u: null });
     });
   }
+  // Second log, same rules, different trigger: any pre-game bet by a skilled whale (see isSkilled), to compare with Best filters
+  paper.skill = paper.skill || []; paper.skillStart = paper.skillStart || nowS;
+  if (cfg.start && (!cfg.stop || nowS < cfg.stop)) {
+    const mkts = new Set(paper.skill.map(b => b.pk.split("|")[1]));
+    Object.values(ledger).filter(e => !e.result && e.venue === "Polymarket" && e.ts >= paper.skillStart && e.usd >= 1000 && e.source !== "backfill" && !e.junk
+        && e.start && e.ts < e.start && nowS < e.start && FL.isSkilled(skill[e.wallet])).sort((a, b) => a.ts - b.ts).forEach(e => {
+      const q = e.a0 && e.a0.q ? e.a0.q : e.q; if (mkts.has(e.conditionId) || q < 0.03 || q > 0.97) return;
+      mkts.add(e.conditionId);
+      paper.skill.push({ k: e.key, pk: FL.pickKey(e), ts: e.ts, seen: nowS, start: e.start, q, usd: Math.round(e.usd), score: FL.normL(e).score, sharp: !!e.sharp, title: e.title || "",
+        outcome: (names[e.conditionId] || [])[e.idx] || null, league: e.league || "Other", slug: e.slug || null, filters: [e.wallet], top: `Whale ${skill[e.wallet][1] > 0 ? "+" : ""}${skill[e.wallet][1]}¢ on ${skill[e.wallet][0]}`, result: null, settledAt: null, u: null });
+    });
+  }
+  const logged = [...paper.bets, ...paper.skill];
   // settle from the ledger (keeps settling after a stop)
-  paper.bets.forEach(b => { if (!b.outcome){ const cid = b.pk.split("|")[1], i = +b.pk.split("|")[2]; const n = typeof names !== "undefined" && names[cid]; if (n && n[i]) b.outcome = n[i]; } });
-  paper.bets.forEach(b => { if (b.result) return; const e = ledger[b.k]; if (e && e.result){ b.result = e.result; b.settledAt = e.settledAt || nowS;
+  logged.forEach(b => { if (!b.outcome){ const cid = b.pk.split("|")[1], i = +b.pk.split("|")[2]; const n = typeof names !== "undefined" && names[cid]; if (n && n[i]) b.outcome = n[i]; } });
+  logged.forEach(b => { if (b.result) return; const e = ledger[b.k]; if (e && e.result){ b.result = e.result; b.settledAt = e.settledAt || nowS;
     b.u = r2(FL.netUnits({ q: b.q, result: e.result, venue: "Polymarket" }) * 1000) / 1000; } });
   // Closing line value: the outcome's last Polymarket price before its game started (CLOB price history), versus the
   // price we took (whale's alert price + half a cent). Open bets also get the current price each run.
@@ -688,8 +726,8 @@ try {
   const taken = b => Math.min(0.99, b.q + FL.SLIP);
   const setClv = b => { if (b.close == null) return; const e = taken(b); b.clv = r2((b.close - e) * 100 * 100) / 100; b.clvPct = r2((b.close - e) / e * 100); };
   if (typeof elapsed !== "function" || elapsed() < 600) {
-    if (paper.clvV !== 3){ paper.bets.forEach(b => { b.close = null; b.clv = null; b.clvPct = null; b.closeTries = 0; }); paper.clvV = 3; }
-    const needClose = paper.bets.filter(b => b.close == null && nowS >= b.start + 120 && (b.closeTries || 0) < 12);
+    if (paper.clvV !== 3){ logged.forEach(b => { b.close = null; b.clv = null; b.clvPct = null; b.closeTries = 0; }); paper.clvV = 3; }
+    const needClose = logged.filter(b => b.close == null && nowS >= b.start + 120 && (b.closeTries || 0) < 12);
     await pool(needClose, 4, async b => {
       try {
         const tok = await tokOf(b); if (!tok) { b.closeTries = (b.closeTries || 0) + 1; return; }
@@ -704,17 +742,17 @@ try {
         else b.closeTries = (b.closeTries || 0) + 1;
       } catch { b.closeTries = (b.closeTries || 0) + 1; }
     });
-    const needNow = paper.bets.filter(b => !b.result && nowS < b.start);
+    const needNow = logged.filter(b => !b.result && nowS < b.start);
     await pool(needNow, 4, async b => {
       try { const tok = await tokOf(b); if (!tok) return;
         const m = await getJSON(`${CLOB}/midpoint?token_id=${tok}`, 2); const v = m && +m.mid;
-        if (v > 0 && v < 1){ b.now = +v.toFixed(4); b.nowAt = nowS; } } catch {}
+        if (v > 0 && v < 1){ b.now = +v.toFixed(4); b.nowAt = nowS; if (b.seenPx == null && nowS - b.seen < 900) b.seenPx = b.now; } } catch {}
     });
   }
-  paper.bets.forEach(setClv);
+  logged.forEach(setClv);
   // Polymarket US: what this same bet cost there when it was logged (only within 30 minutes, so it's a price you could have had)
   if (elapsed() < 660) {
-    const need = paper.bets.filter(b => !b.us && !b.result && nowS < b.start && nowS - b.seen < 1800 && usLinks[b.slug]), evs = new Map(), miss = [];
+    const need = logged.filter(b => !b.us && !b.result && nowS < b.start && nowS - b.seen < 1800 && usLinks[b.slug]), evs = new Map(), miss = [];
     await pool([...new Set(need.map(b => usLinks[b.slug]))], 3, async s => { try { const j = await getJSON(`https://gateway.polymarket.us/v1/events/slug/${s}`, 2); evs.set(s, ((j && j.event) || j || {}).markets || []); } catch {} });
     await pool(need, 4, async b => { try {
       const m = usMarket(evs.get(usLinks[b.slug]), b.title, b.outcome); if (!m){ miss.push(`${b.title} / ${b.outcome}`); return; }
@@ -723,6 +761,7 @@ try {
     } catch (e) { miss.push(`${b.title}: ${e.message}`); } });
     console.log(`Paper on Polymarket US: ${need.filter(b => b.us).length} of ${need.length} new bets priced.`, need.filter(b => b.us).map(b => `${b.title} / ${b.outcome} ${b.q} -> ${b.us.slug} ${b.us.px}`).join("; "), miss.length ? "Missed: " + miss.slice(0, 8).join("; ") : "");
   }
+  paper.walletNames = Object.fromEntries([...new Set(paper.skill.map(b => b.filters[0]))].map(w => [w, (feedTrades.find(t => t.wallet === w) || {}).name || (paper.walletNames || {})[w] || w.slice(0, 6) + "…" + w.slice(-4)]));
   paper.names = Object.fromEntries(FL.PRESETS.map(p => [p.id, p.name]));
   paper.updated = meta.updated;
   fs.writeFileSync(`${STORE}/paper.json`, JSON.stringify(paper));

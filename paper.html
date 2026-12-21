@@ -78,6 +78,7 @@ tr:last-child td{border-bottom:0}
     <span class="sub" id="since"></span>
   </header>
   <div class="toggles">
+    <div class="seg" role="group" aria-label="Strategy"><button class="range" data-src="best">Best filters</button><button class="range" data-src="skill">Skilled whales</button></div>
     <div class="seg" role="group" aria-label="Fees"><button class="range" data-fee="app">App fees</button><button class="range" data-fee="api">API fees</button><button class="range" data-fee="api0">API, no rebate</button></div>
     <div class="seg" role="group" aria-label="Prices"><button class="range" data-px="whale">Whale price</button><button class="range" data-px="us">Polymarket US price</button></div>
   </div>
@@ -110,10 +111,10 @@ const taken = b => b.p;
 // API: 0.0695, with 70% of it rebated on trades through Dec 31, 2026 (docs.polymarket.us/fees).
 const REBATE_END = Date.UTC(2027, 0, 1, 5) / 1000;
 const pref = (k, ok) => { try { const v = localStorage.getItem(k); return ok.includes(v) ? v : ok[0]; } catch { return ok[0]; } };
-let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale", "us"]);
+let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale", "us"]), src = pref("paperSrc", ["best", "skill"]);
 const rate = b => fee === "app" ? .11 : fee === "api" && b.seen < REBATE_END ? .0695 * .3 : .0695;
 // every bet at the chosen price and fee; the US price view only has bets that were priced there when logged
-const priced = () => (data.bets || []).filter(b => px === "whale" || b.us).map(b => {
+const priced = () => ((src === "skill" ? data.skill : data.bets) || []).filter(b => px === "whale" || b.us).map(b => {
   const p = px === "us" ? b.us.px : Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
   return { ...b, p, q: px === "us" ? p : b.q, clv: b.close != null ? (b.close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
     u: b.result === "W" ? (1 - p) / p - f : b.result === "L" ? -1 - f : b.result ? 0 : null };
@@ -138,7 +139,8 @@ function render(){
   const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
   const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
   const cl = bets.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : 0, beat = cl.filter(b => b.clv > 0).length;
-  $("#since").textContent = data.start ? `Since ${when(data.start)}${data.stop ? " · stopped " + when(data.stop) : ""}` : "Not started";
+  const began = began0();
+  $("#since").textContent = began ? `Since ${when(began)}${data.stop ? " · stopped " + when(data.stop) : ""}` : "Not started";
   $("#stats").innerHTML = `
     <div class="stat"><b>${w}-${l}</b><small>record</small></div>
     <div class="stat"><b class="${cls(u)}">${sg(u, 2)}u</b><small>profit, 1u each</small></div>
@@ -147,6 +149,8 @@ function render(){
     <div class="stat"><b class="${cls(clv)}">${cl.length ? c1(clv) : "—"}</b><small>avg CLV${cl.length ? ` · beat close ${Math.round(beat / cl.length * 100)}%` : ""}</small></div>
     <div class="stat"><b>${open.length}</b><small>open</small></div>`;
   document.querySelectorAll("[data-fee]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.fee === fee)));
+  document.querySelectorAll("[data-src]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.src === src)));
+  document.querySelector('[data-v="filters"]').textContent = src === "skill" ? "By whale" : "By filter";
   document.querySelectorAll("[data-px]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.px === px)));
   drawChart(done); drawCal(done);
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.v === view)));
@@ -168,14 +172,14 @@ function render(){
     const g = new Map();
     bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0, cn: 0, cs: 0, qs: 0 }; r.qs += b.q; if (b.clv != null){ r.cn++; r.cs += b.clv; } if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
     // sortable: click a header, click again to flip
-    const name = id => (data.names || {})[id] || id;
+    const name = id => ((src === "skill" ? data.walletNames : data.names) || {})[id] || id;
     const val = {
       name: ([id]) => name(id).toLowerCase(), total: ([, r]) => r.n + r.open, wl: ([, r]) => r.w - r.l, u: ([, r]) => r.u,
       roi: ([, r]) => r.n ? r.u / r.n : -Infinity, avgq: ([, r]) => r.qs / (r.n + r.open), clv: ([, r]) => r.cn ? r.cs / r.cn : -Infinity, open: ([, r]) => r.open };
     const k = val[sortKey] ? sortKey : "roi";
     const rows = [...g.entries()].sort((a, b) => { const x = val[k](a), y = val[k](b); return (x < y ? -1 : x > y ? 1 : 0) * (sortDir === "asc" ? 1 : -1); });
     const th = (key, label) => `<th><button class="sort" data-sort="${key}" aria-sort="${k === key ? (sortDir === "asc" ? "ascending" : "descending") : "none"}">${label}${k === key ? (sortDir === "asc" ? " ▲" : " ▼") : ""}</button></th>`;
-    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
+    L.innerHTML = rows.length ? `<table><thead><tr>${th("name", src === "skill" ? "Whale" : "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
       `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
       <p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`
       : `<div class="empty">No bets yet.</div>`;
@@ -186,7 +190,8 @@ function render(){
   $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
-function rangeFrom(){ return range ? Math.max(data.start || 0, Date.now() / 1000 - range * 86400) : 0; }
+const began0 = () => src === "skill" ? data.skillStart : data.start;
+function rangeFrom(){ return range ? Math.max(began0() || 0, Date.now() / 1000 - range * 86400) : 0; }
 function drawChart(done){
   const svg = $("#chart"), tip = $("#tip"), W = svg.clientWidth || 800, H = 220, L = 44, R = 12, T = 12, B = 26;
   document.querySelectorAll("[data-r]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === range)));
@@ -195,7 +200,7 @@ function drawChart(done){
   const now = Date.now() / 1000, from = rangeFrom();
   const s = done.filter(b => b.settledAt >= from).sort((a, b) => a.settledAt - b.settledAt);
   if (!s.length){ svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">${done.length ? "Nothing settled in this range" : "Nothing settled yet"}</text>`; return; }
-  let c = 0; const pts = [{ t: from || data.start || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
+  let c = 0; const pts = [{ t: from || began0() || s[0].settledAt, v: 0 }, ...s.map(b => ({ t: b.settledAt, v: c += b.u || 0, b }))];
   const t0 = pts[0].t, t1 = Math.max(pts[pts.length - 1].t, t0 + 3600, range ? now : 0);
   const vlo = Math.min(0, ...pts.map(p => p.v)), vhi = Math.max(0, ...pts.map(p => p.v));
   const step = niceStep((vhi - vlo) / 4 || 1), lo = Math.floor(vlo / step) * step, hi = Math.ceil(vhi / step) * step || step;
@@ -233,7 +238,7 @@ function niceStep(raw){ const p = Math.pow(10, Math.floor(Math.log10(raw))), f =
 function drawCal(done){
   const byDay = new Map(), key = t => { const d = new Date(t * 1000); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
   done.forEach(b => { const k = key(b.settledAt), r = byDay.get(k) || { u: 0, w: 0, l: 0 }; r.u += b.u || 0; if (b.result === "W") r.w++; if (b.result === "L") r.l++; byDay.set(k, r); });
-  const start = new Date(Math.max(data.start || 0, rangeFrom()) * 1000 || Date.now()); start.setHours(0, 0, 0, 0);
+  const start = new Date(Math.max(began0() || 0, rangeFrom()) * 1000 || Date.now()); start.setHours(0, 0, 0, 0);
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const first = new Date(start); first.setDate(first.getDate() - ((first.getDay() + 6) % 7)); // back to Monday
   const vals = [...byDay.values()], max = Math.max(1, ...vals.map(r => Math.abs(r.u)));
@@ -251,6 +256,7 @@ function drawCal(done){
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => data && render(), 150); });
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
 document.querySelectorAll("[data-fee]").forEach(t => t.onclick = () => { fee = t.dataset.fee; try { localStorage.setItem("paperFee", fee); } catch {} if (data) render(); });
+document.querySelectorAll("[data-src]").forEach(t => t.onclick = () => { src = t.dataset.src; try { localStorage.setItem("paperSrc", src); } catch {} if (data) render(); });
 document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
 document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) render(); });
 load(); setInterval(load, 60000);
