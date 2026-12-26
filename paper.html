@@ -221,10 +221,11 @@ function render(){
   const w = done.filter(b => b.result === "W").length, l = done.filter(b => b.result === "L").length;
   const u = done.reduce((a, b) => a + (b.u || 0), 0), roi = done.length ? u / done.length * 100 : 0;
   const cl = bets.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : 0, beat = cl.filter(b => b.clv > 0).length;
+  const settledAll = ((src === "skill" ? data.skill : data.bets) || []).filter(b => b.result && b.settledAt >= from).length;
   const began = began0();
   $("#since").textContent = began ? `Since ${when(began)}${data.stop ? " · stopped " + when(data.stop) : ""}` : "Not started";
   $("#stats").innerHTML = `
-    <div class="stat"><b>${w}-${l}</b><small>record</small></div>
+    <div class="stat"><b>${w}-${l}</b><small>record${px === "us" ? ` · ${done.length} of ${settledAll} on US` : ""}</small></div>
     <div class="stat"><b class="${cls(u)}">${sg(u, 2)}u</b><small>profit, 1u each</small></div>
     <div class="stat"><b>${done.reduce((a, b) => a + b.fee, 0).toFixed(2)}u</b><small>fees paid</small></div>
     <div class="stat"><b class="${cls(roi)}">${sg(roi)}%</b><small>ROI after fees</small></div>
