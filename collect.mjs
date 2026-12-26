@@ -704,7 +704,9 @@ try {
     const whale = w => skill[w] ? `Whale ${skill[w][1] > 0 ? "+" : ""}${skill[w][1]}¢ on ${skill[w][0]}` : "Whale";
     // bets the fast watcher caught within seconds go in first, at the price on offer right then; the collector's own (slower) finds fill any gaps
     const fast = await getJSON("https://whale-watch-live.luke-blasig.workers.dev/", 1).then(j => j.bets || []).catch(() => []);
-    fast.sort((a, b) => a.ts - b.ts).forEach(f => { const k = `${f.wallet}|${f.cid}|${f.idx}`, e = ledger[k];
+    try { fast.push(...JSON.parse(fs.readFileSync(`${STORE}/fast.json`, "utf8")).bets.filter(b => b.start && b.seen < b.start)); } catch {}
+    fast.sort((a, b) => a.seen - b.seen); // caught by both: keep the earlier look
+    fast.forEach(f => { const k = `${f.wallet}|${f.cid}|${f.idx}`, e = ledger[k];
       if (!e || e.junk || mkts.has(f.cid) || f.ts < paper.skillStart || f.seen >= f.start || !skill[f.wallet]) return;
       mkts.add(f.cid);
       paper.skill.push({ k, pk: "Polymarket|" + f.cid + "|" + f.idx, ts: f.ts, seen: f.seen, start: f.start, q: f.q, ask: f.ask, fast: true, usd: f.usd, score: FL.normL(e).score, sharp: !!e.sharp, title: f.title, outcome: f.outcome,

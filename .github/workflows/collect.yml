@@ -40,7 +40,12 @@ jobs:
         env:
           STORE: store
           BACKFILL: ${{ inputs.backfill }}
-        run: node collect.mjs
+        run: |
+          node live/run.mjs & W=$!
+          S=0; node collect.mjs || S=$?
+          kill $W 2>/dev/null || true
+          rm -f store/fast.json.tmp
+          exit $S
 
       - name: Save data
         run: |
