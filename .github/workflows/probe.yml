@@ -1,31 +1,23 @@
-name: odds test
+name: stream test
 on: workflow_dispatch
 permissions: {}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
-      - env: { K: "${{ secrets.ODDSPAPI_KEY }}" }
-        run: |
+      - run: |
           cat > p.mjs <<'JS'
-          // Prints odds and book coverage only. Never requests account info; never prints the key; saves nothing.
-          const K = process.env.K.trim(), B = "https://api.oddspapi.io/v4", say = (...x) => console.log("OUT", ...x.map(v => String(v).split(K).join("***")));
-          const g = async (n, p) => { const r = await fetch(B + p + (p.includes("?") ? "&" : "?") + "apiKey=" + encodeURIComponent(K)), t = await r.text(); say(n, r.status, t.length); await new Promise(z => setTimeout(z, 5500));
-            if (!r.ok) { say("error", t.slice(0, 200)); return null; } return JSON.parse(t); };
-          const a = x => Array.isArray(x) ? x : (x && x.data) || [];
-          const id = 11, ts = a(await g("tournaments", "/tournaments?sportId=" + id)), nba = ts.find(t => /^nba$/i.test(t.tournamentName || t.name || ""));
-          say("nba", JSON.stringify(nba), "of", ts.length, JSON.stringify(ts[0]));
-          const d = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
-          const fx = nba ? a(await g("fixtures", `/fixtures?tournamentId=${nba.tournamentId}&from=${d(2)}&to=${d(0)}`)) : [];
-          const f = fx.filter(x => Date.parse(x.startTime) < Date.now() - 5 * 36e5).pop(); say("fixture", fx.length, JSON.stringify(f));
-          const mk = a(await g("markets", "/markets?sportId=" + id)), name = new Map(mk.map(m => [String(m.marketId), m]));
-          const h = f && await g("history", `/historical-odds?fixtureId=${f.fixtureId}&bookmakers=pinnacle,novig.us`);
-          for (const [bk, v] of Object.entries((h && h.bookmakers) || {})) { const ms = Object.entries(v.markets || {}); say("book", bk, "markets", ms.length);
-            const t0 = Date.parse(f.startTime);
-            for (const [mid, m] of ms.slice(0, 25)) { const i = name.get(mid) || {}; const os = Object.entries(m.outcomes || {}).map(([o, x]) => { const s = Object.values(x.players || {}).flat().filter(s => s.active && Date.parse(s.createdAt) < t0).sort((p, q) => Date.parse(p.createdAt) - Date.parse(q.createdAt)).pop();
-              return s ? `${o}@${s.price} ${Math.round((t0 - Date.parse(s.createdAt)) / 60000)}m before` : o + " none"; }); say(" ", mid, i.marketName, i.handicap, i.period, os.join(" | ")); } }
+          const ws = new WebSocket("wss://ws-live-data.polymarket.com"), t0 = Date.now(); let n = 0, bytes = 0, big = 0, sample, lag = [], types = {}; const got = new Map(), api = new Map();
+          ws.onopen = () => { console.log("OUT open", Date.now() - t0); ws.send(JSON.stringify({ action: "subscribe", subscriptions: [{ topic: "activity", type: "trades" }] })); };
+          ws.onclose = e => console.log("OUT close", e.code, e.reason, Date.now() - t0); ws.onerror = e => console.log("OUT err", e.message);
+          ws.onmessage = e => { const s = String(e.data); if (!s || s[0] !== "{") return; n++; bytes += s.length; const m = JSON.parse(s), p = m.payload || {}; types[m.topic + "/" + m.type] = (types[m.topic + "/" + m.type] || 0) + 1; const now = Date.now() / 1000; lag.push(now - p.timestamp);
+            sample ??= s; if (p.size * p.price >= 1000) { big++; if (!got.has(p.transactionHash)) got.set(p.transactionHash, now); } };
+          setInterval(() => { try { ws.send("ping"); } catch {} }, 5000);
+          const poll = setInterval(async () => { try { const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=50&taker_only=true&_=" + Date.now())).json(); for (const t of j.data || j) if (t.timestamp > t0 / 1000 + 5 && !api.has(t.transaction_hash)) api.set(t.transaction_hash, [Date.now() / 1000, t.timestamp, t.proxy_wallet, t.side]); } catch {} }, 4000);
+          setTimeout(() => { clearInterval(poll); lag.sort((a, b) => a - b); console.log("OUT msgs", n, "bytes", bytes, "over1k", big, JSON.stringify(types), "lag p10/50/90", [.1, .5, .9].map(q => lag[Math.floor(q * lag.length)]?.toFixed(1))); console.log("OUT sample", sample);
+            const both = [...api].filter(([h]) => got.has(h)); console.log("OUT api big", api.size, "also on stream", both.length, "stream earlier by s", both.map(([h, a]) => (a[0] - got.get(h)).toFixed(0)).join(",")); process.exit(); }, 240000);
           JS
           node p.mjs
