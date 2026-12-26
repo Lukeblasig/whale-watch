@@ -4,7 +4,7 @@ import { usMarket, usPrice } from "../us.mjs";
 const LIST = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/live.json"; // who counts as skilled, written by collect.mjs
 const TRADES = "https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=50&taker_only=true";
 const EVERY = 8000, sleep = ms => new Promise(r => setTimeout(r, ms));
-const get = async u => { const r = await fetch(u, { signal: AbortSignal.timeout(6000), headers: { "User-Agent": "whale-watch-live" } }); if (!r.ok) throw new Error(r.status + " " + u.slice(0, 60)); return r.json(); };
+const get = async u => { const r = await fetch(u, { signal: AbortSignal.timeout(6000), headers: { "User-Agent": "whale-watch-live" } }); if (!r.ok) throw Object.assign(new Error(r.status + " " + u.slice(0, 40)), { wait: +r.headers.get("retry-after") || 0 }); return r.json(); };
 const startOf = (ev, cid) => { const m = ((ev && ev.markets) || []).find(x => x.conditionId === cid) || {};
   const t = Date.parse(String(m.gameStartTime || (ev && ev.startTime) || m.eventStartTime || "").replace(" ", "T").replace(/\+00$/, "Z")); return isNaN(t) ? null : t / 1000; };
 
@@ -27,7 +27,7 @@ export async function save(DB, t, seen, list) {
 
 export async function watch(DB, { ms = 52000, isSkilled } = {}) {
   await DB.prepare("CREATE TABLE IF NOT EXISTS bets (cid TEXT PRIMARY KEY, idx INTEGER, wallet TEXT, ts INTEGER, seen INTEGER, start INTEGER, q REAL, usd INTEGER, ask REAL, us REAL, title TEXT, outcome TEXT, slug TEXT, tok TEXT, name TEXT)").run();
-  const list = await get(LIST), skilled = isSkilled || (w => !!list.skilled[w]), done = new Set(), out = [], t0 = Date.now(); let polls = 0, fails = 0;
+  const list = await get(LIST), skilled = isSkilled || (w => !!list.skilled[w]), done = new Set(), out = [], t0 = Date.now(); let polls = 0, fails = 0, wait = 0;
   while (Date.now() - t0 < ms) {
     const a = Date.now();
     try {
@@ -37,14 +37,14 @@ export async function watch(DB, { ms = 52000, isSkilled } = {}) {
         done.add(t.condition_id); if (out.length >= 6) break; // stay inside Cloudflare's request limit
         const s = await save(DB, t, seen, list); if (s) out.push(s);
       }
-    } catch (e) { fails++; console.log("poll failed:", e.message); }
+    } catch (e) { fails++; wait = Math.max(wait, e.wait || 0); if (e.wait) await sleep(Math.min(e.wait, 50) * 1000); } // when Polymarket says slow down, do
     await sleep(Math.max(0, EVERY - (Date.now() - a)));
   }
-  return { polls, fails, out };
+  return { polls, fails, wait, out };
 }
 
 export default {
-  async scheduled(ev, env, ctx) { ctx.waitUntil(watch(env.DB).then(r => { if (r.out.length || r.fails) console.log(JSON.stringify(r)); })); },
+  async scheduled(ev, env, ctx) { ctx.waitUntil(watch(env.DB).then(r => { console.log(`ok ${r.polls} fail ${r.fails} wait ${r.wait}`, JSON.stringify(r.out)); })); },
   async fetch(req, env) {
     const h = { "content-type": "application/json", "access-control-allow-origin": "*", "cache-control": "no-store" };
     try { const r = await env.DB.prepare("SELECT * FROM bets WHERE start IS NOT NULL AND seen < start AND seen > ? ORDER BY seen DESC LIMIT 1500").bind(Math.floor(Date.now() / 1000) - 7 * 86400).all();
