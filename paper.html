@@ -70,6 +70,24 @@ tr:last-child td{border-bottom:0}
 .empty{color:var(--muted);text-align:center;padding:30px 10px;background:var(--panel);border-radius:12px}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
 .px{color:var(--muted);font-size:12.5px;white-space:nowrap}
+button.day{border:0;text-align:left;font-family:inherit;cursor:pointer;min-width:0;width:100%}
+button.day:hover{outline:2px solid var(--accent)}
+.go{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--muted);text-underline-offset:3px}
+.go:hover{color:var(--accent)}
+.go:focus-visible,button.day:focus-visible,.x:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+tr[data-go]{cursor:pointer} tr[data-go]:hover td{background:var(--panel2)}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(720px,100vw);max-width:100vw;height:min(86vh,900px);max-height:100dvh;border-radius:16px;box-shadow:0 0 0 1px var(--line),0 20px 60px rgba(0,0,0,.6);overflow:hidden}
+dialog::backdrop{background:rgba(3,8,24,.7)}
+.sheet{display:flex;flex-direction:column;height:100%}
+.sh{padding:14px 16px 12px;border-bottom:1px solid var(--line)}
+.sh .top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sh h2{margin:0;font-size:20px;line-height:1.25;overflow-wrap:anywhere}
+.sh .nums{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px;color:var(--muted);font-size:14px}
+.sh .nums b{font:600 18px/1.2 var(--num);color:var(--ink)} .sh .nums b.pos{color:var(--win)} .sh .nums b.neg{color:var(--loss)}
+.x{border:0;background:var(--panel2);color:var(--ink);width:40px;height:40px;flex:none;border-radius:50%;font-size:18px;cursor:pointer}
+.sb{overflow-y:auto;padding:10px 14px 24px;flex:1;overscroll-behavior:contain}
+.dh{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin:12px 4px 6px}
+@media (max-width:640px){dialog{width:100vw;height:92dvh;margin:auto 0 0;border-radius:16px 16px 0 0}}
 </style>
 </head>
 <body>
@@ -94,6 +112,7 @@ tr:last-child td{border-bottom:0}
   <div id="list"></div>
   <p class="sub" id="foot"></p>
 </main>
+<dialog id="dlg" aria-labelledby="dlgT"><div class="sheet"><div class="sh" id="dlgH"></div><div class="sb" id="dlgB"></div></div></dialog>
 <script>
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/paper.json";
 let [sortKey, sortDir] = (() => { try { return (localStorage.getItem("paperSort") || "roi|desc").split("|"); } catch { return ["roi", "desc"]; } })();
@@ -127,6 +146,48 @@ const priceLine = b => b.close != null ? `<span class="px">${(taken(b) * 100).to
   : `<span class="px">${(taken(b) * 100).toFixed(1)}¢ taken · close pending</span>`;
 const pick = b => esc(b.outcome ? `${b.outcome} · ${b.title}` : b.title);
 
+// ---------- clickable names and dates: each opens its bets, and has its own #link so the back button works ----------
+const nameOf = id => { const n = ((src === "skill" ? data.walletNames : data.names) || {})[id] || id; return /^0x[0-9a-f]{20}/i.test(n) ? n.slice(0, 6) + "…" + n.slice(38, 42) : n; };
+const dayKey = t => { const d = new Date(t * 1000), z = n => String(n).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
+const dayName = k => new Date(k + "T12:00").toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
+const go = (kind, id, label) => `<button class="go" data-go="${kind}:${esc(id)}">${esc(label)}</button>`;
+// who the bet came from: the whale's name, or the best filter it matched
+const who = b => { const id = src === "skill" ? b.filters[0] : b.filters.find(f => nameOf(f) === b.top) || b.filters[0], n = nameOf(id);
+  return `${n.startsWith(b.league) ? "" : esc(b.league) + " · "}${go("id", id, n)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}`; };
+const title = b => link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b);
+const row = b => b.result ? `<div class="row"><span class="badge ${b.result}">${b.result}</span>
+      <div><div class="t">${title(b)}</div><div class="m">${who(b)} · ${when(b.start)}</div>${priceLine(b)}</div>
+      <div class="r ${cls(b.u)}">${sg(b.u, 2)}u <small>${Math.round(b.q * 100)}¢ ${odds(b.q)}</small></div></div>`
+  : `<div class="row"><span class="badge">•</span>
+      <div><div class="t">${title(b)}</div><div class="m">${who(b)}</div>${priceLine(b)}</div>
+      <div class="r">${Math.round(b.q * 100)}¢ <small>${odds(b.q)} · ${until(b.start)}</small></div></div>`;
+const tally = d => { const u = d.reduce((a, b) => a + (b.u || 0), 0); return { w: d.filter(b => b.result === "W").length, l: d.filter(b => b.result === "L").length, u, roi: d.length ? u / d.length * 100 : 0 }; };
+// each history entry remembers how many sheets deep it is, so ✕ always lands back on the main page
+const depth = () => (history.state && history.state.d) || 0;
+function openGo(v){ const to = "#" + v.replace(":", "="); if (decodeURIComponent(location.hash) === to) return; history.pushState({ d: depth() + 1 }, "", to); drawSheet(); }
+function closeGo(){ if (depth()) history.go(-depth()); else { history.replaceState(null, "", location.pathname + location.search); drawSheet(); } }
+function drawSheet(){
+  const dlg = $("#dlg"), m = decodeURIComponent(location.hash).match(/^#(day|id)=(.+)$/);
+  if (!m || !data){ if (dlg.open) dlg.close(); return; }
+  const [, kind, id] = m, all = priced(), from = rangeFrom();
+  const list = kind === "day" ? all.filter(b => b.result && dayKey(b.settledAt) === id) : all.filter(b => b.filters.includes(id) && (!b.result || b.settledAt >= from));
+  const done = list.filter(b => b.result).sort((a, b) => b.settledAt - a.settledAt), open = list.filter(b => !b.result).sort((a, b) => a.start - b.start);
+  const s = tally(done), cl = list.filter(b => b.clv != null), clv = cl.length ? cl.reduce((a, b) => a + b.clv, 0) / cl.length : null;
+  const wallet = kind === "id" && src === "skill" && /^0x[0-9a-f]{40}$/i.test(id);
+  $("#dlgH").innerHTML = `<div class="top"><h2 id="dlgT">${esc(kind === "day" ? dayName(id) : nameOf(id))}</h2><button class="x" id="dlgX" aria-label="Close">✕</button></div>
+    <div class="nums"><span><b>${s.w}-${s.l}</b></span><span><b class="${cls(s.u)}">${sg(s.u, 2)}u</b></span><span><b class="${cls(s.roi)}">${sg(s.roi)}%</b> ROI</span>${clv != null ? `<span><b class="${cls(clv)}">${c1(clv)}</b> CLV</span>` : ""}${open.length ? `<span><b>${open.length}</b> open</span>` : ""}${wallet ? `<a href="https://polymarket.com/profile/${id}" target="_blank" rel="noopener">Polymarket profile</a>` : ""}</div>`;
+  let html = open.length ? `<div class="dh"><span>Open</span></div>${open.map(row).join("")}` : "";
+  if (kind === "day") html += done.map(row).join("");
+  else { const days = new Map(); done.forEach(b => { const k = dayKey(b.settledAt); (days.get(k) || days.set(k, []).get(k)).push(b); });
+    days.forEach((d, k) => { const t = tally(d); html += `<div class="dh"><span>${go("day", k, dayName(k))}</span><span>${t.w}-${t.l} · <span class="${cls(t.u)}">${sg(t.u, 2)}u</span></span></div>${d.map(row).join("")}`; }); }
+  const body = $("#dlgB"), same = body.dataset.at === location.hash, y = body.scrollTop;
+  body.innerHTML = html || `<div class="empty">No bets here.</div>`; body.dataset.at = location.hash; body.scrollTop = same ? y : 0;
+  $("#dlgX").onclick = closeGo;
+  if (!dlg.open) dlg.showModal();
+}
+addEventListener("popstate", drawSheet);
+document.addEventListener("click", e => { if (e.target.id === "dlg") return closeGo(); const g = e.target.closest("[data-go]"); if (g && !e.target.closest("a")) openGo(g.dataset.go); });
+
 async function load(){
   try {
     const r = await fetch(SRC + "?m=" + Math.floor(Date.now() / 60000), { cache: "no-store" });
@@ -158,22 +219,17 @@ function render(){
   const L = $("#list");
   if (view === "open"){
     const o = [...open].sort((a, b) => a.start - b.start);
-    L.innerHTML = o.length ? o.map(b => `<div class="row"><span class="badge">•</span>
-      <div><div class="t">${link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b)}</div>
-      <div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}</div>${priceLine(b)}</div>
-      <div class="r">${Math.round(b.q * 100)}¢ <small>${odds(b.q)} · ${until(b.start)}</small></div></div>`).join("")
+    L.innerHTML = o.length ? o.map(row).join("")
       : `<div class="empty">${px === "us" ? "No open bets with a Polymarket US price yet. New ones get priced as they're logged." : "No open bets. New ones get logged as whales bet on games that haven't started."}</div>`;
   } else if (view === "settled"){
     const d = [...done].sort((a, b) => b.settledAt - a.settledAt);
-    L.innerHTML = d.length ? d.map(b => `<div class="row"><span class="badge ${b.result}">${b.result}</span>
-      <div><div class="t">${pick(b)}</div><div class="m">${b.top.startsWith(b.league) ? "" : esc(b.league) + " · "}${esc(b.top)} · ${when(b.start)}</div>${priceLine(b)}</div>
-      <div class="r ${cls(b.u)}">${sg(b.u, 2)}u <small>${Math.round(b.q * 100)}¢ ${odds(b.q)}</small></div></div>`).join("")
+    L.innerHTML = d.length ? d.map(row).join("")
       : `<div class="empty">Nothing settled yet.</div>`;
   } else {
     const g = new Map();
     bets.forEach(b => b.filters.forEach(id => { const r = g.get(id) || { n: 0, open: 0, w: 0, l: 0, u: 0, cn: 0, cs: 0, qs: 0 }; r.qs += b.q; if (b.clv != null){ r.cn++; r.cs += b.clv; } if (!b.result) r.open++; else { r.n++; if (b.result === "W") r.w++; if (b.result === "L") r.l++; r.u += b.u || 0; } g.set(id, r); }));
     // sortable: click a header, click again to flip
-    const name = id => ((src === "skill" ? data.walletNames : data.names) || {})[id] || id;
+    const name = nameOf;
     const val = {
       name: ([id]) => name(id).toLowerCase(), total: ([, r]) => r.n + r.open, wl: ([, r]) => r.w - r.l, u: ([, r]) => r.u,
       roi: ([, r]) => r.n ? r.u / r.n : -Infinity, avgq: ([, r]) => r.qs / (r.n + r.open), clv: ([, r]) => r.cn ? r.cs / r.cn : -Infinity, open: ([, r]) => r.open };
@@ -181,13 +237,14 @@ function render(){
     const rows = [...g.entries()].sort((a, b) => { const x = val[k](a), y = val[k](b); return (x < y ? -1 : x > y ? 1 : 0) * (sortDir === "asc" ? 1 : -1); });
     const th = (key, label) => `<th><button class="sort" data-sort="${key}" aria-sort="${k === key ? (sortDir === "asc" ? "ascending" : "descending") : "none"}">${label}${k === key ? (sortDir === "asc" ? " ▲" : " ▼") : ""}</button></th>`;
     L.innerHTML = rows.length ? `<div class="tw"><table><thead><tr>${th("name", src === "skill" ? "Whale" : "Filter")}${th("total", "Bets")}${th("wl", "W-L")}${th("avgq", "Avg price")}${th("u", "Units")}${th("roi", "ROI")}${th("clv", "CLV")}${th("open", "Open")}</tr></thead><tbody>${rows.map(([id, r]) =>
-      `<tr><td>${esc(name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table></div>
+      `<tr data-go="id:${esc(id)}"><td>${go("id", id, name(id))}</td><td>${r.n + r.open}</td><td>${r.w}-${r.l}</td><td>${Math.round(r.qs / (r.n + r.open) * 100)}¢ <span class="px">${odds(r.qs / (r.n + r.open))}</span></td><td class="${cls(r.u)}">${sg(r.u, 2)}</td><td class="${cls(r.u)}">${r.n ? sg(r.u / r.n * 100) + "%" : "—"}</td><td class="${cls(r.cs)}">${r.cn ? c1(r.cs / r.cn) : "—"}</td><td>${r.open}</td></tr>`).join("")}</tbody></table></div>
       ${src === "skill" ? "" : `<p class="sub">A bet that matches several filters counts once in the totals above and once under each filter here.</p>`}`
       : `<div class="empty">No bets yet.</div>`;
     L.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
       if (sortKey === b.dataset.sort) sortDir = sortDir === "asc" ? "desc" : "asc"; else { sortKey = b.dataset.sort; sortDir = sortKey === "name" ? "asc" : "desc"; }
       try { localStorage.setItem("paperSort", sortKey + "|" + sortDir); } catch {} render(); });
   }
+  drawSheet();
   $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
@@ -237,7 +294,7 @@ function niceStep(raw){ const p = Math.pow(10, Math.floor(Math.log10(raw))), f =
 
 // ---------- calendar: units won or lost each day (by when the bet settled, your time) ----------
 function drawCal(done){
-  const byDay = new Map(), key = t => { const d = new Date(t * 1000); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+  const byDay = new Map(), key = dayKey;
   done.forEach(b => { const k = key(b.settledAt), r = byDay.get(k) || { u: 0, w: 0, l: 0 }; r.u += b.u || 0; if (b.result === "W") r.w++; if (b.result === "L") r.l++; byDay.set(k, r); });
   const start = new Date(Math.max(began0() || 0, rangeFrom()) * 1000 || Date.now()); start.setHours(0, 0, 0, 0);
   const today = new Date(); today.setHours(0, 0, 0, 0);
@@ -250,7 +307,7 @@ function drawCal(done){
     if (d < start){ cells += `<div class="day blank"></div>`; continue; }
     if (!r){ cells += `<div class="day"><span class="d">${label}</span><b>—</b></div>`; continue; }
     const a = Math.round(25 + 55 * Math.min(1, Math.abs(r.u) / max));
-    cells += `<div class="day ${r.u >= 0 ? "up" : "down"}" style="--a:${a}%" title="${label}: ${r.w}-${r.l}, ${sg(r.u, 2)}u"><span class="d">${label}</span><b>${sg(r.u, 1)}u</b>${r.w}-${r.l}</div>`;
+    cells += `<button class="day ${r.u >= 0 ? "up" : "down"}" data-go="day:${key(d.getTime() / 1000)}" style="--a:${a}%" title="${label}: ${r.w}-${r.l}, ${sg(r.u, 2)}u"><span class="d">${label}</span><b>${sg(r.u, 1)}u</b>${r.w}-${r.l}</button>`;
   }
   $("#cal").innerHTML = `<div class="head"><span>Daily results</span><span><b class="pos">${up}</b> up · <b class="neg">${down}</b> down</span></div><div class="grid">${cells}</div>`;
 }
@@ -260,6 +317,7 @@ document.querySelectorAll("[data-fee]").forEach(t => t.onclick = () => { fee = t
 document.querySelectorAll("[data-src]").forEach(t => t.onclick = () => { src = t.dataset.src; try { localStorage.setItem("paperSrc", src); } catch {} if (data) render(); });
 document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
 document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) render(); });
+$("#dlg").addEventListener("cancel", e => { e.preventDefault(); closeGo(); });
 load(); setInterval(load, 60000);
 </script>
 </body>
