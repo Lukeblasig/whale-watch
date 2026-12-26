@@ -40,17 +40,12 @@ jobs:
         env:
           STORE: store
           BACKFILL: ${{ inputs.backfill }}
-        run: |
-          node live/run.mjs & W=$!
-          S=0; node collect.mjs || S=$?
-          kill $W 2>/dev/null || true
-          rm -f store/fast.json.tmp
-          exit $S
+        run: node collect.mjs
 
       - name: Save data
         run: |
           cd store
-          rm -rf .git
+          rm -rf .git fast.json
           git init -q -b data
           git config pack.window 0
           git config core.compression 1

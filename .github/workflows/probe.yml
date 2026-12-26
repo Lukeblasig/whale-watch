@@ -4,20 +4,17 @@ permissions: {}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: |
-          cat > p.mjs <<'JS'
-          const R = ["https://polygon-bor-rpc.publicnode.com", "https://polygon.drpc.org", "https://1rpc.io/matic", "https://polygon-rpc.com", "https://polygon.gateway.tenderly.co", "https://polygon-public.nodies.app"];
-          const rpc = async (u, method, params) => { const t = Date.now(); const r = await fetch(u, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }), signal: AbortSignal.timeout(9000) }); const x = await r.text(); let j; try { j = JSON.parse(x); } catch { throw new Error(r.status + " " + x.slice(0, 80)); } if (j.error) throw new Error(JSON.stringify(j.error).slice(0, 160)); rpc.ms = Date.now() - t; return j.result; };
-          const T = (await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=60&taker_only=true")).json()); const tr = T.data || T; const pad = a => "0x" + a.slice(2).toLowerCase().padStart(64, "0"); let U;
-          for (const u of R) try { const b = await rpc(u, "eth_blockNumber", []), bms = rpc.ms, blk = await rpc(u, "eth_getBlockByNumber", [b, false]); const age = Date.now() / 1000 - parseInt(blk.timestamp, 16);
-            const l = await rpc(u, "eth_getLogs", [{ fromBlock: "0x" + (parseInt(b, 16) - 60).toString(16), toBlock: "latest", topics: [null, null, tr.slice(0, 40).map(t => pad(t.proxy_wallet))] }]).catch(e => "LOGS " + e.message); console.log("OUT", u, "block", bms + "ms head age", age.toFixed(1), "logs", Array.isArray(l) ? l.length + " in " + rpc.ms + "ms" : l); if (Array.isArray(l)) U ??= u; } catch (e) { console.log("OUT", u, "ERR", e.message); }
-          U ??= R[0]; let shown = 0, ok = 0; const sigs = {};
-          for (const t of tr.slice(0, 25)) try { const rc = await rpc(U, "eth_getTransactionReceipt", [t.transaction_hash]); if (!rc) { console.log("OUT no receipt"); continue; } const w = pad(t.proxy_wallet), m = rc.logs.filter(l => l.topics[2] === w && l.topics.length === 4 && l.data.length > 200);
-            for (const l of m) { const k = l.address + " " + l.topics[0]; sigs[k] = (sigs[k] || 0) + 1; } if (m.length) ok++; if (shown++ < 5) { console.log("OUT trade", t.side, t.price, t.size, t.token_id, t.condition_id, t.transaction_hash, "logs", rc.logs.length, "matching", m.length); for (const l of m.slice(0, 2)) console.log("OUT   ", l.address, l.topics[0].slice(0, 12), "taker", l.topics[3], (l.data.slice(2).match(/.{64}/g) || []).map(h => BigInt("0x" + h).toString()).join(" ")); if (!m.length) console.log("OUT   addrs", [...new Set(rc.logs.map(l => l.address + ":" + l.topics[0].slice(0, 10)))].join(" ")); } } catch (e) { console.log("OUT rc", e.message); }
-          console.log("OUT found", ok, JSON.stringify(sigs));
+          cat > live/t.mjs <<'JS'
+          import { DatabaseSync } from "node:sqlite"; import w, { watch } from "./worker.js";
+          const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=200&taker_only=true")).json(), wallets = [...new Set((j.data || j).map(t => t.proxy_wallet))]; console.log("OUT wallets", wallets.length);
+          const db = new DatabaseSync(":memory:"), mk = (s, a) => ({ s, a, bind: (...x) => mk(s, x), run: async () => ({ meta: { changes: Number(db.prepare(s).run(...a).changes) } }), all: async () => ({ results: db.prepare(s).all(...a) }), first: async () => db.prepare(s).get(...a) || null }), DB = { prepare: s => mk(s, []), batch: async l => { for (const x of l) await x.run(); } };
+          for (let i = 0; i < 4; i++) { const c0 = process.cpuUsage(), r = await watch(DB, { wallets }), c = process.cpuUsage(c0); console.log("OUT polls", r.polls, "fails", r.fails, r.err, "cpu ms", ((c.user + c.system) / 1000).toFixed(0)); r.out.forEach(x => console.log("OUT", JSON.stringify(x))); }
+          const s = await (await w.fetch(new Request("https://x/?since=1"), { DB })).json(); console.log("OUT served", s.bets.length, JSON.stringify(s.bets[0])); process.exit();
           JS
-          node p.mjs || true
+          node live/t.mjs || true
