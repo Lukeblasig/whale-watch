@@ -188,10 +188,26 @@ function drawSheet(){
 addEventListener("popstate", drawSheet);
 document.addEventListener("click", e => { if (e.target.id === "dlg") return closeGo(); const g = e.target.closest("[data-go]"); if (g && !e.target.closest("a")) openGo(g.dataset.go); });
 
+// Skilled whale bets come straight from the fast watcher within seconds; the saved log catches up a few minutes later
+const LIVE = "https://whale-watch-live.luke-blasig.workers.dev/";
+let liveBets = [], liveBusy = false;
+function addLive(){
+  if (!data || !data.skill) return false;
+  const have = new Set(data.skill.map(b => b.pk.split("|")[1])), add = liveBets.filter(f => !have.has(f.cid) && f.seen > data.updated - 3600);
+  add.forEach(f => data.skill.push({ k: `${f.wallet}|${f.cid}|${f.idx}`, pk: `Polymarket|${f.cid}|${f.idx}`, ts: f.ts, seen: f.seen, start: f.start, q: f.q, ask: f.ask, fast: true, usd: f.usd, title: f.title, outcome: f.outcome,
+    league: "", slug: f.slug, filters: [f.wallet], top: "", result: null, ...(f.us ? { us: { px: f.us } } : {}) }));
+  return add.length > 0;
+}
+async function loadLive(){
+  if (document.hidden || liveBusy || src !== "skill") return; liveBusy = true;
+  try { liveBets = (await (await fetch(LIVE + "?since=" + (Math.floor(Date.now() / 1000) - 43200), { cache: "no-store" })).json()).bets; if (addLive()) render(); } catch {}
+  liveBusy = false;
+}
+
 async function load(){
   try {
     const r = await fetch(SRC + "?m=" + Math.floor(Date.now() / 60000), { cache: "no-store" });
-    data = await r.json(); render();
+    data = await r.json(); addLive(); render(); loadLive();
   } catch (e) { $("#list").innerHTML = `<div class="empty">Couldn't load the paper log. It refreshes every minute.</div>`; }
 }
 
@@ -318,7 +334,8 @@ document.querySelectorAll("[data-src]").forEach(t => t.onclick = () => { src = t
 document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
 document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) render(); });
 $("#dlg").addEventListener("cancel", e => { e.preventDefault(); closeGo(); });
-load(); setInterval(load, 60000);
+load(); setInterval(load, 60000); setInterval(loadLive, 10000);
+document.addEventListener("visibilitychange", loadLive);
 </script>
 </body>
 </html>

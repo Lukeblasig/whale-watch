@@ -747,9 +747,30 @@ async function loadHosted(){
 let feedTrades = [], feedIds = new Set(), fastTrades = new Map(), fastBusy = false, lastFast = 0;
 const startByCid = new Map(), startBySlug = new Map(), leagueBySlug = new Map(), slugTried = new Set();
 function rebuildTrades(){
-  trades = [...feedTrades, ...fastTrades.values()].sort((a, b) => b.timestamp - a.timestamp);
+  trades = [...feedTrades, ...fastTrades.values()];
+  const got = new Set(trades.map(t => t.wallet + t.conditionId + t.idx)); // the watcher's copy steps aside once the full trade shows up
+  trades.push(...[...chainTrades.values()].filter(t => !got.has(t.wallet + t.conditionId + t.idx)));
+  trades.sort((a, b) => b.timestamp - a.timestamp);
   posMap = buildPositions(trades);
   buildLeagues(); render(); checkAlerts();
+}
+// skilled whale bets from the fast watcher (live/worker.js), a few seconds after they're made
+let chainTrades = new Map(), chainBusy = false;
+async function chainLane(){
+  if (!hosted || chainBusy || document.hidden || !feedTrades.length) return;
+  chainBusy = true;
+  try {
+    const { bets } = await getJSON(`https://whale-watch-live.luke-blasig.workers.dev/?since=${Math.floor(Date.now() / 1000) - 7200}`); let added = 0;
+    bets.forEach(b => {
+      const id = "chain" + b.cid; if (chainTrades.has(id)) return;
+      const league = leagueBySlug.get(b.slug) || leagueOf(b.slug); if (league === "Other") return;
+      const names = seenNames.get(b.cid) || []; names[b.idx] = b.outcome; seenNames.set(b.cid, names); startByCid.set(b.cid, b.start);
+      chainTrades.set(id, { venue: "Polymarket", id, wallet: b.wallet, proxyWallet: b.wallet, name: b.name, conditionId: b.cid, asset: b.tok, side: "BUY", idx: b.idx, outcome: b.outcome, price: b.q, size: b.usd / b.q, usd: b.usd,
+        timestamp: b.ts, title: b.title, eventSlug: b.slug, league, start: b.start, fast: true }); added++;
+    });
+    if (added) rebuildTrades();
+  } catch {}
+  chainBusy = false;
 }
 async function startFor(slug){
   if (!slug || slugTried.has(slug)) return; slugTried.add(slug);
@@ -785,11 +806,12 @@ function checkAlerts(){
   if (!bestData) return;
   const st = presetStats(), now = [];
   st.forEach(s => presetTrades(s).forEach(t => { if (!alerted.has(t.pos)) now.push({ t, s }); alerted.add(t.pos); }));
+  skilledTrades().forEach(t => { if (!alerted.has(t.pos)) now.push({ t, s: { name: "Skilled whale" } }); alerted.add(t.pos); });
   if (!alertsPrimed){ alertsPrimed = true; return; } // everything already on screen at load isn't "new"
   if (!state.alerts || !now.length) return;
   const seen = new Set();
   now.forEach(({ t, s }) => { if (seen.has(t.pos)) return; seen.add(t.pos); const p = posMap.get(t.pos) || t;
-    try { new Notification(`${s.name}`, { body: `${p.outcome || ""} · ${p.title} · ${Math.round((p.q || p.price) * 100)}¢ · $${Math.round(p.usd).toLocaleString()}`, tag: t.pos }); } catch {} });
+    try { new Notification(`${s.name}`, { body: `${p.name || t.outcome || ""} · ${p.title} · ${Math.round((p.q || p.price) * 100)}¢ · $${Math.round(p.usd).toLocaleString()}`, tag: t.pos }); } catch {} });
   ding();
 }
 function ding(){ try { const c = new (window.AudioContext || window.webkitAudioContext)(), o = c.createOscillator(), g = c.createGain();
@@ -1456,7 +1478,7 @@ applyTheme();
 const touch = document.querySelector('link[rel="apple-touch-icon"]');
 if (touch) $("#logo").src = touch.href; else $("#logo").remove();
 setAuto(!!state.auto);
-setInterval(fastLane, 30000); setTimeout(fastLane, 4000);
+setInterval(fastLane, 30000); setTimeout(fastLane, 4000); setInterval(chainLane, 10000); setTimeout(chainLane, 2000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - lastFast > 25000) fastLane(); });
 const syncBell = () => { $("#bell").setAttribute("aria-pressed", String(!!state.alerts)); $("#bell").style.opacity = state.alerts ? 1 : .45; };
 $("#bell").onclick = async () => {
