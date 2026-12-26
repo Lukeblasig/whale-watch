@@ -1,0 +1,24 @@
+name: speed probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - env: { K: "${{ secrets.ODDSPAPI_KEY }}" }
+        run: |
+          [ -n "$K" ] && echo "OUT oddspapi key present" || echo "OUT oddspapi key missing"
+          cat > p.mjs <<'JS'
+          const seen = new Map(), t0 = Date.now(); let polls = 0, first = true, ms = [], bytes = 0;
+          while (Date.now() - t0 < 240000) {
+            const a = Date.now();
+            try { const r = await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=100&taker_only=true&_=" + a); const x = await r.text(); bytes = x.length; const j = JSON.parse(x); polls++; ms.push(Date.now() - a);
+              if (polls === 1) console.log("OUT headers", r.status, r.headers.get("cache-control"), r.headers.get("cf-cache-status"), "sample", JSON.stringify((j.data || j)[0]).slice(0, 700));
+              for (const t of (j.data || j)) { const k = t.transaction_hash + t.token_id + t.size; if (!seen.has(k)) seen.set(k, first ? null : Date.now() / 1000 - t.timestamp); } first = false;
+            } catch (e) { console.log("OUT err", e.message); }
+            await new Promise(r => setTimeout(r, 5000));
+          }
+          const l = [...seen.values()].filter(x => x != null).sort((a, b) => a - b), q = p => l[Math.floor(l.length * p)]?.toFixed(1);
+          console.log("OUT polls", polls, "bytes", bytes, "ms", ms.sort((a, b) => a - b)[ms.length >> 1], "| new trades", l.length, "| age when first visible: min", q(0), "p25", q(.25), "median", q(.5), "p75", q(.75), "p90", q(.9));
+          JS
+          node p.mjs
