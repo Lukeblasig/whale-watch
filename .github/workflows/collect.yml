@@ -55,10 +55,15 @@ jobs:
           git commit -qm "Whale log $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
 
-      # the timer starts a run every 10 minutes; this adds one more in the gap (once, since a run started by the bot stops here)
+      # The timer starts a run every 10 minutes. This keeps going in the gap, stops in time for the next timer run,
+      # and does nothing if another run is already waiting.
       - name: Run again in the gap
-        if: github.event_name == 'workflow_dispatch' && github.actor != 'github-actions[bot]' && !inputs.backfill
+        if: github.event_name == 'workflow_dispatch' && !inputs.backfill
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run collect.yml --ref main -R "$GITHUB_REPOSITORY"
+        run: |
+          m=$(( 10#$(date +%M) % 10 )); [ "$m" -le 6 ] || exit 0
+          n=$(gh run list -w collect.yml -R "$GITHUB_REPOSITORY" -L 10 --json status -q '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length')
+          [ "$n" = 0 ] || exit 0
+          gh workflow run collect.yml --ref main -R "$GITHUB_REPOSITORY"
