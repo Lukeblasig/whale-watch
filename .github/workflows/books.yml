@@ -1,0 +1,45 @@
+name: Sportsbook closing lines
+
+on:
+  schedule:
+    - cron: "17 5,11,17,23 * * *"
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: "Try the missed ones again"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: books
+
+jobs:
+  books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: books
+          path: books
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          RETRY: ${{ inputs.retry && '1' || '' }}
+        run: node --max-old-space-size=6000 books.mjs
+      - run: |
+          cd books
+          rm -rf .git
+          git init -q -b books
+          git config user.name "whale-watch-bot"
+          git config user.email "whale-watch-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Closing lines"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" books
