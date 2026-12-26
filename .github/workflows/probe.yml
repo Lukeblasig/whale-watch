@@ -11,10 +11,11 @@ jobs:
       - run: |
           cat > p.mjs <<'JS'
           const G = "https://gateway.polymarket.us/v1", g = async u => { const r = await fetch(u); return r.ok ? r.json() : (console.log("OUT", r.status, u), {}); };
-          const all = []; for (let o = 0; o < 12000; o += 500) { const e = (await g(`${G}/events?limit=500&offset=${o}&active=true&closed=false`)).events || []; all.push(...e); if (e.length < 500) break; }
-          const c = {}; all.forEach(e => { const p = (e.slug || "").split("-")[0]; c[p] = (c[p] || 0) + 1; }); console.log("OUT all", all.length, Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 90).map(x => x.join(":")).join(" "));
-          const soc = all.filter(e => /liverpool|arsenal|manchester|real madrid|barcelona|juventus|bayern|milan|premier league|chelsea|soccer/i.test(e.title + " " + e.slug + JSON.stringify(e.tags || ""))); console.log("OUT soccer-ish", soc.length, soc.slice(0, 25).map(e => e.slug + " [" + e.title + "]").join("; "));
-          console.log("OUT prem", all.filter(e => /^prem-/.test(e.slug)).map(e => e.title).slice(0, 5).join("; "));
-          for (const t of ["soccer", "epl", "football-soccer", "premier-league"]) { const e = (await g(`${G}/events?limit=5&active=true&closed=false&tagSlug=${t}`)).events || []; console.log("OUT tag", t, e.length, e.map(x => x.slug).join(",")); }
+          const soc = []; for (let o = 0; o < 3000; o += 500) { const e = (await g(`${G}/events?limit=500&offset=${o}&active=true&closed=false&tagSlug=soccer`)).events || []; soc.push(...e); if (e.length < 500) break; }
+          const gm = soc.filter(e => /-\d{4}-\d\d-\d\d$/.test(e.slug) && / vs\.? /.test(e.title)); console.log("OUT soccer", soc.length, "games", gm.length, gm.slice(0, 30).map(e => e.slug + " " + e.startTime).join(" ; "));
+          for (const l of ["epl", "lal", "eflch", "efl1"]) { const e = gm.filter(e => e.slug.startsWith(l + "-") && Date.parse(e.startTime) > Date.now()).sort((a, b) => Date.parse(a.startTime) - Date.parse(b.startTime))[0]; if (!e) continue;
+            const j = await g(`${G}/events/slug/${e.slug}`), m = ((j.event || j).markets) || []; console.log("OUT EVENT", e.slug, e.title, JSON.stringify((e.teams || []).map(t => [t.name, t.safeName, t.alias])), m.length); const b = {}; m.forEach(x => (b[x.sportsMarketType + "/" + x.sportsMarketTypeV2] = b[x.sportsMarketType + "/" + x.sportsMarketTypeV2] || []).push(x));
+            for (const [k, v] of Object.entries(b)) if (!/player/.test(k)) console.log("OUT  ", k, v.length, v.map(x => x.line).join(","), v.slice(0, 3).map(x => x.slug + " " + JSON.stringify((x.marketSides || []).map(s => [s.description, s.long, s.team && s.team.name]))).join(" ")); }
+          const nba = (await g(`${G}/events?limit=500&active=true&closed=false&tagSlug=games`)).events.find(e => /^nba-/.test(e.slug)); const m = (await g(`${G}/events/slug/${nba.slug}`)); const mm = (m.event || m).markets.filter(x => /first_half_winner/.test(x.sportsMarketType)); console.log("OUT 1h", mm.map(x => x.slug + " " + JSON.stringify((x.marketSides || []).map(s => [s.description, s.long, s.team && s.team.name]))).join(" "));
           JS
           node p.mjs || true
