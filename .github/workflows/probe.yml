@@ -6,16 +6,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: |
           cat > p.mjs <<'JS'
-          const G = "https://gateway.polymarket.us/v1", g = async u => { const r = await fetch(u); return r.ok ? r.json() : (console.log("OUT", r.status, u), {}); };
-          const soc = []; for (let o = 0; o < 3000; o += 500) { const e = (await g(`${G}/events?limit=500&offset=${o}&active=true&closed=false&tagSlug=soccer`)).events || []; soc.push(...e); if (e.length < 500) break; }
-          const gm = soc.filter(e => /-\d{4}-\d\d-\d\d$/.test(e.slug) && / vs\.? /.test(e.title)); console.log("OUT soccer", soc.length, "games", gm.length, gm.slice(0, 30).map(e => e.slug + " " + e.startTime).join(" ; "));
-          for (const l of ["epl", "lal", "eflch", "efl1"]) { const e = gm.filter(e => e.slug.startsWith(l + "-") && Date.parse(e.startTime) > Date.now()).sort((a, b) => Date.parse(a.startTime) - Date.parse(b.startTime))[0]; if (!e) continue;
-            const j = await g(`${G}/events/slug/${e.slug}`), m = ((j.event || j).markets) || []; console.log("OUT EVENT", e.slug, e.title, JSON.stringify((e.teams || []).map(t => [t.name, t.safeName, t.alias])), m.length); const b = {}; m.forEach(x => (b[x.sportsMarketType + "/" + x.sportsMarketTypeV2] = b[x.sportsMarketType + "/" + x.sportsMarketTypeV2] || []).push(x));
-            for (const [k, v] of Object.entries(b)) if (!/player/.test(k)) console.log("OUT  ", k, v.length, v.map(x => x.line).join(","), v.slice(0, 3).map(x => x.slug + " " + JSON.stringify((x.marketSides || []).map(s => [s.description, s.long, s.team && s.team.name]))).join(" ")); }
-          const nba = (await g(`${G}/events?limit=500&active=true&closed=false&tagSlug=games`)).events.find(e => /^nba-/.test(e.slug)); const m = (await g(`${G}/events/slug/${nba.slug}`)); const mm = (m.event || m).markets.filter(x => /first_half_winner/.test(x.sportsMarketType)); console.log("OUT 1h", mm.map(x => x.slug + " " + JSON.stringify((x.marketSides || []).map(s => [s.description, s.long, s.team && s.team.name]))).join(" "));
+          import { usMarket, usPrice } from "./us.mjs";
+          const G = "https://gateway.polymarket.us/v1", g = async u => { const r = await fetch(u); return r.ok ? r.json() : null; };
+          const M = async s => { const j = await g(`${G}/events/slug/${s}`); return ((j && j.event) || j || {}).markets || []; };
+          const T = [["epl-cov-cfc-2026-12-27", ["Will Coventry City FC win on 2026-12-27?/Yes", "Will Chelsea FC win on 2026-12-27?/No", "Will Coventry City FC vs. Chelsea FC end in a draw?/Yes", "Coventry City FC vs. Chelsea FC: O/U 2.5/Under", "Spread: Chelsea FC (-1.5)/Chelsea FC", "Spread: Chelsea FC (-1.5)/Coventry City FC", "Coventry City FC vs. Chelsea FC: Both Teams to Score/Yes", "Coventry City FC vs. Chelsea FC: 1st Half O/U 1.5/Over"]],
+            ["nba-bkn-ny-2026-12-27", ["1H Spread: Knicks (-5.5)/Knicks", "Nets vs. Knicks: 1H O/U 110.5/Over", "Nets vs. Knicks/Knicks", "Spread: Knicks (-9.5)/Nets", "Spread: Knicks (-10.5)/Nets"]], ["nfl-ne-nyj-2026-12-27", ["Patriots vs. Jets: O/U 41.5/Over", "Patriots vs. Jets: O/U 13.5/Over", "Spread: Patriots (-7.5)/Patriots", "1H Spread: Patriots (-3.5)/Jets", "Patriots vs. Jets/Jets"]]];
+          for (const [s, l] of T) { const m = await M(s); for (const x of l) { const k = x.lastIndexOf("/"), r = usMarket(m, x.slice(0, k), x.slice(k + 1)), px = r && usPrice(await g(`${G}/markets/${r.slug}/bbo`), r.long); console.log("OUT", x, "->", r && r.slug, r && (r.long ? "long" : "short"), px); } }
+          for (const p of ["price-history", "prices-history", "history", "candles", "trades", "settlement", "chart", "timeseries"]) for (const s of ["atc-epl-hul-liv-2026-12-26-liv"]) { const r = await fetch(`${G}/markets/${s}/${p}`), t = await r.text(); console.log("OUT hist", p, r.status, t.slice(0, 200)); }
           JS
           node p.mjs || true

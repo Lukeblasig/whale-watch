@@ -569,9 +569,10 @@ meta.updated = now(); meta.errors = errors.slice(0, 10); meta.kalshi = kDiag; me
 const usLinks = {};
 if (elapsed() > 640) skipped.push("Polymarket US links"); else try {
   const US = [];
-  for (let off = 0; off < 6000; off += 500) {
-    const j = await getJSON(`https://gateway.polymarket.us/v1/events?limit=500&offset=${off}&active=true&closed=false&tagSlug=games`, 2);
-    const ev = (j && j.events) || []; US.push(...ev); if (ev.length < 500) break;
+  const have = new Set(); // soccer isn't filed under "games" there, so it's asked for separately
+  for (const tag of ["games", "soccer", "ufc", "tennis"]) for (let off = 0; off < 6000; off += 500) {
+    const j = await getJSON(`https://gateway.polymarket.us/v1/events?limit=500&offset=${off}&active=true&closed=false&tagSlug=${tag}`, 2);
+    const ev = (j && j.events) || []; ev.forEach(e => { if (!have.has(e.slug)){ have.add(e.slug); US.push(e); } }); if (ev.length < 500) break;
   }
   const GENERIC = new Set(["state", "university", "city", "united", "women", "the", "club", "team", "basketball", "basket", "saint", "san", "los", "new", "north", "south", "east", "west"]);
   const words = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").filter(w => w.length >= 3 && !GENERIC.has(w));
