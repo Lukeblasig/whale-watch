@@ -733,7 +733,7 @@ try {
     if (t && t.token_id){ b.tok = t.token_id; if (!b.outcome && t.outcome) b.outcome = t.outcome; }
     return b.tok || null;
   };
-  const taken = b => Math.min(0.99, b.q + FL.SLIP);
+  const taken = b => b.ask || Math.min(0.99, b.q + FL.SLIP);
   const setClv = b => { if (b.close == null) return; const e = taken(b); b.clv = r2((b.close - e) * 100 * 100) / 100; b.clvPct = r2((b.close - e) / e * 100); };
   if (typeof elapsed !== "function" || elapsed() < 600) {
     if (paper.clvV !== 3){ logged.forEach(b => { b.close = null; b.clv = null; b.clvPct = null; b.closeTries = 0; }); paper.clvV = 3; }

@@ -2,7 +2,7 @@
 // actually pay at that moment. The big collector (every 10 min) copies these into the Skilled whales paper log.
 import { usMarket, usPrice } from "../us.mjs";
 const LIST = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/live.json"; // who counts as skilled, written by collect.mjs
-const TRADES = "https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=100&taker_only=true";
+const TRADES = "https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=50&taker_only=true";
 const EVERY = 8000, sleep = ms => new Promise(r => setTimeout(r, ms));
 const get = async u => { const r = await fetch(u, { signal: AbortSignal.timeout(6000), headers: { "User-Agent": "whale-watch-live" } }); if (!r.ok) throw new Error(r.status + " " + u.slice(0, 60)); return r.json(); };
 const startOf = (ev, cid) => { const m = ((ev && ev.markets) || []).find(x => x.conditionId === cid) || {};
@@ -12,7 +12,7 @@ export async function save(DB, t, seen, list) {
   const cid = t.condition_id, idx = +t.outcome_index, w = t.proxy_wallet.toLowerCase();
   // the first look claims the market, so overlapping runs never save it twice (one side per market)
   const claim = await DB.prepare("INSERT INTO bets (cid, idx, wallet, ts, seen, q, usd, title, outcome, slug, tok, name) VALUES (?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(cid) DO NOTHING")
-    .bind(cid, idx, w, t.timestamp, seen, t.price, Math.round(t.price * t.size), t.title || "", t.outcome || "", t.event_slug || "", String(t.token_id), t.name || t.pseudonym || "").run();
+    .bind(cid, idx, w, t.timestamp, seen, Math.round(t.price * 1000) / 1000, Math.round(t.price * t.size), t.title || "", t.outcome || "", t.event_slug || "", String(t.token_id), t.name || t.pseudonym || "").run();
   if (!claim.meta.changes) return false;
   const usSlug = (list.usLinks || {})[t.event_slug];
   const [ev, book, us] = await Promise.all([

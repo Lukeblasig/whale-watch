@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: collect
@@ -46,8 +47,18 @@ jobs:
           cd store
           rm -rf .git
           git init -q -b data
+          git config pack.window 0
+          git config core.compression 1
           git config user.name "whale-watch-bot"
           git config user.email "whale-watch-bot@users.noreply.github.com"
           git add -A
           git commit -qm "Whale log $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+
+      # the timer starts a run every 10 minutes; this adds one more in the gap (once, since a run started by the bot stops here)
+      - name: Run again in the gap
+        if: github.event_name == 'workflow_dispatch' && github.actor != 'github-actions[bot]' && !inputs.backfill
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref main -R "$GITHUB_REPOSITORY"
