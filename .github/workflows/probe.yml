@@ -4,20 +4,21 @@ permissions: {}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 9
     steps:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: |
           cat > p.mjs <<'JS'
-          const ws = new WebSocket("wss://ws-live-data.polymarket.com"), t0 = Date.now(); let n = 0, bytes = 0, big = 0, sample, lag = [], types = {}; const got = new Map(), api = new Map();
-          ws.onopen = () => { console.log("OUT open", Date.now() - t0); ws.send(JSON.stringify({ action: "subscribe", subscriptions: [{ topic: "activity", type: "trades" }] })); };
-          ws.onclose = e => console.log("OUT close", e.code, e.reason, Date.now() - t0); ws.onerror = e => console.log("OUT err", e.message);
-          ws.onmessage = e => { const s = String(e.data); if (!s || s[0] !== "{") return; n++; bytes += s.length; const m = JSON.parse(s), p = m.payload || {}; types[m.topic + "/" + m.type] = (types[m.topic + "/" + m.type] || 0) + 1; const now = Date.now() / 1000; lag.push(now - p.timestamp);
-            sample ??= s; if (p.size * p.price >= 1000) { big++; if (!got.has(p.transactionHash)) got.set(p.transactionHash, now); } };
-          setInterval(() => { try { ws.send("ping"); } catch {} }, 5000);
-          const poll = setInterval(async () => { try { const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=50&taker_only=true&_=" + Date.now())).json(); for (const t of j.data || j) if (t.timestamp > t0 / 1000 + 5 && !api.has(t.transaction_hash)) api.set(t.transaction_hash, [Date.now() / 1000, t.timestamp, t.proxy_wallet, t.side]); } catch {} }, 4000);
-          setTimeout(() => { clearInterval(poll); lag.sort((a, b) => a - b); console.log("OUT msgs", n, "bytes", bytes, "over1k", big, JSON.stringify(types), "lag p10/50/90", [.1, .5, .9].map(q => lag[Math.floor(q * lag.length)]?.toFixed(1))); console.log("OUT sample", sample);
-            const both = [...api].filter(([h]) => got.has(h)); console.log("OUT api big", api.size, "also on stream", both.length, "stream earlier by s", both.map(([h, a]) => (a[0] - got.get(h)).toFixed(0)).join(",")); process.exit(); }, 240000);
+          const t0 = Date.now(), T = () => (Date.now() - t0) / 1000, api = new Map(), C = [];
+          function conn(name, subs, cyc) { const c = { name, b: [], got: new Map(), closes: 0, types: {} }; C.push(c); let ws;
+            const open = () => { ws = new WebSocket("wss://ws-live-data.polymarket.com"); const w = ws; w.onopen = () => w.send(JSON.stringify({ action: "subscribe", subscriptions: subs })); w.onclose = () => { c.closes++; };
+              w.onmessage = e => { const s = String(e.data); if (s[0] !== "{") return; const m = JSON.parse(s), p = m.payload || {}, k = Math.floor(T() / 15); c.b[k] = (c.b[k] || 0) + 1; c.types[m.type] = (c.types[m.type] || 0) + 1; if (!c.got.has(p.transactionHash)) c.got.set(p.transactionHash, [Date.now() / 1000, p.proxyWallet?.toLowerCase(), p.size * p.price]); }; };
+            open(); if (cyc) setInterval(() => { const o = ws; open(); setTimeout(() => o.close(), 3000); }, cyc * 1000); setInterval(() => { try { ws.send("ping"); } catch {} }, 5000); }
+          conn("trades", [{ topic: "activity", type: "trades" }]); conn("star", [{ topic: "activity", type: "*" }]); conn("matched", [{ topic: "activity", type: "orders_matched" }]); conn("cycle30", [{ topic: "activity", type: "trades" }], 30);
+          for (const [n, q] of [["taker", "taker_only=true"], ["all", "taker_only=false"]]) setInterval(async () => { try { const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=100&" + q + "&_=" + Date.now())).json(); for (const t of j.data || j) if (t.timestamp > t0 / 1000 + 8 && !api.has(t.transaction_hash)) api.set(t.transaction_hash, [Date.now() / 1000, t.timestamp, t.proxy_wallet.toLowerCase(), t.event_slug, n]); } catch {} }, 4000);
+          setTimeout(() => { for (const c of C) { const big = [...api].filter(a => a[1][4] === "taker"), both = big.filter(([h]) => c.got.has(h)), same = both.filter(([h, a]) => c.got.get(h)[1] === a[2]); const d = both.map(([h, a]) => a[0] - c.got.get(h)[0]).sort((x, y) => x - y), l = both.map(([h, a]) => c.got.get(h)[0] - a[1]).sort((x, y) => x - y);
+              console.log("OUT", c.name, "per15s", Array.from(c.b, x => x || 0).join(","), JSON.stringify(c.types), "closes", c.closes, "| big", big.length, "seen", both.length, "same wallet", same.length, "earlier med", d[d.length >> 1]?.toFixed(1), "lag med", l[l.length >> 1]?.toFixed(1)); }
+            const miss = [...api].filter(([h, a]) => a[4] === "taker" && !C[3].got.has(h)).map(([h, a]) => (a[1] - t0 / 1000).toFixed(0) + ":" + a[3]); console.log("OUT missed by cycle30", miss.join(" ")); process.exit(); }, 360000);
           JS
           node p.mjs
