@@ -625,6 +625,8 @@ const skill = {};
 graded.forEach(e => { const v = clvOf(e); if (v == null) return; const s = skill[e.wallet] || (skill[e.wallet] = [0, 0]); s[0]++; s[1] += v; });
 for (const w in skill) skill[w][1] = Math.round(skill[w][1] / skill[w][0] * 100) / 100;
 fs.writeFileSync(`${STORE}/clv.json`, JSON.stringify(closes));
+// what the fast watcher (live/worker.js) needs, kept tiny because it reloads every minute
+{ const FLS = createRequire(import.meta.url)("./filters.js"); fs.writeFileSync(`${STORE}/live.json`, JSON.stringify({ updated: now(), skilled: Object.fromEntries(Object.entries(skill).filter(([, s]) => FLS.isSkilled(s))), usLinks })); }
 const feedWn = {}; feedTrades.forEach(t => { if (t.wallet && !(t.wallet in feedWn)) feedWn[t.wallet] = walletCountAt(t.wallet, now()); });
 fs.writeFileSync(`${STORE}/feed.json`, JSON.stringify({ updated: meta.updated, sharps: S, names: feedNames, vols: feedVols, usLinks, wn: feedWn, skill: Object.fromEntries(Object.entries(skill).filter(([, s]) => s[0] >= 20)), trades: feedTrades }));
 // best.json: every Best filter's record over ALL saved results, worked out here once so the page doesn't have to download
@@ -699,12 +701,20 @@ try {
   paper.skill = paper.skill || []; paper.skillStart = paper.skillStart || nowS;
   if (cfg.start && (!cfg.stop || nowS < cfg.stop)) {
     const mkts = new Set(paper.skill.map(b => b.pk.split("|")[1]));
+    const whale = w => skill[w] ? `Whale ${skill[w][1] > 0 ? "+" : ""}${skill[w][1]}¢ on ${skill[w][0]}` : "Whale";
+    // bets the fast watcher caught within seconds go in first, at the price on offer right then; the collector's own (slower) finds fill any gaps
+    const fast = await getJSON("https://whale-watch-live.luke-blasig.workers.dev/", 1).then(j => j.bets || []).catch(() => []);
+    fast.sort((a, b) => a.ts - b.ts).forEach(f => { const k = `${f.wallet}|${f.cid}|${f.idx}`, e = ledger[k];
+      if (!e || e.junk || mkts.has(f.cid) || f.ts < paper.skillStart || f.seen >= f.start || !skill[f.wallet]) return;
+      mkts.add(f.cid);
+      paper.skill.push({ k, pk: "Polymarket|" + f.cid + "|" + f.idx, ts: f.ts, seen: f.seen, start: f.start, q: f.q, ask: f.ask, fast: true, usd: f.usd, score: FL.normL(e).score, sharp: !!e.sharp, title: f.title, outcome: f.outcome,
+        league: e.league || "Other", slug: f.slug, filters: [f.wallet], top: whale(f.wallet), tok: f.tok, result: null, settledAt: null, u: null, ...(f.us ? { us: { px: f.us } } : {}) }); });
     Object.values(ledger).filter(e => !e.result && e.venue === "Polymarket" && e.ts >= paper.skillStart && e.usd >= 1000 && e.source !== "backfill" && !e.junk
         && e.start && e.ts < e.start && nowS < e.start && FL.isSkilled(skill[e.wallet])).sort((a, b) => a.ts - b.ts).forEach(e => {
       const q = e.a0 && e.a0.q ? e.a0.q : e.q; if (mkts.has(e.conditionId) || q < 0.03 || q > 0.97) return;
       mkts.add(e.conditionId);
       paper.skill.push({ k: e.key, pk: FL.pickKey(e), ts: e.ts, seen: nowS, start: e.start, q, usd: Math.round(e.usd), score: FL.normL(e).score, sharp: !!e.sharp, title: e.title || "",
-        outcome: (names[e.conditionId] || [])[e.idx] || null, league: e.league || "Other", slug: e.slug || null, filters: [e.wallet], top: `Whale ${skill[e.wallet][1] > 0 ? "+" : ""}${skill[e.wallet][1]}¢ on ${skill[e.wallet][0]}`, result: null, settledAt: null, u: null });
+        outcome: (names[e.conditionId] || [])[e.idx] || null, league: e.league || "Other", slug: e.slug || null, filters: [e.wallet], top: whale(e.wallet), result: null, settledAt: null, u: null });
     });
   }
   const logged = [...paper.bets, ...paper.skill];

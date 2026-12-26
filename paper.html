@@ -135,7 +135,7 @@ let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale
 const rate = b => fee === "app" ? .11 : fee === "api" && b.seen < REBATE_END ? .0695 * .3 : .0695;
 // every bet at the chosen price and fee; the US price view only has bets that were priced there when logged
 const priced = () => ((src === "skill" ? data.skill : data.bets) || []).filter(b => px === "whale" || b.us).map(b => {
-  const p = px === "us" ? b.us.px : Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
+  const p = px === "us" ? b.us.px : b.ask || Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
   return { ...b, p, q: px === "us" ? p : b.q, clv: b.close != null ? (b.close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
     u: b.result === "W" ? (1 - p) / p - f : b.result === "L" ? -1 - f : b.result ? 0 : null };
 });
@@ -153,7 +153,7 @@ const dayName = k => new Date(k + "T12:00").toLocaleDateString([], { weekday: "s
 const go = (kind, id, label) => `<button class="go" data-go="${kind}:${esc(id)}">${esc(label)}</button>`;
 // who the bet came from: the whale's name, or the best filter it matched
 const who = b => { const id = src === "skill" ? b.filters[0] : b.filters.find(f => nameOf(f) === b.top) || b.filters[0], n = nameOf(id);
-  return `${n.startsWith(b.league) ? "" : esc(b.league) + " · "}${go("id", id, n)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}`; };
+  return `${n.startsWith(b.league) ? "" : esc(b.league) + " · "}${go("id", id, n)}${b.filters.length > 1 ? ` +${b.filters.length - 1}` : ""}${b.fast ? ` · ${b.seen - b.ts}s after` : ""}`; };
 const title = b => link(b) ? `<a href="${link(b)}" target="_blank" rel="noopener">${pick(b)}</a>` : pick(b);
 const row = b => b.result ? `<div class="row"><span class="badge ${b.result}">${b.result}</span>
       <div><div class="t">${title(b)}</div><div class="m">${who(b)} · ${when(b.start)}</div>${priceLine(b)}</div>
@@ -245,7 +245,7 @@ function render(){
       try { localStorage.setItem("paperSort", sortKey + "|" + sortDir); } catch {} render(); });
   }
   drawSheet();
-  $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
+  $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : src === "skill" ? "Filled half a cent worse, or at the price on offer when it was caught within seconds. " : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
 const began0 = () => src === "skill" ? data.skillStart : data.start;

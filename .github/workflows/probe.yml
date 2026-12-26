@@ -5,20 +5,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - env: { K: "${{ secrets.ODDSPAPI_KEY }}" }
-        run: |
-          [ -n "$K" ] && echo "OUT oddspapi key present" || echo "OUT oddspapi key missing"
-          cat > p.mjs <<'JS'
-          const seen = new Map(), t0 = Date.now(); let polls = 0, first = true, ms = [], bytes = 0;
-          while (Date.now() - t0 < 240000) {
-            const a = Date.now();
-            try { const r = await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=100&taker_only=true&_=" + a); const x = await r.text(); bytes = x.length; const j = JSON.parse(x); polls++; ms.push(Date.now() - a);
-              if (polls === 1) console.log("OUT headers", r.status, r.headers.get("cache-control"), r.headers.get("cf-cache-status"), "sample", JSON.stringify((j.data || j)[0]).slice(0, 700));
-              for (const t of (j.data || j)) { const k = t.transaction_hash + t.token_id + t.size; if (!seen.has(k)) seen.set(k, first ? null : Date.now() / 1000 - t.timestamp); } first = false;
-            } catch (e) { console.log("OUT err", e.message); }
-            await new Promise(r => setTimeout(r, 5000));
-          }
-          const l = [...seen.values()].filter(x => x != null).sort((a, b) => a - b), q = p => l[Math.floor(l.length * p)]?.toFixed(1);
-          console.log("OUT polls", polls, "bytes", bytes, "ms", ms.sort((a, b) => a - b)[ms.length >> 1], "| new trades", l.length, "| age when first visible: min", q(0), "p25", q(.25), "median", q(.5), "p75", q(.75), "p90", q(.9));
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: |
+          curl -s -o /dev/null -w "OUT live.json %{http_code}\n" https://raw.githubusercontent.com/lukeblasig/whale-watch/data/live.json
+          cp us.mjs /tmp/; mkdir /tmp/live; cp live/worker.js /tmp/live/worker.mjs
+          cat > /tmp/live/t.mjs <<'JS'
+          import { DatabaseSync } from "node:sqlite"; import w, { watch } from "./worker.mjs";
+          const real = globalThis.fetch, links = (await (await real("https://raw.githubusercontent.com/lukeblasig/whale-watch/data/feed.json")).json()).usLinks;
+          globalThis.fetch = async (u, o) => String(u).endsWith("/live.json") ? new Response(JSON.stringify({ skilled: {}, usLinks: links })) : real(u, o);
+          const db = new DatabaseSync(":memory:"), DB = { prepare: s => { const mk = a => ({ bind: (...x) => mk(x), run: async () => ({ meta: { changes: Number(db.prepare(s).run(...a).changes) } }), all: async () => ({ results: db.prepare(s).all(...a) }) }); return mk([]); } };
+          const c0 = process.cpuUsage(); let r = await watch(DB, { ms: 150000, isSkilled: () => true }), c = process.cpuUsage(c0);
+          console.log("OUT polls", r.polls, "fails", r.fails, "cpu ms per poll", ((c.user + c.system) / 1000 / r.polls).toFixed(1)); r.out.forEach(x => console.log("OUT", JSON.stringify(x)));
+          r = await watch(DB, { ms: 20000, isSkilled: () => true }); r.out.forEach(x => console.log("OUT 2nd", JSON.stringify(x)));
+          const j = await (await w.fetch(null, { DB })).json(); console.log("OUT served", j.bets.length, JSON.stringify(j.bets[0] || null));
           JS
-          node p.mjs
+          node /tmp/live/t.mjs

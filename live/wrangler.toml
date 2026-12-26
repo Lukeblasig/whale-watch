@@ -1,0 +1,13 @@
+# Cloudflare deploys this Worker on every push to main (Workers & Pages, connected to this repo, root directory "live").
+name = "whale-watch-live"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whale-watch-live"
+database_id = "721c954f-c2e9-47a9-9cdf-9d0292b21ad2"
+
+[triggers]
+crons = ["* * * * *"]
