@@ -100,6 +100,7 @@ dialog::backdrop{background:rgba(3,8,24,.7)}
     <div class="seg" role="group" aria-label="Strategy"><button class="range" data-src="best">Best filters</button><button class="range" data-src="skill">Skilled whales</button></div>
     <div class="seg" role="group" aria-label="Fees"><button class="range" data-fee="app">App fees</button><button class="range" data-fee="api">API fees</button><button class="range" data-fee="api0">API, no rebate</button></div>
     <div class="seg" role="group" aria-label="Prices"><button class="range" data-px="whale">Whale price</button><button class="range" data-px="us">Polymarket US price</button></div>
+    <div class="seg" role="group" aria-label="Closing line"><button class="range" data-bk="pm">Polymarket close</button><button class="range" data-bk="pin">Pinnacle</button><button class="range" data-bk="nov">Novig</button></div>
   </div>
   <div class="stats" id="stats"></div>
   <div class="chartbox"><div class="ranges" role="group" aria-label="Graph range"><button class="range" data-r="1">1D</button><button class="range" data-r="7">1W</button><button class="range" data-r="30">1M</button><button class="range" data-r="0">All</button></div><svg class="chart" id="chart" role="img" aria-label="Profit over time"></svg><div class="tip" id="tip"></div></div>
@@ -131,19 +132,22 @@ const taken = b => b.p;
 // API: 0.0695, with 70% of it rebated on trades through Dec 31, 2026 (docs.polymarket.us/fees).
 const REBATE_END = Date.UTC(2027, 0, 1, 5) / 1000;
 const pref = (k, ok) => { try { const v = localStorage.getItem(k); return ok.includes(v) ? v : ok[0]; } catch { return ok[0]; } };
-let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale", "us"]), src = pref("paperSrc", ["best", "skill"]);
+let fee = pref("paperFee", ["app", "api", "api0"]), px = pref("paperPx", ["whale", "us"]), src = pref("paperSrc", ["best", "skill"]), bk = pref("paperBk", ["pm", "pin", "nov"]);
+let books = {}; // Pinnacle and Novig closes (books.mjs), as a fair chance with the book's cut taken out
+const BK = { pm: "Polymarket", pin: "Pinnacle", nov: "Novig" };
 const rate = b => fee === "app" ? .11 : fee === "api" && b.seen < REBATE_END ? .0695 * .3 : .0695;
 // every bet at the chosen price and fee; the US price view only has bets that were priced there when logged
 const priced = () => ((src === "skill" ? data.skill : data.bets) || []).filter(b => px === "whale" || b.us).map(b => {
   const p = px === "us" ? b.us.px : b.ask || Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
-  return { ...b, p, q: px === "us" ? p : b.q, clv: b.close != null ? (b.close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
+  const close = bk === "pm" ? b.close : (books[b.k] || {})[bk] ?? null;
+  return { ...b, p, close, q: px === "us" ? p : b.q, clv: close != null ? (close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
     u: b.result === "W" ? (1 - p) / p - f : b.result === "L" ? -1 - f : b.result ? 0 : null };
 });
 const c1 = v => (v > 0 ? "+" : "") + v.toFixed(1) + "¢";
 // taken → close (or now, before the game) with CLV in cents
 const priceLine = b => b.close != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.close * 100).toFixed(1)}¢ close · <b class="${cls(b.clv)}">CLV ${c1(b.clv)}</b></span>`
   : b.now != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.now * 100).toFixed(1)}¢ now · <span class="${cls(b.now - taken(b))}">${c1((b.now - taken(b)) * 100)}</span></span>`
-  : `<span class="px">${(taken(b) * 100).toFixed(1)}¢ taken · close pending</span>`;
+  : `<span class="px">${(taken(b) * 100).toFixed(1)}¢ taken · ${b.result && bk !== "pm" ? `no ${BK[bk]} close` : "close pending"}</span>`;
 const pick = b => esc(b.outcome ? `${b.outcome} · ${b.title}` : b.title);
 
 // ---------- clickable names and dates: each opens its bets, and has its own #link so the back button works ----------
@@ -230,6 +234,7 @@ function render(){
   document.querySelectorAll("[data-src]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.src === src)));
   document.querySelector('[data-v="filters"]').textContent = src === "skill" ? "By whale" : "By filter";
   document.querySelectorAll("[data-px]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.px === px)));
+  document.querySelectorAll("[data-bk]").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.bk === bk)));
   drawChart(done); drawCal(done);
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.v === view)));
   const L = $("#list");
@@ -331,10 +336,12 @@ let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() 
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { view = t.dataset.v; try { localStorage.setItem("paperView", view); } catch {} if (data) render(); });
 document.querySelectorAll("[data-fee]").forEach(t => t.onclick = () => { fee = t.dataset.fee; try { localStorage.setItem("paperFee", fee); } catch {} if (data) render(); });
 document.querySelectorAll("[data-src]").forEach(t => t.onclick = () => { src = t.dataset.src; try { localStorage.setItem("paperSrc", src); } catch {} if (data) render(); });
+document.querySelectorAll("[data-bk]").forEach(t => t.onclick = () => { bk = t.dataset.bk; try { localStorage.setItem("paperBk", bk); } catch {} if (data) render(); });
 document.querySelectorAll("[data-px]").forEach(t => t.onclick = () => { px = t.dataset.px; try { localStorage.setItem("paperPx", px); } catch {} if (data) render(); });
 document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { range = +b.dataset.r; try { localStorage.setItem("paperRange", range); } catch {} if (data) render(); });
 $("#dlg").addEventListener("cancel", e => { e.preventDefault(); closeGo(); });
 load(); setInterval(load, 60000); setInterval(loadLive, 10000);
+fetch("https://raw.githubusercontent.com/lukeblasig/whale-watch/books/books.json").then(r => r.json()).then(j => { books = j.bets || {}; if (data) render(); }).catch(() => {});
 document.addEventListener("visibilitychange", loadLive);
 </script>
 </body>
