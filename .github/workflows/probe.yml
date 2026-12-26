@@ -11,12 +11,10 @@ jobs:
       - run: |
           cat > p.mjs <<'JS'
           const G = "https://gateway.polymarket.us/v1", g = async u => { const r = await fetch(u); return r.ok ? r.json() : (console.log("OUT", r.status, u), {}); };
-          const ev = []; for (let o = 0; o < 6000; o += 500) { const e = (await g(`${G}/events?limit=500&offset=${o}&active=true&closed=false&tagSlug=games`)).events || []; ev.push(...e); if (e.length < 500) break; }
-          const c = {}; ev.forEach(e => { const p = e.slug.split("-")[0]; (c[p] = c[p] || []).push(e); }); console.log("OUT leagues", Object.entries(c).map(([k, v]) => k + ":" + v.length).join(" "));
-          const show = async e => { const j = await g(`${G}/events/slug/${e.slug}`), m = ((j.event || j).markets) || []; console.log("OUT EVENT", e.slug, e.title, e.startTime, (e.teams || []).map(t => t.name).join("|"), "markets", m.length); const b = {}; m.forEach(x => { const k = [x.sportsMarketType, x.sportsMarketTypeV2, x.marketType].join("/"); (b[k] = b[k] || []).push(x); });
-            for (const [k, v] of Object.entries(b)) console.log("OUT   ", k, v.length, "lines", v.map(x => x.line).join(","), "| eg", v[0].slug, v[0].question || v[0].title, JSON.stringify((v[0].marketSides || []).map(s => [s.description, s.long, s.team && s.team.name]))); };
-          const now = Date.now(), up = l => (c[l] || []).filter(e => Date.parse(e.startTime) > now).sort((a, b) => Date.parse(a.startTime) - Date.parse(b.startTime))[0];
-          for (const l of ["epl", "lal", "sea", "bun", "fl1", "mls", "elc", "ucl", "nba", "nfl", "cbb", "nhl"]) { const e = up(l); if (e) await show(e); else console.log("OUT none for", l); }
-          const s = await g(`${G}/search?query=Liverpool&limit=5`); console.log("OUT search", JSON.stringify(s).slice(0, 700));
+          const all = []; for (let o = 0; o < 12000; o += 500) { const e = (await g(`${G}/events?limit=500&offset=${o}&active=true&closed=false`)).events || []; all.push(...e); if (e.length < 500) break; }
+          const c = {}; all.forEach(e => { const p = (e.slug || "").split("-")[0]; c[p] = (c[p] || 0) + 1; }); console.log("OUT all", all.length, Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 90).map(x => x.join(":")).join(" "));
+          const soc = all.filter(e => /liverpool|arsenal|manchester|real madrid|barcelona|juventus|bayern|milan|premier league|chelsea|soccer/i.test(e.title + " " + e.slug + JSON.stringify(e.tags || ""))); console.log("OUT soccer-ish", soc.length, soc.slice(0, 25).map(e => e.slug + " [" + e.title + "]").join("; "));
+          console.log("OUT prem", all.filter(e => /^prem-/.test(e.slug)).map(e => e.title).slice(0, 5).join("; "));
+          for (const t of ["soccer", "epl", "football-soccer", "premier-league"]) { const e = (await g(`${G}/events?limit=5&active=true&closed=false&tagSlug=${t}`)).events || []; console.log("OUT tag", t, e.length, e.map(x => x.slug).join(",")); }
           JS
           node p.mjs || true
