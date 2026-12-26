@@ -22,7 +22,7 @@ export function readFill(l) {
 
 async function save(DB, f, seen, list) {
   const m = (await get(`https://gamma-api.polymarket.com/markets?clob_token_ids=${f.token}`))[0]; if (!m) return { skip: "no market" };
-  const start = Date.parse(String(m.gameStartTime || "").replace(" ", "T").replace(/\+00$/, "Z")) / 1000; if (!(seen < start)) return { skip: "not pre-game" };
+  const start = Date.parse(String(m.gameStartTime || "").replace(" ", "T").replace(/\+00$/, "Z")) / 1000; if (!(seen < start)) return { skip: "not pre-game", title: m.question, start: m.gameStartTime || null };
   const idx = JSON.parse(m.clobTokenIds).indexOf(f.token), outcome = JSON.parse(m.outcomes)[idx], slug = ((m.events || [])[0] || {}).slug || "", usSlug = (list.usLinks || {})[slug];
   const [time, book, us] = await Promise.all([
     f.time ? f.time : rpc("eth_getBlockByNumber", [f.block, false]).then(b => b.timestamp).catch(() => null),
@@ -38,6 +38,7 @@ async function save(DB, f, seen, list) {
 
 export async function watch(DB, { ms = 54000, wallets } = {}) {
   await DB.batch([DB.prepare("CREATE TABLE IF NOT EXISTS bets (cid TEXT PRIMARY KEY, idx INTEGER, wallet TEXT, ts INTEGER, seen INTEGER, start INTEGER, q REAL, usd INTEGER, ask REAL, us REAL, title TEXT, outcome TEXT, slug TEXT, tok TEXT, name TEXT)"),
+    DB.prepare("CREATE TABLE IF NOT EXISTS looked (tok TEXT PRIMARY KEY, at INTEGER)"),
     DB.prepare("CREATE INDEX IF NOT EXISTS bets_seen ON bets (seen)")]);
   const t0 = Date.now(), list = await get(LIST), who = (wallets || Object.keys(list.skilled)).map(pad), done = new Set(), out = []; let polls = 0, fails = 0, from = 0, tries = 0, err = "";
   while (Date.now() - t0 < ms) {
@@ -48,8 +49,8 @@ export async function watch(DB, { ms = 54000, wallets } = {}) {
       for (const l of logs) { const id = l.transactionHash + l.logIndex; if (done.has(id)) continue; const f = readFill(l);
         if (f && tries >= 6) break; // stay inside Cloudflare's free request limit; the next run picks up the rest
         done.add(id); if (!f || done.has(f.token)) continue; done.add(f.token);
-        if (await DB.prepare("SELECT 1 FROM bets WHERE tok = ? AND seen > ?").bind(f.token, seen - 86400).first()) continue;
-        tries++; const s = await save(DB, f, seen, list).catch(e => { done.delete(id); done.delete(f.token); return { skip: e.message }; }); out.push(s); }
+        if (!(await DB.prepare("INSERT OR IGNORE INTO looked (tok, at) VALUES (?, ?)").bind(f.token, seen).run()).meta.changes) continue; // each outcome is looked up once, ever
+        tries++; const s = await save(DB, f, seen, list).catch(async e => { done.delete(id); done.delete(f.token); await DB.prepare("DELETE FROM looked WHERE tok = ?").bind(f.token).run(); return { skip: e.message }; }); out.push(s); }
     } catch (e) { fails++; err = e.message; }
     await sleep(Math.max(0, EVERY - (Date.now() - a)));
   }

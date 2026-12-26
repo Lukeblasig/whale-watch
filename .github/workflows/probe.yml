@@ -4,7 +4,7 @@ permissions: {}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -12,9 +12,9 @@ jobs:
       - run: |
           cat > live/t.mjs <<'JS'
           import { DatabaseSync } from "node:sqlite"; import w, { watch } from "./worker.js";
-          const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=200&taker_only=true")).json(), wallets = [...new Set((j.data || j).map(t => t.proxy_wallet))]; console.log("OUT wallets", wallets.length);
+          const j = await (await fetch("https://data-api.polymarket.com/v2/trades?filter_type=CASH&filter_amount=1000&limit=500&taker_only=true")).json(), wallets = [...new Set((j.data || j).map(t => t.proxy_wallet))]; console.log("OUT wallets", wallets.length);
           const db = new DatabaseSync(":memory:"), mk = (s, a) => ({ s, a, bind: (...x) => mk(s, x), run: async () => ({ meta: { changes: Number(db.prepare(s).run(...a).changes) } }), all: async () => ({ results: db.prepare(s).all(...a) }), first: async () => db.prepare(s).get(...a) || null }), DB = { prepare: s => mk(s, []), batch: async l => { for (const x of l) await x.run(); } };
-          for (let i = 0; i < 4; i++) { const c0 = process.cpuUsage(), r = await watch(DB, { wallets }), c = process.cpuUsage(c0); console.log("OUT polls", r.polls, "fails", r.fails, r.err, "cpu ms", ((c.user + c.system) / 1000).toFixed(0)); r.out.forEach(x => console.log("OUT", JSON.stringify(x))); }
+          for (let i = 0; i < 6; i++) { const c0 = process.cpuUsage(), r = await watch(DB, { wallets }), c = process.cpuUsage(c0); console.log("OUT polls", r.polls, "fails", r.fails, r.err, "cpu ms", ((c.user + c.system) / 1000).toFixed(0)); r.out.forEach(x => console.log("OUT", JSON.stringify(x))); }
           const s = await (await w.fetch(new Request("https://x/?since=1"), { DB })).json(); console.log("OUT served", s.bets.length, JSON.stringify(s.bets[0])); process.exit();
           JS
           node live/t.mjs || true
