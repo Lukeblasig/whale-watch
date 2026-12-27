@@ -64,10 +64,13 @@ async function main() {
   const save = () => { books.updated = Math.round(Date.now() / 1000); fs.writeFileSync(`${DIR}/books.json`, JSON.stringify(books)); fs.writeFileSync(`${DIR}/cache.json`, JSON.stringify(cache)); };
   const seen = new Set(), todo = [...paper.skill, ...paper.bets].filter(b => { if (seen.has(b.k)) return false; seen.add(b.k); const d = books.bets[b.k];
     return b.start < now - 4 * 3600 && b.start > now - 9 * 86400 && (!d || (d.x && process.env.RETRY) || (d.x && now - d.at > 43200 && b.start > now - 3 * 86400)); });
+  // "Spread: Warriors (-3.5) / Warriors" names one team, and college teams share names, so borrow both from another bet on the same game
+  const base = s => (String(s).match(/^.*?\d{4}-\d{2}-\d{2}/) || [s])[0], both2 = new Map();
+  [...paper.skill, ...paper.bets].forEach(b => { const p = parse(b); if (p && p.teams[0] && p.teams[1]) both2.set(base(b.slug), p.teams); });
   let got = 0; const n = todo.length;
   for (const b of todo) {
     if (stop || (Date.now() - t0) / 6e4 > MAX_MIN) break;
-    const sp = sportOf(b), p = parse(b); if (!sp) { miss(b, "sport not covered"); continue; } if (!p) { miss(b, "bet type not covered"); continue; }
+    const sp = sportOf(b), p = parse(b); if (!sp) { miss(b, "sport not covered"); continue; } if (!p) { miss(b, "bet type not covered"); continue; } if (!p.teams[1] && both2.has(base(b.slug))) p.teams = both2.get(base(b.slug));
     let g = findGame(Object.values(cache.fixtures).filter(f => f.s === sp), p, b.start);
     if (!g && now - (cache.looked[sp] || 0) > 72000) {
       const days = todo.filter(x => sportOf(x) === sp).map(x => x.start), day = s => new Date(s * 1000).toISOString().slice(0, 10), from = Math.min(...days) - 43200, to = Math.min(Math.max(...days) + 2 * 86400, from + 9 * 86400);
