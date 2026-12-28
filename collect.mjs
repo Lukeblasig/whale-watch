@@ -623,8 +623,8 @@ if (elapsed() < 540) try {
 } catch (e) { errors.push("closing lines: " + e.message); }
 const clvOf = e => { const c = closes[e.conditionId + "|" + e.idx], v = c ? (c - e.q) * 100 : null; return v == null || Math.abs(v) >= 30 ? null : v; }; // 30¢+ is a wrong start time, not skill
 const skill = {};
-graded.forEach(e => { const v = clvOf(e); if (v == null) return; const s = skill[e.wallet] || (skill[e.wallet] = [0, 0]); s[0]++; s[1] += v; });
-for (const w in skill) skill[w][1] = Math.round(skill[w][1] / skill[w][0] * 100) / 100;
+graded.forEach(e => { const v = clvOf(e); if (v == null) return; const s = skill[e.wallet] || (skill[e.wallet] = [0, 0, 0]); s[0]++; s[1] += v; s[2] += v / e.q; }); // [bets, average in cents (picks who counts as skilled), average in % (shown)]
+for (const w in skill) for (const i of [1, 2]) skill[w][i] = Math.round(skill[w][i] / skill[w][0] * 100) / 100;
 fs.writeFileSync(`${STORE}/clv.json`, JSON.stringify(closes));
 // what the fast watcher (live/worker.js) needs, kept tiny because it reloads every minute
 { const FLS = createRequire(import.meta.url)("./filters.js"); fs.writeFileSync(`${STORE}/live.json`, JSON.stringify({ updated: now(), skilled: Object.fromEntries(Object.entries(skill).filter(([, s]) => FLS.isSkilled(s))), usLinks })); }
@@ -654,7 +654,7 @@ try {
     const t0 = FL.ADDED[pr.id], since = t0 ? list.filter(e => e.ts > t0 + 86400) : [], sn = since.length;
     const step = Math.max(1, Math.ceil(pts.length / 150)), curve = pts.filter((_, i) => i % step === 0 || i === pts.length - 1).map(r2);
     return { id: pr.id, name: pr.name, venues: pr.venues || ["Polymarket"], n: r.n, w: r.w, l: r.l, u: r2(list.reduce((a, e) => a + FL.netUnits(e), 0)), roi: r2(r.roi), net: r2(r.net),
-      clv: (() => { const v = list.map(clvOf).filter(x => x != null); if (v.length < 10) return null; const m = v.reduce((a, b) => a + b, 0) / v.length;
+      clv: (() => { const v = list.map(e => { const c = clvOf(e); return c == null ? null : c / e.q; }).filter(x => x != null); if (v.length < 10) return null; const m = v.reduce((a, b) => a + b, 0) / v.length;
         return { n: v.length, avg: r2(m), se: r2(Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length / v.length)) }; })(),
       added: t0 || null, since: { n: sn, w: since.filter(e => e.result === "W").length, l: since.filter(e => e.result === "L").length,
         net: sn ? r2(since.reduce((a, e) => a + FL.netUnits(e), 0) / sn * 100) : null },
@@ -702,7 +702,7 @@ try {
   paper.skill = paper.skill || []; paper.skillStart = paper.skillStart || nowS;
   if (cfg.start && (!cfg.stop || nowS < cfg.stop)) {
     const mkts = new Set(paper.skill.map(b => b.pk.split("|")[1]));
-    const whale = w => skill[w] ? `Whale ${skill[w][1] > 0 ? "+" : ""}${skill[w][1]}¢ on ${skill[w][0]}` : "Whale";
+    const whale = w => skill[w] ? `Whale ${skill[w][2] > 0 ? "+" : ""}${skill[w][2]}% on ${skill[w][0]}` : "Whale";
     // bets the fast watcher caught within seconds go in first, at the price on offer right then; the collector's own (slower) finds fill any gaps
     const fast = await getJSON("https://whale-watch-live.luke-blasig.workers.dev/", 1).then(j => j.bets || []).catch(() => []);
     fast.forEach(f => { const k = `${f.wallet}|${f.cid}|${f.idx}`, e = ledger[k];
@@ -776,7 +776,7 @@ try {
   paper.names = Object.fromEntries(FL.PRESETS.map(p => [p.id, p.name]));
   paper.updated = meta.updated;
   fs.writeFileSync(`${STORE}/paper.json`, JSON.stringify(paper));
-  { const c = paper.bets.filter(b => b.clv != null); console.log(`Paper: ${paper.bets.length} bets, ${paper.bets.filter(b => b.result).length} settled, ${c.length} with a closing line, avg CLV ${c.length ? (c.reduce((a, b) => a + b.clv, 0) / c.length).toFixed(2) : "—"}¢.`); }
+  { const c = paper.bets.filter(b => b.clvPct != null); console.log(`Paper: ${paper.bets.length} bets, ${paper.bets.filter(b => b.result).length} settled, ${c.length} with a closing line, avg CLV ${c.length ? (c.reduce((a, b) => a + b.clvPct, 0) / c.length).toFixed(2) : "—"}%.`); }
   console.log(`Best filters: ${filters.length} records from ${picks.length} settled bets, ${filters.filter(f => f.net > 0).length} positive after fees.`);
 } catch (e) { errors.push("best.json: " + e.message); console.log("best.json failed:", e.message); }
 const counts = Object.fromEntries(Object.entries(months).map(([m, o]) => [m, Object.keys(o).length]));

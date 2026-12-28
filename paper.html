@@ -140,13 +140,13 @@ const rate = b => fee === "app" ? .11 : fee === "api" && b.seen < REBATE_END ? .
 const priced = () => ((src === "skill" ? data.skill : data.bets) || []).filter(b => px === "whale" || b.us).map(b => {
   const p = px === "us" ? b.us.px : b.ask || Math.min(.99, b.q + .005), f = rate(b) * (1 - p);
   const close = bk === "pm" ? b.close : (books[b.k] || {})[bk] ?? null;
-  return { ...b, p, close, q: px === "us" ? p : b.q, clv: close != null ? (close - p) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
+  return { ...b, p, close, q: px === "us" ? p : b.q, clv: close != null ? (close / p - 1) * 100 : null, fee: b.result === "W" || b.result === "L" ? f : 0,
     u: b.result === "W" ? (1 - p) / p - f : b.result === "L" ? -1 - f : b.result ? 0 : null };
 });
-const c1 = v => (v > 0 ? "+" : "") + v.toFixed(1) + "¢";
-// taken → close (or now, before the game) with CLV in cents
+const c1 = v => (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+// taken → close (or now, before the game); CLV is how much more the bet was worth at the close than what it cost, in %
 const priceLine = b => b.close != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.close * 100).toFixed(1)}¢ close · <b class="${cls(b.clv)}">CLV ${c1(b.clv)}</b></span>`
-  : b.now != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.now * 100).toFixed(1)}¢ now · <span class="${cls(b.now - taken(b))}">${c1((b.now - taken(b)) * 100)}</span></span>`
+  : b.now != null ? `<span class="px">${(taken(b) * 100).toFixed(1)}¢ → ${(b.now * 100).toFixed(1)}¢ now · <span class="${cls(b.now - taken(b))}">${c1((b.now / taken(b) - 1) * 100)}</span></span>`
   : `<span class="px">${(taken(b) * 100).toFixed(1)}¢ taken · ${b.result && bk !== "pm" ? `no ${BK[bk]} close` : "close pending"}</span>`;
 const pick = b => esc(b.outcome ? `${b.outcome} · ${b.title}` : b.title);
 
@@ -267,7 +267,7 @@ function render(){
       try { localStorage.setItem("paperSort", sortKey + "|" + sortDir); } catch {} render(); });
   }
   drawSheet();
-  $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : src === "skill" ? "Filled half a cent worse, or at the price on offer when it was caught within seconds. " : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is close minus the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
+  $("#foot").textContent = `Pre-game bets only, logged before the game starts at ${px === "us" ? "the Polymarket US price right then" : "the whale's alert price"}. ${px === "us" ? "" : src === "skill" ? "Filled half a cent worse, or at the price on offer when it was caught within seconds. " : "Filled half a cent worse. "}1 unit each, after Polymarket US fees. Close is the last Polymarket price before the game started; CLV is how far the close is above the price taken. Updated ${data.updated ? new Date(data.updated < 1e12 ? data.updated * 1000 : data.updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "—"}.`;
 }
 // ---------- profit chart: units (y) over time (x), hover for each settled bet ----------
 const began0 = () => src === "skill" ? data.skillStart : data.start;

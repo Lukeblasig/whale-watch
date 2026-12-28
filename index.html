@@ -990,7 +990,7 @@ function resultsHTML(s){
       <div class="${cls(s.u)}">${sg(s.u)}u<small>profit, 1u each</small></div>
       <div>${s.since && s.since.n ? `${s.since.w}-${s.since.l}` : "—"}<small>since added${s.added ? " " + new Date(s.added * 1000).toLocaleDateString([], { month: "short", day: "numeric" }) : ""}</small></div>
       <div class="${s.since && s.since.n ? cls(s.since.net) : ""}">${s.since && s.since.n ? sg(s.since.net) + "%" : "—"}<small>ROI since added</small></div>
-      <div class="${s.clv ? cls(s.clv.avg) : ""}">${s.clv ? (s.clv.avg > 0 ? "+" : "") + s.clv.avg.toFixed(2) + "¢" : "—"}<small>vs the close${s.clv ? `, ±${(s.clv.se * 2).toFixed(1)}` : ""}</small></div>
+      <div class="${s.clv ? cls(s.clv.avg) : ""}">${s.clv ? (s.clv.avg > 0 ? "+" : "") + s.clv.avg.toFixed(1) + "%" : "—"}<small>vs the close${s.clv ? `, ±${(s.clv.se * 2).toFixed(1)}` : ""}</small></div>
     </div>
     <div>${s.recent && s.recent.n ? `<span class="sig ${s.recent.net >= 0 ? "up" : "down"}">Last 10 days: ${sg(s.recent.net)}% on ${s.recent.n}</span>` : ""}</div>
     ${chart}
@@ -1063,7 +1063,7 @@ function betCard(t, bs, crowd){
       <button class="score" data-why="${esc(t.id)}" style="color:${scoreColor(p.score)}" aria-label="Score ${p.score}, show breakdown">${p.score}<small>score</small></button>
       <a class="mkt" href="${linkFor(t)}" target="_blank" rel="noopener">${esc(t.title)}</a>
       <div class="who">${startLabel(startOf(t))}<span class="venue ${kal ? "k" : "p"}">${t.venue}</span>${usA(t)}<span class="lg">${esc(t.league)}</span>
-        ${skilled(t.wallet) ? `<span class="badge up" title="Average closing-line value over ${skillMap[t.wallet][0]} pre-game bets">Beats close +${skillMap[t.wallet][1].toFixed(1)}¢</span>` : ""}
+        ${skilled(t.wallet) && skillMap[t.wallet][2] > 0 ? `<span class="badge up" title="Average closing-line value over ${skillMap[t.wallet][0]} pre-game bets">Beats close +${skillMap[t.wallet][2].toFixed(1)}%</span>` : ""}
         ${s ? `<span class="badge">Sharp #${s.rank}, +${money(s.pnl)}</span>` : ""}
         ${t.block ? `<span class="badge">Block trade</span>` : ""}
         ${kal ? `<span>${name}</span>` : `<a href="https://polymarket.com/profile/${esc(t.wallet)}" target="_blank" rel="noopener">${esc(name)}</a>`}
