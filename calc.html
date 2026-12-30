@@ -20,10 +20,34 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline
 output{display:block;text-align:center;margin-top:34px;min-height:120px}
 output b{display:block;font:600 92px/1 var(--num)}
 output span{color:var(--muted);font-size:18px}
+[hidden]{display:none!important}
+nav{display:flex;gap:24px;max-width:420px;margin:0 auto;padding:18px 20px 0}
+button{font:600 17px var(--body);color:var(--muted);background:none;border:0;padding:8px 0;cursor:pointer;min-height:44px}
+nav button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -3px var(--accent)}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top label{font-size:17px}
+.top input{width:120px;height:56px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:600 32px var(--num);text-align:center}
+.chips{display:flex;gap:18px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
+.chips button{font-size:15px;white-space:nowrap}
+.chips button[aria-pressed=true]{color:var(--accent)}
+.hd,summary{display:grid;grid-template-columns:1fr 64px 64px;gap:8px;align-items:center}
+.hd{color:var(--muted);font-size:14px;margin-top:8px}.hd span+span,summary b{text-align:right}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;min-height:56px;cursor:pointer;font-size:16px;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary b{font:600 24px var(--num)}summary b+b{color:var(--accent)}
+.in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:4px 0 0}
+.in label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;justify-content:flex-end;gap:4px;line-height:1.25}
+.in input{width:100%;height:56px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:600 28px var(--num);text-align:center}
+.in input::placeholder{color:#5f74b5}
+.res{display:flex;justify-content:space-between;align-items:baseline;min-height:52px;padding:12px 0 16px;color:var(--muted);font-size:15px}
+.res b{font:600 34px/1 var(--num)}.take{color:#3DE08A}.skip{color:#FF7A7A}
 </style>
 </head>
 <body>
-<main>
+<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button></nav>
+<main id="m1">
 <div class="legs"><div class="leg"><input id="a" inputmode="decimal" placeholder="50" aria-label="Leg 1 percent"><i>%</i></div><div class="leg"><input id="b" inputmode="decimal" placeholder="50" aria-label="Leg 2 percent"><i>%</i></div></div>
 <select id="r" aria-label="How the top two legs are related">
 <option value="0">Not related</option>
@@ -34,6 +58,13 @@ output span{color:var(--muted);font-size:18px}
 <div class="legs low"><div class="leg"><input id="c" inputmode="decimal" placeholder="50" aria-label="Leg 3 percent"><i>%</i></div><div class="leg"><input id="d" inputmode="decimal" placeholder="50" aria-label="Leg 4 percent"><i>%</i></div></div>
 <output id="o"></output>
 </main>
+<main id="m2" hidden>
+<div class="top"><label for="sp">Favorite by</label><input id="sp" inputmode="decimal" value="10.5"></div>
+<select id="leg" aria-label="First leg"></select>
+<div class="chips"><button data-f="" aria-pressed="true">All</button><button data-f="Favorite" aria-pressed="false">Favorite</button><button data-f="Underdog" aria-pressed="false">Underdog</button><button data-f="game" aria-pressed="false">Game</button></div>
+<div class="hd"><span></span><span>Fair</span><span>Need</span></div>
+<div id="list"></div>
+</main>
 <script src="combo-math.js?v=4"></script>
 <script>
 const $ = s => document.getElementById(s), num = s => parseFloat(s.value.replace(",", ".")) / 100;
@@ -43,6 +74,31 @@ const ids = ["a", "b", "c", "d"];
 function go() { const f = ids.filter(i => $(i).value.trim()), v = Object.fromEntries(f.map(i => [i, num($(i))])); if (f.length < 2 || f.some(i => !(v[i] > 0 && v[i] < 1))) return void ($("o").innerHTML = "");
   let p = v.a && v.b ? CM.both(v.a, v.b, +$("r").value) : (v.a || 1) * (v.b || 1); p *= (v.c || 1) * (v.d || 1); $("o").innerHTML = `<b>${(1 / p).toFixed(2)}x</b><span>${(p * 100).toFixed(1)}%</span>`; }
 ids.forEach(i => $(i).oninput = go); $("r").onchange = () => { try { localStorage.setItem("fp-pair", $("r").selectedOptions[0].text); } catch {} go(); }; go();
+</script>
+<script src="calc-pairs.js?v=1"></script>
+<script>
+(() => {
+  const E = s => document.getElementById(s), L = CP.LEGS; let D = null, filter = "";
+  const show = n => { E("m1").hidden = n === 2; E("m2").hidden = n !== 2; E("t1").setAttribute("aria-pressed", n !== 2); E("t2").setAttribute("aria-pressed", n === 2); try { localStorage.setItem("fp-tab", n); } catch {} if (n === 2 && !D) fetch("calc-data.json?v=1").then(r => r.json()).then(d => { D = d; draw(); }).catch(() => E("list").textContent = "Couldn't load the games. Refresh to try again."); };
+  E("t1").onclick = () => show(1); E("t2").onclick = () => show(2);
+  const sp = () => { const v = Math.abs(parseFloat(E("sp").value.replace(",", "."))); return v >= 1 && v <= 20 ? v : 0; }, f2 = v => v >= 100 ? Math.round(v) : v.toFixed(v >= 10 ? 1 : 2);
+  function names() { const s = sp() || 10.5, i = E("leg").selectedIndex; E("leg").innerHTML = L.map((l, k) => `<option value="${k}">${l[3](s)}</option>`).join(""); E("leg").selectedIndex = i < 0 ? 5 : i; }
+  function draw() {
+    if (!D) return; const s = sp(); if (!s) return void (E("list").innerHTML = ""); const x = L[E("leg").value];
+    const rows = L.filter(y => CP.ok(x, y) && (!filter || (filter === "game" ? y[2][0] !== "p" : y[2][0] === "p" && y[3](s).startsWith(filter)))).map(y => ({ y, r: CP.price(D, x, y, s) })).sort((a, b) => b.r.lift - a.r.lift);
+    E("list").replaceChildren(...rows.map(({ y, r }) => { const d = document.createElement("details"); d.innerHTML = `<summary><span>${y[3](s)}</span><b>${f2(r.fair)}</b><b>${f2(r.take)}</b></summary>`; d.ontoggle = () => { if (d.open && !d.dataset.on) { d.dataset.on = 1; open(d, x, y, s, r); } }; return d; }));
+  }
+  function open(d, x, y, s, r) {
+    const box = (t, p) => `<label>${t}<input inputmode="decimal" placeholder="${p}"></label>`, w = document.createElement("div");
+    w.innerHTML = `<div class="in">${box(x[3](s) + " %", Math.round(r.p1 * 100))}${box(y[3](s) + " %", Math.round(r.p2 * 100))}${box("Payout", "x")}</div><div class="res"><span>Hit ${r.hit} of ${r.n} (${r.n ? Math.round(r.hit / r.n * 100) : 0}%)</span><b></b></div>`; d.append(w);
+    const [a, b, o] = w.querySelectorAll("input"), n = e => parseFloat(e.value.replace(",", ".")) || 0, chance = e => { const v = n(e); return v > 1.5 && v < 100 ? v / 100 - 0.01 : 0; }; // a site's % is its buy price, about a point above the real chance
+    const go = () => { const q = CP.price(D, x, y, s, chance(a), chance(b)), v = n(o), [F, N] = d.querySelectorAll("summary b"), R = w.querySelector(".res b"); F.textContent = f2(q.fair); N.textContent = f2(q.take); R.className = v ? v >= q.take ? "take" : "skip" : ""; R.textContent = v ? (v >= q.take ? "Take" : "Skip") + ` ${v * q.p >= 1 ? "+" : ""}${Math.round((v * q.p - 1) * 100)}%` : ""; };
+    a.oninput = b.oninput = o.oninput = go;
+  }
+  E("sp").oninput = () => { names(); draw(); }; E("leg").onchange = draw;
+  document.querySelectorAll(".chips button").forEach(c => c.onclick = () => { filter = c.dataset.f; document.querySelectorAll(".chips button").forEach(k => k.setAttribute("aria-pressed", k === c)); draw(); });
+  names(); let t = 1; try { t = +localStorage.getItem("fp-tab") || 1; } catch {} show(t);
+})();
 </script>
 </body>
 </html>
