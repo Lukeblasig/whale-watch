@@ -40,6 +40,40 @@
   const ev = (chance, payout, fee) => { const q = 1 / payout; return chance / (q + FEES[fee](q)) - 1; };
   function takeAt(chance, fee) { let lo = 0.001, hi = 0.999; for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; m + FEES[fee](m) < chance ? lo = m : hi = m; } return 1 / lo; }
 
+  // ---- each player's own games (history branch, built nightly by history.py) ----
+  const norm = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[.'\u2019]/g, "").replace(/\b(jr|sr|ii|iii|iv)\b/g, "").replace(/[^a-z]+/g, " ").trim();
+  const initial = n => n.replace(/^(\S)\S*/, "$1"); // NHL box scores say "N. MacKinnon"
+  function History(lg, d) {
+    const key = n => norm(lg === "nhl" ? initial(String(n).trim()) : n), by = {}, X = [...d.stats]; d.players.forEach((n, i) => (by[key(n)] = by[key(n)] || []).push(i));
+    if (lg === "nba") X.push("pra"); if (lg === "nhl") X.push("points");
+    const log = d.players.map(() => new Map()); // player -> game -> stats
+    d.games.forEach((g, gi) => g[7].forEach(p => { const v = p.slice(1); if (lg === "nba") v.push(v[0] + v[1] + v[2]); if (lg === "nhl") v.push(v[0] + v[1]); log[p[0]].set(gi, v); }));
+    const res = {}, find = (name, team) => { const c = by[key(name)] || []; if (c.length < 2) return c[0]; const last = i => d.games[Math.max(...log[i].keys())][1]; const t = c.filter(i => last(i) === team); return t.length === 1 ? t[0] : undefined; }; // two players with one name: only use it when the team settles which
+    const above = (i, s) => res[i + s] || (res[i + s] = (() => { const k = X.indexOf(s), o = new Map(), q = []; for (const [gi, v] of log[i]) { if (q.length >= 5) o.set(gi, v[k] - q.slice(-10).reduce((a, b) => a + b, 0) / Math.min(10, q.length)); q.push(v[k]); } return o; })()); // each game against his own recent average
+    const pearson = P => { const n = P.length, mx = P.reduce((a, p) => a + p[0], 0) / n, my = P.reduce((a, p) => a + p[1], 0) / n; let a = 0, b = 0, c = 0; for (const [x, y] of P) { a += (x - mx) * (y - my); b += (x - mx) ** 2; c += (y - my) ** 2; } return b && c ? Math.max(-0.95, Math.min(0.95, a / Math.sqrt(b * c))) : null; };
+    return {
+      // moves the league-average correlation toward this player's own, only for the pairs where that predicted later games better
+      blend(own, g, x, y, r) {
+        const G = l => !l[1], rel = G(x) || G(y) ? "g" : x[1] === y[1] ? "s" : "t"; if (rel === "t" && x[2] !== y[2]) return r;
+        const s = l => l[0] === "margin" ? "win" : l[0] === "over" ? "total" : l[0], o = own && own[[rel, ...[s(x), s(y)].sort()].join("|")]; if (!o) return r;
+        const pl = [x, y].filter(l => !G(l)), ix = pl.map(l => find(l[1], g.a[l[2]])); if (ix.some(i => i === undefined)) return r;
+        const A = above(ix[0], pl[0][0]), P = []; if (rel === "g") { const t = G(x) ? x : y, sign = t[0] === "over" || t[2] === pl[0][2] ? 1 : -1; for (const [gi, v] of A) { const q = d.games[gi]; if (q[5] != null) P.push([sign * (t[0] === "over" ? q[3] + q[4] - q[6] : q[3] - q[4] - q[5]), v]); } }
+        else { const B = above(ix[1], pl[1][0]); for (const [gi, v] of A) if (B.has(gi)) P.push([v, B.get(gi)]); }
+        if (P.length < 12) return r; const c = pearson(P); if (c == null) return r;
+        const flip = rel === "g" && (G(x) ? x : y)[0] !== "over" && x[2] !== y[2] ? -1 : 1, w = o[2] * o[1] / (o[1] + 1 / (P.length - 3));
+        return Math.max(-0.95, Math.min(0.95, Math.tanh(Math.atanh(r) + w * (Math.atanh(c) - flip * o[0]))));
+      },
+      // how often these exact legs all hit in the same game
+      hits(g, legs) {
+        const pl = legs.filter(s => s.l[1]), ix = pl.map(s => find(s.l[1], g.a[s.l[2]])); if (!pl.length || ix.some(i => i === undefined)) return null; const same = pl.every(s => s.l[2] === pl[0].l[2]); if (!same) return null;
+        let n = 0, k = 0; for (const gi of log[ix[0]].keys()) { if (!ix.every(i => log[i].has(gi))) continue; const q = d.games[gi]; n++;
+          if (legs.every(s => { const l = s.l, mine = l[2] === pl[0].l[2], f = mine ? q[3] : q[4], a = mine ? q[4] : q[3];
+            const yes = l[1] ? log[ix[pl.indexOf(s)]].get(gi)[X.indexOf(l[0])] >= l[3] : l[0] === "win" ? f > a : l[0] === "margin" ? f - a + l[3] > 0 : l[0] === "over" ? f + a > l[3] : f > l[3]; return yes === !!s.side; })) k++; }
+        return n >= 8 ? [k, n] : null;
+      },
+    };
+  }
+
   // ---- which legs go together ----
   function classify(g) { // football: a passer is a QB, a player with a real rushing line is an RB, everyone else is a receiver
     const P = {}; g.legs.forEach(l => { if (l[1]) (P[l[1] + l[2]] = P[l[1] + l[2]] || {})[l[0]] = l[3]; });
@@ -61,7 +95,8 @@
         const lead = w[0] === "pass_att" || !g.legs.some(l => l[0] === "rush_att" && l[2] === w[2] && l[1] !== w[1] && l[3] > w[3]);
         const v = w[0] === "rush_att" ? (own ? [0.53, 0.1] : [-0.24, 0.1]) : own ? (big ? [0, 0] : [-0.12, 0.09]) : [0.34, 0.11];
         if (lead) { const r = Math.max(0, Math.abs(v[0]) - v[1]) * Math.sign(v[0]) * flip; return r ? { r, key: key } : null; } } }
-    return m ? { r: Math.sign(m[0]) * Math.max(0, Math.abs(m[0]) - m[1]), key } : null; // one standard error off, to stay on the safe side
+    const own = r => g.h ? g.h.blend((model.own || {})[g.l], g, x, y, r) : r;
+    return m ? { r: Math.max(0, Math.abs(own(m[0])) - m[1]) * Math.sign(own(m[0])), key } : null; // one standard error off, to stay on the safe side
   }
 
   // Best combos of n legs in one game. side = 1 (YES) or 0 (NO).
@@ -84,6 +119,6 @@
     for (const c of pool) { const people = c.legs.filter(x => x.l[1]).map(x => x.l[1]), one = new Set(people).size < people.length; if (one && solo >= 1) continue; /* one same-player combo per game */ const ids = c.legs.map(x => x.l[1] ? x.l[1] : x.l[0] + x.l[2]), set = "set" + [...ids].sort().join(); if (used[set] || ids.some(x => (used[x] || 0) >= (n > 2 ? 3 : 2))) continue; used[set] = 1; ids.forEach(x => used[x] = (used[x] || 0) + 1); if (one) solo++; if (n > 2) c.p = all(c.legs.map(x => x.p), c.R); out.push(c); if (out.length >= keep) break; }
     return out;
   }
-  const api = { qnorm, both, all, FEES, ev, takeAt, classify, relation, find };
+  const api = { History, qnorm, both, all, FEES, ev, takeAt, classify, relation, find };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.CM = api;
 })(typeof self !== "undefined" ? self : this);

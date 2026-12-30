@@ -28,7 +28,7 @@ h2 span{color:var(--muted);font-weight:400}
 .leg i{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
 .take{text-align:right;font:600 32px/1 var(--num);min-width:84px}
 .take small{display:block;font:500 12px/1.3 var(--body);color:var(--muted)}
-.foot{grid-column:1/-1;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:9px;margin-top:5px;color:var(--muted);font-size:13px}
+.foot{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;border-top:1px solid var(--line);padding-top:9px;margin-top:5px;color:var(--muted);font-size:13px}
 .foot input{width:92px;height:36px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font:600 16px var(--body);padding:0 9px}
 .foot input::placeholder{color:var(--muted);font-weight:400}
 .foot output{margin-left:auto;font:600 20px/1 var(--num)}
@@ -49,11 +49,12 @@ h2 span{color:var(--muted);font-weight:400}
 </div>
 <div id="out"></div>
 </main>
-<script src="combo-math.js?v=3"></script>
+<script src="combo-math.js?v=4"></script>
 <script>
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/combos.json", $ = s => document.querySelector(s);
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const st = Object.assign({ lg: "nhl", n: "2", fee: "app", yes: { nhl: true, nba: true, nfl: false } }, load("ce-view", {}), { fee: "none" }), paid = load("ce-paid", {});
+const HIST = "https://raw.githubusercontent.com/lukeblasig/whale-watch/history/", past = {};
 let data = null, model = null, cache = new Map();
 const NAME = { pass_yds: "pass yds", pass_att: "pass attempts", comp: "completions", pass_td: "pass TDs", int: "INTs", rush_yds: "rush yds", rush_att: "rush attempts", rec_yds: "rec yds", rec: "receptions", td: "TDs", points: "points", points2: "2+ points", rebounds: "rebounds", assists: "assists", tpm: "threes", pra: "PRA", goals: "goals" };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -77,7 +78,7 @@ function drawCombos() {
     for (const c of L) { const id = idOf(c), v = (paid[id] || {}).x; shown.set(id, c);
       h += `<div class="card" data-id="${esc(id)}"><div>${c.legs.map(s => `<div class="leg"><b>${esc(legText(g, s))}</b><i>${Math.round(s.p * 100)}%</i></div>`).join("")}</div>
       <div class="take">${up2(CM.takeAt(c.p, st.fee))}<small>or better</small></div>
-      <div class="foot"><input inputmode="decimal" placeholder="Payout" aria-label="Payout offered" value="${v || ""}"><span>No shift: ${x2(c.open)}</span>${result(c, v)}</div></div>`; }
+      <div class="foot"><input inputmode="decimal" placeholder="Payout" aria-label="Payout offered" value="${v || ""}"><span>No shift: ${x2(c.open)}</span>${g.h && (z => z ? `<span>Hit ${z[0]} of ${z[1]}</span>` : "")(g.h.hits(g, c.legs)) || ""}${result(c, v)}</div></div>`; }
   }
   $("#out").innerHTML = h || `<div class="empty">No upcoming ${st.lg.toUpperCase()} props right now</div>`;
   $("#out").oninput = e => { const el = e.target.closest(".card"); if (!el) return; const id = el.dataset.id, c = shown.get(id), v = parseFloat(e.target.value.replace(",", "."));
@@ -98,12 +99,16 @@ function draw() {
   for (const k of ["lg", "n"]) document.querySelectorAll(`#${k} button`).forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])); $("#yes").setAttribute("aria-pressed", st.yes[st.lg]); save("ce-view", st);
   if (!model || (!data && st.n !== "pairs")) return;
   if (data) { const m = Math.max(0, Math.round((Date.now() / 1000 - data.updated) / 60)); $("#age").textContent = m < 60 ? `Prices ${m}m old` : `Prices ${Math.round(m / 60)}h old`; $("#age").className = m > 30 ? "neg" : ""; }
-  st.n === "pairs" ? drawPairs() : drawCombos();
+  if (st.n === "pairs") return drawPairs();
+  const lg = st.lg; if (!(lg in past)) { past[lg] = null; fetch(HIST + lg + ".json?d=" + new Date().toISOString().slice(0, 10)).then(r => r.json()).then(j => { past[lg] = CM.History(lg, j); }).catch(() => { past[lg] = false; }).then(() => { cache.clear(); draw(); }); }
+  if (past[lg] === null) return void ($("#out").innerHTML = ""); // a moment while the player's games load
+  if (past[lg]) data.games.forEach(g => { if (g.l === lg) g.h = past[lg]; });
+  drawCombos();
 }
 for (const k of ["lg", "n"]) $("#" + k).onclick = e => { const v = e.target.dataset.v; if (v) { st[k] = v; draw(); } };
 $("#yes").onclick = () => { st.yes[st.lg] = !st.yes[st.lg]; draw(); };
 async function pull(first) { try { const j = await (await fetch(SRC + "?t=" + Math.floor(Date.now() / 60000))).json(); if (!data || j.updated !== data.updated) { data = j; cache.clear(); if (document.activeElement.tagName !== "INPUT") draw(); } } catch { if (first) $("#out").innerHTML = `<div class="empty">Couldn't load prices. Refresh to try again.</div>`; } }
-draw(); fetch("combo-model.json?v=3").then(r => r.json()).then(j => { model = j; draw(); }); pull(true); setInterval(() => document.hidden || pull(), 60000);
+draw(); fetch("combo-model.json?v=4").then(r => r.json()).then(j => { model = j; draw(); }); pull(true); setInterval(() => document.hidden || pull(), 60000);
 </script>
 </body>
 </html>

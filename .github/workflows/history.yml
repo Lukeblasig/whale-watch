@@ -1,0 +1,33 @@
+name: Player history
+
+on:
+  schedule:
+    - cron: "43 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: history
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: history
+          path: hist
+      - run: python3 history.py hist
+      - run: |
+          cd hist
+          rm -rf .git
+          git init -q -b history
+          git config user.name "whale-watch-bot"
+          git config user.email "whale-watch-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Player history"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" history
