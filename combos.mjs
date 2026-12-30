@@ -41,8 +41,8 @@ export function legsOf(e) {
 export async function buildCombos(events, getJSON, nowS = Date.now() / 1000) {
   const games = events.map(e => ({ e, lg: String(e.slug || "").split("-")[0], t: Date.parse(e.startTime || e.startDate) / 1000 }))
     .filter(g => LEAGUES.has(g.lg) && (g.e.teams || []).length === 2 && !g.e.ended && !g.e.live && g.t > nowS && g.t < nowS + (g.lg === "nfl" ? 6 : 2) * 86400).sort((a, b) => a.t - b.t);
-  // if the games list came without player props, ask for that game on its own (soonest first)
-  const thin = games.filter(g => !(g.e.markets || []).some(m => KIND[m.sportsMarketType])).slice(0, 24);
+  // if the games list came without player props, ask for that game on its own (soonest first, with football moved up)
+  const thin = games.filter(g => !(g.e.markets || []).some(m => KIND[m.sportsMarketType])).map((g, i) => ({ g, i: i - (g.lg === "nfl" ? 12 : 0) })).sort((a, b) => a.i - b.i).map(x => x.g).slice(0, 28);
   let i = 0; await Promise.all([0, 1, 2, 3].map(async () => { while (i < thin.length) { const g = thin[i++]; try { const j = await getJSON(`https://gateway.polymarket.us/v1/events/slug/${g.e.slug}`, 2), e = (j && j.event) || j; if (e && e.markets) g.e = { ...e, teams: (e.teams || []).length === 2 ? e.teams : g.e.teams }; } catch {} } }));
   return { updated: Math.floor(nowS), games: games.map(g => ({ s: g.e.slug, l: g.lg, t: g.t, a: g.e.teams.map(t => (t.displayAbbreviation || t.abbreviation || t.name || "").toUpperCase()), legs: legsOf(g.e) })).filter(g => g.legs.some(l => l[1])) };
 }
