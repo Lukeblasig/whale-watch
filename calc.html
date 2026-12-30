@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fair Price</title>
+<style>
+:root{--bg:#0A1430;--panel:#122150;--ink:#EEF3FF;--muted:#97A6D1;--line:#26386F;--accent:#2BD9FF;--num:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--body:-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 var(--body);-webkit-text-size-adjust:100%}
+main{max-width:420px;margin:0 auto;padding:28px 20px 60px}
+.legs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.leg{position:relative}
+.leg input{width:100%;height:84px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:600 44px/1 var(--num);text-align:center;padding:0 34px 0 14px}
+.leg input::placeholder{color:var(--line)}
+.leg i{position:absolute;right:18px;top:50%;transform:translateY(-50%);font:600 24px var(--num);color:var(--muted)}
+select{width:100%;height:52px;margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:600 16px var(--body);padding:0 14px}
+input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+output{display:block;text-align:center;margin-top:34px;min-height:120px}
+output b{display:block;font:600 92px/1 var(--num)}
+output span{color:var(--muted);font-size:18px}
+</style>
+</head>
+<body>
+<main>
+<div class="legs"><div class="leg"><input id="a" inputmode="decimal" placeholder="50" aria-label="Leg 1 percent"><i>%</i></div><div class="leg"><input id="b" inputmode="decimal" placeholder="50" aria-label="Leg 2 percent"><i>%</i></div></div>
+<select id="r" aria-label="Pair type">
+<option value="0">Not related</option>
+<optgroup label="NFL"><option value=".43">QB yards + No. 1 receiver yards</option><option value=".35">QB yards + other receiver yards</option><option value=".34">QB completions + receiver catches</option><option value=".54">QB pass TDs + No. 1 receiver TD</option><option value=".59">Game total + QB pass TDs</option><option value=".351">Game total + QB yards</option><option value=".53">Underdog covers + its RB attempts</option><option value=".27">Team wins + its RB yards</option><option value=".41">Same RB: yards + TD</option><option value=".42">Same receiver: yards + TD</option><option value=".83">Same receiver: catches + yards</option></optgroup>
+<optgroup label="NBA"><option value=".68">Same player: points + threes</option><option value=".92">Same player: points + PRA</option><option value=".60">Same player: PRA + threes</option><option value=".53">Same player: PRA + rebounds</option><option value=".24">Same player: points + rebounds</option><option value=".15">Star points + team wins</option></optgroup>
+<optgroup label="NHL"><option value=".46">Star 1+ point + team wins</option><option value=".49">Star 2+ points + team wins</option><option value=".34">Star goal + team wins</option><option value=".38">Star assist + team wins</option><option value=".40">Two star teammates: points</option><option value=".36">Teammates: goal + assist</option><option value=".681">Same skater: goal + 2+ points</option></optgroup>
+</select>
+<output id="o"></output>
+</main>
+<script src="combo-math.js?v=4"></script>
+<script>
+const $ = s => document.getElementById(s), num = s => parseFloat(s.value.replace(",", ".")) / 100;
+try { const v = localStorage.getItem("fp-pair"); if (v && [...$("r").options].some(o => o.text === v)) $("r").selectedIndex = [...$("r").options].findIndex(o => o.text === v); } catch {}
+function go() { const a = num($("a")), b = num($("b")), ok = a > 0 && a < 1 && b > 0 && b < 1; if (!ok) return void ($("o").innerHTML = "");
+  const p = CM.both(a, b, +$("r").value); $("o").innerHTML = `<b>${(1 / p).toFixed(2)}x</b><span>${(p * 100).toFixed(1)}%</span>`; }
+$("a").oninput = $("b").oninput = go; $("r").onchange = () => { try { localStorage.setItem("fp-pair", $("r").selectedOptions[0].text); } catch {} go(); }; go();
+</script>
+</body>
+</html>
