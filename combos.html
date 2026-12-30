@@ -50,7 +50,7 @@ h2 span{color:var(--muted);font-weight:400}
 </div>
 <div id="out"></div>
 </main>
-<script src="combo-math.js"></script>
+<script src="combo-math.js?v=2"></script>
 <script>
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/combos.json", $ = s => document.querySelector(s);
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };

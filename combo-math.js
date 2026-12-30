@@ -74,8 +74,8 @@
         if (c.legs.some(y => (rho(x, y) || { r: 0 }).r < 0) || !c.legs.some(y => (rho(x, y) || { r: 0 }).r >= 0.08)) continue;
         const id = [...c.legs, x].map(y => y.i * 2 + y.side).sort((a, b) => a - b).join(); if (seen.has(id)) continue; seen.add(id); next.push(make([...c.legs, x]));
       } pool = next.sort((a, b) => b.room - a.room); }
-    const used = {}, out = []; // spread the list across players instead of repeating one star
-    for (const c of pool) { const ids = c.legs.map(x => x.l[1] ? x.l[1] : x.l[0] + x.l[2]), set = "set" + [...ids].sort().join(); if (used[set] || ids.some(x => (used[x] || 0) >= (n > 2 ? 3 : 2))) continue; used[set] = 1; ids.forEach(x => used[x] = (used[x] || 0) + 1); if (n > 2) c.p = all(c.legs.map(x => x.p), c.R); out.push(c); if (out.length >= keep) break; }
+    const used = {}, out = []; let solo = 0; // spread the list across players instead of repeating one star
+    for (const c of pool) { const people = c.legs.filter(x => x.l[1]).map(x => x.l[1]), one = new Set(people).size < people.length; if (one && solo >= 1) continue; /* one same-player combo per game */ const ids = c.legs.map(x => x.l[1] ? x.l[1] : x.l[0] + x.l[2]), set = "set" + [...ids].sort().join(); if (used[set] || ids.some(x => (used[x] || 0) >= (n > 2 ? 3 : 2))) continue; used[set] = 1; ids.forEach(x => used[x] = (used[x] || 0) + 1); if (one) solo++; if (n > 2) c.p = all(c.legs.map(x => x.p), c.R); out.push(c); if (out.length >= keep) break; }
     return out;
   }
   const api = { qnorm, both, all, FEES, ev, takeAt, classify, relation, find };
