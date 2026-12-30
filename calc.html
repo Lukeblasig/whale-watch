@@ -47,10 +47,17 @@ summary small{display:block;color:var(--muted);font-size:13px;margin-top:2px}sum
 .in input::placeholder{color:#5f74b5}
 .res{display:flex;justify-content:space-between;align-items:baseline;min-height:52px;padding:12px 0 16px;color:var(--muted);font-size:15px}
 .res b{font:600 34px/1 var(--num)}.take{color:#3DE08A}.skip{color:#FF7A7A}
+.top{margin-top:12px}
+.play{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:1fr 74px;gap:10px 12px}.play:first-child{border-top:0}
+.play .l{font-size:16px;line-height:1.35}.play .l small{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+.play .ev{font:600 30px/1 var(--num);text-align:right}.play .ev small{display:block;font:13px var(--body);color:var(--muted);margin-top:5px}
+.play .s{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:start}
+.play .s>div{font-size:13px;color:var(--muted);text-align:right}.play .s>div b{display:block;font:600 19px/1 var(--num);color:var(--ink);margin-bottom:5px}
+#at{color:var(--muted);font-size:14px;text-align:center;margin:18px 0 0}
 </style>
 </head>
 <body>
-<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button></nav>
+<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button><button id="t3" aria-pressed="false">Best plays</button></nav>
 <main id="m1">
 <div class="legs"><div class="leg"><input id="a" inputmode="decimal" placeholder="50" aria-label="Leg 1 percent"><i>%</i></div><div class="leg"><input id="b" inputmode="decimal" placeholder="50" aria-label="Leg 2 percent"><i>%</i></div></div>
 <select id="r" aria-label="How the top two legs are related">
@@ -63,11 +70,17 @@ summary small{display:block;color:var(--muted);font-size:13px;margin-top:2px}sum
 <output id="o"></output>
 </main>
 <main id="m2" hidden>
-<div class="top"><label for="sp">Favorite by</label><input id="sp" inputmode="decimal" value="10.5"></div>
+<select id="gm" aria-label="Game"><option value="">Any game</option></select>
+<div class="top" id="spr"><label for="sp">Favorite by</label><input id="sp" inputmode="decimal" value="10.5"></div>
 <select id="leg" aria-label="First leg"></select>
 <div class="chips"><button data-f="" aria-pressed="true">All</button><button data-f="Favorite" aria-pressed="false">Favorite</button><button data-f="Underdog" aria-pressed="false">Underdog</button><button data-f="game" aria-pressed="false">Game</button></div>
 <div class="hd"><span></span><span>Correlation</span><span>Take at</span></div>
 <div id="list"></div>
+</main>
+<main id="m3" hidden>
+<select id="pg" aria-label="Game"><option value="">All games</option></select>
+<div id="plays"></div>
+<p id="at"></p>
 </main>
 <script src="combo-math.js?v=4"></script>
 <script>
@@ -82,27 +95,38 @@ ids.forEach(i => $(i).oninput = go); $("r").onchange = () => { try { localStorag
 <script src="calc-pairs.js?v=1"></script>
 <script>
 (() => {
-  const E = s => document.getElementById(s), L = CP.LEGS; let D = null, filter = "";
-  const show = n => { E("m1").hidden = n === 2; E("m2").hidden = n !== 2; E("t1").setAttribute("aria-pressed", n !== 2); E("t2").setAttribute("aria-pressed", n === 2); try { localStorage.setItem("fp-tab", n); } catch {} if (n === 2 && !D) fetch("calc-data.json?v=1").then(r => r.json()).then(d => { D = d; draw(); }).catch(() => E("list").textContent = "Couldn't load the games. Refresh to try again."); };
-  E("t1").onclick = () => show(1); E("t2").onclick = () => show(2);
-  const sp = () => { const v = Math.abs(parseFloat(E("sp").value.replace(",", "."))); return v >= 1 && v <= 20 ? v : 0; }, f2 = v => v >= 100 ? Math.round(v) : v.toFixed(v >= 10 ? 1 : 2);
-  function names() { const s = sp() || 10.5, i = E("leg").selectedIndex; E("leg").innerHTML = L.map((l, k) => `<option value="${k}">${l[3](s)}</option>`).join(""); E("leg").selectedIndex = i < 0 ? 5 : i; }
+  const E = s => document.getElementById(s), L = CP.LEGS; let D = null, W = null, filter = "";
+  const f2 = v => (v >= 100 ? Math.round(v) : v.toFixed(v >= 10 ? 1 : 2)) + "X", pc = v => `${v > 0 ? "+" : v < 0 ? "\u2212" : ""}${Math.abs(v)}%`, ask = (u, v) => fetch(u, v).then(r => { if (!r.ok) throw 0; return r.json(); });
+  const load = () => D ? Promise.resolve() : Promise.all([ask("calc-data.json?v=1"), ask("plays.json?t=" + Math.floor(Date.now() / 6e4)).catch(() => ({ games: [] }))]).then(([d, w]) => { D = d; W = w; const o = w.games.map((g, i) => `<option value="${i}">${g.t}</option>`).join(""); E("gm").insertAdjacentHTML("beforeend", o); E("pg").insertAdjacentHTML("beforeend", o); names(); });
+  const show = n => { for (const k of [1, 2, 3]) { E("m" + k).hidden = n !== k; E("t" + k).setAttribute("aria-pressed", n === k); } try { localStorage.setItem("fp-tab", n); } catch {} if (n > 1) load().then(n === 2 ? draw : plays).catch(() => E(n === 2 ? "list" : "plays").textContent = "Couldn't load the games. Refresh to try again."); };
+  for (const k of [1, 2, 3]) E("t" + k).onclick = () => show(k);
+  const game = () => W && E("gm").value !== "" ? W.games[E("gm").value] : null, sp = () => { const g = game(); if (g) return g.sp; const v = Math.abs(parseFloat(E("sp").value.replace(",", "."))); return v >= 1 && v <= 20 ? v : 0; };
   // the r that would make these two legs hit together this often
   const corr = q => { let lo = -0.98, hi = 0.98; for (let i = 0; i < 24; i++) { const m = (lo + hi) / 2; CM.both(q.p1, q.p2, m) < q.p ? lo = m : hi = m; } q.r = (lo + hi) / 2; return q; };
-  function draw() {
-    if (!D) return; const s = sp(); if (!s) return void (E("list").innerHTML = ""); const x = L[E("leg").value];
-    const rows = L.filter(y => CP.ok(x, y) && (!filter || (filter === "game" ? y[2][0] !== "p" : y[2][0] === "p" && y[3](s).startsWith(filter)))).map(y => ({ y, r: corr(CP.price(D, x, y, s)) })).sort((a, b) => b.r.r - a.r.r);
-    E("list").replaceChildren(...rows.map(({ y, r }) => { const d = document.createElement("details"); d.innerHTML = `<summary><span>${y[3](s)}<small>Hit ${r.hit} of ${r.n} · ${r.n ? Math.round(r.hit / r.n * 100) : 0}%</small></span>${bar(r.r)}<b>${f2(r.take)}</b></summary>`; d.ontoggle = () => { if (d.open && !d.dataset.on) { d.dataset.on = 1; open(d, x, y, s, r); } }; return d; }));
-  }
   const bar = v => { const z = Math.abs(v) < 0.005 ? 0 : v; return `<span class="r ${z > 0 ? "take" : z < 0 ? "skip" : ""}"><b>${z > 0 ? "+" : z < 0 ? "\u2212" : ""}${Math.abs(z).toFixed(2)}</b><i><u style="${z < 0 ? "right" : "left"}:50%;width:${Math.min(1, Math.abs(z)) * 50}%"></u></i></span>`; };
-  function open(d, x, y, s, r) {
-    const box = (t, p) => `<label>${t}<input inputmode="decimal" placeholder="${p}"></label>`, w = document.createElement("div");
-    w.innerHTML = `<div class="in">${box(x[3](s) + " %", Math.round(r.p1 * 100))}${box(y[3](s) + " %", Math.round(r.p2 * 100))}${box("Payout", "x")}</div><div class="res"><span></span><b></b></div>`; d.append(w);
-    const [a, b, o] = w.querySelectorAll("input"), n = e => parseFloat(e.value.replace(",", ".")) || 0, chance = e => { const v = n(e); return v > 1.5 && v < 100 ? v / 100 - 0.01 : 0; }; // a site's % is its buy price, about a point above the real chance
-    const go = () => { const q = CP.price(D, x, y, s, chance(a), chance(b)), v = n(o), N = d.querySelector("summary>b"), R = w.querySelector(".res b"); w.querySelector(".res span").textContent = `Not related ${f2(1 / ((chance(a) ? n(a) / 100 : q.p1) * (chance(b) ? n(b) / 100 : q.p2)))}x`; N.textContent = f2(q.take); R.className = v ? v >= q.take ? "take" : "skip" : ""; R.textContent = v ? (v >= q.take ? "Take" : "Skip") + ` ${v * q.p >= 1 ? "+" : ""}${Math.round((v * q.p - 1) * 100)}%` : ""; };
+  // legs on offer: the picked game's real lines, or every leg in general
+  const legs = () => { const g = game(); return g ? g.legs : L.map((l, i) => ({ i, n: l[3](sp() || 10.5) })); };
+  function names() { const old = E("leg").value || 5, o = legs(); E("leg").innerHTML = o.map(l => `<option value="${l.i}">${l.n}</option>`).join(""); E("leg").value = o.some(l => l.i == old) ? old : o[0].i; }
+  function draw() {
+    const g = game(), s = sp(); E("spr").hidden = !!g; if (!D) return; if (!s) return void (E("list").innerHTML = ""); const O = legs(), x = O.find(l => l.i == E("leg").value);
+    const rows = O.filter(y => CP.ok(L[x.i], L[y.i]) && (!filter || (filter === "game" ? L[y.i][2][0] !== "p" : L[y.i][2][0] === "p" && L[y.i][3](s).startsWith(filter)))).map(y => ({ y, r: corr(CP.price(D, L[x.i], L[y.i], s, x.p, y.p)) })).sort((a, b) => b.r.r - a.r.r);
+    E("list").replaceChildren(...rows.map(({ y, r }) => { const d = document.createElement("details"); d.innerHTML = `<summary><span>${y.n}<small>Hit ${r.hit} of ${r.n} · ${r.n ? Math.round(r.hit / r.n * 100) : 0}%</small></span>${bar(r.r)}<b>${f2(r.take)}</b></summary>`; d.ontoggle = () => { if (d.open && !d.dataset.on) { d.dataset.on = 1; open(d, x, y, s, r, g); } }; return d; }));
+  }
+  function open(d, x, y, s, r, g) {
+    const pay = g && (g.q.find(q => q[0] === x.i && q[1] === y.i || q[0] === y.i && q[1] === x.i) || [])[2], box = (t, p, v) => `<label>${t}<input inputmode="decimal" placeholder="${p}" value="${v || ""}"></label>`, w = document.createElement("div");
+    w.innerHTML = `<div class="in">${box(x.n + " %", Math.round(r.p1 * 100), x.k)}${box(y.n + " %", Math.round(r.p2 * 100), y.k)}${box("Payout", "X", pay)}</div><div class="res"><span></span><b></b></div>`; d.append(w);
+    const [a, b, o] = w.querySelectorAll("input"), n = e => parseFloat(e.value.replace(",", ".")) || 0, chance = (e, l) => { const v = n(e); return l.k && v === l.k ? l.p : v > 1.5 && v < 100 ? v / 100 - 0.01 : 0; }; // a site's % is its buy price, about a point above the real chance
+    const go = () => { const ca = chance(a, x), cb = chance(b, y), q = CP.price(D, L[x.i], L[y.i], s, ca, cb), v = n(o), N = d.querySelector("summary>b"), R = w.querySelector(".res b"); w.querySelector(".res span").textContent = `Not related ${f2(1 / ((ca ? n(a) / 100 : q.p1) * (cb ? n(b) / 100 : q.p2)))}`; N.textContent = f2(q.take); R.className = v ? v >= q.take ? "take" : "skip" : ""; R.textContent = v ? `${v >= q.take ? "Take" : "Skip"} ${pc(Math.round((v * q.p - 1) * 100))}` : ""; };
     a.oninput = b.oninput = o.oninput = go; go();
   }
-  E("sp").oninput = () => { names(); draw(); }; E("leg").onchange = draw;
+  function plays() {
+    const pick = E("pg").value, out = [];
+    W.games.forEach((g, i) => { if (pick !== "" && +pick !== i) return; for (const [a, b, pay] of g.q) { const x = g.legs.find(l => l.i === a), y = g.legs.find(l => l.i === b), r = corr(CP.price(D, L[a], L[b], g.sp, x.p, y.p)); out.push({ g, x, y, pay, r, ev: pay * r.p - 1 }); } });
+    out.sort((a, b) => b.ev - a.ev);
+    E("plays").innerHTML = out.map(p => `<div class="play"><div class="l">${p.x.n}<br>${p.y.n}<small>${p.g.t} · Hit ${p.r.hit} of ${p.r.n}</small></div><div class="ev ${p.pay >= p.r.take ? "take" : p.ev < 0 ? "skip" : ""}">${pc(Math.round(p.ev * 100))}<small>EV</small></div><div class="s">${bar(p.r.r)}<div><b>${f2(p.pay)}</b>Pays</div><div><b>${f2(p.r.take)}</b>Take at</div></div></div>`).join("") || "No plays yet.";
+    E("at").textContent = W.at ? `Payouts from ${W.at}` : "";
+  }
+  E("sp").oninput = () => { names(); draw(); }; E("leg").onchange = draw; E("gm").onchange = () => { names(); draw(); }; E("pg").onchange = plays;
   document.querySelectorAll(".chips button").forEach(c => c.onclick = () => { filter = c.dataset.f; document.querySelectorAll(".chips button").forEach(k => k.setAttribute("aria-pressed", k === c)); draw(); });
   names(); let t = 1; try { t = +localStorage.getItem("fp-tab") || 1; } catch {} show(t);
 })();
