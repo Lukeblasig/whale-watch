@@ -55,6 +55,12 @@
     const nm = l => { if (l[1]) return cls[l[1] + l[2]] + "." + (g.l === "nhl" && l[0] === "points" && l[3] >= 2 ? "points2" : l[0]);
       if (l[0] === "margin") return "G." + (g.l === "nfl" ? "cover" : g.l === "nhl" ? "pl15" : "win"); if (l[0] === "team_total" && g.l === "nhl") return "G." + (l[3] >= 3 ? "team_o35" : "team_o25"); return "G." + l[0]; };
     const rel = !G(x) && px === py ? "s" : x[2] === y[2] || x[0] === "over" || y[0] === "over" ? "t" : "o", a = nm(x), b = nm(y), no1 = k => rel === "t" && (cls.top || {})[px in cls.top ? px : py] && M[k.replace("|REC.", "|REC1.")] ? k.replace("|REC.", "|REC1.") : k, key = M[`${rel}|${a}|${b}`] ? `${rel}|${a}|${b}` : `${rel}|${b}|${a}`, m = M[cls.top ? no1(key) : key];
+    // Football game script depends on who is favored: an underdog that keeps it close runs its lead back a lot more, and its opponent throws more.
+    if (g.l === "nfl" && G(x) !== G(y)) { const s = G(x) ? x : y, w = G(x) ? y : x, wins = [0, 1].map(t => { const l = g.legs.find(l => l[0] === "win" && l[2] === t); return l ? (l[4] + l[5]) / 2 : 0.5; });
+      if ((s[0] === "margin" || s[0] === "win") && (w[0] === "rush_att" || w[0] === "pass_att") && Math.min(...wins) < 0.45) { const dog = wins[0] < wins[1] ? 0 : 1, flip = s[2] === dog ? 1 : -1, own = w[2] === dog, big = wins[dog] < 0.3;
+        const lead = w[0] === "pass_att" || !g.legs.some(l => l[0] === "rush_att" && l[2] === w[2] && l[1] !== w[1] && l[3] > w[3]);
+        const v = w[0] === "rush_att" ? (own ? [0.53, 0.1] : [-0.24, 0.1]) : own ? (big ? [0, 0] : [-0.12, 0.09]) : [0.34, 0.11];
+        if (lead) { const r = Math.max(0, Math.abs(v[0]) - v[1]) * Math.sign(v[0]) * flip; return r ? { r, key: key } : null; } } }
     return m ? { r: Math.sign(m[0]) * Math.max(0, Math.abs(m[0]) - m[1]), key } : null; // one standard error off, to stay on the safe side
   }
 

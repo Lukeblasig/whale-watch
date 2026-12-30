@@ -12,7 +12,7 @@ const num = x => x == null || x === "" ? NaN : +(typeof x === "object" ? x.value
 const r3 = x => Math.round(x * 1000) / 1000;
 
 export function legsOf(e) {
-  const teams = e.teams || [], idx = id => teams.findIndex(t => String(t.id) === String(id)), by = new Map(), out = [];
+  const lg = String(e.slug || "").split("-")[0], teams = e.teams || [], idx = id => teams.findIndex(t => String(t.id) === String(id)), by = new Map(), out = [];
   for (const m of e.markets || []) {
     if (m.closed || m.hidden || m.active === false || m.comboEnabled === false) continue;
     const bid = num(m.bestBidQuote ?? m.bestBid), ask = num(m.bestAskQuote ?? m.bestAsk);
@@ -29,7 +29,7 @@ export function legsOf(e) {
     else if (/spread/.test(all)) { if (t >= 0) (by.get("margin") || by.set("margin", []).get("margin")).push(["margin", "", t, parseFloat(long.description), r3(bid), r3(ask), Math.abs(mid - 0.5)]); }
     else if (/total/.test(all) && +m.line > 0 && /^(over|yes)$/i.test(long.description || "")) {
       const tt = md.teamId != null ? idx(md.teamId) : t, k = tt >= 0 ? "tt" + tt : "over";
-      if (tt >= 0 && !/team/.test(all)) continue;
+      if (tt >= 0 && (!/team/.test(all) || +m.line < { nfl: 9, nba: 70, nhl: 0 }[lg])) continue; // "team total" also covers touchdowns, sacks and so on; only points count here
       (by.get(k) || by.set(k, []).get(k)).push([tt >= 0 ? "team_total" : "over", "", tt, +m.line, r3(bid), r3(ask), Math.abs(mid - 0.5)]);
     }
   }

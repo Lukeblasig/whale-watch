@@ -46,15 +46,14 @@ h2 span{color:var(--muted);font-weight:400}
   <div class="seg" id="lg"><button data-v="nhl">NHL</button><button data-v="nfl">NFL</button><button data-v="nba">NBA</button></div>
   <div class="seg" id="n"><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="pairs">Pairs</button></div>
   <div class="seg"><button id="yes">Yes only</button></div>
-  <select id="fee" aria-label="Where you're betting"><option value="app">Polymarket app</option><option value="api">Polymarket API</option><option value="kalshi">Kalshi</option></select>
 </div>
 <div id="out"></div>
 </main>
-<script src="combo-math.js?v=2"></script>
+<script src="combo-math.js?v=3"></script>
 <script>
 const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/combos.json", $ = s => document.querySelector(s);
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-const st = Object.assign({ lg: "nhl", n: "2", fee: "app", yes: { nhl: true, nba: true, nfl: false } }, load("ce-view", {})), paid = load("ce-paid", {});
+const st = Object.assign({ lg: "nhl", n: "2", fee: "app", yes: { nhl: true, nba: true, nfl: false } }, load("ce-view", {}), { fee: "none" }), paid = load("ce-paid", {});
 let data = null, model = null, cache = new Map();
 const NAME = { pass_yds: "pass yds", pass_att: "pass attempts", comp: "completions", pass_td: "pass TDs", int: "INTs", rush_yds: "rush yds", rush_att: "rush attempts", rec_yds: "rec yds", rec: "receptions", td: "TDs", points: "points", points2: "2+ points", rebounds: "rebounds", assists: "assists", tpm: "threes", pra: "PRA", goals: "goals" };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -96,16 +95,15 @@ function drawPairs() {
   $("#out").oninput = null;
 }
 function draw() {
-  for (const k of ["lg", "n"]) document.querySelectorAll(`#${k} button`).forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])); $("#fee").value = st.fee; $("#yes").setAttribute("aria-pressed", st.yes[st.lg]); save("ce-view", st);
+  for (const k of ["lg", "n"]) document.querySelectorAll(`#${k} button`).forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])); $("#yes").setAttribute("aria-pressed", st.yes[st.lg]); save("ce-view", st);
   if (!model || (!data && st.n !== "pairs")) return;
   if (data) { const m = Math.max(0, Math.round((Date.now() / 1000 - data.updated) / 60)); $("#age").textContent = m < 60 ? `Prices ${m}m old` : `Prices ${Math.round(m / 60)}h old`; $("#age").className = m > 30 ? "neg" : ""; }
   st.n === "pairs" ? drawPairs() : drawCombos();
 }
 for (const k of ["lg", "n"]) $("#" + k).onclick = e => { const v = e.target.dataset.v; if (v) { st[k] = v; draw(); } };
 $("#yes").onclick = () => { st.yes[st.lg] = !st.yes[st.lg]; draw(); };
-$("#fee").onchange = e => { st.fee = e.target.value; draw(); };
 async function pull(first) { try { const j = await (await fetch(SRC + "?t=" + Math.floor(Date.now() / 60000))).json(); if (!data || j.updated !== data.updated) { data = j; cache.clear(); if (document.activeElement.tagName !== "INPUT") draw(); } } catch { if (first) $("#out").innerHTML = `<div class="empty">Couldn't load prices. Refresh to try again.</div>`; } }
-draw(); fetch("combo-model.json?v=1").then(r => r.json()).then(j => { model = j; draw(); }); pull(true); setInterval(() => document.hidden || pull(), 60000);
+draw(); fetch("combo-model.json?v=3").then(r => r.json()).then(j => { model = j; draw(); }); pull(true); setInterval(() => document.hidden || pull(), 60000);
 </script>
 </body>
 </html>
