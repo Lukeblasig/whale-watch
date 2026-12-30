@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Combo Edge</title>
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<style>
+:root{--bg:#0A1430;--panel:#122150;--panel2:#18295E;--ink:#EEF3FF;--muted:#97A6D1;--line:#26386F;--win:#3BE38A;--loss:#FF6B5E;--accent:#2BD9FF;
+--num:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--body:-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 var(--body);-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h1{margin:0;font:700 26px/1.1 var(--body);letter-spacing:-.01em}
+#age{color:var(--muted);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.seg{display:flex;background:var(--panel);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:8px 13px;font:600 14px var(--body);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent);color:#05213A}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+select{background:var(--panel);color:var(--ink);border:0;border-radius:999px;padding:0 14px;height:42px;font:600 14px var(--body)}
+h2{font:600 15px var(--body);margin:22px 0 8px;display:flex;justify-content:space-between}
+h2 span{color:var(--muted);font-weight:400}
+.card{background:var(--panel);border-radius:12px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center}
+.leg{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.leg b{font-weight:600;overflow-wrap:anywhere}
+.leg i{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+.take{text-align:right;font:600 32px/1 var(--num);min-width:84px}
+.take small{display:block;font:500 12px/1.3 var(--body);color:var(--muted)}
+.foot{grid-column:1/-1;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:9px;margin-top:5px;color:var(--muted);font-size:13px}
+.foot input{width:92px;height:36px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font:600 16px var(--body);padding:0 9px}
+.foot input::placeholder{color:var(--muted);font-weight:400}
+.foot output{margin-left:auto;font:600 20px/1 var(--num)}
+.pos{color:var(--win)}.neg{color:var(--loss)}
+.rel{display:grid;grid-template-columns:minmax(0,1fr) 58px 58px 64px;gap:8px;padding:10px 2px;border-bottom:1px solid var(--line);align-items:center}
+.rel span{text-align:right;font:600 18px/1 var(--num)}
+.rel.top{color:var(--muted);font-size:12px;padding-bottom:5px}.rel.top span{font:500 12px var(--body)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Combo Edge</h1><span id="age"></span></header>
+<div class="bar">
+  <div class="seg" id="lg"><button data-v="nhl">NHL</button><button data-v="nfl">NFL</button><button data-v="nba">NBA</button></div>
+  <div class="seg" id="n"><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="pairs">Pairs</button></div>
+  <div class="seg"><button id="yes">Yes only</button></div>
+  <select id="fee" aria-label="Where you're betting"><option value="app">Polymarket app</option><option value="api">Polymarket API</option><option value="kalshi">Kalshi</option></select>
+</div>
+<div id="out"></div>
+</main>
+<script src="combo-math.js"></script>
+<script>
+const SRC = "https://raw.githubusercontent.com/lukeblasig/whale-watch/data/combos.json", $ = s => document.querySelector(s);
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const st = Object.assign({ lg: "nhl", n: "2", fee: "app", yes: { nhl: true, nba: true, nfl: false } }, load("ce-view", {})), paid = load("ce-paid", {});
+let data = null, model = null, cache = new Map();
+const NAME = { pass_yds: "pass yds", pass_att: "pass attempts", comp: "completions", pass_td: "pass TDs", int: "INTs", rush_yds: "rush yds", rush_att: "rush attempts", rec_yds: "rec yds", rec: "receptions", td: "TDs", points: "points", points2: "2+ points", rebounds: "rebounds", assists: "assists", tpm: "threes", pra: "PRA", goals: "goals" };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const x2 = v => (v >= 10 ? v.toFixed(1) : v.toFixed(2)) + "x", up2 = v => x2(Math.ceil(v * 100 - 1e-6) / 100);
+function legText(g, s) {
+  const l = s.l, T = l[2] >= 0 ? g.a[l[2]] : "";
+  if (l[1]) { const one = l[3] === 1 ? NAME[l[0]].replace(/s$/, "").replace("TDs", "TD") : NAME[l[0]]; if (!s.side && l[3] === 1) return `${l[1]} 0 ${NAME[l[0]]}`; return `${l[1]} ${s.side ? l[3] + "+ " : "under " + l[3] + " "}${s.side ? one : NAME[l[0]]}`; }
+  if (l[0] === "win") return `${T} to win`;
+  if (l[0] === "margin") return s.side ? `${T} ${l[3] > 0 ? "+" : ""}${l[3]}` : `${g.a[1 - l[2]]} ${-l[3] > 0 ? "+" : ""}${-l[3]}`;
+  return `${l[0] === "over" ? "Game" : T} ${s.side ? "over" : "under"} ${l[3]}`;
+}
+const idOf = c => c.g.s + "|" + c.legs.map(s => legText(c.g, s)).sort().join("|");
+// share of the correlation the payout already took away: 0% = paid as if unrelated, 100% = fully priced in
+const shift = (payout, p, flat) => (1 / payout - flat) / (p - flat);
+function result(c, v) { if (!(v > 1)) return ""; const e = CM.ev(c.p, v, st.fee) * 100; return `<output class="${e >= 0 ? "pos" : "neg"}">${e >= 0 ? "+" : ""}${e.toFixed(1)}% EV</output>`; }
+function drawCombos() {
+  const now = Date.now() / 1000, n = +st.n; let h = ""; const shown = new Map();
+  for (const g of data.games.filter(g => g.l === st.lg && g.t > now)) {
+    const k = g.s + n + st.yes[st.lg]; if (!cache.has(k)) cache.set(k, CM.find(model, g, n, { keep: n === 2 ? 6 : 4, yes: st.yes[st.lg] })); const L = cache.get(k); if (!L.length) continue;
+    h += `<h2>${esc(g.a.join(" @ "))}<span>${new Date(g.t * 1000).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" })}</span></h2>`;
+    for (const c of L) { const id = idOf(c), v = (paid[id] || {}).x; shown.set(id, c);
+      h += `<div class="card" data-id="${esc(id)}"><div>${c.legs.map(s => `<div class="leg"><b>${esc(legText(g, s))}</b><i>${Math.round(s.p * 100)}%</i></div>`).join("")}</div>
+      <div class="take">${up2(CM.takeAt(c.p, st.fee))}<small>or better</small></div>
+      <div class="foot"><input inputmode="decimal" placeholder="Payout" aria-label="Payout offered" value="${v || ""}"><span>No shift: ${x2(c.open)}</span>${result(c, v)}</div></div>`; }
+  }
+  $("#out").innerHTML = h || `<div class="empty">No upcoming ${st.lg.toUpperCase()} props right now</div>`;
+  $("#out").oninput = e => { const el = e.target.closest(".card"); if (!el) return; const id = el.dataset.id, c = shown.get(id), v = parseFloat(e.target.value.replace(",", "."));
+    if (v > 1) paid[id] = { x: v, k: c.legs.length === 2 ? st.lg + "|" + c.key : "", s: shift(v, c.p, c.flat), t: Date.now() }; else delete paid[id];
+    save("ce-paid", paid); const o = el.querySelector("output"); if (o) o.remove(); el.querySelector(".foot").insertAdjacentHTML("beforeend", result(c, v)); };
+}
+function drawPairs() {
+  const who = { QB: "QB", RB: "RB", REC: "Receiver", REC1: "No. 1 receiver", P: "Player", S: "Skater" }, game = { win: "win", cover: "cover", over: "game over", team_total: "total over", pl15: "win by 2+", team_o25: "3+ goals", team_o35: "4+ goals" };
+  const seen = {}; Object.values(paid).forEach(p => { if (p.k) (seen[p.k] = seen[p.k] || []).push(p.s); });
+  const rows = Object.entries(model[st.lg]).filter(([k]) => !/^o\|G\.(win|cover|pl15)/.test(k)).map(([k, m]) => { let [rel, a, b] = k.split("|"); const [ca, sa] = a.split("."), [cb, sb] = b.split("."), neg = m[0] < 0; let t;
+    if (ca === "G") { const w = `${who[cb]} ${neg ? "under " : ""}${NAME[sb]}`; t = `${w} + ${rel === "o" ? "opponent " : sa === "over" ? "" : "his team "}${game[sa]}`; }
+    else t = rel === "s" ? `Same ${who[ca].toLowerCase()}: ${NAME[sa]} + ${neg ? "under " : ""}${NAME[sb]}` : `${who[ca]} ${NAME[sa]} + ${rel === "o" ? "opposing" : "teammate"} ${who[cb]} ${neg ? "under " : ""}${NAME[sb]}`;
+    return { t: t.replace("Same qb", "Same QB").replace("Same rb", "Same RB"), hit: neg ? 100 - m[2] : m[2], r: Math.abs(m[0]), s: seen[st.lg + "|" + k] || seen[st.lg + "|" + k.replace(/^t\|G\.(win|cover|pl15)/, "o|G.$1")] }; }).sort((x, y) => (y.s ? 1 : 0) - (x.s ? 1 : 0) || y.r - x.r).slice(0, 60);
+  $("#out").innerHTML = `<div class="rel top"><div></div><span>Land together</span><span>50/50 legs</span><span>Your shift</span></div>` + rows.map(r => `<div class="rel"><div>${esc(r.t)}</div><span>${r.hit}%</span><span>${up2(CM.takeAt(CM.both(.5, .5, r.r), st.fee))}</span><span>${r.s ? Math.round(r.s.reduce((a, b) => a + b, 0) / r.s.length * 100) + "%" : ""}</span></div>`).join("");
+  $("#out").oninput = null;
+}
+function draw() {
+  for (const k of ["lg", "n"]) document.querySelectorAll(`#${k} button`).forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])); $("#fee").value = st.fee; $("#yes").setAttribute("aria-pressed", st.yes[st.lg]); save("ce-view", st);
+  if (!model || (!data && st.n !== "pairs")) return;
+  if (data) { const m = Math.max(0, Math.round((Date.now() / 1000 - data.updated) / 60)); $("#age").textContent = m < 60 ? `Prices ${m}m old` : `Prices ${Math.round(m / 60)}h old`; $("#age").className = m > 30 ? "neg" : ""; }
+  st.n === "pairs" ? drawPairs() : drawCombos();
+}
+for (const k of ["lg", "n"]) $("#" + k).onclick = e => { const v = e.target.dataset.v; if (v) { st[k] = v; draw(); } };
+$("#yes").onclick = () => { st.yes[st.lg] = !st.yes[st.lg]; draw(); };
+$("#fee").onchange = e => { st.fee = e.target.value; draw(); };
+async function pull(first) { try { const j = await (await fetch(SRC + "?t=" + Math.floor(Date.now() / 60000))).json(); if (!data || j.updated !== data.updated) { data = j; cache.clear(); if (document.activeElement.tagName !== "INPUT") draw(); } } catch { if (first) $("#out").innerHTML = `<div class="empty">Couldn't load prices. Refresh to try again.</div>`; } }
+draw(); fetch("combo-model.json?v=1").then(r => r.json()).then(j => { model = j; draw(); }); pull(true); setInterval(() => document.hidden || pull(), 60000);
+</script>
+</body>
+</html>

@@ -574,6 +574,8 @@ if (elapsed() > 640) skipped.push("Polymarket US links"); else try {
     const j = await getJSON(`https://gateway.polymarket.us/v1/events?limit=500&offset=${off}&active=true&closed=false&tagSlug=${tag}`, 2);
     const ev = (j && j.events) || []; ev.forEach(e => { if (!have.has(e.slug)){ have.add(e.slug); US.push(e); } }); if (ev.length < 500) break;
   }
+  // Combo Edge (combos.html) reuses this same download, so it costs no second pull
+  try { const { buildCombos } = await import("./combos.mjs"), c = await buildCombos(US, getJSON); fs.writeFileSync(`${STORE}/combos.json`, JSON.stringify(c)); console.log(`Combo Edge: ${c.games.length} games, ${c.games.reduce((n, g) => n + g.legs.length, 0)} legs.`); } catch (e) { errors.push("combos: " + e.message); }
   const GENERIC = new Set(["state", "university", "city", "united", "women", "the", "club", "team", "basketball", "basket", "saint", "san", "los", "new", "north", "south", "east", "west"]);
   const words = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").filter(w => w.length >= 3 && !GENERIC.has(w));
   const usEv = US.map(e => ({ slug: e.slug, t: Date.parse(e.startTime || e.startDate) / 1000,
