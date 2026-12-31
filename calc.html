@@ -54,10 +54,19 @@ summary small{display:block;color:var(--muted);font-size:13px;margin-top:2px}sum
 .play .s{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:start}
 .play .s>div{font-size:13px;color:var(--muted);text-align:right}.play .s>div b{display:block;font:600 19px/1 var(--num);color:var(--ink);margin-bottom:5px}
 #at{color:var(--muted);font-size:14px;text-align:center;margin:18px 0 0}
+nav{gap:18px;overflow-x:auto;scrollbar-width:none}nav button{font-size:16px;white-space:nowrap}
+.bl{display:grid;grid-template-columns:1fr 76px;gap:8px;margin-top:8px}.bl select{margin:0;min-width:0}
+.bl input,.pay input{height:56px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:600 26px var(--num);text-align:center}
+.bl input::placeholder,.pay input::placeholder{color:#5f74b5}
+.pay{display:grid;grid-template-columns:1fr 130px;gap:8px;align-items:center;margin-top:12px;font-size:17px}
+#bo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;min-height:92px;padding:18px 0 10px;text-align:center}
+#bo b{display:block;font:600 32px/1 var(--num)}#bo span{color:var(--muted);font-size:14px}
+.tp{display:grid;grid-template-columns:1fr 74px;gap:12px;align-items:center;width:100%;text-align:left;border-top:1px solid var(--line);padding:12px 0;color:var(--ink);font:16px/1.4 var(--body)}
+.tp small{display:block;color:var(--muted);font-size:13px;margin-top:3px}.tp b{font:600 24px var(--num);color:var(--accent);text-align:right}
 </style>
 </head>
 <body>
-<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button><button id="t3" aria-pressed="false">Best plays</button></nav>
+<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button><button id="t3" aria-pressed="false">Best plays</button><button id="t4" aria-pressed="false">Parlay</button></nav>
 <main id="m1">
 <div class="legs"><div class="leg"><input id="a" inputmode="decimal" placeholder="50" aria-label="Leg 1 percent"><i>%</i></div><div class="leg"><input id="b" inputmode="decimal" placeholder="50" aria-label="Leg 2 percent"><i>%</i></div></div>
 <select id="r" aria-label="How the top two legs are related">
@@ -82,6 +91,14 @@ summary small{display:block;color:var(--muted);font-size:13px;margin-top:2px}sum
 <div id="plays"></div>
 <p id="at"></p>
 </main>
+<main id="m4" hidden>
+<select id="bg" aria-label="Game"></select>
+<div id="legs"></div>
+<div class="pay"><label for="bp">Payout</label><input id="bp" inputmode="decimal" placeholder="X"></div>
+<div id="bo" aria-live="polite"></div>
+<div class="chips" id="nl"><button data-n="2" aria-pressed="false">2 legs</button><button data-n="3" aria-pressed="true">3 legs</button></div>
+<div id="top"></div>
+</main>
 <script src="combo-math.js?v=4"></script>
 <script>
 const $ = s => document.getElementById(s), num = s => parseFloat(s.value.replace(",", ".")) / 100;
@@ -93,13 +110,14 @@ function go() { const f = ids.filter(i => $(i).value.trim()), v = Object.fromEnt
 ids.forEach(i => $(i).oninput = go); $("r").onchange = () => { try { localStorage.setItem("fp-pair", $("r").selectedOptions[0].text); } catch {} go(); }; go();
 </script>
 <script src="calc-pairs.js?v=1"></script>
+<script src="sgp-model.js?v=1"></script>
 <script>
 (() => {
   const E = s => document.getElementById(s), L = CP.LEGS; let D = null, W = null, filter = "";
   const f2 = v => (v >= 100 ? Math.round(v) : v.toFixed(v >= 10 ? 1 : 2)) + "X", pc = v => `${v > 0 ? "+" : v < 0 ? "\u2212" : ""}${Math.abs(v)}%`, ask = (u, v) => fetch(u, v).then(r => { if (!r.ok) throw 0; return r.json(); });
   const load = () => D ? Promise.resolve() : Promise.all([ask("calc-data.json?v=1"), ask("plays.json?t=" + Math.floor(Date.now() / 6e4)).catch(() => ({ games: [] }))]).then(([d, w]) => { D = d; W = w; const o = w.games.map((g, i) => `<option value="${i}">${g.t}</option>`).join(""); E("gm").insertAdjacentHTML("beforeend", o); E("pg").insertAdjacentHTML("beforeend", o); names(); });
-  const show = n => { for (const k of [1, 2, 3]) { E("m" + k).hidden = n !== k; E("t" + k).setAttribute("aria-pressed", n === k); } try { localStorage.setItem("fp-tab", n); } catch {} if (n > 1) load().then(n === 2 ? draw : plays).catch(() => E(n === 2 ? "list" : "plays").textContent = "Couldn't load the games. Refresh to try again."); };
-  for (const k of [1, 2, 3]) E("t" + k).onclick = () => show(k);
+  const show = n => { for (const k of [1, 2, 3, 4]) { E("m" + k).hidden = n !== k; E("t" + k).setAttribute("aria-pressed", n === k); } try { localStorage.setItem("fp-tab", n); } catch {} if (n > 1) load().then([draw, plays, parlay][n - 2]).catch(() => E(["list", "plays", "top"][n - 2]).textContent = "Couldn't load the games. Refresh to try again."); };
+  for (const k of [1, 2, 3, 4]) E("t" + k).onclick = () => show(k);
   const game = () => W && E("gm").value !== "" ? W.games[E("gm").value] : null, sp = () => { const g = game(); if (g) return g.sp; const v = Math.abs(parseFloat(E("sp").value.replace(",", "."))); return v >= 1 && v <= 20 ? v : 0; };
   // the r that would make these two legs hit together this often
   const corr = q => { let lo = -0.98, hi = 0.98; for (let i = 0; i < 24; i++) { const m = (lo + hi) / 2; CM.both(q.p1, q.p2, m) < q.p ? lo = m : hi = m; } q.r = (lo + hi) / 2; return q; };
@@ -126,8 +144,36 @@ ids.forEach(i => $(i).oninput = go); $("r").onchange = () => { try { localStorag
     E("plays").innerHTML = out.map(p => `<div class="play"><div class="l">${p.x.n}<br>${p.y.n}<small>${p.g.t} · Hit ${p.r.hit} of ${p.r.n}</small></div><div class="ev ${p.pay >= p.r.take ? "take" : p.ev < 0 ? "skip" : ""}">${pc(Math.round(p.ev * 100))}<small>EV</small></div><div class="s">${bar(p.r.r)}<div><b>${f2(p.pay)}</b>Pays</div><div><b>${f2(p.r.take)}</b>Take at</div></div></div>`).join("") || "No plays yet.";
     E("at").textContent = W.at ? `Payouts from ${W.at}` : "";
   }
+  // Parlay: every number comes from the simulated games, not from past hit rates
+  let MD = null, S = null, A = [], size = 3, pickd = ["", "", "", ""], pcts = {}; const tops = {};
+  const parlay = async () => { if (!MD) { MD = await ask("model-data.json?v=1"); E("bg").innerHTML = W.games.map((g, i) => `<option value="${i}">${g.t}</option>`).join(""); } if (!S) play(); };
+  const line = n => /1[HQ] [-+]/.test(n) ? +n.match(/[\d.]+$/)[0] : 0;
+  function price() { const g = W.games[E("bg").value]; S = SGP.sim(MD, g.sp, 30000); A = SGP.setup(S, g.legs.map(l => { const L0 = L[l.i], o = pcts[l.i]; return { n: l.n, k: l.k, id: l.i, b: L0[0], v: L0[1], gr: L0[2], line: line(l.n), p: o ? Math.max(0.01, o / 100 - 0.01) : l.p }; }).map((l, _, all) => { const c = all.find(x => x.b === l.b && x.v !== l.v); return c && pcts[c.id] && !pcts[l.id] ? { ...l, p: 1 - c.p } : l; })); }
+  function play() { pcts = {}; pickd = ["", "", "", ""]; E("bp").value = ""; price(); for (const k in tops) delete tops[k]; form(); best(); }
+  const team = l => l.b < 14 ? "" : l.b < 21 ? "F" : "D", who = l => l.b < 14 ? "" : team(l) + ((l.b - 14) % 7 < 3 ? "Q" : (l.b - 14) % 7 < 5 ? "R" : "W"), scoreL = l => l.b < 14 && l.b !== 7;
+  const fits = (a, b) => a.b !== b.b && a.gr !== b.gr && !(scoreL(a) && scoreL(b)) && !(who(a) && who(a) === who(b));
+  function best() {
+    if (!tops[size]) { const T = A.filter(l => l.b >= 14 || l.b < 2 || l.b === 7), P2 = []; for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) if (fits(T[i], T[j])) { const p = SGP.joint(S, [T[i], T[j]]); P2.push({ l: [T[i], T[j]], ij: [i, j], p, up: p / (T[i].p * T[j].p) }); }
+      tops[2] = P2.slice(); const ok = new Set(P2.filter(x => x.up > 1.03).map(x => x.ij.join())); const T3 = [];
+      for (const x of P2) if (x.up > 1.06) for (let k = 0; k < T.length; k++) { const [i, j] = x.ij; if (k === i || k === j) continue; const a = [i, j, k].sort((p, q) => p - q), pr = [[a[0], a[1]], [a[0], a[2]], [a[1], a[2]]]; if (pr.every(q => ok.has(q.join()))) { const id = a.join(); if (T3.some(t => t.id === id)) continue; const l = a.map(q => T[q]), p = SGP.joint(S, l); T3.push({ id, l, p, up: p / l.reduce((s, q) => s * q.p, 1) }); } }
+      tops[3] = T3; for (const k of [2, 3]) tops[k] = tops[k].filter(x => x.p > (k === 2 ? 0.2 : 0.13)).sort((a, b) => b.up - a.up).slice(0, 25); }
+    E("top").replaceChildren(...tops[size].map(x => { const b = document.createElement("button"); b.className = "tp"; b.innerHTML = `<span>${x.l.map(l => l.n).join("<br>")}<small>Not related ${f2(1e2 ** x.l.length / x.l.reduce((s, l) => s * l.k, 1))}</small></span><b>${f2(1.05 / x.p)}</b>`; b.onclick = () => { pickd = [0, 1, 2, 3].map(i => x.l[i] ? String(x.l[i].id) : ""); E("bp").value = ""; form(); scrollTo({ top: 0 }); }; return b; }));
+  }
+  function form() {
+    const n = Math.min(4, Math.max(2, pickd.filter(x => x !== "").length + 1));
+    E("legs").innerHTML = pickd.slice(0, n).map((v, i) => { const l = v === "" ? null : A.find(a => a.id == v); return `<div class="bl"><select data-i="${i}" aria-label="Leg ${i + 1}"><option value="">Leg ${i + 1}</option>${A.map(a => `<option value="${a.id}"${a.id == v && v !== "" ? " selected" : ""}>${a.n}</option>`).join("")}</select><input data-l="${v}" inputmode="decimal" placeholder="%" aria-label="Leg ${i + 1} percent" value="${l ? pcts[l.id] || l.k : ""}"></div>`; }).join("");
+    E("legs").querySelectorAll("select").forEach(s => s.onchange = () => { pickd[s.dataset.i] = s.value; pickd = [...pickd.filter(x => x !== ""), "", "", "", ""].slice(0, 4); form(); });
+    E("legs").querySelectorAll("input").forEach(e => e.onchange = () => { const v = parseFloat(e.value.replace(",", ".")); if (e.dataset.l === "") return; if (v > 1.5 && v < 100) pcts[e.dataset.l] = v; else delete pcts[e.dataset.l]; price(); for (const k in tops) delete tops[k]; out(); best(); });
+    out();
+  }
+  function out() {
+    const l = pickd.filter(x => x !== "").map(v => A.find(a => a.id == v)), v = parseFloat(E("bp").value.replace(",", ".")) || 0; if (l.length < 2) return void (E("bo").innerHTML = "");
+    const p = SGP.joint(S, l); if (p < 0.002) return void (E("bo").innerHTML = "<span></span><span>Can't both hit</span>"); const ev = Math.round((v * p - 1) * 100), un = 1 / l.reduce((s, a) => s * (pcts[a.id] || a.k) / 100, 1);
+    E("bo").innerHTML = `<div><b>${f2(un)}</b><span>Not related</span></div><div><b>${f2(1.05 / p)}</b><span>Take at</span></div>` + (v ? `<div><b class="${v * p >= 1.05 ? "take" : "skip"}">${pc(ev)}</b><span>${v * p >= 1.05 ? "Take" : "Skip"}</span></div>` : "<div></div>");
+  }
+  E("bg").onchange = play; E("bp").oninput = out; E("nl").querySelectorAll("button").forEach(b => b.onclick = () => { size = +b.dataset.n; E("nl").querySelectorAll("button").forEach(k => k.setAttribute("aria-pressed", k === b)); best(); });
   E("sp").oninput = () => { names(); draw(); }; E("leg").onchange = draw; E("gm").onchange = () => { names(); draw(); }; E("pg").onchange = plays;
-  document.querySelectorAll(".chips button").forEach(c => c.onclick = () => { filter = c.dataset.f; document.querySelectorAll(".chips button").forEach(k => k.setAttribute("aria-pressed", k === c)); draw(); });
+  document.querySelectorAll("#m2 .chips button").forEach(c => c.onclick = () => { filter = c.dataset.f; document.querySelectorAll("#m2 .chips button").forEach(k => k.setAttribute("aria-pressed", k === c)); draw(); });
   names(); let t = 1; try { t = +localStorage.getItem("fp-tab") || 1; } catch {} show(t);
 })();
 </script>
