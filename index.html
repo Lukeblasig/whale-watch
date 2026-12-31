@@ -1010,7 +1010,7 @@ function renderBest(out){
   if (!bestData){ out.innerHTML = `<div class="empty">Loading filter records…</div>`; return; }
   const st = presetStats(), bs = badgeSharps(), crowd = crowdIndex();
   const view = ["live", "skill"].includes(state.bestView) ? state.bestView : "all", sk = skilledTrades();
-  const sortS = l => l.sort((a, b) => (posMap.get(b.pos)?.score || 0) - (posMap.get(a.pos)?.score || 0) || b.timestamp - a.timestamp);
+  const sortS = l => l.sort((a, b) => b.timestamp - a.timestamp); // newest bet first
   const liveN = st.filter(s => s.live).length;
   const list = view === "live" ? st.filter(s => s.live) : st;
   setStatus(`${st.length} filters, after fees.${window.__kErr || ""}`);
@@ -1044,13 +1044,13 @@ function startLabel(s){
   return d > 0 ? `<span class="kick soon${d < 3600 ? " now" : ""}" title="Starts ${when}">${span}</span>` : `<span class="kick past" title="Started ${when}">Started ${span} ago</span>`;
 }
 const skilled = w => !!w && WWFilters.isSkilled(skillMap[w]);
-// Upcoming bets by whales who keep beating the closing line, one card per position, soonest game first
+// Upcoming bets by whales who keep beating the closing line, one card per position, newest bet first
 function skilledTrades(){
   const byPos = new Map();
   trades.forEach(t => { const p = posMap.get(t.pos); if (!p || !skilled(t.wallet) || p.usd < 1000 || t.price < .03 || t.price > .97 || !upcoming(p)) return;
     const c = byPos.get(t.pos); if (!c) byPos.set(t.pos, { t, n: 1 }); else { c.n++; if (t.timestamp > c.t.timestamp) c.t = t; } });
   return [...byPos.values()].map(({ t, n }) => { const p = posMap.get(t.pos); return n === 1 ? t : { ...t, id: t.id + "|pos", usd: p.usd, price: p.q, fills: n }; })
-    .sort((a, b) => (startOf(a) || 9e12) - (startOf(b) || 9e12));
+    .sort((a, b) => b.timestamp - a.timestamp);
 }
 function betCard(t, bs, crowd){
     const s = bs.get(t.wallet), p = posMap.get(t.pos) || { score: 0, parts: {}, idx: t.idx }, pp = p.parts;
