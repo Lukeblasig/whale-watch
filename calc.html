@@ -25,48 +25,31 @@ nav{display:flex;gap:24px;max-width:420px;margin:0 auto;padding:18px 20px 0}
 button{font:600 17px var(--body);color:var(--muted);background:none;border:0;padding:8px 0;cursor:pointer;min-height:44px}
 nav button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -3px var(--accent)}
 button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.top label{font-size:17px}
-.top input{width:120px;height:56px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:600 32px var(--num);text-align:center}
-.chips{display:flex;gap:18px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
-.chips button{font-size:15px;white-space:nowrap}
-.chips button[aria-pressed=true]{color:var(--accent)}
-.hd,summary{display:grid;grid-template-columns:1fr 84px 70px;gap:12px;align-items:center}
-.hd{color:var(--muted);font-size:14px;margin-top:8px}.hd span:last-child,summary>b{text-align:right}
-details{border-top:1px solid var(--line)}
-summary{list-style:none;min-height:56px;cursor:pointer;font-size:16px;line-height:1.3}
-summary::-webkit-details-marker{display:none}
-summary>b{font:600 24px var(--num)}
-summary small{display:block;color:var(--muted);font-size:13px;margin-top:2px}summary{padding:10px 0}
-.r b{display:block;font:600 19px/1 var(--num)}.r i{display:block;position:relative;height:6px;border-radius:3px;background:var(--panel);margin-top:6px}
-.r i::before{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--muted)}
-.r u{position:absolute;top:0;bottom:0;border-radius:3px;background:currentColor}
-.in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:4px 0 0}
-.in label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;justify-content:flex-end;gap:4px;line-height:1.25}
-.in input{width:100%;height:56px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:600 28px var(--num);text-align:center}
-.in input::placeholder{color:#5f74b5}
-.res{display:flex;justify-content:space-between;align-items:baseline;min-height:52px;padding:12px 0 16px;color:var(--muted);font-size:15px}
-.res b{font:600 34px/1 var(--num)}.take{color:#3DE08A}.skip{color:#FF7A7A}
-.top{margin-top:12px}
-.play{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:1fr 74px;gap:10px 12px}.play:first-child{border-top:0}
-.play .l{font-size:16px;line-height:1.35}.play .l small{display:block;color:var(--muted);font-size:13px;margin-top:3px}
-.play .ev{font:600 30px/1 var(--num);text-align:right}.play .ev small{display:block;font:13px var(--body);color:var(--muted);margin-top:5px}
-.play .s{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:start}
-.play .s>div{font-size:13px;color:var(--muted);text-align:right}.play .s>div b{display:block;font:600 19px/1 var(--num);color:var(--ink);margin-bottom:5px}
-#at{color:var(--muted);font-size:14px;text-align:center;margin:18px 0 0}
-nav{gap:18px;overflow-x:auto;scrollbar-width:none}nav button{font-size:16px;white-space:nowrap}
-.bl{display:grid;grid-template-columns:1fr 76px;gap:8px;margin-top:8px}.bl select{margin:0;min-width:0}
-.bl input,.pay input{height:56px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:600 26px var(--num);text-align:center}
-.bl input::placeholder,.pay input::placeholder{color:#5f74b5}
-.pay{display:grid;grid-template-columns:1fr 130px;gap:8px;align-items:center;margin-top:12px;font-size:17px}
-#bo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;min-height:92px;padding:18px 0 10px;text-align:center}
-#bo b{display:block;font:600 32px/1 var(--num)}#bo span{color:var(--muted);font-size:14px}
-.tp{display:grid;grid-template-columns:1fr 74px;gap:12px;align-items:center;width:100%;text-align:left;border-top:1px solid var(--line);padding:12px 0;color:var(--ink);font:16px/1.4 var(--body)}
-.tp small{display:block;color:var(--muted);font-size:13px;margin-top:3px}.tp b{font:600 24px var(--num);color:var(--accent);text-align:right}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--panel);border-radius:14px;padding:4px}
+.seg button{color:var(--muted);border-radius:11px;padding:0;min-height:46px}.seg button[aria-pressed=true]{background:var(--line);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two select{min-width:0;margin-top:10px}
+.chips{display:flex;gap:18px;overflow-x:auto;margin:8px 0 2px;scrollbar-width:none}
+.chips button{font-size:15px;white-space:nowrap}.chips button[aria-pressed=true]{color:var(--accent)}
+.hd,.row{display:grid;grid-template-columns:1fr 84px;gap:14px;align-items:center}
+.hd{color:var(--muted);font-size:14px}.hd span:last-child{text-align:right}
+.row{width:100%;text-align:left;border-top:1px solid var(--line);padding:14px 0;color:var(--ink);font:16px/1.45 var(--body)}
+.row b{font:600 30px/1 var(--num);text-align:right}
+.row small{display:block;color:var(--muted);font-size:14px;margin-top:5px}
+.good{color:#3DE08A}.bad{color:#FF7A7A}
+.more{display:block;width:100%;border-top:1px solid var(--line);padding:16px 0;color:var(--accent)}
+.ln{display:grid;grid-template-columns:1fr 80px;gap:8px;margin-top:10px}.ln select{margin:0;min-width:0;height:56px;padding:0 6px 0 12px;font-size:15px}
+.ln label{align-self:center;font-size:17px}
+.ln input{height:56px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:600 28px var(--num);text-align:center}
+.ln input::placeholder{color:#5f74b5}
+#out{text-align:center;padding-top:26px;min-height:210px}#out .ev{font:600 84px/1 var(--num)}#out p{color:var(--muted);margin:6px 0 0;font-size:15px}
+.nums{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:20px;font-size:14px;color:var(--muted)}.nums b{display:block;font:600 32px/1.1 var(--num);color:var(--ink)}
+#save{color:var(--accent);margin-top:8px}
+.note{color:var(--muted);font-size:14px;margin:18px 0 0}
+@media(min-width:900px){#m2{max-width:560px}}
 </style>
 </head>
 <body>
-<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">NFL combos</button><button id="t3" aria-pressed="false">Best plays</button><button id="t4" aria-pressed="false">Parlay</button></nav>
+<nav><button id="t1" aria-pressed="true">Fair price</button><button id="t2" aria-pressed="false">Best combos</button><button id="t3" aria-pressed="false">Check a slip</button></nav>
 <main id="m1">
 <div class="legs"><div class="leg"><input id="a" inputmode="decimal" placeholder="50" aria-label="Leg 1 percent"><i>%</i></div><div class="leg"><input id="b" inputmode="decimal" placeholder="50" aria-label="Leg 2 percent"><i>%</i></div></div>
 <select id="r" aria-label="How the top two legs are related">
@@ -79,25 +62,18 @@ nav{gap:18px;overflow-x:auto;scrollbar-width:none}nav button{font-size:16px;whit
 <output id="o"></output>
 </main>
 <main id="m2" hidden>
-<select id="gm" aria-label="Game"><option value="">Any game</option></select>
-<div class="top" id="spr"><label for="sp">Favorite by</label><input id="sp" inputmode="decimal" value="10.5"></div>
-<select id="leg" aria-label="First leg"></select>
-<div class="chips"><button data-f="" aria-pressed="true">All</button><button data-f="Favorite" aria-pressed="false">Favorite</button><button data-f="Underdog" aria-pressed="false">Underdog</button><button data-f="game" aria-pressed="false">Game</button></div>
-<div class="hd"><span></span><span>Correlation</span><span>Take at</span></div>
+<div class="seg" id="sz"><button data-n="2">2 legs</button><button data-n="3">3 legs</button><button data-n="4">4 legs</button></div>
+<div class="two"><select id="pt" aria-label="Spread"><option value="0">Any spread</option><option value="1">Favorite by 1 to 3.5</option><option value="2">Favorite by 4 to 7</option><option value="3">Favorite by 7.5+</option></select><select id="inc" aria-label="Must include"></select></div>
+<div class="chips" id="sc"><button data-s="">All</button><button data-s="fav">Favorite rolls</button><button data-s="dog">Underdog hangs in</button><button data-s="high">Shootout</button><button data-s="low">Low scoring</button></div>
+<div class="hd"><span>Every leg at 50/50</span><span>Take at</span></div>
 <div id="list"></div>
+<p class="note" id="nt"></p>
 </main>
 <main id="m3" hidden>
-<select id="pg" aria-label="Game"><option value="">All games</option></select>
-<div id="plays"></div>
-<p id="at"></p>
-</main>
-<main id="m4" hidden>
-<select id="bg" aria-label="Game"></select>
-<div id="legs"></div>
-<div class="pay"><label for="bp">Payout</label><input id="bp" inputmode="decimal" placeholder="X"></div>
-<div id="bo" aria-live="polite"></div>
-<div class="chips" id="nl"><button data-n="2" aria-pressed="false">2 legs</button><button data-n="3" aria-pressed="true">3 legs</button></div>
-<div id="top"></div>
+<div class="ln"><label for="fs">Favorite by</label><input id="fs" inputmode="decimal" placeholder="any"></div>
+<div id="lg"></div>
+<div class="ln"><label for="py">Payout</label><input id="py" inputmode="decimal" placeholder="X"></div>
+<div id="out" aria-live="polite"></div>
 </main>
 <script src="combo-math.js?v=4"></script>
 <script>
@@ -109,72 +85,52 @@ function go() { const f = ids.filter(i => $(i).value.trim()), v = Object.fromEnt
   let p = v.a && v.b ? CM.both(v.a, v.b, +$("r").value) : (v.a || 1) * (v.b || 1); p *= (v.c || 1) * (v.d || 1); $("o").innerHTML = `<b>${(1 / p).toFixed(2)}x</b><span>${(p * 100).toFixed(1)}%</span>`; }
 ids.forEach(i => $(i).oninput = go); $("r").onchange = () => { try { localStorage.setItem("fp-pair", $("r").selectedOptions[0].text); } catch {} go(); }; go();
 </script>
-<script src="calc-pairs.js?v=1"></script>
-<script src="sgp-model.js?v=1"></script>
+<script src="edge.js?v=1"></script>
 <script>
 (() => {
-  const E = s => document.getElementById(s), L = CP.LEGS; let D = null, W = null, filter = "";
-  const f2 = v => (v >= 100 ? Math.round(v) : v.toFixed(v >= 10 ? 1 : 2)) + "X", pc = v => `${v > 0 ? "+" : v < 0 ? "\u2212" : ""}${Math.abs(v)}%`, ask = (u, v) => fetch(u, v).then(r => { if (!r.ok) throw 0; return r.json(); });
-  const load = () => D ? Promise.resolve() : Promise.all([ask("calc-data.json?v=1"), ask("plays.json?t=" + Math.floor(Date.now() / 6e4)).catch(() => ({ games: [] }))]).then(([d, w]) => { D = d; W = w; const o = w.games.map((g, i) => `<option value="${i}">${g.t}</option>`).join(""); E("gm").insertAdjacentHTML("beforeend", o); E("pg").insertAdjacentHTML("beforeend", o); names(); });
-  const show = n => { for (const k of [1, 2, 3, 4]) { E("m" + k).hidden = n !== k; E("t" + k).setAttribute("aria-pressed", n === k); } try { localStorage.setItem("fp-tab", n); } catch {} if (n > 1) load().then([draw, plays, parlay][n - 2]).catch(() => E(["list", "plays", "top"][n - 2]).textContent = "Couldn't load the games. Refresh to try again."); };
-  for (const k of [1, 2, 3, 4]) E("t" + k).onclick = () => show(k);
-  const game = () => W && E("gm").value !== "" ? W.games[E("gm").value] : null, sp = () => { const g = game(); if (g) return g.sp; const v = Math.abs(parseFloat(E("sp").value.replace(",", "."))); return v >= 1 && v <= 20 ? v : 0; };
-  // the r that would make these two legs hit together this often
-  const corr = q => { let lo = -0.98, hi = 0.98; for (let i = 0; i < 24; i++) { const m = (lo + hi) / 2; CM.both(q.p1, q.p2, m) < q.p ? lo = m : hi = m; } q.r = (lo + hi) / 2; return q; };
-  const bar = v => { const z = Math.abs(v) < 0.005 ? 0 : v; return `<span class="r ${z > 0 ? "take" : z < 0 ? "skip" : ""}"><b>${z > 0 ? "+" : z < 0 ? "\u2212" : ""}${Math.abs(z).toFixed(2)}</b><i><u style="${z < 0 ? "right" : "left"}:50%;width:${Math.min(1, Math.abs(z)) * 50}%"></u></i></span>`; };
-  // legs on offer: the picked game's real lines, or every leg in general
-  const legs = () => { const g = game(); return g ? g.legs : L.map((l, i) => ({ i, n: l[3](sp() || 10.5) })); };
-  function names() { const old = E("leg").value || 5, o = legs(); E("leg").innerHTML = o.map(l => `<option value="${l.i}">${l.n}</option>`).join(""); E("leg").value = o.some(l => l.i == old) ? old : o[0].i; }
+  const E = s => document.getElementById(s), val = e => parseFloat(e.value.replace(",", ".")) || 0, X = v => (v >= 100 ? Math.round(v) : v.toFixed(2)) + "X", pc = v => Math.round(v * 100) + "%";
+  const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+  let M = null, J = null, wait = null, size = 3, sc = "", shown = 25, mine = store.get("edge-mine", {});
+  const load = () => wait = wait || Promise.all([fetch("edge.bin?v=1").then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }), fetch("edge.json?v=1").then(r => r.json())]).then(([b, j]) => { J = j; M = EDGE.load(b, j); menus(); }).catch(e => { wait = null; throw e; });
+  const show = n => { for (const k of [1, 2, 3]) { E("m" + k).hidden = n !== k; E("t" + k).setAttribute("aria-pressed", n === k); } store.set("fp-tab", n); if (n > 1) { if (!M) E(n === 2 ? "list" : "out").innerHTML = "<p class=note>Loading</p>"; load().then(n === 2 ? draw : check).catch(() => E(n === 2 ? "list" : "out").innerHTML = "<p class=note>Couldn't load. Refresh to try again.</p>"); } };
+  for (const k of [1, 2, 3]) E("t" + k).onclick = () => show(k);
+  const press = (box, a, v) => box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset[a] === String(v)));
+  E("sz").onclick = e => { const n = +e.target.dataset.n; if (n) { size = n; shown = 25; draw(); } }; E("sc").onclick = e => { const s = e.target.dataset.s; if (s !== undefined) { sc = s; shown = 25; draw(); } }; E("pt").onchange = E("inc").onchange = () => { shown = 25; draw(); };
+
+  // leg menus. "Favorite wins" is the covers leg at its own percent; winning margins are read straight off the score
+  let LEG = {}, opts = "";
+  function menus() {
+    const g = [["Game", []], ["Favorite", []], ["Underdog", []]], add = (n, id, l) => { LEG[id] = l; g[n][1].push([id, l.n]); };
+    M.K.forEach((k, i) => { for (const v of [1, 0]) add(EDGE.GAME[k] ? 0 : k[0] === "F" ? 1 : 2, i * 2 + v, { i, v, n: EDGE.name(k, v) }); if (k === "sp") for (const v of [1, 0]) add(0, "w" + v, { i, v, n: v ? "Favorite wins" : "Underdog wins" }); });
+    for (const [T, s] of [["Favorite", 1], ["Underdog", -1]]) for (const [a, b] of [[1, 6], [7, 14], [15, 99]]) add(0, "b" + s * a, { i: M.K.length, lo: s > 0 ? a : -b, hi: s > 0 ? b : -a, n: `${T} by ${a}${b > 50 ? "+" : " to " + b}`, d: { 1: .26, 7: .21, 15: .22, "-1": .16, "-7": .09, "-15": .06 }[s * a] });
+    const html = f => g.map(([t, o]) => `<optgroup label="${t}">${o.filter(f).map(([id, n]) => `<option value="${id}">${n.replace("Favorite", "Fav").replace("Underdog", "Dog")}</option>`).join("")}</optgroup>`).join(""); opts = html(() => 1);
+    E("inc").innerHTML = `<option value="">Any leg</option>` + html(([id]) => typeof id === "number");
+    E("lg").innerHTML = [0, 1, 2, 3].map(i => `<div class="ln"><select aria-label="Leg ${i + 1}"><option value="">Leg ${i + 1}</option>${opts}</select><input inputmode="decimal" placeholder="50%" aria-label="Leg ${i + 1} percent"></div>`).join("");
+    E("lg").oninput = E("lg").onchange = check;
+  }
+  const last = ls => mine[ls.join("-")];
   function draw() {
-    const g = game(), s = sp(); E("spr").hidden = !!g; if (!D) return; if (!s) return void (E("list").innerHTML = ""); const O = legs(), x = O.find(l => l.i == E("leg").value);
-    const rows = O.filter(y => CP.ok(L[x.i], L[y.i]) && (!filter || (filter === "game" ? L[y.i][2][0] !== "p" : L[y.i][2][0] === "p" && L[y.i][3](s).startsWith(filter)))).map(y => ({ y, r: corr(CP.price(D, L[x.i], L[y.i], s, x.p, y.p)) })).sort((a, b) => b.r.r - a.r.r);
-    E("list").replaceChildren(...rows.map(({ y, r }) => { const d = document.createElement("details"); d.innerHTML = `<summary><span>${y.n}<small>Hit ${r.hit} of ${r.n} · ${r.n ? Math.round(r.hit / r.n * 100) : 0}%</small></span>${bar(r.r)}<b>${f2(r.take)}</b></summary>`; d.ontoggle = () => { if (d.open && !d.dataset.on) { d.dataset.on = 1; open(d, x, y, s, r, g); } }; return d; }));
+    press(E("sz"), "n", size); press(E("sc"), "s", sc); const inc = E("inc").value === "" ? -1 : +E("inc").value, fam = new Set(), out = [];
+    let all = M.list(size, +E("pt").value).filter(x => !x.plain && (inc < 0 || x.ls.includes(inc)));
+    const rank = x => { const m = last(x.ls); return m ? (m.cut < x.should ? 100 : 0.001) * x.up : x.score; }; all = [...all].sort((a, b) => rank(b) - rank(a));
+    for (const x of all) { if (inc < 0 && !last(x.ls) && fam.has(x.fam) || sc && M.script(x) !== sc) continue; fam.add(x.fam); out.push(x); if (out.length > shown) break; }
+    E("list").innerHTML = out.slice(0, shown).map(x => { const m = last(x.ls), c = m ? m.cut : x.cut; return `<button class="row" data-l="${x.ls}"><span>${x.ls.map(l => EDGE.name(M.K[l >> 1], l & 1)).join("<br>")}<small>Should cut ${pc(x.should)} · ${c === null ? "Kalshi not checked" : `<span class="${c < x.should ? "good" : "bad"}">Kalshi cut ${pc(Math.max(0, c))}</span>`}</small></span><b>${X(1.05 * 2 ** size / x.up)}</b></button>`; }).join("") + (out.length > shown ? `<button class="more" id="mo">Show more</button>` : "") || "<p class=note>Nothing here. Try another leg or spread.</p>";
+    if (E("mo")) E("mo").onclick = () => { shown += 25; draw(); };
+    E("nt").textContent = `Not related pays ${2 ** size}.00X. Kalshi's two-leg cuts come from ${J.seen} payouts on Dec 30.`;
   }
-  function open(d, x, y, s, r, g) {
-    const pay = g && (g.q.find(q => q[0] === x.i && q[1] === y.i || q[0] === y.i && q[1] === x.i) || [])[2], box = (t, p, v) => `<label>${t}<input inputmode="decimal" placeholder="${p}" value="${v || ""}"></label>`, w = document.createElement("div");
-    w.innerHTML = `<div class="in">${box(x.n + " %", Math.round(r.p1 * 100), x.k)}${box(y.n + " %", Math.round(r.p2 * 100), y.k)}${box("Payout", "X", pay)}</div><div class="res"><span></span><b></b></div>`; d.append(w);
-    const [a, b, o] = w.querySelectorAll("input"), n = e => parseFloat(e.value.replace(",", ".")) || 0, chance = (e, l) => { const v = n(e); return l.k && v === l.k ? l.p : v > 1.5 && v < 100 ? v / 100 - 0.01 : 0; }; // a site's % is its buy price, about a point above the real chance
-    const go = () => { const ca = chance(a, x), cb = chance(b, y), q = CP.price(D, L[x.i], L[y.i], s, ca, cb), v = n(o), N = d.querySelector("summary>b"), R = w.querySelector(".res b"); w.querySelector(".res span").textContent = `Not related ${f2(1 / ((ca ? n(a) / 100 : q.p1) * (cb ? n(b) / 100 : q.p2)))}`; N.textContent = f2(q.take); R.className = v ? v >= q.take ? "take" : "skip" : ""; R.textContent = v ? `${v >= q.take ? "Take" : "Skip"} ${pc(Math.round((v * q.p - 1) * 100))}` : ""; };
-    a.oninput = b.oninput = o.oninput = go; go();
+  E("list").onclick = e => { const r = e.target.closest(".row"); if (!r) return; const L = r.dataset.l.split(","), R = E("lg").children; for (let i = 0; i < 4; i++) { R[i].firstChild.value = L[i] || ""; R[i].lastChild.value = ""; } E("py").value = ""; E("fs").value = ["", "2.5", "5.5", "9.5"][E("pt").value]; show(3); scrollTo(0, 0); };
+  E("fs").oninput = E("py").oninput = () => M && check();
+  function check() {
+    const rows = [...E("lg").children].map(r => ({ id: r.firstChild.value, t: val(r.lastChild), box: r.lastChild })), P = rows.filter(r => r.id !== ""), O = E("out"); rows.forEach(r => r.box.placeholder = r.id !== "" && LEG[r.id].d ? pc(LEG[r.id].d) : "50%");
+    if (P.length < 2) return void (O.innerHTML = "<p>Pick at least two legs.</p>"); if (P.some(r => r.t && (r.t < 2 || r.t > 98))) return void (O.innerHTML = "<p>Percentages go from 2 to 98.</p>");
+    // a typed percent is Kalshi's buy price, about a point over the true chance
+    const legs = P.map(r => ({ ...LEG[r.id], p: r.t ? r.t / 100 - 0.01 : LEG[r.id].d || 0.5 })); if (new Set(legs.map(l => l.i)).size < legs.length) return void (O.innerHTML = "<p>Two of these are the same bet. Swap one.</p>");
+    const r = M.price(legs, val(E("fs"))), base = legs.reduce((s, l) => s * l.p, 1), pay = val(E("py")); if (!(r.p > 0.0005)) return void (O.innerHTML = "<p>These almost never hit together.</p>");
+    const ev = Math.round((pay * r.p - 1) * 100), R = M.real(legs), N = (t, v) => `<span><b>${v}</b>${t}</span>`, should = 1 - base / r.p, cut = 1 - pay * base;
+    O.innerHTML = (pay ? `<div class="ev ${ev >= 5 ? "good" : ev < 0 ? "bad" : ""}">${ev > 0 ? "+" : ev < 0 ? "\u2212" : ""}${Math.abs(ev)}%</div><p>${should > 0.005 ? `Should cut ${pc(should)}` : "Not worth a cut"} · Kalshi cut ${pc(Math.max(0, cut))}</p>` : "") + `<div class="nums">${N("Not related", X(1 / base)) + N("Should pay", X(1 / r.p)) + N("Take at", X(1.05 / r.p))}</div><p style="margin-top:20px">At 50/50 lines, real games hit ${R.hit.toLocaleString()} of ${R.n.toLocaleString()}. Not related would be ${Math.round(R.base).toLocaleString()}.</p>` + (pay && P.every(q => /^\d+$/.test(q.id)) ? `<button id="save">Save this payout</button>` : "");
+    if (E("save")) E("save").onclick = () => { mine[P.map(q => +q.id).sort((a, b) => a - b).join("-")] = { cut, pay, at: Date.now() }; store.set("edge-mine", mine); E("save").textContent = "Saved"; };
   }
-  function plays() {
-    const pick = E("pg").value, out = [];
-    W.games.forEach((g, i) => { if (pick !== "" && +pick !== i) return; for (const [a, b, pay] of g.q) { const x = g.legs.find(l => l.i === a), y = g.legs.find(l => l.i === b), r = corr(CP.price(D, L[a], L[b], g.sp, x.p, y.p)); out.push({ g, x, y, pay, r, ev: pay * r.p - 1 }); } });
-    out.sort((a, b) => b.ev - a.ev);
-    E("plays").innerHTML = out.map(p => `<div class="play"><div class="l">${p.x.n}<br>${p.y.n}<small>${p.g.t} · Hit ${p.r.hit} of ${p.r.n}</small></div><div class="ev ${p.pay >= p.r.take ? "take" : p.ev < 0 ? "skip" : ""}">${pc(Math.round(p.ev * 100))}<small>EV</small></div><div class="s">${bar(p.r.r)}<div><b>${f2(p.pay)}</b>Pays</div><div><b>${f2(p.r.take)}</b>Take at</div></div></div>`).join("") || "No plays yet.";
-    E("at").textContent = W.at ? `Payouts from ${W.at}` : "";
-  }
-  // Parlay: every number comes from the simulated games, not from past hit rates
-  let MD = null, S = null, A = [], size = 3, pickd = ["", "", "", ""], pcts = {}; const tops = {};
-  const parlay = async () => { if (!MD) { MD = await ask("model-data.json?v=1"); E("bg").innerHTML = W.games.map((g, i) => `<option value="${i}">${g.t}</option>`).join(""); } if (!S) play(); };
-  const line = n => /1[HQ] [-+]/.test(n) ? +n.match(/[\d.]+$/)[0] : 0;
-  function price() { const g = W.games[E("bg").value]; S = SGP.sim(MD, g.sp, 30000); A = SGP.setup(S, g.legs.map(l => { const L0 = L[l.i], o = pcts[l.i]; return { n: l.n, k: l.k, id: l.i, b: L0[0], v: L0[1], gr: L0[2], line: line(l.n), p: o ? Math.max(0.01, o / 100 - 0.01) : l.p }; }).map((l, _, all) => { const c = all.find(x => x.b === l.b && x.v !== l.v); return c && pcts[c.id] && !pcts[l.id] ? { ...l, p: 1 - c.p } : l; })); }
-  function play() { pcts = {}; pickd = ["", "", "", ""]; E("bp").value = ""; price(); for (const k in tops) delete tops[k]; form(); best(); }
-  const team = l => l.b < 14 ? "" : l.b < 21 ? "F" : "D", who = l => l.b < 14 ? "" : team(l) + ((l.b - 14) % 7 < 3 ? "Q" : (l.b - 14) % 7 < 5 ? "R" : "W"), scoreL = l => l.b < 14 && l.b !== 7;
-  const fits = (a, b) => a.b !== b.b && a.gr !== b.gr && !(scoreL(a) && scoreL(b)) && !(who(a) && who(a) === who(b));
-  function best() {
-    if (!tops[size]) { const T = A.filter(l => l.b >= 14 || l.b < 2 || l.b === 7), P2 = []; for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) if (fits(T[i], T[j])) { const p = SGP.joint(S, [T[i], T[j]]); P2.push({ l: [T[i], T[j]], ij: [i, j], p, up: p / (T[i].p * T[j].p) }); }
-      tops[2] = P2.slice(); const ok = new Set(P2.filter(x => x.up > 1.03).map(x => x.ij.join())); const T3 = [];
-      for (const x of P2) if (x.up > 1.06) for (let k = 0; k < T.length; k++) { const [i, j] = x.ij; if (k === i || k === j) continue; const a = [i, j, k].sort((p, q) => p - q), pr = [[a[0], a[1]], [a[0], a[2]], [a[1], a[2]]]; if (pr.every(q => ok.has(q.join()))) { const id = a.join(); if (T3.some(t => t.id === id)) continue; const l = a.map(q => T[q]), p = SGP.joint(S, l); T3.push({ id, l, p, up: p / l.reduce((s, q) => s * q.p, 1) }); } }
-      tops[3] = T3; for (const k of [2, 3]) tops[k] = tops[k].filter(x => x.p > (k === 2 ? 0.2 : 0.13)).sort((a, b) => b.up - a.up).slice(0, 25); }
-    E("top").replaceChildren(...tops[size].map(x => { const b = document.createElement("button"); b.className = "tp"; b.innerHTML = `<span>${x.l.map(l => l.n).join("<br>")}<small>Not related ${f2(1e2 ** x.l.length / x.l.reduce((s, l) => s * l.k, 1))}</small></span><b>${f2(1.05 / x.p)}</b>`; b.onclick = () => { pickd = [0, 1, 2, 3].map(i => x.l[i] ? String(x.l[i].id) : ""); E("bp").value = ""; form(); scrollTo({ top: 0 }); }; return b; }));
-  }
-  function form() {
-    const n = Math.min(4, Math.max(2, pickd.filter(x => x !== "").length + 1));
-    E("legs").innerHTML = pickd.slice(0, n).map((v, i) => { const l = v === "" ? null : A.find(a => a.id == v); return `<div class="bl"><select data-i="${i}" aria-label="Leg ${i + 1}"><option value="">Leg ${i + 1}</option>${A.map(a => `<option value="${a.id}"${a.id == v && v !== "" ? " selected" : ""}>${a.n}</option>`).join("")}</select><input data-l="${v}" inputmode="decimal" placeholder="%" aria-label="Leg ${i + 1} percent" value="${l ? pcts[l.id] || l.k : ""}"></div>`; }).join("");
-    E("legs").querySelectorAll("select").forEach(s => s.onchange = () => { pickd[s.dataset.i] = s.value; pickd = [...pickd.filter(x => x !== ""), "", "", "", ""].slice(0, 4); form(); });
-    E("legs").querySelectorAll("input").forEach(e => e.onchange = () => { const v = parseFloat(e.value.replace(",", ".")); if (e.dataset.l === "") return; if (v > 1.5 && v < 100) pcts[e.dataset.l] = v; else delete pcts[e.dataset.l]; price(); for (const k in tops) delete tops[k]; out(); best(); });
-    out();
-  }
-  function out() {
-    const l = pickd.filter(x => x !== "").map(v => A.find(a => a.id == v)), v = parseFloat(E("bp").value.replace(",", ".")) || 0; if (l.length < 2) return void (E("bo").innerHTML = "");
-    const p = SGP.joint(S, l); if (p < 0.002) return void (E("bo").innerHTML = "<span></span><span>Can't both hit</span>"); const ev = Math.round((v * p - 1) * 100), un = 1 / l.reduce((s, a) => s * (pcts[a.id] || a.k) / 100, 1);
-    E("bo").innerHTML = `<div><b>${f2(un)}</b><span>Not related</span></div><div><b>${f2(1.05 / p)}</b><span>Take at</span></div>` + (v ? `<div><b class="${v * p >= 1.05 ? "take" : "skip"}">${pc(ev)}</b><span>${v * p >= 1.05 ? "Take" : "Skip"}</span></div>` : "<div></div>");
-  }
-  E("bg").onchange = play; E("bp").oninput = out; E("nl").querySelectorAll("button").forEach(b => b.onclick = () => { size = +b.dataset.n; E("nl").querySelectorAll("button").forEach(k => k.setAttribute("aria-pressed", k === b)); best(); });
-  E("sp").oninput = () => { names(); draw(); }; E("leg").onchange = draw; E("gm").onchange = () => { names(); draw(); }; E("pg").onchange = plays;
-  document.querySelectorAll("#m2 .chips button").forEach(c => c.onclick = () => { filter = c.dataset.f; document.querySelectorAll("#m2 .chips button").forEach(k => k.setAttribute("aria-pressed", k === c)); draw(); });
-  names(); let t = 1; try { t = +localStorage.getItem("fp-tab") || 1; } catch {} show(t);
+  const t = store.get("fp-tab", 1); if (t === 2 || t === 3) show(t);
 })();
 </script>
 </body>
